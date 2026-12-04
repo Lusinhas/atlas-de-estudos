@@ -1,6 +1,6 @@
 import { contentSchema } from "@atlas/core";
 import { metadata } from "@/data";
-import { context, description, title } from "../../../../data/convocation.json";
+import { context, description, title } from "../../../../resources/convocation.json";
 
 export { default } from "./screen";
 

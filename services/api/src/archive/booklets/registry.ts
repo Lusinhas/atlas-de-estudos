@@ -1,4 +1,4 @@
-import registry from "../../../data/partitions.json";
+import registry from "../../../resources/partitions.json";
 import { rows } from "../../runtime";
 
 const origin = new Map(

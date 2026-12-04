@@ -53,7 +53,7 @@ export class OfflineBuild {
   private initialSource(source: string) {
     return [
       resolve(this.root, "src"),
-      resolve(this.root, "data/offline"),
+      resolve(this.root, "templates"),
       resolve(this.root, "../../scripts/offline"),
       resolve(this.root, "../../packages"),
     ].some((path) => source.startsWith(`${path}/`));

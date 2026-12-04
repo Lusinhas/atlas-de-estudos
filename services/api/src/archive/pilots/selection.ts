@@ -1,6 +1,6 @@
 import { assessmentQuestion } from "@atlas/db";
 
-import catalog from "../../../data/pilots.json";
+import catalog from "../../../resources/pilots.json";
 import { rows } from "../../runtime";
 import { reservedSources } from "../assessment/catalog";
 import { optionalStudy } from "../study/optional";

@@ -5,7 +5,7 @@ import { inventory, watchInputs } from "./manifest";
 
 export async function compileReader(web: string, output: string) {
   const assets = join(output, base, "assets");
-  const template = join(web, "data/offline/reader.html");
+  const template = join(web, "templates/reader.html");
   const document = base.slice(1) + "/leitor.html";
   await mkdir(assets, { recursive: true });
   await copyFile(template, join(output, document));

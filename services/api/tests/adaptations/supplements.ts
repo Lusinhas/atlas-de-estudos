@@ -1,5 +1,5 @@
 import { lessonDetailDtoSchema } from "@atlas/core";
-import records from "../../data/adaptations.json";
+import records from "../../resources/adaptations.json";
 import { type Client, confirm } from "../fixtures";
 import { curated } from "../practice";
 import legacy from "../selections/legacy.json";

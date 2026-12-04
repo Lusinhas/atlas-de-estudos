@@ -1,4 +1,4 @@
-import registry from "../../data/partitions.json";
+import registry from "../../resources/partitions.json";
 import { type Client, confirm } from "../fixtures";
 import { reviewedJson } from "../transcriptions/mark";
 

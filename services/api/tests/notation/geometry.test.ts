@@ -4,7 +4,7 @@ import { lessonNotation } from "../../src/archive/notation";
 import { completeTitle } from "../../src/archive/previews";
 
 const key = "ampliacao--lei-dos-senos-e-circunraio";
-const url = new URL("../../data/notation.json", import.meta.url);
+const url = new URL("../../resources/notation.json", import.meta.url);
 const entries = JSON.parse(readFileSync(url, "utf8"))[key].content as {
   path: (string | number)[];
   old: string;

@@ -1,6 +1,6 @@
 import { expect, test } from "bun:test";
 
-import maps from "../../data/concordance.json";
+import maps from "../../resources/concordance.json";
 import {
   type BookletMap,
   bookletReference,

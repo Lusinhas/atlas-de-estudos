@@ -1,4 +1,4 @@
-import derivations from "../../../data/derivations.json";
+import derivations from "../../../resources/derivations.json";
 import { isRow } from "../../runtime";
 import { tableNotation } from "./tables";
 

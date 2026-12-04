@@ -1,0 +1,17 @@
+{
+  "espanhol": "Leia avisos e pequenos relatos em espanhol. Use as pistas do texto para identificar quem fala, o que mudou e qual ponto de vista está em jogo.",
+  "ingles": "Reconheça quem faz o quê em uma frase em inglês. Depois, siga os conectores para interpretar ironia, comparações e dados.",
+  "lingua-portuguesa": "Compare notícia, crônica e campanha. Acompanhe quem assume cada fala e como uma escolha de palavras muda o sentido do texto.",
+  "literatura": "Releia uma cena pelo olhar do narrador, investigue o que a forma do poema sugere e compare obras de diferentes épocas.",
+  "redacao": "Transforme o tema em uma tese, teste seus argumentos contra uma objeção e revise a ligação entre os parágrafos.",
+  "arte": "Observe como a cor dirige o olhar, o ritmo organiza uma dança e a montagem aproxima duas cenas de cinema.",
+  "educacao-fisica": "Compare decisões de jogo, reconheça os efeitos do esforço sobre o corpo e investigue o que diferentes grupos expressam por meio da dança.",
+  "matematica": "Comece por frações e proporções. Use essas relações para modelar o crescimento de uma quantidade e calcular probabilidades.",
+  "fisica": "Leia o movimento em um gráfico, acompanhe o caminho da energia e use modelos para explicar calor, eletricidade e magnetismo.",
+  "quimica": "Escolha como separar uma mistura, interprete o equilíbrio de uma reação e aplique esses conceitos ao tratamento de água.",
+  "biologia": "Relacione estruturas da célula às suas funções e mude de escala para explicar reprodução, variações nas populações e conservação.",
+  "historia": "Interrogue uma fonte histórica: quem a produziu e em que condições? Use as evidências para comparar disputas por poder e cidadania.",
+  "geografia": "Escolha a escala de um mapa, interprete relevo e clima e relacione redes de energia e comércio às desigualdades territoriais.",
+  "filosofia": "Identifique a pergunta de um filósofo, reconstrua suas razões e teste até onde a conclusão resiste a uma objeção.",
+  "sociologia": "Investigue como normas e instituições organizam a vida coletiva. Compare explicações para desigualdades e para o poder das redes digitais."
+}

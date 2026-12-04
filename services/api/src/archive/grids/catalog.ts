@@ -1,4 +1,4 @@
-import catalog from "../../../data/grids.json";
+import catalog from "../../../resources/grids.json";
 
 interface Option {
   digest: string;

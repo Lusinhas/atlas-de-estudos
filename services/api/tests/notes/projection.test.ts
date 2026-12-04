@@ -1,6 +1,6 @@
 import { expect, test } from "bun:test";
 
-import keywords from "../../data/keywords.json";
+import keywords from "../../resources/keywords.json";
 import { publicNotes } from "../../src/archive/notes";
 import { afterNote } from "../../src/archive/notes/offsets";
 
