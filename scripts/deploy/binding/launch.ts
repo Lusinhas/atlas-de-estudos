@@ -6,11 +6,7 @@ export function needsNode(command: string, options: Options) {
     return false;
   }
 
-  return (
-    command === "r2" ||
-    command === "editions" ||
-    (command === "verify" && !options["skip-r2"])
-  );
+  return command === "editions";
 }
 
 export function launchRemote(entry: string, args: string[]) {

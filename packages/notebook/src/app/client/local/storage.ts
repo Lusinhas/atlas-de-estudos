@@ -1,10 +1,4 @@
-import {
-  browserStorage,
-  type Database,
-  importStudy,
-  localDevice,
-  openNotebook,
-} from "../../../local";
+import { type Database, localDevice, openNotebook } from "../../../local";
 
 let opening: Promise<Database> | undefined;
 
@@ -21,9 +15,7 @@ async function initialize() {
   const db = await openNotebook();
 
   try {
-    const device = await localDevice(db);
-
-    await importStudy(db, device.id, browserStorage());
+    await localDevice(db);
 
     return db;
   } catch (error) {

@@ -6,7 +6,7 @@ import { generate, scenario } from "./fixture";
 test("valida a autoria e a identidade das alternativas anteriores", () => {
   using job = new Deployment();
   const { review, path, cwd } = scenario(job);
-  job.generate("--local");
+
   const body = review.previous.body;
   const alien = { ...review.previous.solution, kind: "externo" };
   const cases = [

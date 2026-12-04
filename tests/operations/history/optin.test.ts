@@ -9,7 +9,7 @@ import { external } from "./source";
 test("a substituição de uma resolução externa exige autorização explícita no item", () => {
   using job = new Deployment();
   const entry = external(job, true);
-  job.generate("--local");
+
   using db = new Database(":memory:");
   migrate(db);
   job.apply(db);

@@ -1,1 +1,0 @@
-export { verifyObjects } from "./objects";

@@ -2,6 +2,7 @@ import { expect, test } from "bun:test";
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { Deployment } from "../fixtures";
+import { editionBucket } from "../inventory/fixtures";
 import { runStorage } from "./command";
 
 test.each([true, false])("Wrangler seleciona o binding correto, local=%s", (local) => {
@@ -40,7 +41,7 @@ test("a carga remota de edições chega ao R2 em Node e propaga a falha antes do
   using fixture = new Deployment();
   const listError = "Inventário indisponível na fixture de edições.";
   const state = { files: {}, puts: [], lists: [], listError };
-  const result = runStorage(fixture, state, false, undefined, "editions");
+  const result = runStorage(fixture, state, false, undefined, editionBucket(fixture));
 
   expect(result.profile).toMatchObject({ remoteBindings: true, bun: false });
   expect(result.report.errors).toContain(listError);

@@ -2,7 +2,7 @@ import type { Database } from "bun:sqlite";
 import { copyFileSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import type { Asset } from "../../../../packages/database/src/source";
-import { cli, Deployment, writeSource } from "../../fixtures";
+import { Deployment } from "../../fixtures";
 import { isolatedCatalog } from "../../history/catalog";
 import type { Division } from "./catalog";
 
@@ -14,27 +14,7 @@ export class DivisionPackage extends Deployment {
     const data = join(this.project, "services/api/data");
     mkdirSync(join(data, "divisions"));
     this.catalog(pair);
-    const scripts = { "deploy:d1": "bun scripts/deploy/index.ts d1" };
-    writeFileSync(join(this.project, "package.json"), JSON.stringify({ scripts }));
     this.media(data, pair);
-  }
-
-  override generate(...flags: string[]) {
-    writeSource(this.archive);
-    const result = cli(
-      "deploy:d1",
-      this.archive.root,
-      this.out,
-      ["--file-only", ...flags],
-      {},
-      this.project,
-    );
-
-    if (result.status !== 0) {
-      throw new Error(result.stderr || result.stdout);
-    }
-
-    return this.report();
   }
 
   catalog(pair: Division) {

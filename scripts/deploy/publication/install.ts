@@ -28,7 +28,7 @@ export async function installEditions(options: Options) {
   );
 
   if (!options.dry) {
-    await deployR2(editionMedia(), { ...options, limit: undefined }, false);
+    await deployR2(editionMedia(), { ...options, limit: undefined });
     const db = new Wrangler(options);
     await publish(batches, (batch) => db.importFile(batch));
   }

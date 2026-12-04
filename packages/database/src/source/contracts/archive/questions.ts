@@ -31,10 +31,4 @@ export const question = z.looseObject({
   solution: questionSolutionSchema.nullable(),
 });
 
-export const coverage = z.looseObject({
-  id: key,
-  status: key,
-  target: nullable,
-});
-
 export type Question = z.infer<typeof question>;

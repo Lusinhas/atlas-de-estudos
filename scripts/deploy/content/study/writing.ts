@@ -1,9 +1,11 @@
-import type { SourcePackage } from "../../runtime";
-import { fields, identity, type References, Table } from "../schema";
+import type { z } from "zod";
+import type {
+  prompt,
+  repertoire,
+} from "../../../../packages/database/src/source/contracts";
+import { type Bank, fields, identity, type References, Table } from "../schema";
 
-type PromptSource = Pick<SourcePackage, "prompts"> & {
-  manifest: Pick<SourcePackage["manifest"], "createdAt">;
-};
+type PromptSource = Pick<Bank, "manifest"> & { prompts: z.infer<typeof prompt>[] };
 
 export function prompts(source: PromptSource, refs: References) {
   const rows = source.prompts.map((row) => ({
@@ -27,22 +29,8 @@ export function prompts(source: PromptSource, refs: References) {
   return new Table("essay_prompts", rows);
 }
 
-export function models(source: SourcePackage, refs: References) {
-  const rows = source.models.map((row) => ({
-    id: identity("essay-model", row.sourceKey),
-    institution_id: refs.institution(row.institutionSlug),
-    prompt_id: refs.id("essay-prompt", row.promptSourceKey),
-    ...fields(row, "sourceKey", "slug", "board", "year", "title", "theme", "author"),
-    ...fields(row, "genre", "score", "maxScore", "content", "comments", "sourceUrl"),
-    ...fields(row, "criteriaUrl"),
-    created_at: source.manifest.createdAt,
-  }));
-
-  return new Table("essay_models", rows);
-}
-
 export function repertoires(
-  source: Pick<SourcePackage, "repertoires"> & Pick<PromptSource, "manifest">,
+  source: Pick<Bank, "manifest"> & { repertoires: z.infer<typeof repertoire>[] },
 ) {
   const rows = source.repertoires.map((row) => ({
     id: identity("essay-repertoire", row.sourceKey),

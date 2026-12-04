@@ -1,15 +1,10 @@
-import type { SourcePackage } from "../../../../packages/database/src/source";
+import type { Asset } from "../../../../packages/database/src/source";
+import type { Bank } from "../../../../scripts/deploy/content/schema";
 
-export function source(root: string): SourcePackage {
+export function source(root: string): Bank & { root: string; assets: Asset[] } {
   return {
     root,
-    manifest: {
-      format: "atlas-content/1",
-      counts: {},
-      files: {},
-      assets: { count: 0, bytes: 0 },
-      createdAt: "2026-01-01T00:00:00Z",
-    },
+    manifest: { createdAt: "2026-01-01T00:00:00Z" },
     institutions: [{ slug: "enem", name: "Nome da carga", shortName: "Enem" }],
     subjects: [{ slug: "historia", name: "História", area: "Humanas", position: 1 }],
     exams: [
@@ -42,15 +37,5 @@ export function source(root: string): SourcePackage {
       },
     ],
     assets: [],
-    courses: [],
-    modules: [],
-    lessons: [],
-    courseLessons: [],
-    prompts: [],
-    models: [],
-    repertoires: [],
-    tracks: [],
-    stages: [],
-    coverage: [],
   };
 }

@@ -1,35 +1,47 @@
-import { dividedCourse } from "./catalog";
+import type { Database } from "bun:sqlite";
+import { dividedCourse, type Division } from "./catalog";
 import { DivisionPackage } from "./package";
 
 export function dividedSource() {
   const pair = dividedCourse();
   const job = new DivisionPackage(pair);
   const [parent, child] = pair.parts;
-  const course = pair.course;
-  const module = "modulo";
-  const topic = { title: "Matemática", description: "", position: 1 };
-  const lesson = {
-    ...parent,
-    ...pair.before[0],
-    courseSlug: course,
-    moduleSlug: module,
-    position: 4,
-    publishedAt: "2020-01-01T00:00:00Z",
-  };
   const next = "aula-posterior";
-  job.archive.courses.push({ ...topic, slug: course, area: "exatas", level: "livre" });
-  job.archive.modules.push({ ...topic, slug: module, courseSlug: course });
-  job.archive.lessons.push(lesson, {
-    ...lesson,
-    sourceKey: next,
-    slug: next,
-    title: "Posterior",
-    position: 5,
-  });
-  job.archive.courseLessons.push(
-    { courseSlug: course, lessonSlug: parent.slug, position: 3 },
-    { courseSlug: course, lessonSlug: next, position: 4 },
-  );
 
   return { job, pair, parent, child, next };
+}
+
+export function seedDivision(db: Database, pair: Division) {
+  const [parent] = pair.parts;
+  const previous = { ...parent, ...pair.before[0] };
+  db.query(`INSERT INTO courses (id,slug,title,area,created_at)
+    VALUES('curso',?,'Matemática','exatas','2020')`).run(pair.course);
+  db.exec(`INSERT INTO modules (id,course_id,slug,title,created_at)
+    VALUES('modulo','curso','modulo','Módulo','2020')`);
+  const lesson = db.query(`INSERT INTO lessons
+    (id,source_key,slug,module_id,title,subtitle,kind,content,position,created_at)
+    VALUES(?,?,?,'modulo',?,?,?,?,?,'2020')`);
+  lesson.run(
+    parent.id,
+    parent.sourceKey,
+    parent.slug,
+    previous.title,
+    previous.subtitle ?? null,
+    previous.kind,
+    JSON.stringify(previous.content),
+    4,
+  );
+  lesson.run(
+    "posterior",
+    "aula-posterior",
+    "aula-posterior",
+    "Posterior",
+    null,
+    previous.kind,
+    "[]",
+    5,
+  );
+  const member = db.query("INSERT INTO course_lessons VALUES('curso',?,?)");
+  member.run(parent.id, 3);
+  member.run("posterior", 4);
 }

@@ -1,3 +1,1 @@
-export * from "./courses";
-export * from "./training";
-export * from "./writing";
+export { prompts, repertoires } from "./writing";

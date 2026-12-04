@@ -11,7 +11,7 @@ test("a simulação valida o tamanho e a localização de cada arquivo", () => {
   writeSource(job.archive);
   writeFileSync(join(job.archive.root, file.sourcePath), "abc");
 
-  const run = () => cli("deploy:r2", job.archive.root, job.out, ["--dry-run"]);
+  const run = () => cli(job.archive.root, job.out, ["--dry-run"]);
   expect(run().status).toBe(0);
   writeFileSync(join(job.archive.root, file.sourcePath), "abcd");
   const wrongSize = run();
@@ -32,7 +32,7 @@ test("a CLI valida limites de operação antes de iniciar a leitura", () => {
   using job = new Deployment();
   writeSource(job.archive);
   const run = (...flags: string[]) =>
-    cli("deploy:r2", job.archive.root, job.out, ["--dry-run", ...flags]);
+    cli(job.archive.root, job.out, ["--dry-run", ...flags]);
 
   expect(run("--limit=0", "--concurrency=32").status).toBe(0);
   expect(run("--sample=3x").status).toBe(1);

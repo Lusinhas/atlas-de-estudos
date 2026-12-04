@@ -15,7 +15,7 @@ test("retoma a alternativa anterior e preserva conteúdo desconhecido", () => {
   }
 
   Object.assign(question, review.previous.body, { solution: review.previous.solution });
-  job.generate("--local");
+
   using db = new Database(":memory:");
   migrate(db);
   job.apply(db);
@@ -55,7 +55,7 @@ test("exige o histórico externo para atualizar a resolução anterior", () => {
   const { previous, ...base } = review;
   const patch = { ...base.solution, before: external, archiveExternal: true };
   question.solution = external;
-  job.generate("--local");
+
   using db = new Database(":memory:");
   migrate(db);
   job.apply(db);

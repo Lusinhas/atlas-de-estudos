@@ -1,15 +1,15 @@
 import { Database } from "bun:sqlite";
 import { expect, test } from "bun:test";
 import { migrate } from "../../fixtures";
-import { dividedSource } from "../fixtures";
+import { dividedSource, seedDivision } from "../fixtures";
 
 test("repara apenas as passagens iguais à versão distribuída", () => {
-  const { job, parent } = dividedSource();
+  const { job, pair, parent } = dividedSource();
   using archive = job;
   using db = new Database(":memory:");
   migrate(db);
-  archive.generate("--local", "--editions");
-  archive.apply(db);
+  seedDivision(db, pair);
+  archive.increment(db);
 
   const edits = parent.revisions ?? [];
   const custom = edits[0]?.block;

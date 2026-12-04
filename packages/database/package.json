@@ -4,8 +4,7 @@
   "type": "module",
   "exports": {
     ".": "./src/index.ts",
-    "./source": "./src/source/index.ts",
-    "./source/reader": "./src/source/reader/index.ts"
+    "./source": "./src/source/index.ts"
   },
   "scripts": {
     "typecheck": "tsc --noEmit",

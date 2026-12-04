@@ -1,1 +1,1 @@
-export { dividedSource } from "./source";
+export { dividedSource, seedDivision } from "./source";

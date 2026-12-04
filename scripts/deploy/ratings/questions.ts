@@ -1,8 +1,6 @@
 import type { Row, Table } from "../content/schema";
 import { batches } from "../revisions";
 
-const estimates = ["editorial-estimate", "rule-estimate"];
-
 interface Rating {
   key: string;
   label: string;
@@ -25,31 +23,6 @@ function ratings(tables: Table[]) {
   }
 
   return values;
-}
-
-export function completeRatings(tables: Table[], editions: Table[]) {
-  const rows = tables.find((table) => table.name === "questions")?.rows ?? [];
-  const known = new Map(ratings(editions).map((value) => [value.key, value]));
-
-  for (const row of rows) {
-    const next = known.get(String(row.source_key));
-    const metadata = row.metadata as Row;
-    const previous = metadata?.difficultyReview as Row | undefined;
-
-    if (
-      next &&
-      (!row.difficulty ||
-        (next.review &&
-          previous?.label === row.difficulty &&
-          estimates.includes(String(previous?.basis))))
-    ) {
-      row.difficulty = next.label;
-
-      if (next.review) {
-        row.metadata = { ...metadata, difficultyReview: next.review };
-      }
-    }
-  }
 }
 
 export function ratingStatements(tables: Table[]) {

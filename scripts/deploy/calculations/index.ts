@@ -3,7 +3,7 @@ import { type Options, Wrangler, write } from "../runtime";
 import { calculationStatements } from "./apply";
 import { calculations } from "./catalog";
 
-export { applyCalculations, calculationStatements } from "./apply";
+export { calculationStatements } from "./apply";
 export { calculations } from "./catalog";
 
 export function installCalculations(options: Options) {

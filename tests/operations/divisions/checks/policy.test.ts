@@ -1,22 +1,22 @@
 import { Database } from "bun:sqlite";
 import { expect, test } from "bun:test";
 import { migrate } from "../../fixtures";
-import { dividedSource } from "../fixtures";
+import { dividedSource, seedDivision } from "../fixtures";
 
 test("preserva edição anterior sem deslocar a navegação nem criar a filha", () => {
-  const { job, parent, child, next } = dividedSource();
+  const { job, pair, parent, child, next } = dividedSource();
   using archive = job;
   using db = new Database(":memory:");
   migrate(db);
-  archive.generate("--local", "--replace", "--editions");
-  archive.apply(db);
+  seedDivision(db, pair);
+  archive.increment(db);
   db.query("DELETE FROM course_lessons WHERE lesson_id=?").run(child.id);
   db.query("DELETE FROM lessons WHERE id=?").run(child.id);
   db.query("UPDATE lessons SET content='[]' WHERE id=?").run(parent.id);
   db.query("UPDATE lessons SET position=5 WHERE source_key=?").run(next);
   db.query("UPDATE course_lessons SET position=4 WHERE lesson_id<>?").run(parent.id);
 
-  archive.apply(db);
+  archive.increment(db);
   expect(db.query("SELECT count(*) FROM lessons WHERE id=?").values(child.id)).toEqual([
     [0],
   ]);
@@ -36,8 +36,8 @@ test("subtítulo e tipo editados antes da divisão bloqueiam a substituição", 
   using archive = job;
   using db = new Database(":memory:");
   migrate(db);
-  archive.generate("--local", "--editions");
-  archive.apply(db);
+  seedDivision(db, pair);
+  archive.increment(db);
   const before = { ...pair.before[0]!, subtitle: "Descrição autorizada", kind: "base" };
   db.query("DELETE FROM course_lessons WHERE lesson_id=?").run(child.id);
   db.query("DELETE FROM lessons WHERE id=?").run(child.id);

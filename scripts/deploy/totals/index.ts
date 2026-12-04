@@ -1,50 +1,7 @@
-import { Institution, type Row, type Table } from "../content/schema";
 import { batches } from "../revisions";
-import { type Extent, extents } from "./records";
+import { type Extent } from "./records";
 
 export { extents } from "./records";
-
-export function completeTotals(tables: Table[]) {
-  const catalog = extents();
-  const boards = tables.find((table) => table.name === "institutions")?.rows ?? [];
-  const slugs = new Map(boards.map((row) => [row.id, row.slug]));
-  const exams = tables.find((table) => table.name === "exams")?.rows ?? [];
-  const selected: Extent[] = [];
-
-  for (const row of exams) {
-    const extent = catalog.get(String(row.source_key));
-
-    if (extent) {
-      selected.push(extent);
-      const id = row.institution_id;
-      const slug = id instanceof Institution ? id.slug : slugs.get(id);
-      match(row, extent, slug);
-    }
-  }
-
-  return selected;
-}
-
-function match(row: Row, extent: Extent, slug: unknown) {
-  const metadata = row.metadata as Row;
-
-  if (
-    row.source_url === extent.url &&
-    row.year === extent.year &&
-    slug === extent.board &&
-    row.phase === extent.phase &&
-    row.booklet === extent.booklet &&
-    metadata &&
-    typeof metadata === "object" &&
-    !Array.isArray(metadata) &&
-    !Object.hasOwn(metadata, "totalOriginal") &&
-    (!Object.hasOwn(metadata, "originalQuestionCount") ||
-      metadata.originalQuestionCount === extent.total ||
-      metadata.originalQuestionCount === String(extent.total))
-  ) {
-    row.metadata = { ...metadata, totalOriginal: extent.total };
-  }
-}
 
 export function totalStatements(rows: Extent[]) {
   const meta = "CASE WHEN json_valid(e.metadata) THEN e.metadata ELSE 'null' END";
