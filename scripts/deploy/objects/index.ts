@@ -1,5 +1,5 @@
 import { openBucket } from "../binding";
-import { editionMedia, type Media } from "../media";
+import type { Media } from "../media";
 import type { Options } from "../runtime";
 import type { Bucket } from "./assets";
 import { upload } from "./upload";
@@ -10,15 +10,11 @@ export async function bucket(options: Options): Promise<Bucket> {
   return openBucket(options.config, Boolean(options.local), options["persist-to"]);
 }
 
-export async function deployR2(
-  source: Media,
-  options: Options,
-  include = options.editions,
-) {
+export async function deployR2(source: Media, options: Options) {
   const client = options.dry ? undefined : await bucket(options);
 
   try {
-    await upload(source, options, client, include ? editionMedia() : undefined);
+    await upload(source, options, client);
   } finally {
     if (client) {
       console.error("R2 · encerrando a conexão");

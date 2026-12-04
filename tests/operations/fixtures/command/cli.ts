@@ -2,10 +2,8 @@ import { existsSync, mkdirSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 
 const root = resolve(import.meta.dir, "../../../..");
-type Command = "deploy:d1" | "deploy:r2" | "deploy:verify";
 
 export function cli(
-  command: Command,
   archiveRoot: string,
   out: string,
   args: string[] = [],
@@ -21,9 +19,17 @@ export function cli(
   );
   const config = selected ? [] : ["--config", temporaryConfig(dirname(out))];
   const result = Bun.spawnSync({
-    cmd: [process.execPath, "run", command, "--out", out, ...config, ...args],
+    cmd: [
+      process.execPath,
+      join(import.meta.dir, "storage.ts"),
+      archiveRoot,
+      "--out",
+      out,
+      ...config,
+      ...args,
+    ],
     cwd,
-    env: { ...process.env, ...env, CONTENT_SOURCE: archiveRoot },
+    env: { ...process.env, ...env },
     stdout: "pipe",
     stderr: "pipe",
   });

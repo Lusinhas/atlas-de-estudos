@@ -10,14 +10,9 @@ const flags = {
   "persist-to": { type: "string" },
   "file-only": { type: "boolean" },
   "dry-run": { type: "boolean" },
-  "skip-d1": { type: "boolean" },
-  "skip-r2": { type: "boolean" },
-  replace: { type: "boolean" },
-  editions: { type: "boolean" },
   database: { type: "string", default: "DB" },
   config: { type: "string" },
   out: { type: "string", default: "dist" },
-  sample: { type: "string", default: "50" },
   limit: { type: "string" },
   concurrency: { type: "string" },
 } as const;
@@ -36,7 +31,6 @@ export function options(args: string[]) {
     throw new Error("O diretório de persistência exige o destino local.");
   }
 
-  const sample = count(values.sample);
   const limit = values.limit === undefined ? undefined : count(values.limit);
   const concurrency = workers(values.concurrency ?? (values.local ? "6" : "16"));
 
@@ -44,7 +38,6 @@ export function options(args: string[]) {
     ...values,
     config: workerConfig(values.config),
     dry: Boolean(values["dry-run"] || values["file-only"]),
-    sample,
     limit,
     concurrency,
   };
@@ -64,7 +57,7 @@ function count(value: string) {
   const number = Number(value);
 
   if (!/^\d+$/.test(value) || !Number.isSafeInteger(number)) {
-    throw new Error("O tamanho da amostra deve ser um inteiro não negativo.");
+    throw new Error("O limite de arquivos deve ser um inteiro não negativo.");
   }
 
   return number;

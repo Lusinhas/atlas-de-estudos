@@ -14,7 +14,3 @@ export function migrate(database: Database) {
     database.exec(readFileSync(join(root, path), "utf8"));
   }
 }
-
-export function seedDatabase(database: Database) {
-  database.exec(readFileSync(join(data, "seed.sql"), "utf8"));
-}

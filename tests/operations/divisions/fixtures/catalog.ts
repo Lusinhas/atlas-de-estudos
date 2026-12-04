@@ -1,8 +1,16 @@
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
-import type { SourcePackage } from "../../../../packages/database/src/source";
+import type { ContentBlock } from "@atlas/core";
 
-type Lesson = SourcePackage["lessons"][number];
+type Lesson = {
+  sourceKey: string;
+  slug: string;
+  title: string;
+  subtitle?: string | null;
+  kind: string;
+  content: ContentBlock[];
+};
+
 type Version = Pick<Lesson, "content" | "title"> &
   Partial<Pick<Lesson, "subtitle" | "kind">>;
 type Part = Pick<

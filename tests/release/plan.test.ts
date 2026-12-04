@@ -4,14 +4,7 @@ import { join } from "node:path";
 
 import { Workspace } from "./index";
 
-const steps = [
-  "install:all",
-  "build",
-  "deploy:api",
-  "db:d1:migrate:remote",
-  "db:d1:study:remote",
-  "db:d1:editions:remote",
-];
+const steps = ["install:all", "build", "deploy:api", "db:d1:migrate:remote"];
 
 const recorder = [
   'import { appendFileSync } from "node:fs"',
@@ -27,8 +20,6 @@ test("provisions the API and its schema before publishing the public site", () =
     ["build"],
     ["deploy:api"],
     ["db:d1:migrate:remote", "--force"],
-    ["db:d1:study:remote"],
-    ["db:d1:editions:remote"],
     ["deploy:built"],
   ]);
 });

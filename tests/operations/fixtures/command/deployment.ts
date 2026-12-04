@@ -1,63 +1,39 @@
 import type { Database } from "bun:sqlite";
-import { mkdtempSync, readFileSync, rmSync } from "node:fs";
+import { mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { source, writeSource } from "../source";
-import { cli } from "./cli";
-
-interface Report {
-  files: string[];
-  counts: Record<string, number>;
-  database: string;
-  local: boolean;
-  replace: boolean;
-}
+import {
+  answers,
+  directory,
+  exams,
+  questions,
+} from "../../../../scripts/deploy/content/catalog";
+import { References } from "../../../../scripts/deploy/content/schema";
+import { literal } from "../../../../scripts/deploy/database/sql";
+import { source } from "../source";
 
 export class Deployment {
   readonly root = mkdtempSync(join(tmpdir(), "atlas-operations-"));
   readonly out = join(this.root, "out");
   readonly archive = source(join(this.root, "source"));
 
-  generate(...flags: string[]) {
-    writeSource(this.archive);
-    const result = cli("deploy:d1", this.archive.root, this.out, [
-      "--file-only",
-      ...flags,
-    ]);
-
-    if (result.status !== 0) {
-      throw new Error(result.stderr || result.stdout);
-    }
-
-    return this.report();
-  }
-
-  verify(...flags: string[]) {
-    return cli("deploy:verify", this.archive.root, this.out, ["--dry-run", ...flags]);
-  }
-
-  report(): Report {
-    return JSON.parse(readFileSync(join(this.out, "d1/report.json"), "utf8"));
-  }
-
-  sql(): string[] {
-    return this.report().files.map((path) => readFileSync(path, "utf8"));
-  }
-
   apply(db: Database) {
-    for (const sql of this.sql()) {
-      db.exec(sql);
+    const bank = this.archive;
+    const refs = new References(bank);
+    const tables = [
+      ...directory(bank, refs),
+      exams(bank, refs),
+      questions(bank, refs),
+      ...answers(bank),
+    ];
+
+    for (const table of tables) {
+      for (const row of table.rows) {
+        const names = Object.keys(row).join(",");
+        const values = Object.values(row).map(literal).join(",");
+        db.exec(`INSERT INTO ${table.name} (${names}) VALUES (${values})`);
+      }
     }
-  }
-
-  rows<T>(table: string): T[] {
-    const raw = readFileSync(join(this.out, "d1/rows", `${table}.ndjson`), "utf8");
-
-    return raw
-      .trimEnd()
-      .split("\n")
-      .filter(Boolean)
-      .map((line) => JSON.parse(line));
   }
 
   [Symbol.dispose]() {

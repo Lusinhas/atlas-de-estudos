@@ -1,15 +1,15 @@
 import { Database } from "bun:sqlite";
 import { expect, test } from "bun:test";
 import { migrate } from "../../fixtures";
-import { dividedSource } from "../fixtures";
+import { dividedSource, seedDivision } from "../fixtures";
 
 test("a edição incremental retoma a ordem e os vínculos sem duplicação", () => {
   const { job, pair, parent, child, next } = dividedSource();
   using archive = job;
   using db = new Database(":memory:");
   migrate(db);
-  archive.generate("--local", "--editions");
-  archive.apply(db);
+  seedDivision(db, pair);
+  archive.increment(db);
   db.query("DELETE FROM course_lessons WHERE lesson_id=?").run(child.id);
   db.query("DELETE FROM lessons WHERE id=?").run(child.id);
   db.query("UPDATE lessons SET position=5 WHERE source_key=?").run(next);
@@ -47,12 +47,12 @@ test("a edição incremental retoma a ordem e os vínculos sem duplicação", ()
 }, 120_000);
 
 test("reconcilia todas as associações preservando os intervalos de posição", () => {
-  const { job, parent, child, next } = dividedSource();
+  const { job, pair, parent, child, next } = dividedSource();
   using archive = job;
   using db = new Database(":memory:");
   migrate(db);
-  archive.generate("--local", "--editions");
-  archive.apply(db);
+  seedDivision(db, pair);
+  archive.increment(db);
   db.exec(`INSERT INTO courses(id,slug,title,area,description,level,position,created_at)
     VALUES('outro','outro','Outro','exatas','','livre',5,'2020-01-01')`);
   const append = db.query("INSERT INTO course_lessons VALUES('outro',?,?)");

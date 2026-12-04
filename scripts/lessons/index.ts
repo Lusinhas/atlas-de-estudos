@@ -1,11 +1,10 @@
 import { review } from "./archive";
 
-const [input, output, source = "../atlas-content-source/lessons.ndjson"] =
-  process.argv.slice(2);
+const [input, output, source] = process.argv.slice(2);
 
-if (!input || !output) {
+if (!input || !output || !source) {
   throw new Error(
-    "Uso: bun scripts/lessons/index.ts origem.zip saida.zip [aulas.ndjson]",
+    "Uso: bun scripts/lessons/index.ts origem.zip saida.zip aulas.ndjson",
   );
 }
 

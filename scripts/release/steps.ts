@@ -1,18 +1,12 @@
 export function releaseSteps(dryRun: boolean): string[][] {
   const flags = dryRun ? ["--dry-run"] : [];
-  const data = dryRun
-    ? []
-    : [
-        ["db:d1:migrate:remote", "--force"],
-        ["db:d1:study:remote"],
-        ["db:d1:editions:remote"],
-      ];
+  const migrations = dryRun ? [] : [["db:d1:migrate:remote", "--force"]];
 
   return [
     ["install:all"],
     ["build"],
     ["deploy:api", ...flags],
-    ...data,
+    ...migrations,
     ["--cwd", "services/web", "deploy:built", ...flags],
   ];
 }

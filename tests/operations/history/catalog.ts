@@ -18,6 +18,7 @@ export function isolatedCatalog(job: Deployment, sample?: ReturnType<typeof exte
     symlinkSync(join(project, name), join(cwd, name), "dir");
   }
 
+  writeFileSync(join(cwd, "package.json"), JSON.stringify({ type: "module" }));
   mkdirSync(join(data, "calculations"), { recursive: true });
   mkdirSync(join(data, "models"), { recursive: true });
   writeFileSync(join(data, "totals.json"), "[]");

@@ -18,19 +18,6 @@ export const prompt = z.looseObject({
   metadata: metadata.optional(),
 });
 
-export const model = z.looseObject({
-  ...entry,
-  board: text,
-  promptSourceKey: nullable,
-  author: nullable,
-  genre: nullable,
-  score: nullable,
-  maxScore: nullable,
-  content: contentSchema,
-  comments: metadata.array(),
-  criteriaUrl: nullable,
-});
-
 export const repertoire = z.looseObject({
   sourceKey: key,
   slug: key,

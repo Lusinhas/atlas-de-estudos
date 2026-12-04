@@ -4,7 +4,7 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 
 import { Deployment, migrate } from "../fixtures";
-import { checkSample, restoreSample, sample } from "./booklets";
+import { checkSample, restoreSample } from "./booklets";
 import { checkRevisions } from "./revisions";
 
 test("os cadernos novos conservam vínculos e edições ao reaplicar a carga", () => {
@@ -107,29 +107,3 @@ test("os cadernos novos conservam vínculos e edições ao reaplicar a carga", (
   ).toEqual([[10]]);
   checkRevisions(db, sql);
 }, 120_000);
-
-test("a importação integral inclui o suplemento quando solicitado", () => {
-  using job = new Deployment();
-  job.archive.institutions.push({ slug: "uerj", name: "UERJ", shortName: "UERJ" });
-  job.archive.exams.push(sample);
-  job.generate("--editions");
-  const rows = readFileSync(join(job.out, "d1", "rows", "exams.ndjson"), "utf8")
-    .trim()
-    .split("\n")
-    .map((line) => JSON.parse(line));
-  const keys = rows.map((row) => row.source_key);
-
-  expect(new Set(keys).size).toBe(keys.length);
-  expect(keys).toContain("ita-2025-segunda-fase-matematica");
-  expect(keys).toContain(job.archive.exams[0]?.sourceKey);
-  expect(rows.find((row) => row.source_key === sample.sourceKey)).toMatchObject({
-    title: sample.title,
-    source_url: sample.sourceUrl.split("#")[0],
-    metadata: { ...sample.metadata, totalOriginal: 60, missingNumbers: [41] },
-  });
-  const prompts = readFileSync(
-    join(job.out, "d1", "rows", "essay_prompts.ndjson"),
-    "utf8",
-  );
-  expect(prompts).toContain("ufpr-2022-fase-unica-compreensao-e-producao-de-texto");
-}, 30_000);

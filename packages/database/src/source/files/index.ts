@@ -1,2 +1,2 @@
 export { openAsset } from "./asset";
-export { assetPath, decode, openFile, readText } from "./regular";
+export { assetPath } from "./regular";

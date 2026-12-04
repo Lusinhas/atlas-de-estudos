@@ -1,19 +1,13 @@
 import { join } from "node:path";
-import { type Media, MediaSources } from "../media";
+import type { Media } from "../media";
 import { bucketName, message, type Options, writeReport } from "../runtime";
 import { Transfer } from "../transfer";
 import { assetChecksum, type Bucket, validateKeys } from "./assets";
 
-export async function upload(
-  source: Media,
-  options: Options,
-  client?: Bucket,
-  additions?: Media,
-) {
+export async function upload(source: Media, options: Options, client?: Bucket) {
   const startedAt = new Date().toISOString();
-  const files = new MediaSources(source, ...(additions ? [additions] : []));
-  const rows = files.assets.slice(0, options.limit);
-  const batch = new Transfer((asset) => files.root(asset), options.concurrency);
+  const rows = source.assets.slice(0, options.limit);
+  const batch = new Transfer(() => source.root, options.concurrency);
 
   try {
     validateKeys(rows);

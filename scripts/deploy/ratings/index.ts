@@ -1,1 +1,1 @@
-export { completeRatings, ratingStatements } from "./questions";
+export { ratingStatements } from "./questions";

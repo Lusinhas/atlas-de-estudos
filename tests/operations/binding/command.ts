@@ -10,7 +10,7 @@ export function runStorage(
   state: State,
   local = false,
   preview?: string,
-  command: "r2" | "editions" = "r2",
+  editionRoot?: string,
 ) {
   writeSource(fixture.archive);
   const { root, out } = fixture;
@@ -33,7 +33,7 @@ export function runStorage(
       ],
     }),
   );
-  const cwd = resolve(import.meta.dir, "../../..");
+  const cwd = editionRoot ?? resolve(import.meta.dir, "../../..");
   const loader = import.meta.resolve("tsx");
   const proxy = pathToFileURL(join(import.meta.dirname, "proxy.ts")).href;
 
@@ -43,8 +43,12 @@ export function runStorage(
       "--no-env-file",
       "--preload",
       join(import.meta.dir, "proxy.ts"),
-      "scripts/deploy/index.ts",
-      command,
+      ...(editionRoot
+        ? ["scripts/deploy/index.ts", "editions"]
+        : [
+            join(cwd, "tests/operations/fixtures/command/storage.ts"),
+            fixture.archive.root,
+          ]),
       local ? "--local" : "--remote",
       "--out",
       out,
@@ -59,7 +63,6 @@ export function runStorage(
       CLOUDFLARE_ACCOUNT_ID: "00000000000000000000000000000000",
       XDG_CONFIG_HOME: join(root, "config"),
       WRANGLER_HOME: join(root, "wrangler-home"),
-      CONTENT_SOURCE: fixture.archive.root,
       ATLAS_TEST_R2: root,
       WRANGLER_LOG_PATH: join(root, "wrangler.log"),
     },

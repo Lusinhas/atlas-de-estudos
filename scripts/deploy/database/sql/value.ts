@@ -1,4 +1,4 @@
-import { Institution, type Name } from "../../content";
+import { Institution } from "../../content";
 
 export function literal(value: unknown): string {
   if (value instanceof Institution) {
@@ -20,12 +20,6 @@ export function literal(value: unknown): string {
   }
 
   return "'" + text.replaceAll("'", "''") + "'";
-}
-
-export function abortIdentity(name: Name, id: string) {
-  const message = literal("Identidade incompatível em " + name + ": ");
-
-  return `json_extract('{}',${message} || ${id})`;
 }
 
 export function input(record: unknown) {

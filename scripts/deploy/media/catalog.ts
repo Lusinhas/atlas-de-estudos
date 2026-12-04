@@ -2,9 +2,9 @@ import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { asset } from "../../../packages/database/src/source/contracts";
-import { type MediaPackage, openAsset } from "../runtime";
+import { type Asset, openAsset } from "../runtime";
 
-export type Media = Pick<MediaPackage, "root" | "assets">;
+export type Media = { root: string; assets: Asset[] };
 
 export function editionMedia(): Media {
   const path = new URL(

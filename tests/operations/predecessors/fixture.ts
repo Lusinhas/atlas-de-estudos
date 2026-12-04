@@ -47,16 +47,13 @@ export function scenario(job: Deployment) {
   return { cwd, path, review, question, external: sample.older };
 }
 
-export function generate(job: Deployment, cwd: string, full = false) {
-  const mode = full ? ["d1", "--editions"] : ["editions"];
-
+export function generate(job: Deployment, cwd: string) {
   return Bun.spawnSync({
     cwd,
-    env: { ...process.env, CONTENT_SOURCE: job.archive.root },
     cmd: [
       process.execPath,
       "scripts/deploy/index.ts",
-      ...mode,
+      "editions",
       "--file-only",
       "--local",
       "--config",

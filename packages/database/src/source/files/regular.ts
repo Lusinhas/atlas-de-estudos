@@ -1,14 +1,5 @@
-import {
-  closeSync,
-  constants,
-  fstatSync,
-  openSync,
-  readFileSync,
-  realpathSync,
-} from "node:fs";
+import { closeSync, constants, fstatSync, openSync, realpathSync } from "node:fs";
 import { isAbsolute, relative, resolve, sep } from "node:path";
-
-const decoder = new TextDecoder("utf-8", { fatal: true, ignoreBOM: true });
 
 export function assetPath(root: string, name: string): string {
   const base = realpathSync(root);
@@ -20,16 +11,6 @@ export function assetPath(root: string, name: string): string {
   }
 
   return file;
-}
-
-export function readText(path: string): string {
-  const { file } = openFile(path);
-
-  try {
-    return decode(readFileSync(file));
-  } finally {
-    closeSync(file);
-  }
 }
 
 export function openFile(path: string) {
@@ -48,8 +29,4 @@ export function openFile(path: string) {
     closeSync(file);
     throw error;
   }
-}
-
-export function decode(bytes: Buffer): string {
-  return decoder.decode(bytes);
 }

@@ -1,2 +1,2 @@
-export { completeSamples, sampleStatements } from "./reconcile";
+export { sampleStatements } from "./reconcile";
 export { samples } from "./source";

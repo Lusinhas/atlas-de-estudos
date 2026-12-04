@@ -10,7 +10,7 @@ import {
 } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { openAsset } from "@atlas/db/source/reader";
+import { openAsset } from "@atlas/db/source";
 
 let directory: string;
 let root: string;

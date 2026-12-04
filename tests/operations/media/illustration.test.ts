@@ -45,10 +45,9 @@ function project(sourceKey: string, statement: ContentBlock[]) {
   }
 
   fixture.archive.questions = [{ ...item, sourceKey, statement }];
-  fixture.generate();
+
   migrate(db);
   fixture.apply(db);
-  const rows = fixture.rows<{ statement: ContentBlock[] }>("questions");
   const stored = db
     .query<{ statement: string }, [string]>(
       "SELECT statement FROM questions WHERE source_key=?",
@@ -57,7 +56,6 @@ function project(sourceKey: string, statement: ContentBlock[]) {
 
   expect(stored).not.toBeNull();
   const blocks = JSON.parse(stored?.statement ?? "null");
-  expect(rows[0]?.statement).toEqual(blocks);
 
   return blocks;
 }

@@ -12,8 +12,7 @@
     "test": "bun test ./tests",
     "build": "bun ../../scripts/cloudflare/index.ts api bun build src/index.ts --target browser --minify --outfile dist/worker.js",
     "dev": "bun ../../scripts/cloudflare/index.ts api wrangler dev --local --port 8787",
-    "deploy": "bun ../../scripts/cloudflare/index.ts api wrangler deploy",
-    "study:generate": "bun scripts/index.ts"
+    "deploy": "bun ../../scripts/cloudflare/index.ts api wrangler deploy"
   },
   "dependencies": {
     "@atlas/core": "link:../../packages/core",
