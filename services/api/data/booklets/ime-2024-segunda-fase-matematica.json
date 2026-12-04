@@ -1,0 +1,774 @@
+{
+  "exam": {
+    "sourceKey": "ime-2024-segunda-fase-matematica",
+    "institutionSlug": "ime",
+    "year": 2024,
+    "phase": "2ª fase",
+    "booklet": "Matemática",
+    "title": "IME 2023/2024 · 2ª fase · Matemática",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/provas-anteriores/2023-2024/CFG_Matematica_Discursiva.pdf",
+    "answerUrl": null,
+    "applicationYear": 2023,
+    "questionCount": 10,
+    "metadata": {
+      "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+      "originalQuestionCount": 10,
+      "questionCount": 10,
+      "coverage": "Caderno completo em formulação independente. Numeração, dados e objetivos matemáticos do original preservados.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "ime-2024-segunda-fase-matematica--1",
+      "examSourceKey": "ime-2024-segunda-fase-matematica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para M com linhas (−2,1) e (−7,3), calcule M²⁰²⁰+M²⁰²²+M²⁰²⁴+M²⁰²⁵+M²⁰²⁹."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Potências periódicas de matriz Para M com linhas (−2,1) e (−7,3), calcule M²⁰²⁰+M²⁰²²+M²⁰²⁴+M²⁰²⁵+M²⁰²⁹.",
+      "answer": "M−I, isto é, a matriz de linhas (−3,1) e (−7,2).",
+      "sourceUrl": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/provas-anteriores/2023-2024/CFG_Matematica_Discursiva.pdf",
+      "page": 1,
+      "metadata": {
+        "topic": "Potências periódicas de matriz",
+        "institution": "IME",
+        "edition": "2023/2024",
+        "originalNumber": 1,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "304bd75a70d711746ebf905dbeba21c255f41f8d90dd8a9a5a4c3512242b6c8d",
+            "skill": "Potências periódicas de matriz"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A matriz tem traço e determinante iguais a 1. Pelo polinômio característico, M²=M−I, de onde M³=−I e M⁶=I."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os expoentes deixam os restos 4,0,2,3,1 módulo 6. A soma é −M+I+(M−I)−I+M."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Potências periódicas de matriz",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2024-segunda-fase-matematica--2",
+      "examSourceKey": "ime-2024-segunda-fase-matematica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Determine a área do triângulo cujos vértices são os complexos Z que satisfazem (Z−3i/2)³=−27i."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Área entre raízes cúbicas complexas Determine a área do triângulo cujos vértices são os complexos Z que satisfazem (Z−3i/2)³=−27i.",
+      "answer": "27√3/4.",
+      "sourceUrl": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/provas-anteriores/2023-2024/CFG_Matematica_Discursiva.pdf",
+      "page": 1,
+      "metadata": {
+        "topic": "Área entre raízes cúbicas complexas",
+        "institution": "IME",
+        "edition": "2023/2024",
+        "originalNumber": 2,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "abf504bb09a1bca46df26191e1f4d90548488c07e27725e4935027508816eb8e",
+            "skill": "Área entre raízes cúbicas complexas"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Transladar todos os pontos por −3i/2 não altera a área. As três raízes cúbicas do segundo membro têm módulo 3 e separação angular de 120°."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A corda correspondente mede 3√3. A área do equilátero é (√3/4)(3√3)²."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Área entre raízes cúbicas complexas",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2024-segunda-fase-matematica--3",
+      "examSourceKey": "ime-2024-segunda-fase-matematica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O primeiro determinante tem linhas (1,1,1), (2,log₂x,1), (4,(log₂x)²,1). O segundo tem linhas (1,1,1), (1,colog₂x,1/2), (1,(colog₂x)²,1/4), onde colog₂x=−log₂x. Para quais reais x o primeiro não excede o segundo?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Desigualdade de determinantes de Vandermonde O primeiro determinante tem linhas (1,1,1), (2,log₂x,1), (4,(log₂x)²,1). O segundo tem linhas (1,1,1), (1,colog₂x,1/2), (1,(colog₂x)²,1/4), onde colog₂x=−log₂x. Para quais reais x o primeiro não excede o segundo?",
+      "answer": "√2 ≤ x ≤ 128.",
+      "sourceUrl": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/provas-anteriores/2023-2024/CFG_Matematica_Discursiva.pdf",
+      "page": 1,
+      "metadata": {
+        "topic": "Desigualdade de determinantes de Vandermonde",
+        "institution": "IME",
+        "edition": "2023/2024",
+        "originalNumber": 3,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "879c35d1139f2cb059e288391c15c079cced1c41c5afada0072ca74d96e9e551",
+            "skill": "Desigualdade de determinantes de Vandermonde"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No domínio x>0 faça t=log₂x. A fórmula de Vandermonde usa os números 2,t,1 na primeira matriz, produzindo (t−2)(t−1), e 1,−t,1/2 na segunda, produzindo (t+1)(2t+1)/4."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Levando tudo à esquerda, a condição equivale a (2t−1)(t−7)≤0. Aplique a potência de base 2 aos extremos."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Desigualdade de determinantes de Vandermonde",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2024-segunda-fase-matematica--4",
+      "examSourceKey": "ime-2024-segunda-fase-matematica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Denote por Oₙ a soma dos n primeiros termos da PA 1,7,13,… . Quantos dentre O₁,…,O₂₀₂₄ deixam resto 1 ao dividir por 8?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Resíduos das somas de PA Denote por Oₙ a soma dos n primeiros termos da PA 1,7,13,… . Quantos dentre O₁,…,O₂₀₂₄ deixam resto 1 ao dividir por 8?",
+      "answer": "506.",
+      "sourceUrl": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/provas-anteriores/2023-2024/CFG_Matematica_Discursiva.pdf",
+      "page": 1,
+      "metadata": {
+        "topic": "Resíduos das somas de PA",
+        "institution": "IME",
+        "edition": "2023/2024",
+        "originalNumber": 4,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "1067464977413df4659fb67b2fde6d1b3f0a8014695772557a40d800a4ca4134",
+            "skill": "Resíduos das somas de PA"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A soma é n(3n−2). Se n é par, o resultado é par. Para n ímpar, n²≡1 módulo 8, então Oₙ≡3−2n."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Esse resíduo vale 1 se n≡1 módulo 4. Há exatamente 2024/4 escolhas."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Resíduos das somas de PA",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2024-segunda-fase-matematica--5",
+      "examSourceKey": "ime-2024-segunda-fase-matematica",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Defina Sₖ como a soma, de n=1 a k, de (2ⁿ+n²+n)/[2ⁿ⁺¹ n(n+1)]. Qual é o menor k≥1 para o qual |Sₖ−1|<265/4608?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Erro estrito em soma telescópica Defina Sₖ como a soma, de n=1 a k, de (2ⁿ+n²+n)/[2ⁿ⁺¹ n(n+1)]. Qual é o menor k≥1 para o qual |Sₖ−1|<265/4608?",
+      "answer": "k=9.",
+      "sourceUrl": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/provas-anteriores/2023-2024/CFG_Matematica_Discursiva.pdf",
+      "page": 1,
+      "metadata": {
+        "topic": "Erro estrito em soma telescópica",
+        "institution": "IME",
+        "edition": "2023/2024",
+        "originalNumber": 5,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "066b4b03190130e9edad80c4ddc3768bce16137fe6246ccc50e5ae8193e9de15",
+            "skill": "Erro estrito em soma telescópica"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O termo se divide em (1/n−1/(n+1))/2 e 1/2ⁿ⁺¹. Após somar, o erro vale 1/[2(k+1)]+1/2ᵏ⁺¹."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O erro decresce estritamente. Em k=8 é 1/18+1/512=265/4608, valor excluído pela desigualdade estrita. O inteiro seguinte é o primeiro aceito."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Erro estrito em soma telescópica",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2024-segunda-fase-matematica--6",
+      "examSourceKey": "ime-2024-segunda-fase-matematica",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em 2023, João, nascido no ano n, presta o vestibular do IME. Os conjuntos finitos A,B,C de inteiros positivos têm |A|=|B|+4. Tanto de A para C quanto de B para C há n funções estritamente crescentes. (a) Conte as de A para C em função dos tamanhos. (b) Determine o ano de nascimento."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Funções crescentes e ano de nascimento Em 2023, João, nascido no ano n, presta o vestibular do IME. Os conjuntos finitos A,B,C de inteiros positivos têm |A|=|B|+4. Tanto de A para C quanto de B para C há n funções estritamente crescentes. (a) Conte as de A para C em função dos tamanhos. (b) Determine o ano de nascimento.",
+      "answer": "(a) C(|C|,|A|). (b) 2002.",
+      "sourceUrl": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/provas-anteriores/2023-2024/CFG_Matematica_Discursiva.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Funções crescentes e ano de nascimento",
+        "institution": "IME",
+        "edition": "2023/2024",
+        "originalNumber": 6,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "317fae4fb17ef44d528f8d7cb1b7ad4f395a90bea8eae50a58ec5f8a05b08077",
+            "skill": "Funções crescentes e ano de nascimento"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Fixado o subconjunto imagem com |A| elementos, é obrigatório emparelhar em ordem os elementos de A e os da imagem. Assim cada subconjunto corresponde a uma única função crescente."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Com j=|B|, a igualdade de coeficientes binomiais em dois índices distintos, j e j+4, impõe que sejam simétricos: |C|=2j+4. Os valores C(2j+4,j) crescem: para j de 0 a 6 são 1,6,28,120,495,2002,8008. Só 2002 corresponde a um candidato vivo em 2023."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Funções crescentes e ano de nascimento",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2024-segunda-fase-matematica--7",
+      "examSourceKey": "ime-2024-segunda-fase-matematica",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A e B estão de um mesmo lado da reta r de um plano. A′ é o reflexo de A em r e C é o pé de AA′ em r. Denote por M a interseção de A′B com r. Para qualquer N∈r diferente de M, prove AM+MB<AN+NB."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Caminho mínimo por reflexão A e B estão de um mesmo lado da reta r de um plano. A′ é o reflexo de A em r e C é o pé de AA′ em r. Denote por M a interseção de A′B com r. Para qualquer N∈r diferente de M, prove AM+MB<AN+NB.",
+      "answer": "M é o único minimizador.",
+      "sourceUrl": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/provas-anteriores/2023-2024/CFG_Matematica_Discursiva.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Caminho mínimo por reflexão",
+        "institution": "IME",
+        "edition": "2023/2024",
+        "originalNumber": 7,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "f2b7d6fbc3ff53d85baf6ee1a6b3ee9415f2e4b06895986cd3f011d4f908fb81",
+            "skill": "Caminho mínimo por reflexão"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Por reflexão, AM=A′M e AN=A′N. Como M pertence ao segmento A′B, o percurso por M tem comprimento exatamente A′B."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para N≠M, A′,N,B não estão no mesmo segmento de reta. A desigualdade triangular é então estrita: A′N+NB>A′B."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Caminho mínimo por reflexão",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2024-segunda-fase-matematica--8",
+      "examSourceKey": "ime-2024-segunda-fase-matematica",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere α cos x/[2cos(2x)−1]=(α+sen x)/[(cos²x−3sen²x)tan x]. (a) Quais α reais permitem solução? (b) Para cada um deles dê as soluções em radianos."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Parâmetro em equação trigonométrica Considere α cos x/[2cos(2x)−1]=(α+sen x)/[(cos²x−3sen²x)tan x]. (a) Quais α reais permitem solução? (b) Para cada um deles dê as soluções em radianos.",
+      "answer": "(a) α<1/2 com α fora de {−1,0,1/3}. (b) x=(−1)ᵏ arcsen[α/(α−1)] + kπ, k inteiro.",
+      "sourceUrl": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/provas-anteriores/2023-2024/CFG_Matematica_Discursiva.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Parâmetro em equação trigonométrica",
+        "institution": "IME",
+        "edition": "2023/2024",
+        "originalNumber": 8,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "a9d65545555d1b2e138ad0472c5fef2667e6d21c2357865b2c1205bde488f752",
+            "skill": "Parâmetro em equação trigonométrica"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Ambos os fatores de denominador 2cos(2x)−1 e cos²x−3sen²x valem 1−4sen²x. O domínio exige cos x≠0 e sen x diferente de 0, 1/2 e −1/2."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Após cancelar o fator e multiplicar pela tangente, α sen x=α+sen x. Não há solução em α=1; fora dele, s=α/(α−1). Para |s|<1 exige-se α<1/2. As três proibições restantes em s retiram α=0, −1 e 1/3. Use a fórmula geral para sen x=s."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Parâmetro em equação trigonométrica",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2024-segunda-fase-matematica--9",
+      "examSourceKey": "ime-2024-segunda-fase-matematica",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Cada um dos pontos (1,3), (2,6), (7,5), (7,3), nessa ordem pelo contorno convexo, ocupa um lado distinto de um quadrado. Determine os vértices."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Quadrado apoiado em quatro pontos Cada um dos pontos (1,3), (2,6), (7,5), (7,3), nessa ordem pelo contorno convexo, ocupa um lado distinto de um quadrado. Determine os vértices.",
+      "answer": "(4,0), (0,4), (4,8) e (8,4), em ordem cíclica.",
+      "sourceUrl": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/provas-anteriores/2023-2024/CFG_Matematica_Discursiva.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Quadrado apoiado em quatro pontos",
+        "institution": "IME",
+        "edition": "2023/2024",
+        "originalNumber": 9,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "cc5a38366960cf8fab43622f1f4a647241ffeaecc93f0298b5b7ecb53bed43dc",
+            "skill": "Quadrado apoiado em quatro pontos"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As normais aos lados pelos pontos primeiro/terceiro e segundo/quarto podem ser escritas como (u,v) e (−v,u), de normas iguais. Igualar as distâncias entre os pares de lados opostos exige |6u+2v|=|−5v−3u|."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Há as direções (1,1) ou (7,−9) para a primeira normal. A segunda falha: os valores de 7x−9y dos lados extremos seriam −20 e 4, mas o ponto (2,6) tem valor −40 e ficaria fora do quadrado."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Com a primeira, as quatro retas são x+y=4, x+y=12, y−x=4 e y−x=−4. Suas interseções dão os vértices, e os quatro pontos dados de fato pertencem aos segmentos."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Quadrado apoiado em quatro pontos",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2024-segunda-fase-matematica--10",
+      "examSourceKey": "ime-2024-segunda-fase-matematica",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma pirâmide reta de base triangular regular tem altura h. Uma esfera de raio r passa pelo ápice e pelos ortocentros das três faces laterais. Expresse o volume da pirâmide em termos de r e h."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Esfera pelos ortocentros das faces Uma pirâmide reta de base triangular regular tem altura h. Uma esfera de raio r passa pelo ápice e pelos ortocentros das três faces laterais. Expresse o volume da pirâmide em termos de r e h.",
+      "answer": "Para quatro pontos distintos: V=√3 h²(h+2r)/2, ou V=√3 h²(h−2r)/2 se h>2r. Se o ortocentro de cada face precisar ser interno, só a segunda expressão serve.",
+      "sourceUrl": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/provas-anteriores/2023-2024/CFG_Matematica_Discursiva.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Esfera pelos ortocentros das faces",
+        "institution": "IME",
+        "edition": "2023/2024",
+        "originalNumber": 10,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "247b7e6a8fb4c5c02b49e13775a8f3be7e209a9a2a80144444d702d065cae147",
+            "skill": "Esfera pelos ortocentros das faces"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Se t é o inraio da base, seu lado vale 2√3 t e a altura inclinada de cada face é L=√(h²+t²). No triângulo isósceles dessa face, o ortocentro está na altura inclinada a distância 3t²/L da base, por perpendicularidade das alturas."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os três ortocentros, sendo distintos, forçam o centro da esfera a pertencer ao eixo da pirâmide. O segmento do ápice ao ortocentro mede |L−3t²/L|. Por ser uma corda sobre a geratriz da face, ele mede 2rh/L, já que o cosseno do ângulo da altura inclinada com o eixo é h/L."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Logo |h²−2t²|=2rh. O volume é área da base vezes h/3, ou √3·h·t². Daí as expressões, observando t>0. Se as três faces forem retângulas no ápice, todos os ortocentros coincidem com ele e não determinam esfera única: nesse caso t²=h²/2 e V=√3 h³/2, independentemente de r."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Esfera pelos ortocentros das faces",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

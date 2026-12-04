@@ -1,0 +1,159 @@
+{
+  "exam": {
+    "sourceKey": "prova-unicamp-2020-unicamp-he-arquitetura-partes-2-e-3",
+    "institutionSlug": "unicamp",
+    "year": 2020,
+    "phase": "Habilidades específicas",
+    "booklet": "Arquitetura – Partes 2 e 3",
+    "kind": "vestibular",
+    "title": "Unicamp · 2020 · Habilidades específicas · Arquitetura – Partes 2 e 3",
+    "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2020/01/ARQUITETURA_Partes-2-e-3.pdf",
+    "answerUrl": null,
+    "questionCount": 2,
+    "metadata": {
+      "group": "cadernos",
+      "bookId": "2020-unicamp-he-arquitetura-partes-2-e-3",
+      "label": "Habilidades específicas · Arquitetura – Partes 2 e 3",
+      "aliases": [],
+      "wholeOnly": false,
+      "pageCount": 4,
+      "totalOriginal": 2,
+      "coverage": "Todas as propostas deste documento específico. As opções de escolha e a numeração impressa estão indicadas em cada atividade.",
+      "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2020/",
+      "questionCount": 2
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "prova-unicamp-2020-unicamp-he-arquitetura-partes-2-e-3--1",
+      "examSourceKey": "prova-unicamp-2020-unicamp-he-arquitetura-partes-2-e-3",
+      "number": 1,
+      "code": "Parte 2",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Imagine a escultura da prova com faces espelhadas e seis vezes maior. As arestas originais têm cerca de 1 m. Desenhe a obra num espaço público livre da sua cidade, respeitando as proporções entre ela e o entorno."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, página 3."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Uma escultura e seu lugar na cidade Imagine a escultura da prova com faces espelhadas e seis vezes maior. As arestas originais têm cerca de 1 m. Desenhe a obra num espaço público livre da sua cidade, respeitando as proporções entre ela e o entorno.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2020/01/ARQUITETURA_Partes-2-e-3.pdf",
+      "page": 3,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2020/",
+        "originalLabel": "Parte 2",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "3",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Uma escultura e seu lugar na cidade",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Escolha uma praça cujo piso forneça linhas de perspectiva. As novas arestas têm cerca de 6 m. Uma pessoa de 1,5 m cabe quatro vezes nessa medida. Fixe a base da escultura e use esse módulo. Em cada face espelhada mostre uma porção diferente dos edifícios ou árvores que a cercam. Desenhe o entorno depois: uma borda que passa atrás dela e uma sombra projetada sobre o piso situam claramente a obra no espaço."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2020-unicamp-he-arquitetura-partes-2-e-3--2",
+      "examSourceKey": "prova-unicamp-2020-unicamp-he-arquitetura-partes-2-e-3",
+      "number": 2,
+      "code": "Parte 3",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na instalação Cidade e seu duplo, de Marco do Valle, um robô com câmera risca trajetos urbanos numa superfície de areia. Desenhe a instalação como um espaço que o espectador possa perceber em três dimensões. Use cores."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "O desenho que o robô refaz Na instalação Cidade e seu duplo, de Marco do Valle, um robô com câmera risca trajetos urbanos numa superfície de areia. Desenhe a instalação como um espaço que o espectador possa perceber em três dimensões. Use cores.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2020/01/ARQUITETURA_Partes-2-e-3.pdf",
+      "page": 4,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2020/",
+        "originalLabel": "Parte 3",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "O desenho que o robô refaz",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Represente a caixa de areia em escorço, um trecho de linha ainda nítido atrás do braço e sulcos de um traçado anterior já se desfazendo adiante. Faça o ponto de contato entre braço e areia coincidir com o término do risco recente. O contraste entre faixa lisa e linhas apagadas dá ao desenho estático a ideia de uma cidade que se refaz."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,742 @@
+{
+  "exam": {
+    "sourceKey": "ita-2023-segunda-fase-matematica",
+    "institutionSlug": "ita",
+    "year": 2023,
+    "phase": "2ª fase",
+    "booklet": "Matemática",
+    "title": "ITA 2023 · 2ª fase · Matemática",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2023_2f.pdf",
+    "answerUrl": null,
+    "questionCount": 10,
+    "metadata": {
+      "questionCount": 10,
+      "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+      "coverage": "Conjunto integral de questões do PDF independente de Matemática publicado no acervo de segunda fase do ITA.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "ita-2023-segunda-fase-matematica--1",
+      "examSourceKey": "ita-2023-segunda-fase-matematica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para a, b positivos, o sistema homogêneo tem matriz de coeficientes com linhas (−a, b, a), (b², a³, 4a²) e (4a², a³, b²). Sabendo que existe solução não nula, expresse b em função de a e resolva o sistema para a = 1/2."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Parâmetro de um sistema homogêneo Para a, b positivos, o sistema homogêneo tem matriz de coeficientes com linhas (−a, b, a), (b², a³, 4a²) e (4a², a³, b²). Sabendo que existe solução não nula, expresse b em função de a e resolva o sistema para a = 1/2. ",
+      "answer": "b = 2a. Com a = 1/2, (x, y, z) = t(−15, −16, 17), para t real.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2023_2f.pdf",
+      "page": 1,
+      "metadata": {
+        "originalNumber": 1,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "wording": "Redação independente a partir dos dados matemáticos da questão.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "99c110499364c3274006541dcd11c9d07686d5a0ff17717e873a329ab685aa2a",
+            "skill": "Parâmetro de um sistema homogêneo"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A diferença entre as duas últimas linhas é (b² − 4a²)(1, 0, −1). Se b² ≠ 4a², teríamos x = z; a primeira equação daria y = 0, e a segunda, (b² + 4a²)x = 0, forçando a solução nula. Assim b = 2a; nessa hipótese as linhas inferiores coincidem."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Com a = 1/2 e b = 1, as equações independentes são −x + 2y + z = 0 e 8x + y + 8z = 0. Substituir z = x − 2y na segunda dá 16x = 15y, produzindo a reta de soluções indicada."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Parâmetro de um sistema homogêneo",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2023-segunda-fase-matematica--2",
+      "examSourceKey": "ita-2023-segunda-fase-matematica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Sejam A com linhas (1, −2) e (−2, 1), B com linhas (0, 6) e (6, 0), e C com ambas as linhas (3, 3). Para quais α reais a matriz α²A + αB + C é inversível?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Invertibilidade por direções próprias Sejam A com linhas (1, −2) e (−2, 1), B com linhas (0, 6) e (6, 0), e C com ambas as linhas (3, 3). Para quais α reais a matriz α²A + αB + C é inversível? ",
+      "answer": "Todos os reais, exceto 0, 2 e 3 ± √15.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2023_2f.pdf",
+      "page": 2,
+      "metadata": {
+        "originalNumber": 2,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "wording": "Redação independente a partir dos dados matemáticos da questão.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "d1eeace6670962ec031f488c499cb674653155d13d22685d73350a77a71c8814",
+            "skill": "Invertibilidade por direções próprias"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As três matrizes enviam (1, 1) e (1, −1) a múltiplos desses mesmos vetores. Para a combinação, os dois multiplicadores são −α² + 6α + 6 e 3α² − 6α."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Como os vetores formam uma base, os dois multiplicadores precisam ser não nulos. Suas raízes são respectivamente 3 ± √15 e 0, 2."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Invertibilidade por direções próprias",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2023-segunda-fase-matematica--3",
+      "examSourceKey": "ita-2023-segunda-fase-matematica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Resolva log de −∛(x² + 2x − 3) na base 2 − x maior que o log de ∛3 na mesma base."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Base variável e raízes cúbicas Resolva log de −∛(x² + 2x − 3) na base 2 − x maior que o log de ∛3 na mesma base. ",
+      "answer": "−2 < x < 0.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2023_2f.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 3,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "wording": "Redação independente a partir dos dados matemáticos da questão.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "a6c13737d6ceb0477d8de92dfe0bbf45861b40b6e8e4ebdc96dc3fbd198821de",
+            "skill": "Base variável e raízes cúbicas"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A positividade do primeiro argumento exige x² + 2x − 3 < 0, isto é, −3 < x < 1. Nessa faixa a base é maior que 1, preservando o sentido da comparação."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Elevando os argumentos ao cubo, temos −x² − 2x + 3 > 3. Isso equivale a x(x + 2) < 0, e toda a solução obtida já está no domínio."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Base variável e raízes cúbicas",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2023-segunda-fase-matematica--4",
+      "examSourceKey": "ita-2023-segunda-fase-matematica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para p(x) = x⁴ − x³ + x² − x + 1, divida x¹⁰ − 1 por p e determine as raízes complexas de p."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Divisão de polinômios e raízes da unidade Para p(x) = x⁴ − x³ + x² − x + 1, divida x¹⁰ − 1 por p e determine as raízes complexas de p. ",
+      "answer": "Quociente (x + 1)(x⁵ − 1) e resto zero. Raízes exp(ikπ/5), para k = 1, 3, 7, 9.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2023_2f.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 4,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "wording": "Redação independente a partir dos dados matemáticos da questão.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "034914bab9c3f9352cf18e24820ca0c508fe003fd68cf33416d6a6b453634206",
+            "skill": "Divisão de polinômios e raízes da unidade"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Multiplicando p por x + 1 encontra-se x⁵ + 1. Como x¹⁰ − 1 = (x⁵ − 1)(x⁵ + 1), a divisão é exata com o quociente indicado."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As cinco raízes de x⁵ = −1 têm argumentos (2j + 1)π/5, de j = 0 a 4. Retire −1, que provém do fator x + 1."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Divisão de polinômios e raízes da unidade",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2023-segunda-fase-matematica--5",
+      "examSourceKey": "ita-2023-segunda-fase-matematica",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dados A = cos α + cos β e B = sen α − sen β, com A e B não simultaneamente nulos, escreva sen(α − β) em função de A e B."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Seno da diferença por duas medidas Dados A = cos α + cos β e B = sen α − sen β, com A e B não simultaneamente nulos, escreva sen(α − β) em função de A e B. ",
+      "answer": "2AB/(A² + B²).",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2023_2f.pdf",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 5,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "wording": "Redação independente a partir dos dados matemáticos da questão.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "86d952265991e6474400a9fe0445dbd57c41b3e5030260d802873f19d7f0ea66",
+            "skill": "Seno da diferença por duas medidas"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Escreva d = (α − β)/2 e s = (α + β)/2. Pelas identidades de soma, A = 2 cos s cos d e B = 2 cos s sen d."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No quociente 2AB/(A² + B²), o fator comum 4cos²s cancela. Resta 2 cos d sen d = sen(α − β)."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Seno da diferença por duas medidas",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2023-segunda-fase-matematica--6",
+      "examSourceKey": "ita-2023-segunda-fase-matematica",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "ABC tem AB = 4, AC = 5 e ângulo em A de 60°. D pertence a AB e AD = 1. Determine o raio inscrito no triângulo BCD."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Círculo inscrito em um subtriângulo ABC tem AB = 4, AC = 5 e ângulo em A de 60°. D pertence a AB e AD = 1. Determine o raio inscrito no triângulo BCD. ",
+      "answer": "15√3/[2(3 + 2√21)].",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2023_2f.pdf",
+      "page": 6,
+      "metadata": {
+        "originalNumber": 6,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "wording": "Redação independente a partir dos dados matemáticos da questão.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "b876b9ba1ef719b9a1079467b4392deca651e4b1b688fdfddc02db30a1022ae2",
+            "skill": "Círculo inscrito em um subtriângulo"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A lei dos cossenos em ABC dá BC = √21. Em ADC a mesma lei dá DC = √21. A base BD mede 3 e a altura de C até a reta AB é 5√3/2."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A área de BCD é 15√3/4, e seu semiperímetro é (3 + 2√21)/2. A razão área/semiperímetro é o raio procurado."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Círculo inscrito em um subtriângulo",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2023-segunda-fase-matematica--7",
+      "examSourceKey": "ita-2023-segunda-fase-matematica",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Encontre os pontos P da elipse x²/4 + y² = 1 em que os segmentos para os dois focos formam ângulo de 60°."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Segmentos focais com ângulo prescrito Encontre os pontos P da elipse x²/4 + y² = 1 em que os segmentos para os dois focos formam ângulo de 60°. ",
+      "answer": "(±4√2/3, ±1/3), com sinais independentes.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2023_2f.pdf",
+      "page": 7,
+      "metadata": {
+        "originalNumber": 7,
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "wording": "Redação independente a partir dos dados matemáticos da questão.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "1ff78214f8416379f2c410499c50f2756286be2f4388baf6be8959e3cb75a701",
+            "skill": "Segmentos focais com ângulo prescrito"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os focos são (±√3, 0). Se u e v são as distâncias de P até eles, u + v = 4. A lei dos cossenos dá 12 = u² + v² − uv = 16 − 3uv. Logo uv = 4/3, e (u − v)² = 32/3."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A diferença dos quadrados das distâncias cartesianas é, a menos de sinal, 4√3x. Como u + v = 4, isso dá x² = (u − v)²/3 = 32/9. A elipse então dá y² = 1/9."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Segmentos focais com ângulo prescrito",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2023-segunda-fase-matematica--8",
+      "examSourceKey": "ita-2023-segunda-fase-matematica",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma esfera de raio igual ao da base de um cilindro equilátero toca seu fundo. Os 2.000π/3 cm³ de água no cilindro atingem a borda após a colocação da esfera. Calcule a área lateral do cilindro e o volume da esfera."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Água e esfera no cilindro equilátero Uma esfera de raio igual ao da base de um cilindro equilátero toca seu fundo. Os 2.000π/3 cm³ de água no cilindro atingem a borda após a colocação da esfera. Calcule a área lateral do cilindro e o volume da esfera. ",
+      "answer": "400π cm² e 4.000π/3 cm³.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2023_2f.pdf",
+      "page": 8,
+      "metadata": {
+        "originalNumber": 8,
+        "sourcePage": 8,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "wording": "Redação independente a partir dos dados matemáticos da questão.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "924aaa11227ee81f6086b74818f98f2cf6948a05b97be2f00966219013bfd865",
+            "skill": "Água e esfera no cilindro equilátero"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Com raio r e altura 2r, o cilindro tem volume 2πr³. A esfera toma 4πr³/3. A diferença 2πr³/3 é o volume de água, logo r³ = 1.000 e r = 10 cm."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A lateral do cilindro vale 2πr·2r = 400π cm². Substituir o raio na fórmula da esfera dá o segundo resultado."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Água e esfera no cilindro equilátero",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2023-segunda-fase-matematica--9",
+      "examSourceKey": "ita-2023-segunda-fase-matematica",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um triângulo tem perímetro 20, um lado de comprimento 8 e soma dos senos de seus três ângulos igual a 2. Determine os demais lados."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Lados determinados por perímetro e senos Um triângulo tem perímetro 20, um lado de comprimento 8 e soma dos senos de seus três ângulos igual a 2. Determine os demais lados. ",
+      "answer": "6 − √11 e 6 + √11.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2023_2f.pdf",
+      "page": 9,
+      "metadata": {
+        "originalNumber": 9,
+        "sourcePage": 9,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "wording": "Redação independente a partir dos dados matemáticos da questão.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "eda428e60e62b2705c14608347c8051105b217c0ddb641a2fd15016cdaeedad8",
+            "skill": "Lados determinados por perímetro e senos"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Pela lei dos senos, a soma dos senos é 20/(2R), então o circunraio é 5. Para o ângulo θ oposto a 8, sen θ = 4/5 e cos θ = ±3/5. Os outros lados u e v somam 12."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Pela lei dos cossenos, 64 = 144 − 2uv(1 + cos θ). Com cosseno negativo teríamos uv = 100, impossível porque uv ≤ 36. Com cosseno positivo, uv = 25. As raízes de t² − 12t + 25 são 6 ± √11."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Lados determinados por perímetro e senos",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2023-segunda-fase-matematica--10",
+      "examSourceKey": "ita-2023-segunda-fase-matematica",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em um decágono convexo, conte os pares não ordenados de diagonais que não se encontram, nem mesmo em um vértice."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Pares de diagonais sem ponto comum Em um decágono convexo, conte os pares não ordenados de diagonais que não se encontram, nem mesmo em um vértice. ",
+      "answer": "175 pares.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2023_2f.pdf",
+      "page": 10,
+      "metadata": {
+        "originalNumber": 10,
+        "sourcePage": 10,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "wording": "Redação independente a partir dos dados matemáticos da questão.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "91cbb33c85c86bb1d7f093fbbde8a4094b0c6763371a9a2a6156cdb5687c45fd",
+            "skill": "Pares de diagonais sem ponto comum"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O decágono tem 35 diagonais; há C(35,2) = 595 pares. Em cada vértice incidem sete diagonais, gerando 10·C(7,2) = 210 pares com ponta comum."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Cada escolha de quatro vértices forma um quadrilátero e produz um único par de diagonais cruzadas internamente, num total de C(10,4) = 210. As exclusões são disjuntas; sobram 175."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Pares de diagonais sem ponto comum",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

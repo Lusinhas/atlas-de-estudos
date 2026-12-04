@@ -1,0 +1,296 @@
+{
+  "exam": {
+    "sourceKey": "uel-2018-segunda-fase-arte",
+    "institutionSlug": "uel",
+    "year": 2018,
+    "phase": "2ª fase",
+    "booklet": "Artes",
+    "title": "UEL · 2018 · 2ª fase · Artes",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjU5NTc3Y2FiZTM0MWFhZjg2NGYwYjZjODRmYjBhZGNiNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjU5NTc3Y2FiZTM0MWFhZjg2NGYwYjZjODRmYjBhZGNiNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==",
+    "questionCount": 4,
+    "metadata": {
+      "totalOriginal": 4,
+      "questionCount": 4,
+      "includedNumbers": [1, 2, 3, 4],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/218/Fase/2/Atividade/5801",
+      "sourceSha256": "42c3293e0de69bc431aa94f72dbf15d645e2f288d4ff181d4b31f10c10443d15",
+      "nativeCoverage": "Bloco disciplinar completo, com 4 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2018-segunda-fase-arte--1",
+      "examSourceKey": "uel-2018-segunda-fase-arte",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Relacione o impacto da Primeira Guerra Mundial à atitude de contestação e aos procedimentos da arte dadaísta."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Dadaísmo e contestação Relacione o impacto da Primeira Guerra Mundial à atitude de contestação e aos procedimentos da arte dadaísta.",
+      "answer": "A guerra desautorizava a confiança fácil em que razão, técnica e progresso produziriam uma sociedade melhor. Em Zurique, artistas recorreram ao acaso, à colagem, a objetos apropriados e a performances absurdas para atacar a solenidade das instituições artísticas e das convenções burguesas. O aparente sem-sentido não é falta de posição: pode expor a irracionalidade da ordem que se dizia civilizada.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjU5NTc3Y2FiZTM0MWFhZjg2NGYwYjZjODRmYjBhZGNiNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==",
+      "page": 1,
+      "metadata": {
+        "topic": "Dadaísmo e contestação",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2018,
+        "sourcePage": 1,
+        "answerSourcePage": 1,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/218/Fase/2/Atividade/5801",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjU5NTc3Y2FiZTM0MWFhZjg2NGYwYjZjODRmYjBhZGNiNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==#page=1",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Dadaísmo e contestação",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A guerra desautorizava a confiança fácil em que razão, técnica e progresso produziriam uma sociedade melhor. Em Zurique, artistas recorreram ao acaso, à colagem, a objetos apropriados e a performances absurdas para atacar a solenidade das instituições artísticas e das convenções burguesas. O aparente sem-sentido não é falta de posição: pode expor a irracionalidade da ordem que se dizia civilizada."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjU5NTc3Y2FiZTM0MWFhZjg2NGYwYjZjODRmYjBhZGNiNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==#page=1",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uel-2018-segunda-fase-arte--2",
+      "examSourceKey": "uel-2018-segunda-fase-arte",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Analise o cartaz We don’t need another hero, reproduzido na questão. Que problemas a associação entre imagem e frase põe em discussão?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Barbara Kruger e os modelos de gênero Analise o cartaz We don’t need another hero, reproduzido na questão. Que problemas a associação entre imagem e frase põe em discussão?",
+      "answer": "A aparência de mensagem publicitária chama a atenção para a aprendizagem social de um modelo de heroísmo masculino. A figura e o slogan, lidos juntos, permitem desconfiar de estereótipos que atribuem força e protagonismo aos homens e posição secundária às mulheres. Kruger apropria-se de um meio de persuasão para questionar quem define os papéis e quais corpos recebem reconhecimento.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjU5NTc3Y2FiZTM0MWFhZjg2NGYwYjZjODRmYjBhZGNiNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==",
+      "page": 2,
+      "metadata": {
+        "topic": "Barbara Kruger e os modelos de gênero",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2018,
+        "sourcePage": 2,
+        "answerSourcePage": 2,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/218/Fase/2/Atividade/5801",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjU5NTc3Y2FiZTM0MWFhZjg2NGYwYjZjODRmYjBhZGNiNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==#page=2",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Barbara Kruger e os modelos de gênero",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A aparência de mensagem publicitária chama a atenção para a aprendizagem social de um modelo de heroísmo masculino. A figura e o slogan, lidos juntos, permitem desconfiar de estereótipos que atribuem força e protagonismo aos homens e posição secundária às mulheres. Kruger apropria-se de um meio de persuasão para questionar quem define os papéis e quais corpos recebem reconhecimento."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjU5NTc3Y2FiZTM0MWFhZjg2NGYwYjZjODRmYjBhZGNiNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==#page=2",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "uel-2018-segunda-fase-arte--3",
+      "examSourceKey": "uel-2018-segunda-fase-arte",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Tomando as obras reproduzidas de Anita Malfatti e Tarsila do Amaral, diferencie os aspectos expressionistas e cubistas destacados pela questão."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Expressionismo e cubismo em duas modernistas Tomando as obras reproduzidas de Anita Malfatti e Tarsila do Amaral, diferencie os aspectos expressionistas e cubistas destacados pela questão.",
+      "answer": "Na vertente expressionista de Malfatti, contornos, deformação e contrastes cromáticos intensificam a expressão da figura, em vez de apenas imitar sua aparência. Na relação de Tarsila com o cubismo, reconhecem-se simplificação geométrica e organização dos volumes e planos. O primeiro contraste privilegia a intensidade subjetiva; o segundo, a investigação construtiva da forma.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjU5NTc3Y2FiZTM0MWFhZjg2NGYwYjZjODRmYjBhZGNiNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==",
+      "page": 3,
+      "metadata": {
+        "topic": "Expressionismo e cubismo em duas modernistas",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2018,
+        "sourcePage": 3,
+        "answerSourcePage": 3,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/218/Fase/2/Atividade/5801",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjU5NTc3Y2FiZTM0MWFhZjg2NGYwYjZjODRmYjBhZGNiNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==#page=3",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Expressionismo e cubismo em duas modernistas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na vertente expressionista de Malfatti, contornos, deformação e contrastes cromáticos intensificam a expressão da figura, em vez de apenas imitar sua aparência. Na relação de Tarsila com o cubismo, reconhecem-se simplificação geométrica e organização dos volumes e planos. O primeiro contraste privilegia a intensidade subjetiva; o segundo, a investigação construtiva da forma."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjU5NTc3Y2FiZTM0MWFhZjg2NGYwYjZjODRmYjBhZGNiNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==#page=3",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "uel-2018-segunda-fase-arte--4",
+      "examSourceKey": "uel-2018-segunda-fase-arte",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Compare as intervenções de Artur Barrio e as obras de Antonio Dias reproduzidas no caderno. Como dão a perceber o contexto político brasileiro?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Arte e violência durante a ditadura Compare as intervenções de Artur Barrio e as obras de Antonio Dias reproduzidas no caderno. Como dão a perceber o contexto político brasileiro?",
+      "answer": "Os volumes de Barrio em espaços públicos sugerem corpos abandonados e confrontam o transeunte com uma violência que a comunicação oficial ocultava. Dias fragmenta a narrativa visual, mobilizando sinais da morte e da agressão em linguagem próxima aos quadrinhos. Ambos rompem o silêncio imposto pela ditadura e exigem do público uma interpretação política.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjU5NTc3Y2FiZTM0MWFhZjg2NGYwYjZjODRmYjBhZGNiNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==",
+      "page": 4,
+      "metadata": {
+        "topic": "Arte e violência durante a ditadura",
+        "originalNumber": 4,
+        "institution": "UEL",
+        "edition": 2018,
+        "sourcePage": 4,
+        "answerSourcePage": 4,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/218/Fase/2/Atividade/5801",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjU5NTc3Y2FiZTM0MWFhZjg2NGYwYjZjODRmYjBhZGNiNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==#page=4",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Arte e violência durante a ditadura",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os volumes de Barrio em espaços públicos sugerem corpos abandonados e confrontam o transeunte com uma violência que a comunicação oficial ocultava. Dias fragmenta a narrativa visual, mobilizando sinais da morte e da agressão em linguagem próxima aos quadrinhos. Ambos rompem o silêncio imposto pela ditadura e exigem do público uma interpretação política."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjU5NTc3Y2FiZTM0MWFhZjg2NGYwYjZjODRmYjBhZGNiNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==#page=4",
+        "sourcePage": 4
+      }
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+.promptPacket {
+  --writing-list-space: 1rem;
+}
+.promptSheet.promptTaskGroup {
+  display: grid;
+  gap: 0;
+  overflow: clip;
+  padding: 0;
+}
+.promptTaskSection,
+.promptSheet[data-instructions],
+.promptSheet[data-task] {
+  padding: clamp(0.9rem, 1.6vw, 1.3rem) clamp(1rem, 2vw, 1.5rem);
+}
+.promptTaskSection + .promptTaskSection {
+  border-block-start: 1px solid #d6e1ee;
+}
+.promptTaskSection[data-instructions] {
+  background: #f6f9fe;
+}
+.promptTaskSection > h3,
+.promptSheet[data-instructions] > h3 {
+  margin: 0 0 0.55rem;
+  padding: 0;
+  border: 0;
+  color: #243e64;
+  font: 680 1.04rem / 1.35 var(--text);
+}
+.promptTaskSection .promptReading,
+.promptSheet[data-instructions] .promptReading {
+  gap: 0.6rem;
+}
+.promptPacket [data-instructions] .material > :is(ol, ul) {
+  display: grid;
+  gap: 0.3em;
+  margin-block: 0;
+  padding-inline-start: 1.35em;
+}
+.promptPacket [data-instructions] .material > :is(ol, ul) > li {
+  padding-block: 0;
+  margin: 0;
+}
+.promptPacket [data-task] .paragraph.lead {
+  margin-block: 0;
+  font-size: 1em;
+  line-height: 1.45;
+  color: #243e64;
+  font-weight: 650;
+}
+.promptPacket [data-task] .materialParts {
+  --part-margin: 0;
+  --part-padding: 0.6rem;
+}
+.promptPacket [data-task] .material > .materialParts + .paragraph {
+  margin-block-start: 0.9em;
+}
+.promptSheet .promptSupport .supportQuote p + p {
+  margin-block-start: 0.7em;
+}
+
+.promptPacket :is([data-task], [data-guidance]) .writingDirections > .promptReading {
+  gap: 0.8rem;
+}
+.promptPacket
+  [data-task]
+  .material:has(> .paragraph:last-child)
+  + .material:has(> .materialParts) {
+  margin-block-start: calc(var(--writing-list-space) - 0.8rem);
+}
+.promptPacket [data-task] .materialParts > div:first-child {
+  padding-block-start: 0;
+}
+.promptPacket [data-task] .materialParts > div:last-child {
+  padding-block-end: 0;
+}
+.promptPacket [data-task] .material > .paragraph + .materialParts {
+  margin-block-start: var(--writing-list-space);
+}

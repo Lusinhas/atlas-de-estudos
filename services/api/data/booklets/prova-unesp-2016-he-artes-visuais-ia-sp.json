@@ -1,0 +1,354 @@
+{
+  "exam": {
+    "sourceKey": "prova-unesp-2016-he-artes-visuais-ia-sp",
+    "institutionSlug": "unesp",
+    "year": 2016,
+    "phase": "Habilidades específicas",
+    "booklet": "Artes Visuais · IA/São Paulo",
+    "kind": "vestibular",
+    "title": "Unesp · 2016 · Habilidades específicas · Artes Visuais · IA/São Paulo",
+    "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/blav---2016.pdf",
+    "answerUrl": null,
+    "questionCount": 4,
+    "metadata": {
+      "group": "cadernos",
+      "bookId": "unesp-2016-he-artes-visuais-ia-sp",
+      "label": "Habilidades específicas · Artes Visuais · IA/São Paulo",
+      "wholeOnly": false,
+      "totalOriginal": 4,
+      "questionCount": 4,
+      "applicationDate": "2015-12-08",
+      "course": "Bacharelado e Licenciatura em Artes Visuais",
+      "campus": "Instituto de Artes, São Paulo",
+      "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+      "sourceIndexUrl": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+      "officialDocument": "Caderno 011 de Artes Visuais",
+      "sourceSha256": "fe5b6950dbc76e566b6d44f0936277c1bfc0a3aa419b1fa6ef783d26faa51b8b",
+      "pageCount": 6,
+      "coverage": "Todas as questões deste caderno; obras, imagens, excertos e matrizes visuais identificados por página no PDF.",
+      "answerProvenance": "Resoluções e exemplos de trabalho elaborados pelo Atlas, sem simular espelho de correção da banca."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "prova-unesp-2016-he-artes-visuais-ia-sp--1",
+      "examSourceKey": "prova-unesp-2016-he-artes-visuais-ia-sp",
+      "number": 1,
+      "code": "01",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Associe as cinco imagens da página indicada às definições A–E da coluna à esquerda, mantendo a sequência de cima para baixo."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No PDF, A designa simetria; B, sequencialidade; C, minimização; D, fragmentação; E, distorção. As quatro composições gráficas e a fotografia de Cloud Gate integram o enunciado."
+        }
+      ],
+      "choices": [],
+      "answer": "D, B, E, A, C.",
+      "page": 2,
+      "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/blav---2016.pdf",
+      "metadata": {
+        "institution": "Unesp",
+        "examBoard": "Vunesp",
+        "applicationDate": "2015-12-08",
+        "edition": 2016,
+        "campus": "Instituto de Artes, São Paulo",
+        "originalNumber": "01",
+        "sourcePage": 2,
+        "printedPage": 3,
+        "topic": "Estratégias de composição visual",
+        "openResponse": false,
+        "sourceMaterialRequired": true,
+        "wording": "Comando original descrito em redação editorial. Numeração e materiais da prova preservados.",
+        "answerProvenance": "Associação ou identificação editorial baseada na página de prova; sem chave oficial publicada.",
+        "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["leitura de evidência visual"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Estratégias de composição visual Associe as cinco imagens da página indicada às definições A–E da coluna à esquerda, mantendo a sequência de cima para baixo.",
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na primeira imagem, o retângulo reúne partes de contornos separados que ainda se leem como unidades: D. Na segunda, uma mesma forma triangular volta em tamanhos sucessivos e estabelece um percurso visual: B."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A paisagem refletida na superfície curva de Cloud Gate perde as proporções usuais: E. Na quarta figura, eixos de reflexão repetem o desenho da estrela ao redor do centro: A. Na última, bastam poucas marcas para o olho completar a grande forma em V: C."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Estratégias de composição visual",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unesp-2016-he-artes-visuais-ia-sp--2",
+      "examSourceKey": "prova-unesp-2016-he-artes-visuais-ia-sp",
+      "number": 2,
+      "code": "02",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Use o excerto sobre arte concreta para interpretar a pintura sem título de Geraldo de Barros reproduzida na prova."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O excerto da Enciclopédia Itaú Cultural e a reprodução da pintura estão na página 3 do PDF. A legenda identifica acrílica com esmalte sobre aglomerado de madeira."
+        }
+      ],
+      "choices": [],
+      "answer": "Resposta aberta. Uma leitura possível articula construção geométrica, cor e percepção de profundidade.",
+      "page": 3,
+      "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/blav---2016.pdf",
+      "metadata": {
+        "institution": "Unesp",
+        "examBoard": "Vunesp",
+        "applicationDate": "2015-12-08",
+        "edition": 2016,
+        "campus": "Instituto de Artes, São Paulo",
+        "originalNumber": "02",
+        "sourcePage": 3,
+        "printedPage": 4,
+        "topic": "Geraldo de Barros e o concretismo",
+        "openResponse": true,
+        "sourceMaterialRequired": true,
+        "wording": "Comando original descrito em redação editorial. Numeração e materiais da prova preservados.",
+        "answerProvenance": "Proposta autoral de resposta a questão aberta.",
+        "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Geraldo de Barros e o concretismo Use o excerto sobre arte concreta para interpretar a pintura sem título de Geraldo de Barros reproduzida na prova.",
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As linhas pretas repetem um módulo que pode ser lido como quadrado sobre o plano ou como aresta de cubo no espaço. O olhar passa de uma leitura à outra sem precisar identificar um objeto externo à pintura."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os três discos de cores diferentes funcionam como pontos de comparação: atraem o olhar para regiões distintas de uma estrutura que mantém a mesma espessura de traço. Essa relação entre módulo, posição e cor concretiza a autonomia dos elementos plásticos apontada no excerto."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Geraldo de Barros e o concretismo",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unesp-2016-he-artes-visuais-ia-sp--3",
+      "examSourceKey": "prova-unesp-2016-he-artes-visuais-ia-sp",
+      "number": 3,
+      "code": "03",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na folha destinada à prática, faça um desenho de observação da sola do próprio sapato, usando preto e branco."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [],
+      "answer": "Produção gráfica aberta em preto e branco.",
+      "page": 4,
+      "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/blav---2016.pdf",
+      "metadata": {
+        "institution": "Unesp",
+        "examBoard": "Vunesp",
+        "applicationDate": "2015-12-08",
+        "edition": 2016,
+        "campus": "Instituto de Artes, São Paulo",
+        "originalNumber": "03",
+        "sourcePage": 4,
+        "printedPage": 5,
+        "topic": "Observação da sola de um calçado",
+        "openResponse": true,
+        "sourceMaterialRequired": false,
+        "wording": "Comando original descrito em redação editorial. Numeração e materiais da prova preservados.",
+        "answerProvenance": "Proposta autoral de resposta a questão aberta.",
+        "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "dificil",
+          "criteria": ["composição artística com critérios"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Observação da sola de um calçado Na folha destinada à prática, faça um desenho de observação da sola do próprio sapato, usando preto e branco.",
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma possibilidade é apoiar o sapato de lado e olhar a sola quase de frente. Comece comparando a largura do calcanhar com a parte mais larga da frente e observe de qual lado o contorno se curva mais."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Escolha duas texturas realmente presentes no solado. Use áreas pretas nos sulcos profundos e preserve o branco nas partes altas; onde houver desgaste, interrompa o padrão tal como ele aparece. Isso distingue aquele sapato de um símbolo genérico de pegada."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Observação da sola de um calçado",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unesp-2016-he-artes-visuais-ia-sp--4",
+      "examSourceKey": "prova-unesp-2016-he-artes-visuais-ia-sp",
+      "number": 4,
+      "code": "04",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na folha da prova prática, represente o interior de sua própria cabeça com material colorido."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [],
+      "answer": "Produção gráfica aberta em cores.",
+      "page": 5,
+      "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/blav---2016.pdf",
+      "metadata": {
+        "institution": "Unesp",
+        "examBoard": "Vunesp",
+        "applicationDate": "2015-12-08",
+        "edition": 2016,
+        "campus": "Instituto de Artes, São Paulo",
+        "originalNumber": "04",
+        "sourcePage": 5,
+        "printedPage": 6,
+        "topic": "Imaginação e composição cromática",
+        "openResponse": true,
+        "sourceMaterialRequired": false,
+        "wording": "Comando original descrito em redação editorial. Numeração e materiais da prova preservados.",
+        "answerProvenance": "Proposta autoral de resposta a questão aberta.",
+        "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Imaginação e composição cromática Na folha da prova prática, represente o interior de sua própria cabeça com material colorido.",
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma resposta possível toma o contorno da própria cabeça de perfil e o preenche com dois acontecimentos lembrados do mesmo dia. Um ocupa quase toda a superfície em azuis frios; o outro reaparece como uma faixa de laranja que atravessa o primeiro."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A mudança de tamanho e de cor dá peso diferente às lembranças. Deixe partes do contorno sem preenchimento para separar os dois motivos e permitir que a forma geral ainda se reconheça. Uma investigação anatômica também seria possível, se sustentada pelas escolhas de representação."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Imaginação e composição cromática",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

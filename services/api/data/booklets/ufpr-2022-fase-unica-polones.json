@@ -1,0 +1,536 @@
+{
+  "exam": {
+    "sourceKey": "ufpr-2022-fase-unica-polones",
+    "institutionSlug": "ufpr",
+    "year": 2022,
+    "phase": "Fase única",
+    "booklet": "Conhecimentos gerais · Polonês",
+    "title": "UFPR · 2022 · Conhecimentos gerais · Polonês",
+    "kind": "vestibular",
+    "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+    "answerUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+    "questionCount": 4,
+    "metadata": {
+      "language": "polones",
+      "totalOriginal": 60,
+      "originalQuestionCount": 60,
+      "includedNumbers": [1, 2, 3, 4],
+      "questionCount": 4,
+      "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2022",
+      "relatedExamSourceKey": "ufpr-2022-fase-unica-ingles",
+      "alternativeTo": "ingles",
+      "sectionSize": 4,
+      "nativeCoverage": "4 posições próprias das 60 questões objetivas."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "ufpr-2022-fase-unica-polones--1",
+      "examSourceKey": "ufpr-2022-fase-unica-polones",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "polones",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Które zdanie zgadza się z wynikami sondażu o sposobach spędzania wolnego czasu podczas pandemii?"
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "O texto-base e a marcação original estão no caderno do NC/UFPR, página 9."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Gry, książki, filmy i seriale należą do najchętniej wybieranych zajęć."
+            }
+          ],
+          "position": 0
+        },
+        {
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Jedynie 13% badanych czyta wspólnie z dziećmi."
+            }
+          ],
+          "position": 1
+        },
+        {
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Większość badanych uczestniczy wtedy w kursach online."
+            }
+          ],
+          "position": 2
+        },
+        {
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Polacy nie wydaliby na rozrywkę więcej niż 300 zł."
+            }
+          ],
+          "position": 3
+        },
+        {
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Dla 27% ograniczenia nie zmieniły korzystania z rozrywki."
+            }
+          ],
+          "position": 4
+        }
+      ],
+      "answer": "A",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+      "page": 9,
+      "metadata": {
+        "originalNumber": 1,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2022",
+        "answerSourcePage": 9,
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+        "wording": "Adaptação autoral conferida contra o caderno de conhecimentos gerais do NC/UFPR.",
+        "language": "polones",
+        "sourceTextRequired": true,
+        "sourceTextPage": "9",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Które zdanie zgadza się z wynikami sondażu o sposobach spędzania wolnego czasu podczas pandemii?",
+      "solution": {
+        "title": "Resolução do Atlas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A primeira opção reúne atividades destacadas pela pesquisa. Compare o objeto de cada percentual com o que o texto efetivamente mediu: atribuir o mesmo número a um hábito diferente não reproduz o resultado da sondagem."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "NC/UFPR · prova e gabarito",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+        "sourcePage": 9
+      }
+    },
+    {
+      "sourceKey": "ufpr-2022-fase-unica-polones--2",
+      "examSourceKey": "ufpr-2022-fase-unica-polones",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "polones",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Jak można inaczej powiedzieć, że najbardziej brakuje spotkań z bliskimi i przyjaciółmi?"
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "O texto-base e a marcação original estão no caderno do NC/UFPR, página 9."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Teraz najchętniej się z nimi spotykamy."
+            }
+          ],
+          "position": 0
+        },
+        {
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Teraz najbardziej nie lubimy tych spotkań."
+            }
+          ],
+          "position": 1
+        },
+        {
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Najbardziej tęsknimy za spotkaniami z nimi."
+            }
+          ],
+          "position": 2
+        },
+        {
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Teraz chodzimy na takie spotkania najczęściej."
+            }
+          ],
+          "position": 3
+        },
+        {
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Wcale za tymi spotkaniami nie tęsknimy."
+            }
+          ],
+          "position": 4
+        }
+      ],
+      "answer": "C",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+      "page": 9,
+      "metadata": {
+        "originalNumber": 2,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2022",
+        "answerSourcePage": 9,
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+        "wording": "Adaptação autoral conferida contra o caderno de conhecimentos gerais do NC/UFPR.",
+        "language": "polones",
+        "sourceTextRequired": true,
+        "sourceTextPage": "9",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Jak można inaczej powiedzieć, że najbardziej brakuje spotkań z bliskimi i przyjaciółmi?",
+      "solution": {
+        "title": "Resolução do Atlas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Brakuje nam exprime falta. Tęsknimy za spotkaniami conserva o sentido de sentir saudades desses encontros. As outras formulações alteram a frequência ou invertem a avaliação."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "NC/UFPR · prova e gabarito",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+        "sourcePage": 9
+      }
+    },
+    {
+      "sourceKey": "ufpr-2022-fase-unica-polones--3",
+      "examSourceKey": "ufpr-2022-fase-unica-polones",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "polones",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Wskaż najlepsze portugalskie tłumaczenie nazwy „Prezent Marzeń”."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "O texto-base e a marcação original estão no caderno do NC/UFPR, página 9."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Sonhando com um presente."
+            }
+          ],
+          "position": 0
+        },
+        {
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Sonhadores do presente."
+            }
+          ],
+          "position": 1
+        },
+        {
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Presentes para um sonho."
+            }
+          ],
+          "position": 2
+        },
+        {
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O presente dos sonhos."
+            }
+          ],
+          "position": 3
+        },
+        {
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O presente do futuro."
+            }
+          ],
+          "position": 4
+        }
+      ],
+      "answer": "D",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+      "page": 9,
+      "metadata": {
+        "originalNumber": 3,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2022",
+        "answerSourcePage": 9,
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+        "wording": "Adaptação autoral conferida contra o caderno de conhecimentos gerais do NC/UFPR.",
+        "language": "polones",
+        "sourceTextRequired": true,
+        "sourceTextPage": "9",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Wskaż najlepsze portugalskie tłumaczenie nazwy „Prezent Marzeń”.",
+      "solution": {
+        "title": "Resolução do Atlas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Prezent é presente no sentido de dádiva. Marzeń é o genitivo plural de marzenie, sonho. A ligação entre as duas palavras corresponde a dos sonhos."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "NC/UFPR · prova e gabarito",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+        "sourcePage": 9
+      }
+    },
+    {
+      "sourceKey": "ufpr-2022-fase-unica-polones--4",
+      "examSourceKey": "ufpr-2022-fase-unica-polones",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "polones",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "We fragmencie „rzeczy, na które nie mieliśmy czasu” do którego słowa odnosi się zaimek względny?"
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "O texto-base e a marcação original estão no caderno do NC/UFPR, página 9."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Czas."
+            }
+          ],
+          "position": 0
+        },
+        {
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Rzeczy."
+            }
+          ],
+          "position": 1
+        },
+        {
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Gotowanie."
+            }
+          ],
+          "position": 2
+        },
+        {
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Przepisów."
+            }
+          ],
+          "position": 3
+        },
+        {
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Sprawdzanie."
+            }
+          ],
+          "position": 4
+        }
+      ],
+      "answer": "B",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+      "page": 9,
+      "metadata": {
+        "originalNumber": 4,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2022",
+        "answerSourcePage": 9,
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+        "wording": "Adaptação autoral conferida contra o caderno de conhecimentos gerais do NC/UFPR.",
+        "language": "polones",
+        "sourceTextRequired": true,
+        "sourceTextPage": "9",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "We fragmencie „rzeczy, na które nie mieliśmy czasu” do którego słowa odnosi się zaimek względny?",
+      "solution": {
+        "title": "Resolução do Atlas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A oração relativa especifica as coisas para as quais faltava tempo. O antecedente é o plural rzeczy, retomado por które após a preposição na. Czas aparece dentro da oração e não é o termo retomado."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "NC/UFPR · prova e gabarito",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+        "sourcePage": 9
+      }
+    }
+  ]
+}

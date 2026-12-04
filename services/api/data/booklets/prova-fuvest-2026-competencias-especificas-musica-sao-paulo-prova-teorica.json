@@ -1,0 +1,245 @@
+{
+  "exam": {
+    "sourceKey": "prova-fuvest-2026-competencias-especificas-musica-sao-paulo-prova-teorica",
+    "institutionSlug": "fuvest",
+    "year": 2026,
+    "phase": "Competências específicas",
+    "booklet": "Música · São Paulo · prova teórica",
+    "kind": "vestibular",
+    "title": "Fuvest · 2026 · Competências específicas · Música · São Paulo · prova teórica",
+    "sourceUrl": "https://www.fuvest.br/wp-content/uploads/fuvest2026_prova_musica.pdf",
+    "answerUrl": null,
+    "questionCount": 3,
+    "metadata": {
+      "group": "cadernos",
+      "bookId": "2026-competencias-especificas-musica-sao-paulo-prova-teorica",
+      "label": "Competências específicas · Música · São Paulo · prova teórica",
+      "aliases": [],
+      "notes": "Na questão 5, cada candidato responde à proposta da sua habilitação.",
+      "wholeOnly": false,
+      "sourceLabel": "Fuvest · caderno aplicado",
+      "pageCount": 6,
+      "totalOriginal": 5,
+      "coverage": "Teoria e história, questões 3 a 5. Os dois ditados iniciais dependem dos áudios executados na prova; não há áudio embutido ou vinculado no PDF recuperado.",
+      "sourceIndexUrl": "https://www.fuvest.br/acervo-vestibular-2026/",
+      "questionCount": 3,
+      "originalQuestionCount": 5,
+      "includedNumbers": [3, 4, 5],
+      "pendingNumbers": [1, 2],
+      "nativeCoverage": "3 das 5 questões. Os dois ditados dependem do áudio original."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "prova-fuvest-2026-competencias-especificas-musica-sao-paulo-prova-teorica--3",
+      "examSourceKey": "prova-fuvest-2026-competencias-especificas-musica-sao-paulo-prova-teorica",
+      "number": 3,
+      "code": "03",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na partitura, classifique o intervalo inicial e a tríade seguinte. Escreva em colcheias a escala ascendente de Mi♭ menor harmônica e classifique o último acorde."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, página 2."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Intervalo, tríade, escala e acorde de sétima Na partitura, classifique o intervalo inicial e a tríade seguinte. Escreva em colcheias a escala ascendente de Mi♭ menor harmônica e classifique o último acorde.",
+      "answer": null,
+      "sourceUrl": "https://www.fuvest.br/wp-content/uploads/fuvest2026_prova_musica.pdf",
+      "page": 2,
+      "metadata": {
+        "sourceIndexUrl": "https://www.fuvest.br/acervo-vestibular-2026/",
+        "originalLabel": "03",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "2",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "leitura de evidência visual",
+            "conceito ou informação explícita"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Intervalo, tríade, escala e acorde de sétima",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Lá–Fá abrange seis graus e oito semitons: sexta menor. O segundo grupo, em clave de Dó, é Dó–Mi♭–Sol, tríade menor em posição fundamental. A escala pedida é Mi♭, Fá, Sol♭, Lá♭, Si♭, Dó♭, Ré natural, Mi♭. O Ré natural eleva o sétimo grau da escala menor natural."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No último acorde, as alturas de baixo para cima são Fá♯, Lá, Dó e Ré. A ordem em terças é Ré–Fá♯–Lá–Dó. Trata-se de Ré maior com sétima menor em primeira inversão, pois Fá♯, a terça, ocupa o baixo."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-fuvest-2026-competencias-especificas-musica-sao-paulo-prova-teorica--4",
+      "examSourceKey": "prova-fuvest-2026-competencias-especificas-musica-sao-paulo-prova-teorica",
+      "number": 4,
+      "code": "04",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Escolha um modo ou tonalidade e uma fórmula de compasso. Escreva uma melodia que complete exatamente oito compassos."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Compor e conferir oito compassos Escolha um modo ou tonalidade e uma fórmula de compasso. Escreva uma melodia que complete exatamente oito compassos.",
+      "answer": null,
+      "sourceUrl": "https://www.fuvest.br/wp-content/uploads/fuvest2026_prova_musica.pdf",
+      "page": 3,
+      "metadata": {
+        "sourceIndexUrl": "https://www.fuvest.br/acervo-vestibular-2026/",
+        "originalLabel": "04",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["composição artística com critérios"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Compor e conferir oito compassos",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma realização em Lá menor natural e 3/4 usa três semínimas por compasso, exceto onde a duração está indicada. 1. Lá Si Dó. 2. Mi Ré Dó. 3. Si Dó Ré. 4. Mi, mínima pontuada. 5. Fá Mi Ré. 6. Dó Si Lá. 7. Ré Si Sol. 8. Lá, mínima pontuada."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O quarto compasso repousa no quinto grau e cria uma pausa intermediária. O Sol natural do sétimo compasso conduz ao Lá final sem introduzir a sensível da menor harmônica. Cada mínima pontuada vale três semínimas."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-fuvest-2026-competencias-especificas-musica-sao-paulo-prova-teorica--5",
+      "examSourceKey": "prova-fuvest-2026-competencias-especificas-musica-sao-paulo-prova-teorica",
+      "number": 5,
+      "code": "05",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na opção para Canto, Composição, Regência e Instrumento, redija de 20 a 30 linhas sobre o estilo clássico no século XVIII. Na de Licenciatura, apresente a origem, participantes e objetivos do FLADEM, destaque duas contribuições e relacione pedagogias abertas à criação musical na educação."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Classicismo musical ou pedagogias abertas Na opção para Canto, Composição, Regência e Instrumento, redija de 20 a 30 linhas sobre o estilo clássico no século XVIII. Na de Licenciatura, apresente a origem, participantes e objetivos do FLADEM, destaque duas contribuições e relacione pedagogias abertas à criação musical na educação.",
+      "answer": null,
+      "sourceUrl": "https://www.fuvest.br/wp-content/uploads/fuvest2026_prova_musica.pdf",
+      "page": 3,
+      "metadata": {
+        "sourceIndexUrl": "https://www.fuvest.br/acervo-vestibular-2026/",
+        "originalLabel": "05",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Classicismo musical ou pedagogias abertas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma dissertação sobre o classicismo pode acompanhar o primeiro movimento de uma sinfonia de Haydn: ideias reconhecíveis estabelecem contrastes, passam por transformações tonais e reaparecem com outra função na recapitulação. O público escuta tanto o retorno quanto o desvio de expectativas. O quarteto de cordas oferece outro exemplo, ao distribuir motivos entre instrumentos em diálogo."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na opção de licenciatura, o FLADEM foi fundado em San José, Costa Rica, em janeiro de 1995, com educadoras como Violeta Hemsy de Gainza, Gloria Valencia, Carmen Méndez e Margarita Fernández. A rede aproxima educadores de diferentes países e valoriza práticas musicais latino-americanas na formação. Uma pedagogia aberta pode convidar a turma a recolher e rearranjar ritmos de sua comunidade. Ao comparar escolhas e criar variações, o aluno participa como autor e ouvinte crítico."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "FLADEM · Histórico institucional",
+        "sourcePage": null,
+        "sourceUrl": "https://www.fladem.org/nuestra-historia"
+      }
+    }
+  ]
+}

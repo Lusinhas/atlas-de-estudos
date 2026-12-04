@@ -1,0 +1,422 @@
+{
+  "exam": {
+    "sourceKey": "prova-unicamp-2019-unicamp-he-artes-cenicas",
+    "institutionSlug": "unicamp",
+    "year": 2019,
+    "phase": "Habilidades específicas",
+    "booklet": "Artes Cênicas",
+    "kind": "vestibular",
+    "title": "Unicamp · 2019 · Habilidades específicas · Artes Cênicas",
+    "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2019/08/CQ_Artes-C%C3%AAnicas-2019_final.pdf",
+    "answerUrl": null,
+    "questionCount": 6,
+    "metadata": {
+      "group": "cadernos",
+      "bookId": "2019-unicamp-he-artes-cenicas",
+      "label": "Habilidades específicas · Artes Cênicas",
+      "aliases": [],
+      "wholeOnly": false,
+      "officialArchive": "https://www.comvest.unicamp.br/vestibulares-anteriores/",
+      "pageCount": 8,
+      "totalOriginal": 6,
+      "coverage": "Todas as propostas deste documento específico. As opções de escolha e a numeração impressa estão indicadas em cada atividade.",
+      "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2019/",
+      "questionCount": 6
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "prova-unicamp-2019-unicamp-he-artes-cenicas--1",
+      "examSourceKey": "prova-unicamp-2019-unicamp-he-artes-cenicas",
+      "number": 1,
+      "code": "Teórica · 1",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Identifique e comente a concepção de interpretação descrita por Ortega y Gasset no episódio de Marianinha representando Ofélia."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, página 3."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "A atriz que se faz personagem Identifique e comente a concepção de interpretação descrita por Ortega y Gasset no episódio de Marianinha representando Ofélia.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2019/08/CQ_Artes-C%C3%AAnicas-2019_final.pdf",
+      "page": 3,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2019/",
+        "originalLabel": "Teórica · 1",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "3",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A atriz que se faz personagem",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O exemplo explora o pacto de representação: o público vê o corpo real da atriz e percebe nele uma personagem que não está materialmente ali. Os gestos e a maneira de ocupar o espaço sustentam a transformação. A ilusão não exige acreditar que a atriz deixou de existir, mas aceitar a convenção criada pelo trabalho em cena."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2019-unicamp-he-artes-cenicas--2",
+      "examSourceKey": "prova-unicamp-2019-unicamp-he-artes-cenicas",
+      "number": 2,
+      "code": "Teórica · 2",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dê um exemplo de interpretação diferente da que privilegia a identificação total entre atriz e personagem."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Outro modo de atuar Dê um exemplo de interpretação diferente da que privilegia a identificação total entre atriz e personagem.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2019/08/CQ_Artes-C%C3%AAnicas-2019_final.pdf",
+      "page": 3,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2019/",
+        "originalLabel": "Teórica · 2",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Outro modo de atuar",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Um intérprete brechtiano pode mostrar uma ação e, sem sair de vista, narrar suas consequências ao público. A mudança de voz e de direção do olhar revela que ele constrói a personagem e pode comentar sua conduta. A reflexão sobre a ação passa a fazer parte da atuação."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2019-unicamp-he-artes-cenicas--3",
+      "examSourceKey": "prova-unicamp-2019-unicamp-he-artes-cenicas",
+      "number": 3,
+      "code": "Teórica · 3",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A que peça pertence a personagem mencionada por Ortega y Gasset na passagem da prova?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Reconhecer a referência dramatúrgica A que peça pertence a personagem mencionada por Ortega y Gasset na passagem da prova?",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2019/08/CQ_Artes-C%C3%AAnicas-2019_final.pdf",
+      "page": 4,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2019/",
+        "originalLabel": "Teórica · 3",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Reconhecer a referência dramatúrgica",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Ofélia é uma personagem de Hamlet, de William Shakespeare. Sua presença no exemplo permite distinguir três instâncias: a atriz que está diante da plateia, a personagem escrita por Shakespeare e a realização particular daquela atriz na montagem."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2019-unicamp-he-artes-cenicas--4",
+      "examSourceKey": "prova-unicamp-2019-unicamp-he-artes-cenicas",
+      "number": 4,
+      "code": "Teórica · 4",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Escolha uma peça a que você tenha assistido e compare a atuação observada ao modelo descrito no trecho de Ortega y Gasset."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Comparar a atuação de um espetáculo com o texto Escolha uma peça a que você tenha assistido e compare a atuação observada ao modelo descrito no trecho de Ortega y Gasset.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2019/08/CQ_Artes-C%C3%AAnicas-2019_final.pdf",
+      "page": 4,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2019/",
+        "originalLabel": "Teórica · 4",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Comparar a atuação de um espetáculo com o texto",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Descreva primeiro um gesto preciso da montagem e diga a que situação ele pertence. Uma intérprete que se mantém no diálogo pode tornar a ficção contínua. Outra que interrompe a cena para falar em nome próprio torna visível a passagem entre pessoa e personagem. Identifique qual dessas relações ocorreu no espetáculo escolhido e o que você percebeu naquele instante."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2019-unicamp-he-artes-cenicas--5",
+      "examSourceKey": "prova-unicamp-2019-unicamp-he-artes-cenicas",
+      "number": 5,
+      "code": "Sala de aula",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Participe das dinâmicas corporais, vocais, rítmicas e de improvisação conduzidas durante a prova presencial. O relatório publica os critérios de atenção, escuta e resposta ao jogo."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, páginas 2–3."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Escuta, voz e criação em grupo Participe das dinâmicas corporais, vocais, rítmicas e de improvisação conduzidas durante a prova presencial. O relatório publica os critérios de atenção, escuta e resposta ao jogo.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2019/08/CQ_Artes-C%C3%AAnicas-2019_final.pdf",
+      "page": 2,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2019/",
+        "originalLabel": "Sala de aula",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "2–3",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Escuta, voz e criação em grupo",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Como exercício de preparação, estabeleça com o grupo um ritmo curto. Quando um parceiro muda a duração de uma pulsação, responda no tempo seguinte sem abandonar a regra comum. A sensibilidade à mudança e a capacidade de propor outra ação são observáveis no fazer. A sequência concreta da banca dependia das indicações ao vivo."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2019-unicamp-he-artes-cenicas--6",
+      "examSourceKey": "prova-unicamp-2019-unicamp-he-artes-cenicas",
+      "number": 6,
+      "code": "Palco",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Apresente uma cena de três a cinco minutos escolhida na lista teatral da edição. Prepare a atuação para o espaço e as condições definidos pela banca."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, páginas 2–3."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Preparar uma cena do repertório indicado Apresente uma cena de três a cinco minutos escolhida na lista teatral da edição. Prepare a atuação para o espaço e as condições definidos pela banca.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2019/08/CQ_Artes-C%C3%AAnicas-2019_final.pdf",
+      "page": 2,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2019/",
+        "originalLabel": "Palco",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "2–3",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Preparar uma cena do repertório indicado",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Escolha um trecho em que a personagem tome uma decisão reconhecível. Defina com quem fala, o que procura conseguir e qual gesto assinala a mudança principal. Faça um ensaio cronometrado e verifique se voz, deslocamento e eventual objeto tornam a virada perceptível a quem ainda não conhece a peça."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

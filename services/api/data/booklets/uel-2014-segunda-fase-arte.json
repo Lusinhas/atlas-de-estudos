@@ -1,0 +1,380 @@
+{
+  "exam": {
+    "sourceKey": "uel-2014-segunda-fase-arte",
+    "institutionSlug": "uel",
+    "year": 2014,
+    "phase": "2ª fase",
+    "booklet": "Artes",
+    "title": "UEL · 2014 · 2ª fase · Artes",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjQzYjFjMWM2YzI0OWU0NzNlMDZlZDYxNWM5ZTU4YzhmNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjQzYjFjMWM2YzI0OWU0NzNlMDZlZDYxNWM5ZTU4YzhmNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==",
+    "questionCount": 4,
+    "metadata": {
+      "totalOriginal": 4,
+      "questionCount": 4,
+      "includedNumbers": [1, 2, 3, 4],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/146/Fase/2/Atividade/8096",
+      "sourceSha256": "24bd1ff5b58168d5dfc9bf412068d8fef3a6072912dca88f7b180c4c12b536d7",
+      "nativeCoverage": "Bloco disciplinar completo, com 4 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2014-segunda-fase-arte--1",
+      "examSourceKey": "uel-2014-segunda-fase-arte",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere os registros da intervenção New Look, de Flávio de Carvalho, na página 1."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Caracterize a performance como linguagem artística."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Descreva e interprete essa intervenção no conjunto das experiências de Flávio de Carvalho."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "New Look nas ruas Considere os registros da intervenção New Look, de Flávio de Carvalho, na página 1. Caracterize a performance como linguagem artística. Descreva e interprete essa intervenção no conjunto das experiências de Flávio de Carvalho.",
+      "answer": "A ação do corpo em determinado tempo e espaço constitui a obra. Pode combinar vestuário, gesto e teatro e incluir as reações do público; o registro fotográfico é testemunho da ação. O artista percorreu a cidade usando vestimenta masculina proposta para o clima tropical, com saia. Apresentar o traje na rua, em vez de apenas desenhá-lo, pôs à prova convenções de gênero e hábitos europeus de vestir e fez dos passantes interlocutores da experiência.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjQzYjFjMWM2YzI0OWU0NzNlMDZlZDYxNWM5ZTU4YzhmNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==",
+      "page": 1,
+      "metadata": {
+        "topic": "New Look nas ruas",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2014,
+        "sourcePage": 1,
+        "answerSourcePage": 2,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/146/Fase/2/Atividade/8096",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjQzYjFjMWM2YzI0OWU0NzNlMDZlZDYxNWM5ZTU4YzhmNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==#page=2",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "New Look nas ruas",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A ação do corpo em determinado tempo e espaço constitui a obra. Pode combinar vestuário, gesto e teatro e incluir as reações do público; o registro fotográfico é testemunho da ação."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O artista percorreu a cidade usando vestimenta masculina proposta para o clima tropical, com saia. Apresentar o traje na rua, em vez de apenas desenhá-lo, pôs à prova convenções de gênero e hábitos europeus de vestir e fez dos passantes interlocutores da experiência."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjQzYjFjMWM2YzI0OWU0NzNlMDZlZDYxNWM5ZTU4YzhmNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==#page=2",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "uel-2014-segunda-fase-arte--2",
+      "examSourceKey": "uel-2014-segunda-fase-arte",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Com base no material visual do caderno, identifique e descreva três características da produção de Arthur Bispo do Rosário."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Arthur Bispo do Rosário e os objetos Com base no material visual do caderno, identifique e descreva três características da produção de Arthur Bispo do Rosário.",
+      "answer": "Primeiro, apropria-se de utensílios, tecidos e outros materiais cotidianos. Segundo, reúne e ordena objetos em séries e conjuntos, como se inventariasse o mundo. Terceiro, emprega bordado e escrita minuciosos para inscrever nomes, imagens e experiências pessoais nas peças. A função original dos materiais se transforma por essa reorganização.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjQzYjFjMWM2YzI0OWU0NzNlMDZlZDYxNWM5ZTU4YzhmNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==",
+      "page": 3,
+      "metadata": {
+        "topic": "Arthur Bispo do Rosário e os objetos",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2014,
+        "sourcePage": 3,
+        "answerSourcePage": 4,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/146/Fase/2/Atividade/8096",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjQzYjFjMWM2YzI0OWU0NzNlMDZlZDYxNWM5ZTU4YzhmNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==#page=4",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Arthur Bispo do Rosário e os objetos",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Primeiro, apropria-se de utensílios, tecidos e outros materiais cotidianos. Segundo, reúne e ordena objetos em séries e conjuntos, como se inventariasse o mundo. Terceiro, emprega bordado e escrita minuciosos para inscrever nomes, imagens e experiências pessoais nas peças. A função original dos materiais se transforma por essa reorganização."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjQzYjFjMWM2YzI0OWU0NzNlMDZlZDYxNWM5ZTU4YzhmNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==#page=4",
+        "sourcePage": 4
+      }
+    },
+    {
+      "sourceKey": "uel-2014-segunda-fase-arte--3",
+      "examSourceKey": "uel-2014-segunda-fase-arte",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na colaboração entre rapper e repentista citada no caderno, indique três características que permitem aproximar as duas formas de produção popular."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Rap e repente em desafio Na colaboração entre rapper e repentista citada no caderno, indique três características que permitem aproximar as duas formas de produção popular.",
+      "answer": "Ambas podem organizar versos em torno de rimas e de uma pulsação rítmica. O improviso permite responder ao parceiro retomando sua última ideia em um desafio. Um mote organiza o assunto e abre espaço para jogos verbais e vocabulário local. A aproximação não apaga as diferenças de origem e acompanhamento musical.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjQzYjFjMWM2YzI0OWU0NzNlMDZlZDYxNWM5ZTU4YzhmNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==",
+      "page": 5,
+      "metadata": {
+        "topic": "Rap e repente em desafio",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2014,
+        "sourcePage": 5,
+        "answerSourcePage": 6,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/146/Fase/2/Atividade/8096",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjQzYjFjMWM2YzI0OWU0NzNlMDZlZDYxNWM5ZTU4YzhmNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==#page=6",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Rap e repente em desafio",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Ambas podem organizar versos em torno de rimas e de uma pulsação rítmica. O improviso permite responder ao parceiro retomando sua última ideia em um desafio. Um mote organiza o assunto e abre espaço para jogos verbais e vocabulário local. A aproximação não apaga as diferenças de origem e acompanhamento musical."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjQzYjFjMWM2YzI0OWU0NzNlMDZlZDYxNWM5ZTU4YzhmNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==#page=6",
+        "sourcePage": 6
+      }
+    },
+    {
+      "sourceKey": "uel-2014-segunda-fase-arte--4",
+      "examSourceKey": "uel-2014-segunda-fase-arte",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Lully e Molière colaboraram em comédias-balés na corte francesa."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Dê duas características da música de Lully e duas do teatro de Molière."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Identifique outro gênero em que música e teatro interajam e descreva essa articulação."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Lully, Molière e o encontro entre linguagens Lully e Molière colaboraram em comédias-balés na corte francesa. Dê duas características da música de Lully e duas do teatro de Molière. Identifique outro gênero em que música e teatro interajam e descreva essa articulação.",
+      "answer": "Lully escreveu para espetáculos de corte e empregou estruturas de dança e aberturas orquestrais no barroco francês. Molière construiu comédias de costumes e recorreu a tipos caricaturais para satirizar vícios como hipocrisia e avareza. Na ópera, cantores interpretam personagens e fazem avançar o conflito por meio de canto, gesto e encenação; a orquestra caracteriza atmosferas e ações. A música integra a dramaturgia, em vez de servir somente como intervalo.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjQzYjFjMWM2YzI0OWU0NzNlMDZlZDYxNWM5ZTU4YzhmNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==",
+      "page": 7,
+      "metadata": {
+        "topic": "Lully, Molière e o encontro entre linguagens",
+        "originalNumber": 4,
+        "institution": "UEL",
+        "edition": 2014,
+        "sourcePage": 7,
+        "answerSourcePage": 8,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/146/Fase/2/Atividade/8096",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjQzYjFjMWM2YzI0OWU0NzNlMDZlZDYxNWM5ZTU4YzhmNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==#page=8",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Lully, Molière e o encontro entre linguagens",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Lully escreveu para espetáculos de corte e empregou estruturas de dança e aberturas orquestrais no barroco francês. Molière construiu comédias de costumes e recorreu a tipos caricaturais para satirizar vícios como hipocrisia e avareza."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Na ópera, cantores interpretam personagens e fazem avançar o conflito por meio de canto, gesto e encenação; a orquestra caracteriza atmosferas e ações. A música integra a dramaturgia, em vez de servir somente como intervalo."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjQzYjFjMWM2YzI0OWU0NzNlMDZlZDYxNWM5ZTU4YzhmNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==#page=8",
+        "sourcePage": 8
+      }
+    }
+  ]
+}

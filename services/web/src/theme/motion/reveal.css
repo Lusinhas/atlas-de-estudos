@@ -1,0 +1,41 @@
+.foldBody {
+  display: flow-root;
+  min-height: 0;
+}
+.filteredResults {
+  min-width: 0;
+}
+.filteredResults[data-resizing] {
+  overflow: clip;
+  overflow-clip-margin: 5px;
+}
+.operationNotice {
+  min-width: 0;
+}
+.operationNotice > div {
+  display: flow-root;
+}
+.operationNotice p {
+  margin-block: 0;
+}
+.operationNotice:not(:has(p)):not([data-resizing]) {
+  display: none;
+}
+.operationNotice[data-resizing] {
+  overflow: clip;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .operationNotice p {
+    animation: notice-arrive 170ms ease-out both;
+  }
+  @keyframes notice-arrive {
+    from {
+      opacity: 0;
+      transform: translateY(2px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}

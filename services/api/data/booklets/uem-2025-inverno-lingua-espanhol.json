@@ -1,0 +1,713 @@
+{
+  "exam": {
+    "sourceKey": "uem-2025-inverno-lingua-espanhol",
+    "institutionSlug": "uem",
+    "year": 2025,
+    "phase": "Prova única",
+    "booklet": "Inverno · Língua estrangeira · Espanhol",
+    "title": "UEM · Inverno 2025 · Língua estrangeira · Espanhol",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uem.br/provas/in25/P1.pdf",
+    "answerUrl": "https://www.vestibular.uem.br/provas/in25/gabdef.pdf",
+    "questionCount": 4,
+    "metadata": {
+      "totalOriginal": 50,
+      "includedNumbers": [11, 12, 13, 14],
+      "questionCount": 4,
+      "nativeCoverage": "Opção alternativa de língua estrangeira do mesmo caderno, números 11–14. São 4 questões próprias. As demais questões comuns são compartilhadas com a versão de referência.",
+      "originalFormat": "Somatória",
+      "officialKeyVersion": "Gabarito definitivo da CVU",
+      "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+      "sourceSha256": "5027808bfe58ec93bfa38910b35b120da4c86db9c3e48dbe85f715eac094c101",
+      "coverage": "Opção alternativa de língua estrangeira do mesmo caderno, números 11–14. São 4 questões próprias. As demais questões comuns são compartilhadas com a versão de referência.",
+      "relatedExamSourceKey": "uem-2025-inverno-matematica",
+      "language": "espanhol",
+      "alternativeTo": "ingles",
+      "sectionSize": 4
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uem-2025-inverno-lingua-espanhol--11",
+      "examSourceKey": "uem-2025-inverno-lingua-espanhol",
+      "number": 11,
+      "code": "11",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Lee en las páginas 9–10 el perfil de Roberto Goiriz escrito por Marisol Palacios. Evalúa las afirmaciones sobre la autoría y la formación del artista. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "El artículo presenta el currículum de un escritor de novelas románticas."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Una periodista de una revista paraguaya, Marisol Palacios, relata la trayectoria de un caricaturista."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Alex Raymond y José Luis Salinas fueron profesores de Goiriz en clases de Bellas Artes."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se trata de una autobiografía: quien firma el texto es el protagonista de lo contado."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "El artista aprendía estudiando el trazo, la composición de las figuras y la posible intención del ilustrador."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Perfil de um artista paraguaio Lee en las páginas 9–10 el perfil de Roberto Goiriz escrito por Marisol Palacios. Evalúa las afirmaciones sobre la autoría y la formación del artista. El artículo presenta el currículum de un escritor de novelas románticas. Una periodista de una revista paraguaya, Marisol Palacios, relata la trayectoria de un caricaturista. Alex Raymond y José Luis Salinas fueron profesores de Goiriz en clases de Bellas Artes. Se trata de una autobiografía: quien firma el texto es el protagonista de lo contado. El artista aprendía estudiando el trazo, la composición de las figuras y la posible intención del ilustrador.",
+      "answer": "18 (02 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/in25/P1.pdf",
+      "page": 10,
+      "metadata": {
+        "originalNumber": 11,
+        "originalFormat": "Somatória",
+        "sourcePage": 10,
+        "answerUrl": "https://www.vestibular.uem.br/provas/in25/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["02", "16"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "language": "espanhol",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Perfil de um artista paraguaio",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A referência a romance no título nomeia figurativamente o vínculo com o desenho; o protagonista é um artista gráfico."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A autora do perfil organiza a trajetória de Goiriz e intercala falas dele."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Goiriz é apresentado como autodidata. Aprendeu observando trabalhos impressos desses autores, sem que isso implique aulas presenciais."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O perfil é assinado por Palacios. Falas em primeira pessoa citadas pertencem ao entrevistado."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Goiriz descreve sua observação minuciosa dos desenhos como forma de aprendizado."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2025-inverno-lingua-espanhol--12",
+      "examSourceKey": "uem-2025-inverno-lingua-espanhol",
+      "number": 12,
+      "code": "12",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Consulta el perfil de las páginas 9–10 y compara las etapas profesionales mencionadas. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "El texto recorre cuatro décadas de un autodidacta que publicó en América del Sur, América del Norte y Europa."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Desde niño la pasión de Goiriz se dirigía al diseño de moda."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Su dedicación a las historietas continuaba en 2017 con trabajos sobre la historia bélica de su país."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Editorial Abril era italiana y Aurea, la revista brasileña en la que trabajó."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "El texto señala como un descubrimiento de su talento el momento en que un amigo vio uno de sus dibujos."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Trabalhos e cronologia de Goiriz Consulta el perfil de las páginas 9–10 y compara las etapas profesionales mencionadas. El texto recorre cuatro décadas de un autodidacta que publicó en América del Sur, América del Norte y Europa. Desde niño la pasión de Goiriz se dirigía al diseño de moda. Su dedicación a las historietas continuaba en 2017 con trabajos sobre la historia bélica de su país. Editorial Abril era italiana y Aurea, la revista brasileña en la que trabajó. El texto señala como un descubrimiento de su talento el momento en que un amigo vio uno de sus dibujos.",
+      "answer": "21 (01 + 04 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/in25/P1.pdf",
+      "page": 10,
+      "metadata": {
+        "originalNumber": 12,
+        "originalFormat": "Somatória",
+        "sourcePage": 10,
+        "answerUrl": "https://www.vestibular.uem.br/provas/in25/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["01", "04", "16"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "language": "espanhol",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Trabalhos e cronologia de Goiriz",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. São citadas editoras sul-americanas, europeias e dos Estados Unidos."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Os primeiros desenhos se inspiravam em revistas de quadrinhos, sem indicação de uma vocação infantil para a moda."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O perfil conecta a paixão antiga pelos quadrinhos a projetos paraguaios ligados à história da guerra."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O enunciado inverte os países: o trabalho na Abril ocorreu no Brasil e a editora Aurea é identificada como italiana."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O episódio destaca a qualidade percebida pelo amigo, que até duvidou da autoria. Isso não equivale a dizer que esse amigo o contratou profissionalmente."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2025-inverno-lingua-espanhol--13",
+      "examSourceKey": "uem-2025-inverno-lingua-espanhol",
+      "number": 13,
+      "code": "13",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Examina los ejemplos en las líneas indicadas del artículo de las páginas 9–10. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Triple, cinco y quinto son, respectivamente, un numeral fraccionario, uno ordinal y uno cardinal."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Económica, capítulo y trágico se acentúan en la última sílaba."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Su acompaña al sustantivo masculino trayectoria y suya remite al masculino editorial."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "El demostrativo esa modifica a época, sustantivo femenino singular."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "En el pasaje, sí es una afirmación que contrasta con el adverbio no."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Numerais e acentuação em espanhol Examina los ejemplos en las líneas indicadas del artículo de las páginas 9–10. Triple, cinco y quinto son, respectivamente, un numeral fraccionario, uno ordinal y uno cardinal. Económica, capítulo y trágico se acentúan en la última sílaba. Su acompaña al sustantivo masculino trayectoria y suya remite al masculino editorial. El demostrativo esa modifica a época, sustantivo femenino singular. En el pasaje, sí es una afirmación que contrasta con el adverbio no.",
+      "answer": "24 (08 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/in25/P1.pdf",
+      "page": 10,
+      "metadata": {
+        "originalNumber": 13,
+        "originalFormat": "Somatória",
+        "sourcePage": 10,
+        "answerUrl": "https://www.vestibular.uem.br/provas/in25/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["08", "16"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "language": "espanhol",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Numerais e acentuação em espanhol",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A classificação adequada é multiplicativo, cardinal e ordinal."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. As três são esdrújulas: a sílaba tônica é a antepenúltima."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Trayectoria é feminino; em contexto, suya retoma a agência do artista. O emprego de possessivos não torna esses nomes masculinos."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O demonstrativo concorda com o nome em gênero e número."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O acento diferencia o sí afirmativo do si de outras construções; o texto opõe afirmação e negação."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2025-inverno-lingua-espanhol--14",
+      "examSourceKey": "uem-2025-inverno-lingua-espanhol",
+      "number": 14,
+      "code": "14",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Aplica el análisis léxico y gramatical al artículo de las páginas 9–10. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Tan buenos caracteriza sus trabajos, expresión masculina plural referida a los dibujos."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Recuerda y cuenta están en presente de indicativo y muestran diptongación en recordar y contar."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "En la línea 34, medios es un numeral que significa mitad y designa la prensa."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Actualmente y evidentemente son adverbios temporales."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Dice y comenta son ejemplos de subjuntivo en tercera persona del plural."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Vocabulário e flexão verbal Aplica el análisis léxico y gramatical al artículo de las páginas 9–10. Tan buenos caracteriza sus trabajos, expresión masculina plural referida a los dibujos. Recuerda y cuenta están en presente de indicativo y muestran diptongación en recordar y contar. En la línea 34, medios es un numeral que significa mitad y designa la prensa. Actualmente y evidentemente son adverbios temporales. Dice y comenta son ejemplos de subjuntivo en tercera persona del plural.",
+      "answer": "03 (01 + 02).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/in25/P1.pdf",
+      "page": 10,
+      "metadata": {
+        "originalNumber": 14,
+        "originalFormat": "Somatória",
+        "sourcePage": 10,
+        "answerUrl": "https://www.vestibular.uem.br/provas/in25/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["01", "02"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "language": "espanhol",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Vocabulário e flexão verbal",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Buenos concorda com trabajos e tan intensifica a qualidade atribuída."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. As formas apresentam, respectivamente, e→ie e o→ue diante da sílaba tônica."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. No contexto são meios de comunicação; medios é substantivo, sem valor numérico fracionário."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Actualmente situa no tempo. Evidentemente exprime uma avaliação da evidência, não uma localização temporal."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Ambos introduzem declarações do artista como formas de terceira pessoa do singular do presente do indicativo."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

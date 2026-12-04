@@ -1,0 +1,233 @@
+{
+  "exam": {
+    "sourceKey": "prova-unicamp-2021-unicamp-he-arquitetura-e-urbanismo",
+    "institutionSlug": "unicamp",
+    "year": 2021,
+    "phase": "Habilidades específicas",
+    "booklet": "Arquitetura e Urbanismo",
+    "kind": "vestibular",
+    "title": "Unicamp · 2021 · Habilidades específicas · Arquitetura e Urbanismo",
+    "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2021/09/2021_Prova_Comentada_HE_Arquitetura.pdf",
+    "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2021/09/2021_Prova_Comentada_HE_Arquitetura.pdf",
+    "questionCount": 3,
+    "metadata": {
+      "group": "cadernos",
+      "bookId": "2021-unicamp-he-arquitetura-e-urbanismo",
+      "label": "Habilidades específicas · Arquitetura e Urbanismo",
+      "aliases": [],
+      "wholeOnly": false,
+      "pageCount": 17,
+      "totalOriginal": 3,
+      "coverage": "Todas as propostas deste documento específico. As opções de escolha e a numeração impressa estão indicadas em cada atividade.",
+      "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2021/",
+      "questionCount": 3
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "prova-unicamp-2021-unicamp-he-arquitetura-e-urbanismo--1",
+      "examSourceKey": "prova-unicamp-2021-unicamp-he-arquitetura-e-urbanismo",
+      "number": 1,
+      "code": "Parte 1",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma máquina eleva a alturas diferentes as oito peças da composição da prova. Complete as quatro vistas parciais, preservando as posições em planta e as orientações das fotos."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, páginas 3–7."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Oito peças suspensas Uma máquina eleva a alturas diferentes as oito peças da composição da prova. Complete as quatro vistas parciais, preservando as posições em planta e as orientações das fotos.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2021/09/2021_Prova_Comentada_HE_Arquitetura.pdf",
+      "page": 3,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2021/",
+        "originalLabel": "Parte 1",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "3–7",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Oito peças suspensas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Antes de projetar, associe alturas às posições. Entre os elementos pretos, um permanece no chão e o mais central sobe a 1 m. Os C ficam a 2 m no nordeste e a 4 m no outro ponto. Os B ficam a 3 m no sudoeste e 5 m no sudeste. Entre os brancos, o mais a leste chega a 7 m e o outro a 6 m."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Levante em cada planta uma vertical de transporte e marque a base da peça na altura correspondente. Faça as quatro vistas do mesmo arranjo. Se a ordem das alturas variar entre elas, houve troca de peça durante a mudança de observador."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2021-unicamp-he-arquitetura-e-urbanismo--2",
+      "examSourceKey": "prova-unicamp-2021-unicamp-he-arquitetura-e-urbanismo",
+      "number": 2,
+      "code": "Parte 2",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Desenhe de memória e em perspectiva o espaço da casa em que você mais permaneceu no isolamento da pandemia. Mostre seus usos por meio de elementos visuais, sem texto escrito."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "O espaço da casa durante o isolamento Desenhe de memória e em perspectiva o espaço da casa em que você mais permaneceu no isolamento da pandemia. Mostre seus usos por meio de elementos visuais, sem texto escrito.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2021/09/2021_Prova_Comentada_HE_Arquitetura.pdf",
+      "page": 8,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2021/",
+        "originalLabel": "Parte 2",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "O espaço da casa durante o isolamento",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Um canto de mesa pode organizar a cena. Marque primeiro o encontro de duas paredes e a borda do tampo, com as fugas correspondentes. Caderno aberto, fone e cadeira puxada registram o uso sem legenda. A janela parcialmente aberta traz uma segunda profundidade para o desenho."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2021-unicamp-he-arquitetura-e-urbanismo--3",
+      "examSourceKey": "prova-unicamp-2021-unicamp-he-arquitetura-e-urbanismo",
+      "number": 3,
+      "code": "Parte 3",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Desenhe uma sequência contínua de quatro a seis quadros que dê prosseguimento à imagem do entregador de motocicleta fornecida no original. Construa visualmente a relação entre os pedidos digitais e o trabalho durante o isolamento."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, página 8."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "O trajeto do entregador Desenhe uma sequência contínua de quatro a seis quadros que dê prosseguimento à imagem do entregador de motocicleta fornecida no original. Construa visualmente a relação entre os pedidos digitais e o trabalho durante o isolamento.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2021/09/2021_Prova_Comentada_HE_Arquitetura.pdf",
+      "page": 8,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2021/",
+        "originalLabel": "Parte 3",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "8",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "O trajeto do entregador",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Prossiga a trajetória da moto na mesma direção da imagem inicial. Depois mostre a luz de uma tela na janela de um apartamento, o entregador procurando o número da casa, a entrega na porta e o retorno à rua. A embalagem que passa da moto à mão do destinatário liga os quadros. O contraste entre rua quase vazia e telas acesas situa o isolamento."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

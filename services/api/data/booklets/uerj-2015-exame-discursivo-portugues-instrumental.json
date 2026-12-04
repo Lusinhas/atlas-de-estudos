@@ -1,0 +1,384 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2015-exame-discursivo-portugues-instrumental",
+    "institutionSlug": "uerj",
+    "year": 2015,
+    "phase": "2ª fase",
+    "booklet": "Língua Portuguesa Instrumental com Redação",
+    "title": "UERJ 2015 · Língua Portuguesa Instrumental com Redação",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_LPI.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_LPI.pdf",
+    "questionCount": 5,
+    "metadata": {
+      "questionCount": 5,
+      "originalQuestionCount": 5,
+      "pageCount": 8,
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+      "coverage": "As cinco questões discursivas. A proposta de redação do mesmo caderno está na Oficina de redação.",
+      "totalOriginal": 5
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2015-exame-discursivo-portugues-instrumental-01",
+      "examSourceKey": "uerj-2015-exame-discursivo-portugues-instrumental",
+      "number": 1,
+      "code": "01",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No primeiro parágrafo de Antonio Candido, encontre uma pressuposição além daquela que acompanha a definição ampla de literatura. Explique-a."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "provider": "UERJ",
+          "text": "Língua Portuguesa Instrumental com Redação · texto ou figura de apoio, página 2.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_LPI.pdf#page=2",
+          "page": 2
+        }
+      ],
+      "searchText": "O que um comparativo pressupõe? No primeiro parágrafo de Antonio Candido, encontre uma pressuposição além daquela que acompanha a definição ampla de literatura. Explique-a.",
+      "answer": null,
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 2,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_LPI.pdf",
+      "metadata": {
+        "originalNumber": 1,
+        "sourcePage": 2,
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": [2],
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "wording": "Questão adaptada pelo Atlas; o texto ou desenho indicado integra a prova original.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "O que um comparativo pressupõe?",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Quando chama certas produções escritas de “mais complexas”, o crítico estabelece uma escala. Mesmo sem dizer diretamente que a lenda e o folclore são mais simples, o comparativo faz o leitor inferir essa diferença."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ · padrão de respostas",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_LPI.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-exame-discursivo-portugues-instrumental-02",
+      "examSourceKey": "uerj-2015-exame-discursivo-portugues-instrumental",
+      "number": 2,
+      "code": "02",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quais são os sentidos de sonho nas duas passagens do ensaio? Como se passa da experiência individual à criação coletiva?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "provider": "UERJ",
+          "text": "Língua Portuguesa Instrumental com Redação · texto ou figura de apoio, página 2.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_LPI.pdf#page=2",
+          "page": 2
+        }
+      ],
+      "searchText": "Do sonho de uma pessoa ao de uma sociedade Quais são os sentidos de sonho nas duas passagens do ensaio? Como se passa da experiência individual à criação coletiva?",
+      "answer": null,
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 3,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_LPI.pdf",
+      "metadata": {
+        "originalNumber": 2,
+        "sourcePage": 3,
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": [2],
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "wording": "Questão adaptada pelo Atlas; o texto ou desenho indicado integra a prova original.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Do sonho de uma pessoa ao de uma sociedade",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No sono, sonhar é uma atividade mental involuntária. Aplicada à literatura, a palavra designa a criação de mundos imaginados. Ao atribuir o sonho às civilizações, o crítico mostra que as ficções dão forma a crenças e sentimentos compartilhados."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ · padrão de respostas",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_LPI.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-exame-discursivo-portugues-instrumental-03",
+      "examSourceKey": "uerj-2015-exame-discursivo-portugues-instrumental",
+      "number": 3,
+      "code": "03",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Localize dois argumentos que sustentam a tese de Antonio Candido sobre a necessidade humana da literatura."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "provider": "UERJ",
+          "text": "Língua Portuguesa Instrumental com Redação · texto ou figura de apoio, página 2.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_LPI.pdf#page=2",
+          "page": 2
+        }
+      ],
+      "searchText": "Por que a literatura humaniza? Localize dois argumentos que sustentam a tese de Antonio Candido sobre a necessidade humana da literatura.",
+      "answer": null,
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 3,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_LPI.pdf",
+      "metadata": {
+        "originalNumber": 3,
+        "sourcePage": 3,
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": [2],
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "wording": "Questão adaptada pelo Atlas; o texto ou desenho indicado integra a prova original.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["argumentação em perspectivas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Por que a literatura humaniza?",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Primeiro, todas as sociedades conhecidas criam modos de fabular, mesmo que não tenham as mesmas formas de escrita. Segundo, os textos dão forma a sentimentos, normas e crenças próprios de cada sociedade. A permanência da fabulação e seu papel na organização da experiência sustentam a tese."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ · padrão de respostas",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_LPI.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-exame-discursivo-portugues-instrumental-04",
+      "examSourceKey": "uerj-2015-exame-discursivo-portugues-instrumental",
+      "number": 4,
+      "code": "04",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No trecho sobre o nervosismo de Luísa, o que os dois-pontos relacionam? Refaça o período com um conectivo explícito."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "provider": "UERJ",
+          "text": "Língua Portuguesa Instrumental com Redação · texto ou figura de apoio, página 4.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_LPI.pdf#page=4",
+          "page": 4
+        }
+      ],
+      "searchText": "A razão dos dois-pontos No trecho sobre o nervosismo de Luísa, o que os dois-pontos relacionam? Refaça o período com um conectivo explícito.",
+      "answer": null,
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_LPI.pdf",
+      "metadata": {
+        "originalNumber": 4,
+        "sourcePage": 5,
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": [4],
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "wording": "Questão adaptada pelo Atlas; o texto ou desenho indicado integra a prova original.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "A razão dos dois-pontos",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O medo que a personagem não consegue controlar explica seu nervosismo. A relação é causal. Uma reescrita é: “Estava muito nervosa porque, desde a manhã, não conseguira dominar um medo indefinido”."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ · padrão de respostas",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_LPI.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-exame-discursivo-portugues-instrumental-05",
+      "examSourceKey": "uerj-2015-exame-discursivo-portugues-instrumental",
+      "number": 5,
+      "code": "05",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No trecho de O primo Basílio, localize uma frase sobre o lugar que Luísa imaginara e outra sobre o local real. Como distingui-las?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "provider": "UERJ",
+          "text": "Língua Portuguesa Instrumental com Redação · texto ou figura de apoio, página 4.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_LPI.pdf#page=4",
+          "page": 4
+        }
+      ],
+      "searchText": "O encontro desejado e o lugar encontrado No trecho de O primo Basílio, localize uma frase sobre o lugar que Luísa imaginara e outra sobre o local real. Como distingui-las?",
+      "answer": null,
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_LPI.pdf",
+      "metadata": {
+        "originalNumber": 5,
+        "sourcePage": 5,
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": [4],
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "wording": "Questão adaptada pelo Atlas; o texto ou desenho indicado integra a prova original.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "O encontro desejado e o lugar encontrado",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma frase do primeiro grupo começa com “Imaginava Basílio esperando-a” e situa o encontro em um divã de seda. Entre as observações da chegada está “Logo à entrada um cheiro mole e salobre enojou-a”. O verbo da imaginação e a sensação desagradável marcam a mudança de plano; na prova, transcrevem-se as frases completas."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ · padrão de respostas",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_LPI.pdf",
+        "sourcePage": 1
+      }
+    }
+  ]
+}

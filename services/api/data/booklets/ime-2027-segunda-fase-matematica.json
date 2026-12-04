@@ -1,0 +1,780 @@
+{
+  "exam": {
+    "sourceKey": "ime-2027-segunda-fase-matematica",
+    "institutionSlug": "ime",
+    "year": 2027,
+    "phase": "2ª fase",
+    "booklet": "Matemática",
+    "title": "IME 2026/2027 · 2ª fase · Matemática",
+    "kind": "vestibular",
+    "sourceUrl": "https://inscricoes.ime.eb.br/documentos/MATEM%C3%81TICA_-_DISCURSIVA.pdf",
+    "answerUrl": null,
+    "applicationYear": 2026,
+    "answerStatus": "não listado",
+    "questionCount": 10,
+    "metadata": {
+      "sourceIndexUrl": "https://inscricoes.ime.eb.br/cfg/",
+      "originalQuestionCount": 10,
+      "questionCount": 10,
+      "coverage": "Caderno completo em formulação independente. Numeração, dados e objetivos matemáticos do original preservados.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "ime-2027-segunda-fase-matematica--1",
+      "examSourceKey": "ime-2027-segunda-fase-matematica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Numere em ordem circular as doze raízes de z¹²=1, começando por z₀. Os vértices de índice par formam um hexágono regular e os de índice ímpar formam outro. Qual é a área da união das duas regiões hexagonais?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "União de hexágonos rotacionados Numere em ordem circular as doze raízes de z¹²=1, começando por z₀. Os vértices de índice par formam um hexágono regular e os de índice ímpar formam outro. Qual é a área da união das duas regiões hexagonais?",
+      "answer": "12√3−18.",
+      "sourceUrl": "https://inscricoes.ime.eb.br/documentos/MATEM%C3%81TICA_-_DISCURSIVA.pdf",
+      "page": 1,
+      "metadata": {
+        "topic": "União de hexágonos rotacionados",
+        "institution": "IME",
+        "edition": "2026/2027",
+        "originalNumber": 1,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://inscricoes.ime.eb.br/cfg/",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "d539284986eeceb9e5c3adbe737a13aa597cd5d7cd0c045ea224d0fd0656fb9b",
+            "skill": "União de hexágonos rotacionados"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Cada hexágono tem raio circunscrito 1, lado 1, área 3√3/2 e apótema √3/2. Um está girado 30° em relação ao outro."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A interseção tem doze lados, todos à distância √3/2 do centro, com normais espaçadas de 30°. É um dodecágono regular de área 12(√3/2)²tan 15°=9(2−√3)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Some as áreas dos dois hexágonos e desconte a área comum uma vez."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "União de hexágonos rotacionados",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2027-segunda-fase-matematica--2",
+      "examSourceKey": "ime-2027-segunda-fase-matematica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Sorteie uniformemente uma raiz complexa de 1+z+z²+z³+z⁴+z⁵=0. Qual é a chance de sua distância a 3/2 ser no máximo √7/2?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Seleção de raízes por distância Sorteie uniformemente uma raiz complexa de 1+z+z²+z³+z⁴+z⁵=0. Qual é a chance de sua distância a 3/2 ser no máximo √7/2?",
+      "answer": "2/5.",
+      "sourceUrl": "https://inscricoes.ime.eb.br/documentos/MATEM%C3%81TICA_-_DISCURSIVA.pdf",
+      "page": 1,
+      "metadata": {
+        "topic": "Seleção de raízes por distância",
+        "institution": "IME",
+        "edition": "2026/2027",
+        "originalNumber": 2,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://inscricoes.ime.eb.br/cfg/",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "91155b03f168cf45c7ffa351086a8c29d69fbf385093ec98d724ecb4e09c23c4",
+            "skill": "Seleção de raízes por distância"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O conjunto de cinco raízes é formado pelas raízes sextas da unidade, exceto 1. Para essas raízes, |z−3/2|²=13/4−3Re(z)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A condição equivale a Re(z)≥1/2. Só os pontos de argumentos π/3 e −π/3, justamente sobre a fronteira, a satisfazem."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Seleção de raízes por distância",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2027-segunda-fase-matematica--3",
+      "examSourceKey": "ime-2027-segunda-fase-matematica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Defina gₙ(t)=1 se t>−1/n e 0 caso contrário; seja f(t)=Σₙ₌₁^∞(gₙ(t)/3)ⁿ. Qual é o menor inteiro x≠0 que torna f(x)+f(−1/x)≥0,999?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Série de indicadores e limite de erro Defina gₙ(t)=1 se t>−1/n e 0 caso contrário; seja f(t)=Σₙ₌₁^∞(gₙ(t)/3)ⁿ. Qual é o menor inteiro x≠0 que torna f(x)+f(−1/x)≥0,999?",
+      "answer": "7.",
+      "sourceUrl": "https://inscricoes.ime.eb.br/documentos/MATEM%C3%81TICA_-_DISCURSIVA.pdf",
+      "page": 1,
+      "metadata": {
+        "topic": "Série de indicadores e limite de erro",
+        "institution": "IME",
+        "edition": "2026/2027",
+        "originalNumber": 3,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://inscricoes.ime.eb.br/cfg/",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "e3fc25d70616ddda9f439f396f90df641ba1ec16a4e510008f94799bac13039d",
+            "skill": "Série de indicadores e limite de erro"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para inteiro negativo x, temos x≤−1, logo f(x)=0 e f(−1/x)=1/2. Para inteiro positivo x, ao contrário, f(x)=1/2 e gₙ(−1/x)=1 somente para n<x."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A soma total é 1−1/(2·3ˣ⁻¹). Ela chega a 0,999 quando 3ˣ⁻¹≥500. Como 3⁵=243 e 3⁶=729, a primeira possibilidade é 7."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Série de indicadores e limite de erro",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2027-segunda-fase-matematica--4",
+      "examSourceKey": "ime-2027-segunda-fase-matematica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Sejam y₁,y₂,y₃ as raízes de y³−4y−2 e x₁,x₂ as de x²−7x−3. Calcule o produto de todos os seis fatores yⱼ+xₖ."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Produto sobre dois conjuntos de raízes Sejam y₁,y₂,y₃ as raízes de y³−4y−2 e x₁,x₂ as de x²−7x−3. Calcule o produto de todos os seis fatores yⱼ+xₖ.",
+      "answer": "1345.",
+      "sourceUrl": "https://inscricoes.ime.eb.br/documentos/MATEM%C3%81TICA_-_DISCURSIVA.pdf",
+      "page": 1,
+      "metadata": {
+        "topic": "Produto sobre dois conjuntos de raízes",
+        "institution": "IME",
+        "edition": "2026/2027",
+        "originalNumber": 4,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://inscricoes.ime.eb.br/cfg/",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "e147e504a68f651631b58de0063aa76bd09038cfce8f8c9adaff0b993ddb2d52",
+            "skill": "Produto sobre dois conjuntos de raízes"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Fixando x, o produto pelos três yⱼ é x³−4x+2: basta avaliar a cúbica em −x e trocar o sinal. Para cada raiz da quadrática, x²=7x+3 e x³=52x+21, portanto o produto vale 48x+23."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Multiplique as expressões para x₁ e x₂ usando x₁+x₂=7 e x₁x₂=−3. O resultado é −3·48²+7·48·23+23²."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Produto sobre dois conjuntos de raízes",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2027-segunda-fase-matematica--5",
+      "examSourceKey": "ime-2027-segunda-fase-matematica",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Nove números positivos x₁,…,x₉ têm logaritmos na base 2 em PA crescente. O produto x₁x₃x₅x₇x₉ vale 2⁴⁵ e a soma x₂+x₄+x₆+x₈ vale 5540. Encontre x₁+x₃+x₅+x₇+x₉."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Somas pares e ímpares de uma PG Nove números positivos x₁,…,x₉ têm logaritmos na base 2 em PA crescente. O produto x₁x₃x₅x₇x₉ vale 2⁴⁵ e a soma x₂+x₄+x₆+x₈ vale 5540. Encontre x₁+x₃+x₅+x₇+x₉.",
+      "answer": "512(s⁴−3s²+1) ≈ 11196,4994103. Exatamente: K=1385/128 e s=∛(K/2+√(K²/4−8/27))+∛(K/2−√(K²/4−8/27)).",
+      "sourceUrl": "https://inscricoes.ime.eb.br/documentos/MATEM%C3%81TICA_-_DISCURSIVA.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Somas pares e ímpares de uma PG",
+        "institution": "IME",
+        "edition": "2026/2027",
+        "originalNumber": 5,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://inscricoes.ime.eb.br/cfg/",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "a74728c3a53fc095f767a85d93a72cf1b6210ddd6c7f9ee1148cd05b58881076",
+            "skill": "Somas pares e ímpares de uma PG"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os números formam uma PG de razão q>1. Por simetria, o produto dos cinco termos de índices ímpares é x₅⁵; portanto x₅=512. Escreva s=q+q⁻¹>2. A soma dos termos de índices pares é 512(q³+q+q⁻¹+q⁻³)=512(s³−2s)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Assim s³−2s=5540/512=K, com única solução acima de 2, pois ali a cúbica cresce e K>4. Para expressá-la em radicais, ponha s=u+v com uv=2/3: u³+v³=K e u³v³=8/27; as duas parcelas da resposta resultam dessa quadrática."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para os índices ímpares, a soma dividida por 512 é q⁴+q²+1+q⁻²+q⁻⁴. Como q²+q⁻²=s²−2, essa expressão vale (s²−2)²−2+(s²−2)+1=s⁴−3s²+1."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Somas pares e ímpares de uma PG",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2027-segunda-fase-matematica--6",
+      "examSourceKey": "ime-2027-segunda-fase-matematica",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Escolha uniformemente uma bijeção f de {1,…,9} em si mesmo. Qual a probabilidade de que nove aplicações consecutivas de f devolvam 1 ao ponto inicial 1?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Comprimento do ciclo de uma permutação Escolha uniformemente uma bijeção f de {1,…,9} em si mesmo. Qual a probabilidade de que nove aplicações consecutivas de f devolvam 1 ao ponto inicial 1?",
+      "answer": "1/3.",
+      "sourceUrl": "https://inscricoes.ime.eb.br/documentos/MATEM%C3%81TICA_-_DISCURSIVA.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Comprimento do ciclo de uma permutação",
+        "institution": "IME",
+        "edition": "2026/2027",
+        "originalNumber": 6,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://inscricoes.ime.eb.br/cfg/",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "84389e261b3d9f87a3638993f4948a708dfe158940b75996c3771ed2e9b2c0c4",
+            "skill": "Comprimento do ciclo de uma permutação"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Se o ciclo que contém 1 tem comprimento j, a volta após nove passos acontece exatamente quando j divide 9. Para cada j de 1 a 9, o número de permutações com esse comprimento é C(8,j−1)(j−1)!(9−j)!=8!."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os nove comprimentos são equiprováveis e apenas 1,3,9 dão retorno."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Comprimento do ciclo de uma permutação",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2027-segunda-fase-matematica--7",
+      "examSourceKey": "ime-2027-segunda-fase-matematica",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para m>n naturais, faça uma matriz A de três linhas com coluna j igual a (C(m,j−3),C(m,j−2),C(m,j−1)), j=1,…,n+2. A matriz B tem n+2 linhas; sua linha i é (C(n,n+2−i),C(n,n+2−i),C(n+1,n+2−i)). Use zero para coeficientes fora da faixa. Prove que tr(AB) é múltiplo de 1013 quando m=2¹⁰ e n=10³."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Traço e convolução binomial Para m>n naturais, faça uma matriz A de três linhas com coluna j igual a (C(m,j−3),C(m,j−2),C(m,j−1)), j=1,…,n+2. A matriz B tem n+2 linhas; sua linha i é (C(n,n+2−i),C(n,n+2−i),C(n+1,n+2−i)). Use zero para coeficientes fora da faixa. Prove que tr(AB) é múltiplo de 1013 quando m=2¹⁰ e n=10³.",
+      "answer": "tr(AB)=C(2026,1001), divisível por 1013.",
+      "sourceUrl": "https://inscricoes.ime.eb.br/documentos/MATEM%C3%81TICA_-_DISCURSIVA.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Traço e convolução binomial",
+        "institution": "IME",
+        "edition": "2026/2027",
+        "originalNumber": 7,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://inscricoes.ime.eb.br/cfg/",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "e04d9198a98bfb99236265b0bc87928cc273d7090cd41fe6f41394aad46e8e9e",
+            "skill": "Traço e convolução binomial"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Nos três produtos que formam a diagonal, os índices inferiores dos pares de coeficientes somam, respectivamente, n−1, n e n+1. Por Vandermonde, chegam-se a C(m+n,n−1), C(m+n,n) e C(m+n+1,n+1)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Somando duas vezes por Pascal obtemos C(m+n+2,n+1). Substitua os parâmetros. Na forma 2026·2025·⋯·1026/1001!, o primeiro fator é 2·1013, mas o denominador não traz o primo 1013. Ele permanece na combinação."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Traço e convolução binomial",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2027-segunda-fase-matematica--8",
+      "examSourceKey": "ime-2027-segunda-fase-matematica",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para n natural e sen α≠0, admita cos(jα)≠0 para j=1,…,n+1. Demonstre que a soma de 1/[cos α+cos((2k+1)α)] de k=1 a n vale sen(nα)/[sen(2α)cos((n+1)α)]."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Soma telescópica com tangentes Para n natural e sen α≠0, admita cos(jα)≠0 para j=1,…,n+1. Demonstre que a soma de 1/[cos α+cos((2k+1)α)] de k=1 a n vale sen(nα)/[sen(2α)cos((n+1)α)].",
+      "answer": "A identidade resulta das diferenças das tangentes consecutivas.",
+      "sourceUrl": "https://inscricoes.ime.eb.br/documentos/MATEM%C3%81TICA_-_DISCURSIVA.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Soma telescópica com tangentes",
+        "institution": "IME",
+        "edition": "2026/2027",
+        "originalNumber": 8,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://inscricoes.ime.eb.br/cfg/",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "f7f374f468c9f85fb062cdea26f1be0c419f243e3827ee2b36086cf6cd9396b2",
+            "skill": "Soma telescópica com tangentes"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Pela soma de cossenos, o denominador do termo k é 2cos(kα)cos((k+1)α). Assim o termo pode ser escrito como [tan((k+1)α)−tan(kα)]/(2sen α)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Somando, sobram apenas a última tangente e a primeira. A diferença é sen(nα)/[cos((n+1)α)cos α]; o outro fator completa sen(2α) no denominador."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Soma telescópica com tangentes",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2027-segunda-fase-matematica--9",
+      "examSourceKey": "ime-2027-segunda-fase-matematica",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para P na elipse x²+4y²=16, seja Q a interseção determinada de sua normal com o eixo x. M é o ponto médio de PQ. Determine todos os encontros do lugar de M com as duas verticais x=±c, onde 2c é a distância entre os focos."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Lugar do ponto médio na normal de elipse Para P na elipse x²+4y²=16, seja Q a interseção determinada de sua normal com o eixo x. M é o ponto médio de PQ. Determine todos os encontros do lugar de M com as duas verticais x=±c, onde 2c é a distância entre os focos.",
+      "answer": "(±2√3,±1/7), com os sinais independentes.",
+      "sourceUrl": "https://inscricoes.ime.eb.br/documentos/MATEM%C3%81TICA_-_DISCURSIVA.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Lugar do ponto médio na normal de elipse",
+        "institution": "IME",
+        "edition": "2026/2027",
+        "originalNumber": 9,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://inscricoes.ime.eb.br/cfg/",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "2e215cccc3fcda439ee15a2c068f21cd1cf01be852404a7720c0bd8b07580242",
+            "skill": "Lugar do ponto médio na normal de elipse"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Se P=(u,v) e v≠0, uma direção normal é (u,4v). O parâmetro que leva a y=0 é −1/4. Portanto Q=(3u/4,0) e M=(7u/8,v/2)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os semieixos são 4 e 2, logo c=√12. Para M ter a abscissa pedida, u=±8√12/7. Substituindo na elipse, v²=4/49, dando ordenadas ±1/7 para M. Nos vértices v=0 a normal coincide com o eixo, sem interseção única Q."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Lugar do ponto médio na normal de elipse",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2027-segunda-fase-matematica--10",
+      "examSourceKey": "ime-2027-segunda-fase-matematica",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um prisma reto de base quadrangular fica inteiramente dentro de uma esfera de raio 6 cm, com os quatro vértices de uma de suas faces na superfície. (a) Qual o máximo volume? (b) Quais são a altura e as dimensões da base na situação ótima?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Prisma quadrangular de volume máximo Um prisma reto de base quadrangular fica inteiramente dentro de uma esfera de raio 6 cm, com os quatro vértices de uma de suas faces na superfície. (a) Qual o máximo volume? (b) Quais são a altura e as dimensões da base na situação ótima?",
+      "answer": "(a) 192√3 cm³. (b) Altura 4√3 cm e base quadrada de lado 4√3 cm.",
+      "sourceUrl": "https://inscricoes.ime.eb.br/documentos/MATEM%C3%81TICA_-_DISCURSIVA.pdf",
+      "page": 3,
+      "metadata": {
+        "topic": "Prisma quadrangular de volume máximo",
+        "institution": "IME",
+        "edition": "2026/2027",
+        "originalNumber": 10,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://inscricoes.ime.eb.br/cfg/",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "92984d05fde126bb2d6b0a87be85671996d6ce3677e6627a52e3f646cf142ea7",
+            "skill": "Prisma quadrangular de volume máximo"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Se a altura do prisma é h, pelo menos um dos planos das duas bases está a distância ≥h/2 do centro da esfera. O quadrilátero dessa base cabe num disco cujo raio ao quadrado é no máximo 36−h²/4. Como ambas as diagonais do quadrilátero não excedem o diâmetro do disco, sua área é no máximo 2(36−h²/4)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O volume fica limitado por 72h−h³/2 em 0<h≤12. A derivada 72−3h²/2 muda de positiva para negativa em h=4√3, dando o máximo indicado."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para atingir a igualdade, as bases devem ficar simétricas em relação ao centro e cada uma ter como diagonais dois diâmetros perpendiculares do seu disco. Isso dá quadrados de lado 4√3. O cubo assim obtido tem todos os vértices na esfera e satisfaz a condição exigida."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Prisma quadrangular de volume máximo",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

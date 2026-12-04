@@ -1,0 +1,449 @@
+{
+  "exam": {
+    "sourceKey": "prova-unesp-2025-he-artes-cenicas-ia-sp-grupo-1",
+    "institutionSlug": "unesp",
+    "year": 2025,
+    "phase": "Habilidades específicas",
+    "booklet": "Artes Cênicas · IA/São Paulo · Grupo 1",
+    "kind": "vestibular",
+    "title": "Unesp · 2025 · Habilidades específicas · Artes Cênicas · IA/São Paulo · Grupo 1",
+    "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/vestibular/artes-cenicas-2025.pdf",
+    "answerUrl": null,
+    "questionCount": 5,
+    "metadata": {
+      "group": "cadernos",
+      "bookId": "unesp-2025-he-artes-cenicas-ia-sp-grupo-1",
+      "label": "Habilidades específicas · Artes Cênicas · IA/São Paulo · Grupo 1",
+      "wholeOnly": false,
+      "totalOriginal": 5,
+      "questionCount": 5,
+      "applicationDate": "2024-12-12",
+      "course": "Bacharelado em Artes Cênicas",
+      "campus": "Instituto de Artes, São Paulo",
+      "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/provas-anteriores/",
+      "sourceIndexUrl": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/provas-anteriores/",
+      "officialDocument": "Caderno 009 · Artes Cênicas · grupo 1",
+      "sourceSha256": "8fa726b0e5280132c1258a439e331334882a48be315c41a9161d4ac0c71939aa",
+      "pageCount": 8,
+      "coverage": "Todas as questões deste caderno; obras, imagens, excertos e matrizes visuais identificados por página no PDF.",
+      "answerProvenance": "Resoluções e exemplos de trabalho elaborados pelo Atlas, sem simular espelho de correção da banca."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "prova-unesp-2025-he-artes-cenicas-ia-sp-grupo-1--1",
+      "examSourceKey": "prova-unesp-2025-he-artes-cenicas-ia-sp-grupo-1",
+      "number": 1,
+      "code": "01",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em que sentido a comparação de Jan Kott entre Iago e um diretor de teatro ilumina a trama e a estrutura da tragédia?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Referência exigida no caderno: Jan Kott, Os dois paradoxos de Otelo; William Shakespeare, Otelo. Consulte os trechos específicos na página indicada; quando a pergunta pede o conjunto da obra, a leitura do texto integral também é necessária."
+        }
+      ],
+      "choices": [],
+      "answer": "Iago organiza um espetáculo dentro da peça e controla o contexto no qual Otelo interpreta gestos e palavras.",
+      "page": 3,
+      "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/vestibular/artes-cenicas-2025.pdf",
+      "metadata": {
+        "institution": "Unesp",
+        "examBoard": "Vunesp",
+        "applicationDate": "2024-12-12",
+        "edition": 2025,
+        "campus": "Instituto de Artes, São Paulo",
+        "originalNumber": "01",
+        "sourcePage": 3,
+        "printedPage": 3,
+        "topic": "Iago como encenador de Otelo",
+        "openResponse": true,
+        "sourceMaterialRequired": true,
+        "wording": "Comando original descrito em redação editorial. Numeração e materiais da prova preservados.",
+        "answerProvenance": "Proposta autoral de resposta a questão aberta.",
+        "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/provas-anteriores/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Iago como encenador de Otelo Em que sentido a comparação de Jan Kott entre Iago e um diretor de teatro ilumina a trama e a estrutura da tragédia?",
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No episódio da conversa com Cássio, Iago posiciona Otelo como observador e lhe dá previamente uma chave de leitura falsa. Um riso ou uma frase sobre outra mulher passam a parecer prova contra Desdêmona. O lenço também funciona como objeto de cena cujo percurso é manipulado."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A analogia vai além de dizer que Iago mente. Ele distribui lugares de ator e espectador, prepara entradas e administra o que cada um sabe. A plateia do teatro acompanha essa montagem por dentro e percebe como uma aparência de evidência pode produzir a catástrofe."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Iago como encenador de Otelo",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unesp-2025-he-artes-cenicas-ia-sp-grupo-1--2",
+      "examSourceKey": "prova-unesp-2025-he-artes-cenicas-ia-sp-grupo-1",
+      "number": 2,
+      "code": "02",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que tema da peça surge na acusação de Brabâncio a Otelo no trecho citado? Fundamente no que o pai pressupõe sobre a escolha de Desdêmona."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Referência exigida no caderno: William Shakespeare, Otelo, na tradução indicada no caderno. Consulte os trechos específicos na página indicada; quando a pergunta pede o conjunto da obra, a leitura do texto integral também é necessária."
+        }
+      ],
+      "choices": [],
+      "answer": "O preconceito racial aparece entrelaçado ao controle patriarcal sobre a filha.",
+      "page": 4,
+      "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/vestibular/artes-cenicas-2025.pdf",
+      "metadata": {
+        "institution": "Unesp",
+        "examBoard": "Vunesp",
+        "applicationDate": "2024-12-12",
+        "edition": 2025,
+        "campus": "Instituto de Artes, São Paulo",
+        "originalNumber": "02",
+        "sourcePage": 4,
+        "printedPage": 4,
+        "topic": "Racismo no confronto com Brabâncio",
+        "openResponse": true,
+        "sourceMaterialRequired": true,
+        "wording": "Comando original descrito em redação editorial. Numeração e materiais da prova preservados.",
+        "answerProvenance": "Proposta autoral de resposta a questão aberta.",
+        "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/provas-anteriores/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Racismo no confronto com Brabâncio Que tema da peça surge na acusação de Brabâncio a Otelo no trecho citado? Fundamente no que o pai pressupõe sobre a escolha de Desdêmona.",
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Brabâncio trata como impossível que Desdêmona tenha escolhido livremente um homem negro e estrangeiro. Em vez de considerar a decisão dela, atribui o casamento a encantamento. A cor de Otelo é, para o acusador, argumento para negar tanto a dignidade do genro quanto a autonomia da filha."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O discurso introduz uma vulnerabilidade que a trama vai explorar: apesar de seu prestígio militar, Otelo pode ser tratado como alguém que não pertence plenamente à sociedade veneziana."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Racismo no confronto com Brabâncio",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unesp-2025-he-artes-cenicas-ia-sp-grupo-1--3",
+      "examSourceKey": "prova-unesp-2025-he-artes-cenicas-ia-sp-grupo-1",
+      "number": 3,
+      "code": "03",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "De que maneira Consuelo de Castro formaliza teatralmente a violência no texto sobre a ocupação universitária de 1968? Relacione com a declaração da autora citada na prova."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Referência exigida no caderno: Consuelo de Castro, A prova de fogo e entrevista citada no caderno. Consulte os trechos específicos na página indicada; quando a pergunta pede o conjunto da obra, a leitura do texto integral também é necessária."
+        }
+      ],
+      "choices": [],
+      "answer": "A pressão da repressão determina o ritmo da cena e atravessa as próprias relações do coletivo estudantil.",
+      "page": 5,
+      "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/vestibular/artes-cenicas-2025.pdf",
+      "metadata": {
+        "institution": "Unesp",
+        "examBoard": "Vunesp",
+        "applicationDate": "2024-12-12",
+        "edition": 2025,
+        "campus": "Instituto de Artes, São Paulo",
+        "originalNumber": "03",
+        "sourcePage": 5,
+        "printedPage": 5,
+        "topic": "Violência como forma em A prova de fogo",
+        "openResponse": true,
+        "sourceMaterialRequired": true,
+        "wording": "Comando original descrito em redação editorial. Numeração e materiais da prova preservados.",
+        "answerProvenance": "Proposta autoral de resposta a questão aberta.",
+        "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/provas-anteriores/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Violência como forma em A prova de fogo De que maneira Consuelo de Castro formaliza teatralmente a violência no texto sobre a ocupação universitária de 1968? Relacione com a declaração da autora citada na prova.",
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A ocupação cria um espaço sitiado. Os estudantes precisam decidir juntos enquanto novas ameaças mudam o tempo disponível para deliberar. As divergências, as interrupções e os choques entre vozes tornam o conflito perceptível no funcionamento dos diálogos."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O confronto não é apenas narrado como fato passado: a escalada da ação até a repressão materializa no palco a desigualdade de forças. Ao dar duração e voz às discussões da ocupação, o teatro responde ao silenciamento que a repressão procurava impor."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Violência como forma em A prova de fogo",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unesp-2025-he-artes-cenicas-ia-sp-grupo-1--4",
+      "examSourceKey": "prova-unesp-2025-he-artes-cenicas-ia-sp-grupo-1",
+      "number": 4,
+      "code": "04",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Identifique o momento histórico em que Augusto Boal situa a criação da Feira Paulista de Opinião e a procura de alternativas pelos artistas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Referência exigida no caderno: Augusto Boal, A censura: a ruim e a pior e A guerrilha teatral. Consulte os trechos específicos na página indicada; quando a pergunta pede o conjunto da obra, a leitura do texto integral também é necessária."
+        }
+      ],
+      "choices": [],
+      "answer": "A Feira foi organizada em 1968, sob a ditadura instalada pelo golpe de 1964, em meio a disputas sobre como responder à censura e à repressão.",
+      "page": 6,
+      "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/vestibular/artes-cenicas-2025.pdf",
+      "metadata": {
+        "institution": "Unesp",
+        "examBoard": "Vunesp",
+        "applicationDate": "2024-12-12",
+        "edition": 2025,
+        "campus": "Instituto de Artes, São Paulo",
+        "originalNumber": "04",
+        "sourcePage": 6,
+        "printedPage": 6,
+        "topic": "Contexto da Feira Paulista de Opinião",
+        "openResponse": true,
+        "sourceMaterialRequired": true,
+        "wording": "Comando original descrito em redação editorial. Numeração e materiais da prova preservados.",
+        "answerProvenance": "Proposta autoral de resposta a questão aberta.",
+        "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/provas-anteriores/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Contexto da Feira Paulista de Opinião Identifique o momento histórico em que Augusto Boal situa a criação da Feira Paulista de Opinião e a procura de alternativas pelos artistas.",
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As divergências sobre a atuação dos artistas, o papel do teatro e os rumos políticos não desapareciam pela simples oposição ao regime. Reunir trabalhos e pontos de vista distintos numa feira tornava público esse debate."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O ano importa: a Feira enfrentou a censura antes do AI-5 de dezembro de 1968. Não se trata, portanto, de uma iniciativa posterior ao ato, mas de um momento de crescente fechamento político e de mobilização coletiva."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Contexto da Feira Paulista de Opinião",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unesp-2025-he-artes-cenicas-ia-sp-grupo-1--5",
+      "examSourceKey": "prova-unesp-2025-he-artes-cenicas-ia-sp-grupo-1",
+      "number": 5,
+      "code": "05",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Como as atividades do TEN punham em prática as duas frentes descritas por Abdias do Nascimento: questionar leituras alienantes sobre as culturas negras e favorecer consciência e atuação dos próprios sujeitos negros?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Referência exigida no caderno: Abdias do Nascimento, Teatro Experimental do Negro: trajetória e reflexões. Consulte os trechos específicos na página indicada; quando a pergunta pede o conjunto da obra, a leitura do texto integral também é necessária."
+        }
+      ],
+      "choices": [],
+      "answer": "A formação de intérpretes, o repertório e a ação pública deslocavam pessoas negras da posição de objeto de estudo para a de produtores de cultura.",
+      "page": 7,
+      "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/vestibular/artes-cenicas-2025.pdf",
+      "metadata": {
+        "institution": "Unesp",
+        "examBoard": "Vunesp",
+        "applicationDate": "2024-12-12",
+        "edition": 2025,
+        "campus": "Instituto de Artes, São Paulo",
+        "originalNumber": "05",
+        "sourcePage": 7,
+        "printedPage": 7,
+        "topic": "Ação cultural e formação no Teatro Experimental do Negro",
+        "openResponse": true,
+        "sourceMaterialRequired": true,
+        "wording": "Comando original descrito em redação editorial. Numeração e materiais da prova preservados.",
+        "answerProvenance": "Proposta autoral de resposta a questão aberta.",
+        "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/provas-anteriores/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Ação cultural e formação no Teatro Experimental do Negro Como as atividades do TEN punham em prática as duas frentes descritas por Abdias do Nascimento: questionar leituras alienantes sobre as culturas negras e favorecer consciência e atuação dos próprios sujeitos negros?",
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Ao colocar atores negros em papéis complexos e discutir a representação no repertório, o grupo enfrentava a caricatura e o hábito de reservar a interpretação de personagens negros a atores brancos. A prática de palco era já uma crítica pública a essas convenções."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Cursos de alfabetização e formação teatral ampliavam os meios de participação dos integrantes. Debates, encontros e o jornal Quilombo criavam espaços em que os próprios sujeitos podiam formular o problema racial e intervir nele."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Ação cultural e formação no Teatro Experimental do Negro",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

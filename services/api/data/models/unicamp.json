@@ -1,0 +1,1898 @@
+[
+  {
+    "sourceKey": "unicamp-2020-artigo-de-opiniao-sobre-o-apoio-ao-futebol-feminino",
+    "before": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "O leitor que chega no sábado para assistir a um campeonato de bairro encontra redes esticadas, tabela pronta, árbitro escalado. Há gente que vê o estádio cheio e conclui que o futebol masculino sempre se sustentou graças a uma preferência espontânea. Vale chegar na véspera e reparar no trabalho, no dinheiro e nas horas de campo que foi preciso reservar para que existisse aquele espetáculo. É precisamente esse apoio que as meninas também merecem receber.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "A cronologia da carreira de Marta ajuda a compreender o atraso. Em 2006, quando ela foi eleita pela primeira vez a melhor do mundo, já trabalhava na Suécia. O país que comemorava sua vitória sequer dispunha de uma competição nacional feminina naquele ano. A jogadora que se costuma citar para dizer que qualquer menina consegue chegar lá precisou atravessar o oceano para fazer o que tantos rapazes podiam fazer perto de casa.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Também se ouve que faltaria público aos jogos. Mas como poderia uma família se habituar a acompanhar um time se descobre o horário da partida depois de ela acabar? O jornal que divulga a rodada, o município que cede o campo iluminado e o clube que garante transporte ajudam a formar tanto a jogadora quanto a pessoa que, aos poucos, aprenderá a reconhecer o estilo de seu time.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Proponho que comecemos pela própria tabela local. Publiquemos os horários das meninas com o mesmo destaque dos demais e garantamos datas em que elas possam jogar. Depois, que o leitor vá ao campo e faça a sua avaliação à beira do gramado. A. S.",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "A comparação entre as condições de Marta e as dos jogadores que podiam competir no Brasil dá base histórica ao argumento de igualdade de oportunidades."
+        },
+        {
+          "texto": "O artigo responde à objeção sobre audiência com uma explicação causal e uma sugestão executável no município. As iniciais fecham o texto conforme o comando."
+        }
+      ]
+    },
+    "after": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "O leitor que chega no sábado para assistir a um campeonato de bairro encontra redes esticadas, tabela pronta, árbitro escalado. Há gente que vê o estádio cheio e conclui que o futebol masculino sempre se sustentou graças a uma preferência espontânea. Vale chegar na véspera e reparar no trabalho, no dinheiro e nas horas de campo que foi preciso reservar para que existisse aquele espetáculo. É precisamente esse apoio que as meninas também merecem receber.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "A cronologia da carreira de Marta ajuda a compreender o atraso. Em 2006, quando ela foi eleita pela primeira vez a melhor do mundo, já trabalhava na Suécia. O país que comemorava sua vitória sequer dispunha de uma competição nacional feminina naquele ano. A jogadora que se costuma citar para dizer que qualquer menina consegue chegar lá precisou atravessar o oceano para fazer o que tantos rapazes podiam fazer perto de casa.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Alguns leitores da reportagem dizem que faltaria público. Aqui na região, façamos a pergunta ao contrário: como uma família vai torcer pelo time da filha se descobre o horário da partida depois de ela acabar? O jornal que divulga a rodada, o município que reserva o campo iluminado e o clube que oferece transporte não garantem a vitória de ninguém. Garantem a oportunidade de haver jogo, jogadoras e torcida no sábado seguinte. Só depois de existir essa oportunidade faz sentido discutir o tamanho do público.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Proponho que comecemos pela própria tabela local. Publiquemos os horários das meninas com o mesmo destaque dos demais e garantamos datas em que elas possam jogar. Depois, que o leitor vá ao campo e faça a sua avaliação à beira do gramado. A. S.",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "A ida de Marta à Suécia demonstra a distância entre celebrar um talento e oferecer condições para que outras meninas sigam carreira no Brasil. É o argumento sobre formação esportiva."
+        },
+        {
+          "texto": "A réplica sobre a torcida acrescenta um segundo argumento: o público também se forma quando o calendário permite acompanhar as partidas. A proposta de publicar os horários faz sentido justamente num jornal regional."
+        }
+      ]
+    }
+  },
+  {
+    "sourceKey": "unicamp-2020-carta-sobre-os-caminhos-profissionais-de-um-enfermeiro-indigena",
+    "before": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "2 de outubro de 2023. Meu querido Pedro,",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Luciane mandou dizer que, se você vier à formatura dela como mãe, a cerimônia acontece todo dia às três da manhã. O menino está forte. Já separamos o de que vamos precisar para estar com você no dia 18 de dezembro. Sua mãe guardou sua carta e tem lido o trecho do diploma a quem passa em casa.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Você me pediu uma opinião e eu vou lhe dar uma que talvez o surpreenda. Aceite o lugar na equipe do doutor Mário. Desde que seu pai morreu, sua mãe tem precisado escolher o que pode esperar e o que as crianças precisam hoje. A quantia que você conseguir mandar todo mês vai permitir que ela faça seus próprios planos. Voltar já, com a cabeça presa à conta do mês, também teria um preço para você e para quem deseja atender.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Há ainda o convite para a especialização. Lembro das vezes em que acompanhamos parentes até o hospital e voltamos com perguntas que o papel da alta não esclarecia. Conhecer o cuidado intensivo por dentro pode tornar você um interlocutor importante entre a equipe daqui, as famílias e o hospital que recebe os nossos doentes. Converse com Mário sobre o tempo necessário para se formar nessa área e conte à comunidade o que quer fazer depois.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Só não deixe que o salário ou a saudade decidam sozinhos por você. Você pode marcar uma data para rever esses planos. Aqui haverá sempre lugar à mesa para conversarmos sobre eles. Um abraço meu e da sua tia Marinalva. Seu tio, João.",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "A data respeita a cronologia fictícia da carta original. A resposta retoma o bebê, a formatura e a tia, marcas de uma conversa entre parentes."
+        },
+        {
+          "texto": "João recomenda uma das escolhas e a sustenta por duas razões diferentes: renda para a família e utilidade futura da formação intensiva. A assinatura segue o nome determinado."
+        }
+      ]
+    },
+    "after": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Meu querido Pedro,",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Recebemos sua carta. Luciane agradece a lembrança; ela e o menino passam bem. Sua mãe já contou à família toda que você recebe o diploma no dia 18 de dezembro. E eu, que ainda lembro de você me escrevendo sobre as primeiras aulas, agora tenho aqui na mão uma carta em que um enfermeiro quase formado pede conselho ao tio. Vou falar com franqueza.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Você me pediu uma opinião e eu vou lhe dar uma que talvez o surpreenda. Aceite o lugar na equipe do doutor Mário. Desde que seu pai morreu, sua mãe tem precisado escolher o que pode esperar e o que as crianças precisam hoje. A quantia que você conseguir mandar todo mês vai permitir que ela faça seus próprios planos. Voltar já, com a cabeça presa à conta do mês, também teria um preço para você e para quem deseja atender.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Há ainda o convite para a especialização. Lembro das vezes em que acompanhamos parentes até o hospital e voltamos com perguntas que o papel da alta não esclarecia. Conhecer o cuidado intensivo por dentro pode tornar você um interlocutor importante entre a equipe daqui, as famílias e o hospital que recebe os nossos doentes. Converse com Mário sobre o tempo necessário para se formar nessa área e conte à comunidade o que quer fazer depois.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Só não deixe que o salário ou a saudade decidam sozinhos por você. Você pode marcar uma data para rever esses planos. Aqui haverá sempre lugar à mesa para conversarmos sobre eles. Um abraço meu e da sua tia Marinalva. Seu tio, João.",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "O tio começa respondendo à notícia do bebê e ao convite para a formatura. São detalhes da carta de Pedro, por isso a abertura soa como continuação de uma conversa entre duas pessoas."
+        },
+        {
+          "texto": "Os motivos para ficar em Campinas ocupam parágrafos diferentes: ajudar a mãe financeiramente e aproveitar a especialização. A assinatura de João identifica o remetente da personagem, como pede a prova."
+        }
+      ]
+    }
+  },
+  {
+    "sourceKey": "unicamp-2020-cronica-sobre-o-reconhecimento-do-micromachismo",
+    "before": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Domingo, depois do almoço, anunciei que ia ajudar com a louça. Minha irmã, que estava em pé desde que a cebola entrou na panela, disse “ótimo” e me entregou a panela. Não era a que eu tinha em mente. Eu pensava nas quatro xícaras de café, que fazem uma bela fileira quando a gente as põe para secar.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Deixei água na panela e fui conversar na sala. Por duas vezes passei na cozinha para verificar, com o rigor de um químico, se o molho já fizera efeito. Na terceira, a panela estava limpa. Nossa mãe tinha desistido da minha experiência. Ainda ouvi meu pai dizer a uma visita que eu sempre ajudava em casa. Sorri com aquela modéstia especial de quem gostaria que o elogio fosse repetido um pouco mais alto.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hoje cedo, abri o jornal e dei com o inventário de Ianko López sobre micromachismos. Parei no verbo ajudar. A visita tinha almoçado, meu pai tinha almoçado, eu tinha repetido. Como foi que a panela terminara pertencendo à única pessoa a quem não passou pela cabeça anunciar que ia lavá-la? Reconstituí a sala de domingo e senti vergonha sobretudo daquele sorriso. Eu, que corrigia os amigos quando diziam que cozinhar era coisa de mulher, tinha arranjado um jeito muito educado de dizer o mesmo.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Minha irmã telefonou para combinar o próximo almoço. Pela força do hábito, abri a boca para lhe oferecer uma ajuda. A tempo, perguntei quantos vinham e avisei que faria o arroz. Ela me lembrou, muito séria, de pôr a panela de molho. Do outro lado da linha, ouvi a risada que no domingo me escapara.",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "O verbo “ajudar”, retirado da situação proposta por López, ganha sentido pelo contraste entre as xícaras desejadas e a panela efetivamente lavada pela mãe."
+        },
+        {
+          "texto": "O sorriso diante do elogio e o telefonema final mostram duas etapas do reconhecimento. A crônica deixa que a mudança apareça no diálogo."
+        }
+      ]
+    },
+    "after": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Domingo, depois do almoço, anunciei que ia ajudar com a louça. Minha irmã, que estava em pé desde que a cebola entrou na panela, disse “ótimo” e me entregou a panela. Não era a que eu tinha em mente. Eu pensava nas quatro xícaras de café, que fazem uma bela fileira quando a gente as põe para secar.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Deixei água na panela e fui conversar na sala. Por duas vezes passei na cozinha para verificar, com o rigor de um químico, se o molho já fizera efeito. Na terceira, a panela estava limpa. Nossa mãe tinha desistido da minha experiência. Ainda ouvi meu pai dizer a uma visita que eu sempre ajudava em casa. Sorri com aquela modéstia especial de quem gostaria que o elogio fosse repetido um pouco mais alto.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hoje cedo, abri o jornal e dei com o inventário de Ianko López sobre micromachismos. Li a lista com aquela satisfação de quem espera não marcar quadrinho nenhum. Aí me lembrei de como tinha dito “ajudar com a louça”. Ajudar quem? Minha irmã também tinha almoçado. Minha mãe também. Eu tinha repetido. Lembrei do sorriso que dei quando meu pai fez o elogio. De repente a panela já nem era o pior da história. Eu tinha deixado o serviço pela metade e ainda ficara com a parte do agradecimento.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Minha irmã telefonou para combinar o próximo almoço. Pela força do hábito, abri a boca para lhe oferecer uma ajuda. A tempo, perguntei quantos vinham e avisei que faria o arroz. Ela me lembrou, muito séria, de pôr a panela de molho. Do outro lado da linha, ouvi a risada que no domingo me escapara.",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "O verbo “ajudar” passa de oferta aparentemente gentil a indício de que a tarefa foi atribuída a outra pessoa. A pergunta curta permite ao leitor acompanhar o instante do reconhecimento."
+        },
+        {
+          "texto": "O narrador se surpreende com o prazer que sentiu ao receber o elogio. Essa lembrança dá à vergonha um motivo particular e sustenta o humor da despedida ao telefone."
+        }
+      ]
+    }
+  },
+  {
+    "sourceKey": "unicamp-2020-texto-para-podcast-sobre-biodiversidade-e-sociodiversidade",
+    "before": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Você já ouviu o barulho de um lugar que deixou de ser caçado? Pois imagine dois pequenos trechos de mata. Num deles, a caça continua. No outro, quem vive ali percebeu que o chamado de certas aves rareou e decidiu dar um tempo àquela área. Daqui a alguns anos, um pesquisador pode contar os animais dos dois trechos. Mas quem deu ao segundo lugar a chance de voltar a ter pássaros?",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Faço essa pergunta a vocês que nos ouvem de tantos países porque, no Brasil, há mais de um tipo de conhecimento em jogo na proteção de uma floresta. Em reportagem sobre um levantamento da ONU, a pesquisadora Nurit Bensusan descreve justamente esse cuidado com os intervalos da caça. Uma língua, um jeito de ensinar a reconhecer um canto, um acordo entre famílias sobre onde entrar na mata: tudo isso pode ter consequência para uma população inteira de animais.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Agora pensem no Cerrado. À primeira vista, os galhos tortos sugerem pouca água. Sob os pés, no entanto, há uma vegetação da qual dependem importantes bacias do país. Trocar essa paisagem por uma única cultura pode dar uma boa colheita hoje e comprometer a água de produtores muito distantes amanhã. O poeta Nicolas Behr pergunta pelos netos. É uma pergunta econômica também: o que eles terão para cultivar?",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Na próxima campanha de conservação, ouçam quem pode explicar o que mudou no canto dos pássaros. Defendam os territórios e as decisões de seus moradores. Proteger as espécies inclui dar continuidade à conversa em que alguém aprende a reconhecê-las.",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "A abertura faz o público imaginar um som. A mesma pergunta reaparece no final depois que o ouvinte já compreendeu a ligação entre transmissão de saberes e conservação."
+        },
+        {
+          "texto": "O intervalo da caça dá um mecanismo à relação entre biodiversidade e sociodiversidade. O exemplo da água amplia a discussão até o custo futuro de uma escolha econômica."
+        }
+      ]
+    },
+    "after": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Antes de começar, tentem se lembrar de um pássaro que vocês reconhecem pelo canto, sem precisar vê-lo. Agora imaginem que, numa mata perto de casa, esse canto se torna raro. Quem percebe primeiro? No Brasil, povos que conhecem as aves de seus territórios podem reconhecer essa mudança e decidir suspender a caça ali por um tempo. Uma decisão que começa numa conversa entre pessoas pode alterar o futuro de uma espécie. É desse encontro entre diversidade de culturas e diversidade de seres vivos que vamos falar hoje.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Faço essa pergunta a vocês que nos ouvem de tantos países porque, no Brasil, há mais de um tipo de conhecimento em jogo na proteção de uma floresta. Em reportagem sobre um levantamento da ONU, a pesquisadora Nurit Bensusan descreve justamente esse cuidado com os intervalos da caça. Uma língua, um jeito de ensinar a reconhecer um canto, um acordo entre famílias sobre onde entrar na mata: tudo isso pode ter consequência para uma população inteira de animais.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Agora pensem no Cerrado. À primeira vista, os galhos tortos sugerem pouca água. Sob os pés, no entanto, há uma vegetação da qual dependem importantes bacias do país. Trocar essa paisagem por uma única cultura pode dar uma boa colheita hoje e comprometer a água de produtores muito distantes amanhã. O poeta Nicolas Behr pergunta pelos netos. É uma pergunta econômica também: o que eles terão para cultivar?",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Na próxima campanha de conservação, ouçam quem pode explicar o que mudou no canto dos pássaros. Defendam os territórios e as decisões de seus moradores. Proteger as espécies inclui dar continuidade à conversa em que alguém aprende a reconhecê-las.",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "Convidar o ouvinte a lembrar um canto explora o som como recurso do podcast. A pergunta “quem percebe primeiro?” introduz um argumento que pode ser acompanhado sem mapa ou imagem."
+        },
+        {
+          "texto": "O Cerrado recupera a mesma relação em outra escala: as escolhas feitas numa área podem alterar a disponibilidade de água para outras comunidades. Faça uma pausa antes de passar da floresta ao Cerrado durante a leitura do roteiro."
+        }
+      ]
+    }
+  },
+  {
+    "sourceKey": "unicamp-2021-carta-a-deputada-joenia-sobre-mineracao-em-terras-indigenas",
+    "before": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Boa Vista, março de 2020. Senhora deputada Joênia Wapichana,",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Escrevo para lhe pedir que leve à tribuna nossa oposição ao Projeto de Lei 191. Enquanto se discutem em Brasília os ganhos possíveis da mineração em terras indígenas, aqui se discute uma questão anterior. Quem autorizou os ministérios a tratar a transformação de nossas terras como uma oportunidade já aceita pelos povos que vivem nelas?",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "O primeiro argumento que peço à senhora que apresente diz respeito a essa ausência. O texto foi elaborado sem a participação das comunidades. Uma audiência realizada só para anunciar o valor de uma eventual compensação deixa de fora a escolha mais importante, que é poder dizer que se quer outro destino para aquele território. Há prejuízos que o preço do minério não mede. Se a água de que uma aldeia depende se tornar imprópria, o trabalho de buscá-la e o medo de oferecê-la às crianças vão ficar aqui depois que as máquinas partirem.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Peço também que a senhora conteste a ideia de que defender a terra equivale a impedir o trabalho. A coleta, a agricultura e a comercialização conduzidas pelas próprias comunidades já são caminhos possíveis. O que falta muitas vezes é apoio para fazer o produto chegar a quem o compra. Financiar transporte e valorizar esse trabalho é uma escolha econômica tão concreta quanto abrir uma mina, com a diferença de que a iniciativa continua nas mãos de quem mora aqui.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Quando a senhora falar, gostaria que os demais deputados soubessem que esperamos ser ouvidos também depois do discurso, antes de qualquer decisão. Respeitosamente, M. A.",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "A carta pede expressamente um pronunciamento sobre o PL 191 e oferece duas linhas de argumentação que a deputada poderia levar à Câmara."
+        },
+        {
+          "texto": "O exemplo da água e o do transporte dão consequência concreta à consulta e ao incentivo à economia indígena. A autoria é indicada somente por iniciais."
+        }
+      ]
+    },
+    "after": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Boa Vista, março de 2020. Senhora deputada Joênia Wapichana,",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Escrevo para lhe pedir que leve à tribuna nossa oposição ao Projeto de Lei 191. Enquanto se discutem em Brasília os ganhos possíveis da mineração em terras indígenas, aqui se discute uma questão anterior. Quem autorizou os ministérios a tratar a transformação de nossas terras como uma oportunidade já aceita pelos povos que vivem nelas?",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "O primeiro argumento que peço à senhora que apresente diz respeito a essa ausência. O texto foi elaborado sem a participação das comunidades. Uma audiência realizada só para anunciar o valor de uma eventual compensação deixa de fora a escolha mais importante, que é poder dizer que se quer outro destino para aquele território. Há prejuízos que o preço do minério não mede. Se a água de que uma aldeia depende se tornar imprópria, o trabalho de buscá-la e o medo de oferecê-la às crianças vão ficar aqui depois que as máquinas partirem.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Peço também que a senhora conteste a ideia de que defender a terra equivale a impedir o trabalho. A coleta, a agricultura e a comercialização conduzidas pelas próprias comunidades já são caminhos possíveis. O que falta muitas vezes é apoio para fazer o produto chegar a quem o compra. Financiar transporte e valorizar esse trabalho é uma escolha econômica tão concreta quanto abrir uma mina, com a diferença de que a iniciativa continua nas mãos de quem mora aqui.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Se aceitar meu pedido, peço que leve à Câmara também a pergunta que a nossa família faz: depois de ouvir quanto o minério vale, os deputados vão ouvir quem depende do rio? Gostaria de receber notícias do seu pronunciamento para poder contá-las às pessoas daqui.\nRespeitosamente,\nM. A.",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "Os dois argumentos que a deputada pode aproveitar são diferentes: a falta de participação na decisão e a existência de atividades econômicas conduzidas pelas comunidades. O texto explica a consequência de cada um."
+        },
+        {
+          "texto": "Pedir notícia do pronunciamento cria uma razão concreta para escrever a Joênia. A carta continua depois da tribuna, quando a resposta chega às pessoas a quem o projeto afeta."
+        }
+      ]
+    }
+  },
+  {
+    "sourceKey": "unicamp-2021-discurso-em-assembleia-sobre-estatuas-e-memoria-publica",
+    "before": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Estudantes, fui aluno desta escola. Lembro perfeitamente de ter usado a sombra do pedestal de Anhanguera para terminar um exercício de História. Já não lembro de alguém ter me perguntado por que ele estava ali. A vocês, que nos trouxeram a uma assembleia para discutir os dois monumentos, devo uma aula que não tive naquela época.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ouvi o receio de quem quer manter as estátuas. Na escola fundada em 1965, uma geração de dirigentes escolheu quais seriam os heróis dignos do nosso pátio. Precisamos guardar os vestígios dessa decisão. Mas também ouvi de uma estudante uma pergunta difícil. Por que ela precisa atravessar todos os dias uma homenagem a bandeiras que aprisionaram indígenas? E a figura de Anchieta, celebrado como fundador e protetor, pode ficar acima de qualquer pergunta sobre o lugar da catequese e da escravidão na ordem colonial?",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Proponho que se retirem as duas estátuas dos pedestais e que elas integrem uma exposição permanente da escola. Guardemos as placas antigas ao lado de novos textos, assinados por estudantes, historiadores e representantes indígenas convidados a participar. Assim será possível examinar inclusive quem ergueu essas imagens e por que a contestação se tornou tão forte agora. O protesto que atravessou o Atlântico nos ensinou a desconfiar do silêncio ao redor das homenagens.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Como candidato a vereador, comprometo-me a buscar os recursos para esse trabalho. A decisão desta assembleia não cabe no meu programa de campanha. Cabe a vocês votá-la, acompanhar o destino das peças e dizer o que merece ocupar o espaço livre no pátio.",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "O orador se apresenta como ex-aluno e candidato e responde diretamente às duas posições da assembleia antes de indicar uma solução."
+        },
+        {
+          "texto": "O destino das placas permite distinguir entre conservar um vestígio e continuar prestando homenagem. A proposta contempla os dois monumentos e a participação dos estudantes."
+        }
+      ]
+    },
+    "after": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Estudantes, fui aluno desta escola. Lembro perfeitamente de ter usado a sombra do pedestal de Anhanguera para terminar um exercício de História. Já não lembro de alguém ter me perguntado por que ele estava ali. A vocês, que nos trouxeram a uma assembleia para discutir os dois monumentos, devo uma aula que não tive naquela época.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ouvi o receio de quem quer manter as estátuas. Na escola fundada em 1965, uma geração de dirigentes escolheu quais seriam os heróis dignos do nosso pátio. Precisamos guardar os vestígios dessa decisão. Mas também ouvi de uma estudante uma pergunta difícil. Por que ela precisa atravessar todos os dias uma homenagem a bandeiras que aprisionaram indígenas? E a figura de Anchieta, celebrado como fundador e protetor, pode ficar acima de qualquer pergunta sobre o lugar da catequese e da escravidão na ordem colonial?",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Proponho que se retirem as duas estátuas dos pedestais e que elas integrem uma exposição permanente da escola. Guardemos as placas antigas ao lado de novos textos, assinados por estudantes, historiadores e representantes indígenas convidados a participar. Assim será possível examinar inclusive quem ergueu essas imagens e por que a contestação se tornou tão forte agora. O protesto que atravessou o Atlântico nos ensinou a desconfiar do silêncio ao redor das homenagens.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Como candidato a vereador, posso buscar recursos para a exposição; como ex-aluno, posso ajudar a reunir os depoimentos de quem conheceu este pátio antes de vocês. Nenhum desses dois papéis me dá o voto de estudante nesta assembleia. Peço que votem pela retirada dos pedestais e que registrem na decisão o destino das peças. Só assim quem discordar de nós amanhã poderá vir à escola, ver o que fizemos e continuar a discussão.",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "A preocupação com a memória dos que defendem a permanência recebe uma resposta na exposição permanente. Guardar a peça permite retirar a homenagem e ainda estudar por que foi erguida."
+        },
+        {
+          "texto": "O pedido final especifica o voto pretendido. O candidato respeita a autoridade da assembleia ao deixar claros os limites de sua participação."
+        }
+      ]
+    }
+  },
+  {
+    "sourceKey": "unicamp-2021-entrada-de-diario-sobre-trabalho-pandemia-e-necropolitica",
+    "before": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "18 de junho de 2020. Hoje a patroa deixou a chave do apartamento na portaria e me mandou uma mensagem pedindo que eu desinfetasse as maçanetas. Ela tinha ido para o sítio. Para chegar àquelas portas que ninguém tocava havia três dias, precisei pegar dois ônibus. No segundo, meu braço ficou espremido entre a mochila de uma moça e o ferro onde mais cinco mãos tentavam se segurar. Eu tinha levado outra máscara. Não tinha onde levar outro corpo.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pensei em descer. A diária de hoje compra o gás, e a encomenda de cestas da prefeitura continua sem data. No balcão do terminal, um cartaz mandava manter distância. Perguntei que horas passaria o próximo carro menos cheio. O homem olhou para a fila dobrando a esquina. Havia mais instruções no cartaz do que ônibus na rua.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ontem minha filha me perguntou o que queria dizer necropolítica, palavra que tinha ouvido numa aula sobre Achille Mbembe. Gaguejei. Hoje reconheci um pedaço da resposta naquele ferro. Houve decisão pública sobre quantos ônibus oferecer e sobre quanto tempo uma diarista podia esperar por renda. A doença podia atingir qualquer uma de nós duas. Só uma tinha dinheiro para deixar a chave com o porteiro e ir embora.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Guardo a mensagem, filha, caso um dia você leia estas páginas e ache que a sua mãe se arriscou por desconhecer o perigo. Eu o conhecia tão bem que contava, de cabeça, quantos dias de comida ainda havia no armário antes de decidir subir no ônibus.",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "Chave, ônibus e cartaz situam a entrada no cotidiano de uma trabalhadora. A data e o recado à filha atendem à dupla função de diário íntimo e testemunho às gerações seguintes."
+        },
+        {
+          "texto": "O conceito de Mbembe é explicado por decisões sobre renda e transporte que distribuem desigualmente a exposição à morte. Isso dá uma dimensão política ao episódio."
+        }
+      ]
+    },
+    "after": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "18 de junho de 2020. Hoje a patroa deixou a chave do apartamento na portaria e me mandou uma mensagem pedindo que eu desinfetasse as maçanetas. Ela tinha ido para o sítio. Para chegar àquelas portas que ninguém tocava havia três dias, precisei pegar dois ônibus. No segundo, meu braço ficou espremido entre a mochila de uma moça e o ferro onde mais cinco mãos tentavam se segurar. Eu tinha levado outra máscara. Não tinha onde levar outro corpo.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pensei em descer. A diária de hoje compra o gás, e a encomenda de cestas da prefeitura continua sem data. No balcão do terminal, um cartaz mandava manter distância. Perguntei que horas passaria o próximo carro menos cheio. O homem olhou para a fila dobrando a esquina. Havia mais instruções no cartaz do que ônibus na rua.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ontem minha filha tentou me explicar a palavra que ouvira na aula sobre Achille Mbembe: necropolítica. Eu perguntei o que aquilo tinha a ver com a gente. Hoje, agarrada ao ferro do ônibus, lembrei do cartaz e da fila. Alguém decidiu quantos carros circulariam. Alguém podia ter feito a ajuda chegar antes que o gás acabasse. Mandar a gente ficar em casa, sem resolver nenhuma dessas duas coisas, escolhia quem teria de se expor para comer. Queria ter tido essa resposta ontem, filha.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Guardo a mensagem, filha, caso um dia você leia estas páginas e ache que a sua mãe se arriscou por desconhecer o perigo. Eu o conhecia tão bem que contava, de cabeça, quantos dias de comida ainda havia no armário antes de decidir subir no ônibus.",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "Os dois ônibus e a chave na portaria dão à trabalhadora e à empregadora possibilidades diferentes de proteção. É dessa diferença observada que o diário parte para discutir a negligência pública."
+        },
+        {
+          "texto": "A pergunta da filha tem uma primeira resposta só no dia seguinte, durante o trajeto. Esse pequeno intervalo preserva a forma íntima do diário mesmo quando surge um conceito da coletânea."
+        }
+      ]
+    }
+  },
+  {
+    "sourceKey": "unicamp-2021-texto-de-opiniao-sobre-aderecos-indigenas-no-carnaval",
+    "before": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Se alguém recebe um cocar de presente numa visita e é convidado a usá-lo, há pessoas dos dois lados daquele gesto. É uma situação bastante diferente daquela em que uma loja anuncia a fantasia de “índio” sem sequer dizer de qual povo tomou o desenho. Por isso considero indevido vestir esses adereços no Carnaval como se o significado deles estivesse à venda junto com as penas.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Primeiro, porque uma fantasia genérica apaga diferenças reais. Uma criança que encontra dezenas de foliões vestidos da mesma maneira aprende a reconhecer uma caricatura. Pode depois estranhar a colega indígena que chega à escola de tênis e perguntar onde ela deixou a sua fantasia. A brincadeira de uma tarde acaba exigindo que outra pessoa prove sua identidade o ano inteiro. Entendo a objeção de Yuninni Terena a esse uso inclusive porque é a criança da escola, e não quem comprou o adereço, que fica com o trabalho de desfazer a imagem.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Segundo, importa quem tem o direito de definir a ocasião de uso. Ysani Kalapalo conta que acolhe sem ofensa visitantes que usam adereços em sua comunidade. Levar a sério essa posição significa respeitar a autoridade dela para fazer o convite. Seria uma estranha homenagem transformá-lo em autorização geral, estendida a todos os povos e a qualquer comerciante.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Há caminhos melhores para uma festa interessada nessas culturas. Um bloco pode convidar artistas indígenas a criar o desfile, remunerá-los e ouvi-los quando preferirem guardar certo desenho para outra ocasião. Dessa vez, a homenagem terá começado com uma conversa.",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "O texto identifica a diferença entre convidar alguém a usar um adereço e vender uma fantasia genérica. Essa distinção permite interpretar dois depoimentos divergentes."
+        },
+        {
+          "texto": "A cena da escola fundamenta a crítica ao estereótipo. O bloco da última frase oferece uma maneira concreta de respeitar a autonomia dos artistas."
+        }
+      ]
+    },
+    "after": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Se alguém recebe um cocar de presente numa visita e é convidado a usá-lo, há pessoas dos dois lados daquele gesto. É uma situação bastante diferente daquela em que uma loja anuncia a fantasia de “índio” sem sequer dizer de qual povo tomou o desenho. Por isso considero indevido vestir esses adereços no Carnaval como se o significado deles estivesse à venda junto com as penas.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Primeiro, porque uma fantasia genérica apaga diferenças reais. Uma criança que encontra dezenas de foliões vestidos da mesma maneira aprende a reconhecer uma caricatura. Pode depois estranhar a colega indígena que chega à escola de tênis e perguntar onde ela deixou a sua fantasia. A brincadeira de uma tarde acaba exigindo que outra pessoa prove sua identidade o ano inteiro. Entendo a objeção de Yuninni Terena a esse uso inclusive porque é a criança da escola, e não quem comprou o adereço, que fica com o trabalho de desfazer a imagem.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Segundo, importa quem tem o direito de definir a ocasião de uso. Ysani Kalapalo conta que acolhe sem ofensa visitantes que usam adereços em sua comunidade. Levar a sério essa posição significa respeitar a autoridade dela para fazer o convite. Seria uma estranha homenagem transformá-lo em autorização geral, estendida a todos os povos e a qualquer comerciante.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Aos blocos que dizem querer homenagear os povos indígenas, proponho uma prova simples de escuta. Antes de imprimir o desenho nos abadás, perguntem a quem o criou se ele pode ser usado ali. Pode vir um sim, um não ou a proposta de outro desenho. Remunerar o trabalho de quem quiser participar e aceitar a recusa de quem não quiser são duas maneiras de reconhecer a mesma coisa: a festa não escolhe sozinha em nome de quem vai falar.",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "O artigo leva a sério a posição de Ysani Kalapalo. Um convite feito por uma pessoa em seu próprio contexto não equivale a uma permissão para reproduzir qualquer símbolo no Carnaval."
+        },
+        {
+          "texto": "O exemplo dos abadás testa a conclusão: se o bloco só aceita um sim, a pergunta sobre autorização seria decorativa. A possibilidade real de recusa torna a proposta coerente."
+        }
+      ]
+    }
+  },
+  {
+    "sourceKey": "unicamp-2022-artigo-de-opiniao-sobre-o-uso-de-animais-em-testes",
+    "before": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Um animal não deixa de sentir dor porque o produto em teste tem uma finalidade respeitável. Tampouco basta prometer uma simulação de computador para garantir que ela responda à mesma pergunta de uma pesquisa. Entre essas duas constatações cabe uma exigência que a universidade pode cumprir: quem pede autorização para usar animais precisa demonstrar a necessidade daquele experimento e aceitar que essa autorização seja revista.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "A primeira razão é a responsabilidade por um sofrimento que o animal não escolheu. Boa alimentação, companhia e espaço adequado importam, mas atendem a uma pergunta sobre as condições do cativeiro. Falta a pergunta anterior: o que impede que se use, naquele caso, um método alternativo já validado? É produtiva a sugestão da veterinária Karynn Capilé de aproximar engenheiros e pesquisadores dessa busca. Investir em alternativas passa a fazer parte da própria ciência quando a substituição é uma exigência verificável.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "A segunda razão é a qualidade da decisão pública. Certos estudos de medicamentos beneficiam os próprios animais, e ainda há questões para as quais os métodos disponíveis oferecem respostas insuficientes. Admitir a possibilidade excepcional de um teste exige distinguir a gravidade do problema, o benefício esperado e o dano previsto. Um novo cosmético e uma intervenção veterinária indispensável dificilmente merecem um parecer idêntico.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Uma universidade como a nossa pode publicar os fundamentos das autorizações, os critérios de interrupção e as alternativas que já permitiram dispensar animais. Assim, um estudante que questione um experimento encontrará razões para discutir e um caminho para propor algo melhor. É essa obrigação de responder em público que dá sentido a um comitê de ética.",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "O artigo sustenta uma posição condicional e define quem deve justificá-la. A comparação entre cosmético e intervenção veterinária exemplifica o critério de proporcionalidade."
+        },
+        {
+          "texto": "As alternativas sugeridas por Capilé e os possíveis benefícios veterinários da pesquisa alimentam argumentos diferentes. A conclusão se dirige ao público universitário do jornal."
+        }
+      ]
+    },
+    "after": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Um animal não deixa de sentir dor porque o produto em teste tem uma finalidade respeitável. Tampouco basta prometer uma simulação de computador para garantir que ela responda à mesma pergunta de uma pesquisa. Entre essas duas constatações cabe uma exigência que a universidade pode cumprir: quem pede autorização para usar animais precisa demonstrar a necessidade daquele experimento e aceitar que essa autorização seja revista.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "A primeira razão é a responsabilidade por um sofrimento que o animal não escolheu. Boa alimentação, companhia e espaço adequado importam, mas atendem a uma pergunta sobre as condições do cativeiro. Falta a pergunta anterior: o que impede que se use, naquele caso, um método alternativo já validado? É produtiva a sugestão da veterinária Karynn Capilé de aproximar engenheiros e pesquisadores dessa busca. Investir em alternativas passa a fazer parte da própria ciência quando a substituição é uma exigência verificável.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "A segunda razão diz respeito a quem terá de responder pela decisão. Se a pesquisa procura tratar uma doença que também atinge animais, recusar toda investigação de saída pode deixar sem resposta uma necessidade real. Justamente aí o comitê precisa explicar por que aquele teste é indispensável, o que se espera aprender e em que ponto o sofrimento exigirá interrompê-lo. Se a finalidade for apenas mudar a aparência de um cosmético, caberá demonstrar por que um benefício tão pequeno justificaria expor um animal ao dano. A finalidade tem peso; nunca funciona como licença prévia.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Uma universidade como a nossa pode publicar os fundamentos das autorizações, os critérios de interrupção e as alternativas que já permitiram dispensar animais. Assim, um estudante que questione um experimento encontrará razões para discutir e um caminho para propor algo melhor. É essa obrigação de responder em público que dá sentido a um comitê de ética.",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "A pergunta pela alternativa validada vem antes das condições de cativeiro. Essa ordem mostra por que tratar bem o animal não basta para justificar o experimento."
+        },
+        {
+          "texto": "O contraste entre a doença e o cosmético fornece o segundo argumento: a força da justificativa precisa acompanhar a importância do benefício esperado. O leitor do Jornal da Unicamp pode cobrar esse critério da própria instituição."
+        }
+      ]
+    }
+  },
+  {
+    "sourceKey": "unicamp-2022-depoimento-sobre-universidade-e-dialogo-intercultural",
+    "before": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Cheguei à primeira aula de engenharia com um caderno quadriculado e uma pergunta trazida de casa: o que acontece com o caminho da água quando alguém abre uma estrada? Aprendi a desenhar a curva de nível e a calcular a inclinação. Numa das primeiras visitas que fiz à Casa dos Saberes Ancestrais da Unicamp, contei que ainda me faltava no desenho o lugar onde as famílias costumavam passar a pé quando chovia. Uma colega perguntou por que eu não punha o caminho no mapa. Eu tinha achado que, se não vinha impresso na planta, não faria parte da aula.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "O que busco na universidade é aprender a fazer projetos que alguém da minha comunidade possa interrogar antes de começarem as obras. Para isso preciso conhecer o cálculo e também ter a quem perguntar o que ele não enxerga. Trouxe da conversa na Casa uma sugestão para o trabalho da turma: comparar a planta técnica com um trajeto descrito por quem usa a estrada. Foi a primeira vez que meus colegas me perguntaram o que valia a pena desenhar antes de perguntar que fórmula usar.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Entendo por que Arlindo Baré insiste na importância de um lugar de encontro. Sei também que há conhecimentos que as pessoas têm o direito de guardar. Espero encontrar professores dispostos a aceitar um convite para conversar e igualmente dispostos a ouvir uma recusa. O dia em que nosso curso aprender essas duas coisas será, para mim, tão importante quanto o dia em que eu entender a última curva do terreno.",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "O caderno e o caminho da água individualizam a voz de quem já frequenta a universidade. O relato mostra o que o estudante procura aprender e o que leva para a turma."
+        },
+        {
+          "texto": "O encontro proposto por Arlindo Baré ganha uma consequência para um trabalho de engenharia e uma questão ética sobre o compartilhamento de conhecimentos."
+        }
+      ]
+    },
+    "after": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Cheguei à primeira aula de engenharia com um caderno quadriculado e uma pergunta trazida de casa: o que acontece com o caminho da água quando alguém abre uma estrada? Aprendi a desenhar a curva de nível e a calcular a inclinação. Numa das primeiras visitas que fiz à Casa dos Saberes Ancestrais da Unicamp, contei que ainda me faltava no desenho o lugar onde as famílias costumavam passar a pé quando chovia. Uma colega perguntou por que eu não punha o caminho no mapa. Eu tinha achado que, se não vinha impresso na planta, não faria parte da aula.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "O que busco na universidade é aprender a fazer projetos que alguém da minha comunidade possa interrogar antes de começarem as obras. Para isso preciso conhecer o cálculo e também ter a quem perguntar o que ele não enxerga. Trouxe da conversa na Casa uma sugestão para o trabalho da turma: comparar a planta técnica com um trajeto descrito por quem usa a estrada. Foi a primeira vez que meus colegas me perguntaram o que valia a pena desenhar antes de perguntar que fórmula usar.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Quando Arlindo Baré fala de ter um lugar para o encontro, lembro daquela mesa na Casa dos Saberes. Foi ali, e não diante do computador, que alguém percebeu a ausência de um caminho no meu mapa. Espero encontrar na universidade mais ocasiões como essa, em que professores e moradores possam divergir sobre o desenho enquanto ainda dá tempo de mudá-lo. Nem todo trajeto de nossa comunidade precisa virar uma linha numa planta pública. Quero aprender a projetar tanto o que uma estrada pode abrir quanto o que ela precisa deixar em paz.",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "O caminho usado em dia de chuva revela um limite do desenho técnico. Ao contar quem o percebeu e onde se deu a conversa, o aluno mostra o que veio buscar na universidade."
+        },
+        {
+          "texto": "O final acrescenta uma condição à troca de saberes: os moradores também podem escolher o que manter fora de um mapa público. Assim o depoimento dialoga com a coletânea sem repetir o de Arlindo."
+        }
+      ]
+    }
+  },
+  {
+    "sourceKey": "unicamp-2022-manifesto-sobre-cortes-no-financiamento-da-ciencia",
+    "before": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "À comunidade reunida nesta assembleia da Sociedade Brasileira para o Progresso da Ciência, nós, estudantes e jovens pesquisadores, trazemos duas notícias que couberam no mesmo correio eletrônico: o projeto tem mérito e a bolsa não será concedida. Quem avalia a proposta encontrou razões para realizá-la. Quem corta as verbas destinadas à ciência em 2021 tira de nós os meios para fazê-lo.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Entre nós está uma estudante do segundo ano de Geografia da Unicamp que se propôs a mapear os pontos de alagamento de um bairro. O trabalho exige observar as mesmas ruas antes e depois das chuvas, conversar com moradores, comparar registros. Ela consegue ir em alguns domingos. A água, infelizmente, não respeita sua folga. Cortar uma bolsa é decidir de quem será o tempo disponível para aprender a pesquisar. Quando só pode aceitar o projeto quem tem família capaz de custear esse tempo, a universidade perde também perguntas que outros estudantes trariam.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "A dificuldade descrita pela mestranda Thabata Cavalcanti, na Universidade Federal do Ceará, mostra o que espera muitos de nós na etapa seguinte. É possível interromper um pagamento de um mês para o outro. Refazer uma equipe que se dispersou e recuperar uma série de observações descontínua custa anos, mesmo quando o dinheiro enfim retorna.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pedimos que esta assembleia aprove uma moção pela recomposição das verbas e que cada sociedade científica torne públicos os projetos aprovados e impedidos de começar. Levemos esses relatos às audiências do orçamento. Queremos apresentar à população o conhecimento que ela deixou de receber e convocá-la a defender conosco o direito de produzi-lo. Jovens pesquisadores reunidos na SBPC.",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "A resposta paradoxal da agência introduz a distinção entre mérito e financiamento. O exemplo da chuva mostra uma consequência metodológica e uma desigualdade de acesso à carreira."
+        },
+        {
+          "texto": "O sujeito coletivo se dirige à reunião anual da SBPC e propõe atos que a assembleia pode deliberar. O texto realiza a convocação própria de um manifesto."
+        }
+      ]
+    },
+    "after": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "À comunidade reunida nesta assembleia da Sociedade Brasileira para o Progresso da Ciência, nós, estudantes e jovens pesquisadores, trazemos duas notícias que couberam no mesmo correio eletrônico: o projeto tem mérito e a bolsa não será concedida. Quem avalia a proposta encontrou razões para realizá-la. Quem corta as verbas destinadas à ciência em 2021 tira de nós os meios para fazê-lo.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Falo aqui, também, como a estudante de Geografia que recebeu aquele parecer. Para mapear os pontos de alagamento de um bairro, preciso voltar às mesmas ruas antes e depois das chuvas. Posso ir em alguns domingos. E se não chover no domingo? Uma observação perdida faz falta à série inteira. Agora, colegas, pensem em quantos projetos igualmente aprovados dependem das horas que uma família pode comprar para o filho estudar. O corte tira da pesquisa as perguntas e a presença de quem mais precisa da bolsa para começar.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "A dificuldade descrita pela mestranda Thabata Cavalcanti, na Universidade Federal do Ceará, mostra o que espera muitos de nós na etapa seguinte. É possível interromper um pagamento de um mês para o outro. Refazer uma equipe que se dispersou e recuperar uma série de observações descontínua custa anos, mesmo quando o dinheiro enfim retorna.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pedimos que esta assembleia aprove uma moção pela recomposição das verbas e que cada sociedade científica torne públicos os projetos aprovados e impedidos de começar. Levemos esses relatos às audiências do orçamento. Queremos apresentar à população o conhecimento que ela deixou de receber e convocá-la a defender conosco o direito de produzi-lo. Jovens pesquisadores reunidos na SBPC.",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "O projeto dos alagamentos demonstra um prejuízo científico distinto do prejuízo financeiro: perde-se a continuidade das observações. A pergunta sobre o domingo soa natural na leitura em assembleia."
+        },
+        {
+          "texto": "A alternância entre “nós” e a intervenção da estudante identifica a autora prevista na proposta sem dissolver a voz do manifesto coletivo."
+        }
+      ]
+    }
+  },
+  {
+    "sourceKey": "unicamp-2022-postagem-sobre-a-exposicao-de-jovens-influenciadores",
+    "before": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Gente, vocês lembram do tênis que eu pintei aos 13 anos? Eu pus o vídeo aqui para mostrar a uma amiga como tinha escondido uma mancha com o desenho de uma onda. Tinha tanta vergonha de aparecer que só filmei minhas mãos. Hoje, aos 15, recebo mensagem até de gente que quer saber a hora em que eu saio da escola. Em seis meses o número de seguidores ficou cinco vezes maior. Estamos chegando a um milhão. Precisei escrever esse número por extenso para acreditar nele.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ontem saiu uma bolha na tinta e eu comecei de novo a gravação. Na terceira tentativa percebi que estava perdendo o aniversário da minha irmã para entregar, de graça, um vídeo a uma marca que me mandou canetinhas. O presente já tinha virado compromisso. E tinha outra coisa que eu não tinha contado aqui: passei a noite anterior apagando comentários sobre o meu rosto. De tanto se repetirem, pareciam a voz da mesma pessoa me seguindo até em casa.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Gosto quando alguém me mostra o próprio tênis pintado. Foi para isso que abri a conta. Mas não acho justo uma criança ficar responsável pela audiência que paga o salário de adultos. Nem acho que a solução seja entregar a esses mesmos adultos toda a nossa conversa com os amigos. Combinei com meus pais que as propostas comerciais vão receber um não e que vou pedir ajuda para denunciar as agressões. Quero manter o que faço por vontade própria, inclusive o direito de sumir daqui.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "O próximo tênis é presente para minha irmã. Ela já escolheu a cor e pediu para eu desligar o celular. Combinado.",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "O tênis reaparece como hobby, obrigação comercial e presente familiar. Essas mudanças tornam visível a trajetória de quem começou aos 13 anos e ganhou público aos 15."
+        },
+        {
+          "texto": "A posição sobre publicidade e exposição decorre da experiência narrada. A decisão sobre os pais preserva tanto proteção quanto espaços de privacidade."
+        }
+      ]
+    },
+    "after": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Gente, vocês lembram do tênis que eu pintei aos 13 anos? Eu pus o vídeo aqui para mostrar a uma amiga como tinha escondido uma mancha com o desenho de uma onda. Tinha tanta vergonha de aparecer que só filmei minhas mãos. Hoje, aos 15, recebo mensagem até de gente que quer saber a hora em que eu saio da escola. Em seis meses o número de seguidores ficou cinco vezes maior. Estamos chegando a um milhão. Precisei escrever esse número por extenso para acreditar nele.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ontem saiu uma bolha na tinta e eu comecei de novo a gravação. Na terceira tentativa percebi que estava perdendo o aniversário da minha irmã para entregar, de graça, um vídeo a uma marca que me mandou canetinhas. O presente já tinha virado compromisso. E tinha outra coisa que eu não tinha contado aqui: passei a noite anterior apagando comentários sobre o meu rosto. De tanto se repetirem, pareciam a voz da mesma pessoa me seguindo até em casa.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Gosto quando alguém me mostra o próprio tênis pintado. Foi para isso que abri a conta. Você que tem dez ou quinze anos e pensa em fazer o mesmo talvez conheça a diferença: num domingo sem ideia, uma amiga pode esperar pelo seu desenho. Uma marca quer saber a que horas ele vai ao ar. Eu não quero que esse relógio mande na minha infância nem na sua. Falei com meus pais para recusar os próximos presentes com prazo e para me ajudarem com as ameaças. Desenho eu ainda quero dividir aqui. Quero também poder guardar um só para a minha irmã.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "O próximo tênis é presente para minha irmã. Ela já escolheu a cor e pediu para eu desligar o celular. Combinado.",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "O presente da marca vira um compromisso quando surge um prazo. Essa descoberta permite questionar o trabalho de influenciadores mirins sem condenar as amizades construídas na rede."
+        },
+        {
+          "texto": "O tratamento direto a quem tem idade próxima dá destinatário ao “textão”. O tênis da irmã volta no último parágrafo e oferece uma resposta pessoal à pressão por publicar."
+        }
+      ]
+    }
+  },
+  {
+    "sourceKey": "unicamp-2023-convocacao-de-reuniao-comunitaria-para-discutir-um-clube-de-tiro",
+    "before": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Vizinhas e vizinhos, convido vocês para uma reunião da nossa associação neste sábado, às 15 horas, no salão comunitário. Vamos decidir como nos manifestar sobre a abertura de um clube de tiro a poucas ruas daqui e escolher quem levará nossa posição à prefeitura. Faz um ano que uma amiga minha da escola morreu num disparo acidental. Quem possuía a arma tinha autorização. Ainda me custa escrever essas duas frases juntas.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Talvez alguém imagine que o assunto se encerra entre as paredes do clube. Mas os frequentadores chegam pelas nossas ruas e guardam armas também fora do estabelecimento. A autorização para uma atividade esportiva não afasta os riscos de transporte, desvio ou acidente. Segundo os dados apresentados pelo Exército, mais de mil clubes surgiram no Brasil entre janeiro de 2019 e maio de 2022. Quem fiscaliza dispõe de gente e recursos que tenham crescido no mesmo ritmo? Gostaria que saíssemos da reunião com um pedido formal de resposta.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Também precisamos discutir a promessa de que uma vizinhança armada se torna mais segura. A arma guardada em casa muda as consequências de uma briga ou de um descuido. A arma que se leva para a rua expõe também o vizinho que escolheu não portá-la. Diante desses riscos compartilhados, o dinheiro de cada família para comprar proteção não pode ser o critério de segurança de um bairro.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tragam suas perguntas e propostas, inclusive os que discordam de mim. Quero defender a fiscalização pública e a prevenção dos conflitos diante de vocês. Minha amiga merecia ter voltado da escola. É pelo direito de todos a esse regresso que peço sua presença.",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "O texto dá lugar, horário, finalidade e encaminhamento à reunião. A memória da amiga explica por que o narrador assume a iniciativa."
+        },
+        {
+          "texto": "O dado dos clubes fundamenta uma pergunta sobre fiscalização. Em seguida, a distinção entre guardar e portar uma arma permite discutir riscos coletivos e a política pública."
+        }
+      ]
+    },
+    "after": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Vizinhas e vizinhos, convido vocês para uma reunião da nossa associação neste sábado, às 15 horas, no salão comunitário. Vamos decidir como nos manifestar sobre a abertura de um clube de tiro a poucas ruas daqui e escolher quem levará nossa posição à prefeitura. Faz um ano que uma amiga minha da escola morreu num disparo acidental. Quem possuía a arma tinha autorização. Ainda me custa escrever essas duas frases juntas.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Talvez alguém imagine que o assunto se encerra entre as paredes do clube. Mas os frequentadores chegam pelas nossas ruas e guardam armas também fora do estabelecimento. A autorização para uma atividade esportiva não afasta os riscos de transporte, desvio ou acidente. Segundo os dados apresentados pelo Exército, mais de mil clubes surgiram no Brasil entre janeiro de 2019 e maio de 2022. Quem fiscaliza dispõe de gente e recursos que tenham crescido no mesmo ritmo? Gostaria que saíssemos da reunião com um pedido formal de resposta.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Também precisamos discutir a promessa de que uma vizinhança armada se torna mais segura. A arma guardada em casa muda as consequências de uma briga ou de um descuido. A arma que se leva para a rua expõe também o vizinho que escolheu não portá-la. Diante desses riscos compartilhados, o dinheiro de cada família para comprar proteção não pode ser o critério de segurança de um bairro.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Peço a quem acredita que mais armas trariam proteção que venha conversar conosco. A associação pode encaminhar à prefeitura duas perguntas que interessam a todos: como o bairro será ouvido sobre a abertura do clube e quais medidas de prevenção poderão nos proteger independentemente da renda de cada morador? No sábado, vamos escolher juntos quem fará esse encaminhamento e como será dada a resposta à vizinhança. Minha amiga merecia ter voltado para casa. É pensando nessa volta, e não em vencer uma discussão, que escrevo a vocês.",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "O primeiro parágrafo fornece local, horário e decisão a tomar. Sem esses elementos, a convocação poderia soar apenas como um artigo contra o armamento."
+        },
+        {
+          "texto": "O fecho inclui os moradores que pensam diferente e prevê o encaminhamento da assembleia. A lembrança da amiga explica a urgência sem substituir o argumento de caráter público."
+        }
+      ]
+    }
+  },
+  {
+    "sourceKey": "unicamp-2023-depoimento-sobre-discriminacao-racial-na-escola",
+    "before": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "À equipe que prepara o projeto de educação antirracista, sou um estudante branco do terceiro ano e escrevo sob a condição de sigilo que vocês ofereceram. Na feira de ciências, eu e um colega negro ficamos encarregados da mesa de credenciamento. Quando nossos pais chegaram, a pessoa que os recebeu entendeu que eu era expositor e que ele era ajudante da empresa de montagem. Entregou o crachá a mim e um pacote de fitas a ele. Nós dois usávamos a mesma camiseta da escola.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Meu colega disse seu nome e apontou para a lista. A pessoa pediu desculpas, correu o dedo pela folha e achou. Meu primeiro impulso foi falar que acontecia, que havia gente demais chegando. Acabei dizendo isso mesmo. Ele respondeu baixinho que, na feira anterior, também havia gente demais chegando. A segunda vez que ele precisou contar a história foi para me explicar por que a primeira doía.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Contaram-nos depois que o episódio tinha sido um mal-entendido já resolvido. Lembrei da observação de Ednéia Gonçalves sobre reduzir o racismo a uma desavença entre duas pessoas. Um pedido de desculpas encerra uma conversa, mas a escola ainda precisa entender por que se adivinha quem expõe e quem carrega material antes de se consultar a lista.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Para começar, proponho que o projeto ouça em sigilo também quem já tentou fazer esse relato e ouviu que era brincadeira. Quero aprender a intervir sem exigir que meu colega apresente provas de experiências anteriores. Ele veio à feira para mostrar um experimento. Se eu tivesse aberto a lista com ele, talvez sobrasse tempo para lhe perguntar como foi.",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "O estudante se identifica racialmente, narra sua própria omissão e preserva o sigilo de quem sofreu a discriminação."
+        },
+        {
+          "texto": "A repetição do incidente e o encerramento apressado pela escola ligam o caso aos mecanismos institucionais discutidos por Ednéia Gonçalves."
+        }
+      ]
+    },
+    "after": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "À equipe que prepara o projeto de educação antirracista, sou um estudante branco do terceiro ano e escrevo sob a condição de sigilo que vocês ofereceram. Na feira de ciências, eu e um colega negro ficamos encarregados da mesa de credenciamento. Quando nossos pais chegaram, a pessoa que os recebeu entendeu que eu era expositor e que ele era ajudante da empresa de montagem. Entregou o crachá a mim e um pacote de fitas a ele. Nós dois usávamos a mesma camiseta da escola.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Meu colega disse seu nome e apontou para a lista. A pessoa pediu desculpas, correu o dedo pela folha e achou. Meu primeiro impulso foi falar que acontecia, que havia gente demais chegando. Acabei dizendo isso mesmo. Ele respondeu baixinho que, na feira anterior, também havia gente demais chegando. A segunda vez que ele precisou contar a história foi para me explicar por que a primeira doía.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Contaram-nos depois que o episódio tinha sido um mal-entendido já resolvido. Lembrei da observação de Ednéia Gonçalves sobre reduzir o racismo a uma desavença entre duas pessoas. Um pedido de desculpas encerra uma conversa, mas a escola ainda precisa entender por que se adivinha quem expõe e quem carrega material antes de se consultar a lista.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Peço que vocês guardem meu nome e o dele quando discutirem este relato. Podem começar por uma mudança modesta na próxima feira: em vez de entregar um crachá pela aparência de quem chega, perguntem o nome e consultem a lista. E reservem, no projeto, um lugar para quem ouviu a palavra “engano” toda vez que tentou relatar uma situação assim. Eu podia ter feito a pergunta que faltou naquele dia. Meu colega teria tido o mesmo tempo que eu para apresentar o experimento.",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "A camiseta idêntica e a lista comum isolam a diferença de tratamento na cena da feira. O narrador ainda reconhece como tentou minimizar o ocorrido."
+        },
+        {
+          "texto": "O pedido de manter os nomes em sigilo faz sentido porque o texto se dirige à equipe que apura os conflitos. A proposta sobre o credenciamento decorre do lugar específico em que o episódio ocorreu."
+        }
+      ]
+    }
+  },
+  {
+    "sourceKey": "unicamp-2023-texto-sobre-as-queimadas-e-a-protecao-da-floresta-amazonica",
+    "before": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Senhoras e senhores do Congresso Nacional, escrevo como jovem indígena da Amazônia e pedi a um representante indígena que lesse esta carta em plenário. Quando a fumaça cobre o caminho da escola, a primeira coisa que se perde é a vista da outra margem. A segunda é o ar que conseguimos respirar. Hoje peço que olhem para o que aconteceu antes de a fumaça chegar.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Em 2021, os recursos cortados do Ministério do Meio Ambiente atingiram inclusive o Ibama. Uma equipe que deixa de viajar para apurar uma denúncia faz falta no exato momento em que uma clareira pode ser ampliada pelo fogo. Em agosto do ano seguinte, os satélites do Inpe registraram milhares de focos num único dia. Diante desse contraste, negar a destruição e reduzir a fiscalização foi uma escolha de governo. O preço aparece longe do gabinete que cortou a verba.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Somos capazes de perceber mudanças numa trilha ou numa área de pesca antes que elas apareçam num relatório. Mas quem avisa que há fogo também precisa de resposta. A perda da mata expulsa animais, reduz o alimento de povos indígenas e ribeirinhos e leva fumaça a cidades distantes. O cacique André Karipuna tem razão ao lembrar que a floresta protegida por poucos beneficia gente que jamais pisou nela.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pedimos que esta Casa recomponha os recursos de fiscalização, acompanhe sua execução e abra espaço permanente para ouvir os povos dos territórios ameaçados. Queremos saber quanto foi destinado, aonde chegou e quem responderá à próxima denúncia. Façam a resposta do Estado percorrer o mesmo caminho da fumaça, antes dela. Uma jovem indígena amazônida.",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "A carta se dirige aos membros do Congresso para ser lida por um representante. A imagem da fumaça liga a escala da aldeia à das cidades afetadas."
+        },
+        {
+          "texto": "Os dados do orçamento e do monitoramento fundamentam a denúncia de omissão. O pedido de recursos, execução e resposta às comunidades dá finalidade pública ao gênero."
+        }
+      ]
+    },
+    "after": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Senhoras e senhores do Congresso Nacional, escrevo como jovem indígena da Amazônia e pedi a um representante indígena que lesse esta carta em plenário. Quando a fumaça cobre o caminho da escola, a primeira coisa que se perde é a vista da outra margem. A segunda é o ar que conseguimos respirar. Hoje peço que olhem para o que aconteceu antes de a fumaça chegar.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Em 2021, os recursos cortados do Ministério do Meio Ambiente atingiram inclusive o Ibama. Uma equipe que deixa de viajar para apurar uma denúncia faz falta no exato momento em que uma clareira pode ser ampliada pelo fogo. Em agosto do ano seguinte, os satélites do Inpe registraram milhares de focos num único dia. Diante desse contraste, negar a destruição e reduzir a fiscalização foi uma escolha de governo. O preço aparece longe do gabinete que cortou a verba.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Somos capazes de perceber mudanças numa trilha ou numa área de pesca antes que elas apareçam num relatório. Mas quem avisa que há fogo também precisa de resposta. A perda da mata expulsa animais, reduz o alimento de povos indígenas e ribeirinhos e leva fumaça a cidades distantes. O cacique André Karipuna tem razão ao lembrar que a floresta protegida por poucos beneficia gente que jamais pisou nela.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Senhoras deputadas, senhores senadores, quando votarem as verbas de fiscalização, peço que se lembrem da pessoa que fez o alerta e ficou esperando na margem do rio. Recompor recursos é a primeira providência. A segunda é cobrar do governo, em audiência com os povos atingidos, a que territórios chegaram as equipes e o que aconteceu com as denúncias recebidas. Queremos que esta carta seja lida hoje e que, na próxima audiência, seja a vez de o Congresso nos responder.\nUma jovem indígena amazônida",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "Ao pedir que um representante leia a carta, a autora distingue quem a escreveu de quem terá a palavra no plenário. A retomada dos parlamentares no vocativo mantém esse destinatário presente."
+        },
+        {
+          "texto": "A espera de quem alerta sobre o fogo é retomada na proposta de audiência. Recompor o orçamento e cobrar seu destino são providências distintas, ambas ligadas à omissão denunciada."
+        }
+      ]
+    }
+  },
+  {
+    "sourceKey": "unicamp-2023-texto-sobre-o-direito-ao-registro-de-nomes-indigenas",
+    "before": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Quem lê o nome de Ailton Krenak na capa de um livro lê também o nome de um povo. Os escritores indígenas que adotaram essa forma de assinar fizeram uma escolha pública sobre a maneira de se apresentar. Por que, então, parentes nossos ainda precisam defender escolha semelhante diante de um balcão de cartório? Há nessa diferença entre a capa e a certidão uma disputa sobre quem tem autoridade para dizer como nos chamamos.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Conheço a opinião de que usar um nome corrente em português facilitaria a matrícula na escola e o atendimento no posto de saúde. Reconheço a dificuldade apontada por quem fala assim. O erro está na direção em que se procura corrigi-la. Quando um atendente hesita diante de um sobrenome estrangeiro, o procedimento razoável é perguntar como se escreve. A mesma disposição para ouvir resolveria boa parte da suposta dificuldade diante de um nome indígena.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Outra maneira de encarar o registro é entendê-lo como testemunho de um pertencimento que atravessou séculos de imposição de nomes portugueses. Márcia Kambeba conta como é chamada na aldeia e o que essa forma de nomear guarda de sua história. Outros povos seguem outras práticas. Esse é precisamente o motivo pelo qual a decisão deve caber a quem se nomeia, sem obrigar todos a adotar o mesmo tipo de sobrenome.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Aos leitores deste site, peço um gesto que cabe no cotidiano: aprendam a pronunciar o nome escolhido pela pessoa a quem se dirigem. Do funcionário do cartório se espera algo além da cortesia. Que ele o escreva no documento com o mesmo respeito com que aprendeu a dizê-lo.",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "A capa do livro e o balcão do cartório aproximam o reconhecimento público da dificuldade no registro civil. O título integra o artigo solicitado pela proposta."
+        },
+        {
+          "texto": "A objeção da praticidade é considerada e respondida com um paralelo concreto. A referência a Márcia Kambeba sustenta o direito à escolha sem uniformizar as práticas dos povos."
+        }
+      ]
+    },
+    "after": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Quem lê o nome de Ailton Krenak na capa de um livro lê também o nome de um povo. Os escritores indígenas que adotaram essa forma de assinar fizeram uma escolha pública sobre a maneira de se apresentar. Por que, então, parentes nossos ainda precisam defender escolha semelhante diante de um balcão de cartório? Há nessa diferença entre a capa e a certidão uma disputa sobre quem tem autoridade para dizer como nos chamamos.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "O argumento que mais ouço a favor de um nome em português é prático: facilitaria a matrícula da criança e o atendimento no posto de saúde. Quero levar a sério a preocupação de quem passa o dia corrigindo cadastros. Mas entre ensinarmos o funcionário a registrar o nome de uma pessoa e pedirmos à pessoa que escolha outro nome há uma diferença decisiva. No primeiro caso, muda o serviço para que atenda o cidadão. No segundo, exige-se que o cidadão mude para caber no formulário.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Outra maneira de encarar o registro é entendê-lo como testemunho de um pertencimento que atravessou séculos de imposição de nomes portugueses. Márcia Kambeba conta como é chamada na aldeia e o que essa forma de nomear guarda de sua história. Outros povos seguem outras práticas. Esse é precisamente o motivo pelo qual a decisão deve caber a quem se nomeia, sem obrigar todos a adotar o mesmo tipo de sobrenome.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Aos leitores deste site, peço um gesto que cabe no cotidiano: aprendam a pronunciar o nome escolhido pela pessoa a quem se dirigem. Do funcionário do cartório se espera algo além da cortesia. Que ele o escreva no documento com o mesmo respeito com que aprendeu a dizê-lo.",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "O contraponto sobre o atendimento no posto deixa claro que há uma dificuldade prática. A resposta distingue quem deve arcar com a solução e evita atribuir a mesma prática de nomeação a povos diferentes."
+        },
+        {
+          "texto": "Da capa do livro à certidão, o artigo acompanha onde um nome pode circular e onde encontra barreiras. O fecho pode cobrar o registro correto porque o exemplo inicial já explicou sua importância."
+        }
+      ]
+    }
+  },
+  {
+    "sourceKey": "unicamp-2024-artigo-de-opiniao-sobre-o-ensino-de-portugues-e-o-ingresso-na-universidade",
+    "before": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Na escola da minha comunidade, aprendi a escrever cartas em português a partir de um problema que todos entendíamos. A entrega de livros tinha chegado incompleta. Nossa professora leu conosco a nota que acompanhava o pacote e perguntou como explicaríamos à secretaria o que faltava. Na conversa oral encontramos depressa a solução. Foi mais difícil transformar aquela conversa numa solicitação em que se entendesse quem pedia, o que pedia e a quem cabia responder.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "É esse aprendizado que quero levar para a universidade. A dificuldade cresce quando o texto já supõe que o leitor conheça palavras como “deferido” ou “recurso”. Um candidato pode dominar o assunto de uma disciplina e perder a bolsa de permanência porque não entendeu uma exigência do edital. Quem lê o documento, pede esclarecimento por escrito e argumenta sobre sua situação consegue fazer valer um direito que antes existia apenas no papel.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sei que o português foi usado por muito tempo para tirar espaço das línguas indígenas. Isso dá às escolas uma responsabilidade maior na escolha de como ensiná-lo. Joene Guajajara lembra que é também em português que muitos de nós podemos defender um território junto a autoridades. Aprender esse registro pode ampliar o alcance da nossa voz sem decidir qual língua se deve falar em casa ou usar para pensar uma pesquisa.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Aos leitores da APIB, proponho que reivindiquemos ensino exigente nas duas direções. Precisamos de oportunidades para escrever na língua que a universidade cobra e de liberdade para trazer à universidade questões que primeiro soubemos formular em nossas próprias línguas. A carta pelos livros foi uma pequena vitória nas duas.",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "A cena da entrega incompleta descreve uma prática de ensino e uma dificuldade específica na passagem da oralidade à escrita formal."
+        },
+        {
+          "texto": "O edital de permanência torna concreta a exigência universitária. A referência a Joene Guajajara permite defender o estudo do português dentro de uma política de autonomia linguística."
+        }
+      ]
+    },
+    "after": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Na escola da minha comunidade, aprendi a escrever cartas em português a partir de um problema que todos entendíamos. A entrega de livros tinha chegado incompleta. Nossa professora leu conosco a nota que acompanhava o pacote e perguntou como explicaríamos à secretaria o que faltava. Na conversa oral encontramos depressa a solução. Foi mais difícil transformar aquela conversa numa solicitação em que se entendesse quem pedia, o que pedia e a quem cabia responder.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "É esse aprendizado que quero levar para a universidade. A dificuldade cresce quando o texto já supõe que o leitor conheça palavras como “deferido” ou “recurso”. Um candidato pode dominar o assunto de uma disciplina e perder a bolsa de permanência porque não entendeu uma exigência do edital. Quem lê o documento, pede esclarecimento por escrito e argumenta sobre sua situação consegue fazer valer um direito que antes existia apenas no papel.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sei que o português foi usado por muito tempo para tirar espaço das línguas indígenas. Isso dá às escolas uma responsabilidade maior na escolha de como ensiná-lo. Joene Guajajara lembra que é também em português que muitos de nós podemos defender um território junto a autoridades. Aprender esse registro pode ampliar o alcance da nossa voz sem decidir qual língua se deve falar em casa ou usar para pensar uma pesquisa.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Por isso escrevo aos leitores da APIB: não aceitemos que a universidade meça o que um estudante sabe apenas pelo desembaraço com que ele lê um edital. É possível ensinar o português acadêmico com o mesmo respeito com que se ensina a escrever uma carta na nossa escola: tornar explícitos o destinatário, a finalidade e as palavras que decidem o resultado. E é possível, na outra direção, escutar a pergunta que um estudante formulou primeiro em sua própria língua. Foi assim que os livros chegaram até nós. Quero entrar na universidade sem deixar essa maneira de aprender à porta.",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "A falta de livros e a possibilidade de perder uma bolsa tornam visível o que significa dominar determinado registro do português. O obstáculo é situado no uso da língua, sem confundir dificuldade de leitura com falta de conhecimento."
+        },
+        {
+          "texto": "A conclusão volta à carta da escola para propor uma mudança no ensino universitário. Observe como uma experiência pessoal passa a sustentar a opinião defendida perante os leitores da APIB."
+        }
+      ]
+    }
+  },
+  {
+    "sourceKey": "unicamp-2024-carta-denuncia-sobre-os-direitos-de-uma-trabalhadora-domestica",
+    "before": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Campinas, 4 de dezembro de 2023. Ao Ministério Público do Trabalho,",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sou estudante e passei o último fim de semana na casa de um colega, preparando o vestibular. Peço que seja investigada a situação da trabalhadora doméstica que reside nesse endereço. Distingui, no relato abaixo, o que pude observar daquilo que ainda precisa ser esclarecido. Estou à disposição para fornecer o endereço e prestar depoimento de forma reservada.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "No sábado, ela nos serviu o café às sete horas, preparou o almoço e permaneceu arrumando a cozinha depois que encerramos os estudos, perto da meia-noite. Àquela altura, ouvi a dona da casa exigir que passasse os uniformes para a manhã seguinte. No domingo cedo, a mesma senhora a acordou no colchão instalado na área de serviço. Enquanto recolhíamos os livros, perguntei à trabalhadora quando descansava. Ela me respondeu que havia meses esperava uma tarde livre para visitar a irmã. Meu colega disse que ela fazia parte da família.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Peço que essa alegação seja examinada à luz do que o parentesco significa naquela casa. Nenhum de nós, estudantes e hóspedes, precisou pedir licença para dormir. A ela coube estar disponível enquanto houvesse alguém acordado. A jornada observada e o local de repouso sugerem condições que podem configurar exploração grave, inclusive trabalho em condições análogas às de escravidão. O número de resgates cresce quando há fiscalização. Uma porta fechada à rua também pode estar fechada à proteção do Estado.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Solicito que a trabalhadora possa falar em segurança, sem a presença dos empregadores, e que se apurem jornada, descanso, remuneração e liberdade para deixar o local. Atenciosamente, uma estudante que presenciou os fatos.",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "A correspondência formal identifica o destinatário e separa os fatos testemunhados da hipótese que exige investigação."
+        },
+        {
+          "texto": "O argumento sobre o repouso contesta a alegação de que ela seria parte da família. O pedido de escuta reservada traduz a denúncia em uma providência específica."
+        }
+      ]
+    },
+    "after": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Campinas, 4 de dezembro de 2023. Ao Ministério Público do Trabalho,",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sou estudante e passei o último fim de semana na casa de um colega, preparando o vestibular. Peço que seja investigada a situação da trabalhadora doméstica que reside nesse endereço. Distingui, no relato abaixo, o que pude observar daquilo que ainda precisa ser esclarecido. Estou à disposição para fornecer o endereço e prestar depoimento de forma reservada.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "No sábado, ela nos serviu o café às sete horas, preparou o almoço e permaneceu arrumando a cozinha depois que encerramos os estudos, perto da meia-noite. Àquela altura, ouvi a dona da casa exigir que passasse os uniformes para a manhã seguinte. No domingo cedo, a mesma senhora a acordou no colchão instalado na área de serviço. Enquanto recolhíamos os livros, perguntei à trabalhadora quando descansava. Ela me respondeu que havia meses esperava uma tarde livre para visitar a irmã. Meu colega disse que ela fazia parte da família.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Quando meu colega repetiu que a trabalhadora era “da família”, pensei no tratamento que vi receberem os demais moradores. Todos podiam encerrar o dia. A ela ainda se podia dar uma ordem à meia-noite e outra logo ao amanhecer. Morar na casa não suspende seu direito a descanso e a uma jornada delimitada. Não tive acesso a registros de horário ou de pagamento. É justamente para que as condições de trabalho sejam apuradas, sem que a moradora precise denunciar sob os olhos dos patrões, que recorro a este Ministério.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Solicito que a trabalhadora possa falar em segurança, sem a presença dos empregadores, e que se apurem jornada, descanso, remuneração e liberdade para deixar o local. Atenciosamente, uma estudante que presenciou os fatos.",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "Sete horas, meia-noite e a manhã seguinte delimitam o que a denunciante observou. Já a informação sobre meses sem folga é atribuída à trabalhadora. Essa distinção torna o pedido de apuração responsável."
+        },
+        {
+          "texto": "A expressão “da família” reaparece como argumento do colega a ser confrontado com o direito ao descanso. A carta indica por que o MPT deve agir sem antecipar o resultado da investigação."
+        }
+      ]
+    }
+  },
+  {
+    "sourceKey": "unicamp-2024-discurso-diplomatico-sobre-o-acolhimento-de-refugiados",
+    "before": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Senhora presidente, senhor delegado da Hungria, demais delegações, o Brasil pede a palavra. A delegação húngara nos convida a enxergar na chegada de refugiados um risco à segurança e à identidade de quem recebe. Permitam-me começar pela pessoa que está à porta. Ela deixou para trás justamente o Estado que deveria protegê-la, porque está em perigo ou sofre perseguição. Se todos os demais países responderem que a sua segurança depende de ela permanecer do lado de fora, quem responderá pela segurança dessa pessoa?",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cada governo tem o dever de proteger sua população. Pode identificar quem pede entrada e apurar atos individuais. Quando toma a origem de toda uma família como prova antecipada de culpa, porém, abandona esse dever de examinar os fatos. A preocupação com a segurança não autoriza atribuir a quem foge da violência a responsabilidade pela violência de que foge. Também uma cultura segura de seus valores democráticos pode abrir espaço a outras línguas e costumes sem renunciar a eles.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "A Constituição brasileira põe os direitos humanos, a cooperação entre os povos e o repúdio ao racismo entre os princípios de nossas relações internacionais. Isso nos compromete a receber pedidos de proteção, dar-lhes exame e assegurar condições de reconstrução da vida. Como observa a pesquisadora Cindy Huang, a assistência inicial pode se converter em participação econômica. Uma criança que consegue estudar e um adulto que consegue trabalhar passam a integrar a comunidade que os acolheu.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Convidamos a Hungria e os demais Estados aqui representados a negociar recursos para documentação, ensino da língua local e apoio aos municípios que recebem essas famílias. É com responsabilidades partilhadas que se protege quem chega e quem acolhe. Obrigado.",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "A fala se dirige à representação húngara e responde separadamente às objeções de segurança e identidade cultural, respeitando o registro diplomático da simulação."
+        },
+        {
+          "texto": "Os princípios constitucionais e a análise de Cindy Huang sustentam uma proposta negociável de cooperação. A conclusão oferece ao plenário uma providência comum."
+        }
+      ]
+    },
+    "after": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Senhora presidente, senhor delegado da Hungria, demais delegações, o Brasil pede a palavra. A delegação húngara nos convida a enxergar na chegada de refugiados um risco à segurança e à identidade de quem recebe. Permitam-me começar pela pessoa que está à porta. Ela deixou para trás justamente o Estado que deveria protegê-la, porque está em perigo ou sofre perseguição. Se todos os demais países responderem que a sua segurança depende de ela permanecer do lado de fora, quem responderá pela segurança dessa pessoa?",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cada governo tem o dever de proteger sua população. Pode identificar quem pede entrada e apurar atos individuais. Quando toma a origem de toda uma família como prova antecipada de culpa, porém, abandona esse dever de examinar os fatos. A preocupação com a segurança não autoriza atribuir a quem foge da violência a responsabilidade pela violência de que foge. Também uma cultura segura de seus valores democráticos pode abrir espaço a outras línguas e costumes sem renunciar a eles.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "No Brasil, a prevalência dos direitos humanos, a cooperação entre os povos e o repúdio ao racismo orientam nossas relações internacionais. São compromissos que têm de valer também para quem chega sem documentos de seu país. Senhora presidente, nossa delegação propõe começar por uma providência concreta: reconhecer qualificações profissionais para que uma pessoa possa voltar a exercer seu ofício. Cindy Huang mostra que o gasto inicial com acolhimento pode retornar à sociedade que o assume. Mas a professora deve receber proteção mesmo antes de voltar a lecionar. O direito de uma refugiada não depende de quanto ela poderá pagar em impostos.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Convidamos a Hungria e os demais Estados aqui representados a negociar recursos para documentação, ensino da língua local e apoio aos municípios que recebem essas famílias. É com responsabilidades partilhadas que se protege quem chega e quem acolhe. Obrigado.",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "O segundo parágrafo concede à Hungria um ponto legítimo, a proteção dos habitantes, antes de distinguir apuração individual de suspeita coletiva. A réplica responde ao argumento sem desqualificar o delegado."
+        },
+        {
+          "texto": "O exemplo da professora põe a leitura de Cindy Huang em relação com o princípio constitucional. Mostra um benefício público do acolhimento e impede que a produtividade vire condição para proteção."
+        }
+      ]
+    }
+  },
+  {
+    "sourceKey": "unicamp-2024-postagem-sobre-redes-sociais-e-culturas-indigenas",
+    "before": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Ontem mostrei aqui como minha prima e eu preparamos as perguntas para uma entrevista com nossa professora. Em poucas horas, chegaram vídeos de outras escolas indígenas contando como fazem o mesmo trabalho. Adorei ouvir a mesma pergunta em línguas diferentes. Também chegaram mensagens dizendo que quem usa celular “deixou de ser indígena”. Vocês já repararam na contradição? Para convencer os outros de que não existimos hoje, é preciso vir justamente ao lugar onde estamos falando.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Entendo o entusiasmo de Kauri Waiãpi com a câmera do telefone. Ela pode mudar de mãos. Em vez de esperar que alguém visite a aldeia, escolha a imagem e a explique por nós, podemos editar, legendar, perguntar a quem aparece se concorda com a publicação e mostrar a visitantes de outros lugares as diferenças entre nossos povos. A troca de ontem teria sido impossível se todas essas escolas aparecessem na internet sob uma única fotografia antiga.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Só que a câmera muda de mãos e a plataforma continua decidindo o que vai circular. Se dezenas de ataques dão mais visibilidade a uma postagem, cabe perguntar quem lucra com a minha exposição e quem passa a madrugada excluindo ameaças. Defendo regras públicas que obriguem as redes a receber denúncias, explicar suas decisões e oferecer recurso a quem teve a fala removida. Isso nos protege da ameaça e também de perder uma publicação legítima por decisão automática.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Quem chegou pelos vídeos das escolas, deixe uma pergunta para a nossa próxima conversa. Quem administra a plataforma também está convidado: conte em quanto tempo uma denúncia de ameaça escrita em uma língua indígena recebe uma resposta humana.",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "O post se dirige a seguidores reais da situação proposta e recupera uma interação anterior para mostrar o valor cultural da rede."
+        },
+        {
+          "texto": "A defesa da regulamentação especifica denúncia, explicação e recurso. A pergunta final acrescenta uma dificuldade de moderação ligada à diversidade linguística."
+        }
+      ]
+    },
+    "after": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Ontem mostrei aqui como minha prima e eu preparamos as perguntas para uma entrevista com nossa professora. Em poucas horas, chegaram vídeos de outras escolas indígenas contando como fazem o mesmo trabalho. Adorei ouvir a mesma pergunta em línguas diferentes. Também chegaram mensagens dizendo que quem usa celular “deixou de ser indígena”. Vocês já repararam na contradição? Para convencer os outros de que não existimos hoje, é preciso vir justamente ao lugar onde estamos falando.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Entendo o entusiasmo de Kauri Waiãpi com a câmera do telefone. Ela pode mudar de mãos. Em vez de esperar que alguém visite a aldeia, escolha a imagem e a explique por nós, podemos editar, legendar, perguntar a quem aparece se concorda com a publicação e mostrar a visitantes de outros lugares as diferenças entre nossos povos. A troca de ontem teria sido impossível se todas essas escolas aparecessem na internet sob uma única fotografia antiga.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Só que a câmera muda de mãos e o botão de denúncia continua nas mãos da plataforma. Já aconteceu com vocês? A gente envia a ameaça e recebe uma resposta automática que nem parece ter lido a mensagem. É por isso que defendo regras para as redes: que uma denúncia possa ser examinada por alguém que entenda o que foi escrito e que tanto a pessoa ameaçada quanto quem teve uma publicação retirada saibam como pedir revisão. Ter um canal próprio não adianta muito se, para continuar falando nele, a gente precisa passar a madrugada inteira vigiando a porta.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Quem chegou pelos vídeos das escolas, deixe uma pergunta para a nossa próxima conversa. Quem administra a plataforma também está convidado: conte em quanto tempo uma denúncia de ameaça escrita em uma língua indígena recebe uma resposta humana.",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "A pergunta dirigida a quem acompanha o perfil transforma a regulamentação em matéria de conversa da rede. O mecanismo de revisão proposto protege as pessoas ameaçadas e as publicações legítimas."
+        },
+        {
+          "texto": "Compare a câmera que muda de mãos com o botão que continua sob controle da plataforma. A mesma imagem explica por que autonomia para publicar e regras públicas de moderação se complementam."
+        }
+      ]
+    }
+  },
+  {
+    "sourceKey": "unicamp-2025-apresentacao-de-projeto-de-lei-sobre-paridade-no-congresso",
+    "before": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Senhoras e senhores parlamentares, o coletivo de defesa da igualdade de gênero que represento apresenta à Câmara este projeto de iniciativa popular para estabelecer a paridade entre mulheres e homens nas cadeiras do Congresso Nacional. As assinaturas que nos trouxeram até esta tribuna pedem uma mudança no lugar onde se escolhe o que entrará em votação. Quem raramente participa da definição da pauta corre o risco de só conhecer uma lei quando já precisa viver sob suas consequências.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "O levantamento Elas no Congresso, da revista AzMina, atribuiu a parlamentares homens a autoria principal de 74% dos projetos avaliados como desfavoráveis aos direitos das mulheres. Seria equivocado deduzir daí que todo homem vota de uma maneira ou toda mulher de outra. O dado expõe um problema institucional: um grupo que ocupa a maioria dos lugares dispõe de mais oportunidades de formular o problema e definir as alternativas que o plenário discutirá. Quem fará perguntas sobre a vida de uma menina vítima de violência quando se discute a pena por interromper uma gravidez?",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "A reserva de candidaturas foi um passo, mas o registro de nomes que nem sequer receberam votos mostrou a distância entre preencher uma lista e disputar uma cadeira com recursos e apoio partidário. Ao propor igualdade nas cadeiras, queremos que mulheres de diferentes trajetórias tenham condições reais de influir na fiscalização do orçamento, nas políticas de segurança e em todos os assuntos da República.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "A experiência mexicana de ampliar a paridade mostra que a composição do poder pode ser objeto de decisão democrática. Solicitamos a tramitação e o debate público deste projeto. É à cidadania que devemos uma Câmara em que seja tão possível a uma mulher escrever a lei quanto ser alcançada por ela.",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "O coletivo apresenta um projeto de iniciativa popular ao plenário e explica a diferença entre a cota de candidaturas e a paridade das cadeiras."
+        },
+        {
+          "texto": "O texto interpreta corretamente o denominador dos 74% e evita atribuir um voto uniforme às mulheres. A comparação mexicana dá apoio à viabilidade política do pedido."
+        }
+      ]
+    },
+    "after": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Senhoras e senhores parlamentares, o coletivo de defesa da igualdade de gênero que represento apresenta à Câmara este projeto de iniciativa popular para estabelecer a paridade entre mulheres e homens nas cadeiras do Congresso Nacional. As assinaturas que nos trouxeram até esta tribuna pedem uma mudança no lugar onde se escolhe o que entrará em votação. Quem raramente participa da definição da pauta corre o risco de só conhecer uma lei quando já precisa viver sob suas consequências.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "O levantamento Elas no Congresso, da revista AzMina, atribuiu a parlamentares homens a autoria principal de 74% dos projetos avaliados como desfavoráveis aos direitos das mulheres. Seria equivocado deduzir daí que todo homem vota de uma maneira ou toda mulher de outra. O dado expõe um problema institucional: um grupo que ocupa a maioria dos lugares dispõe de mais oportunidades de formular o problema e definir as alternativas que o plenário discutirá. Quem fará perguntas sobre a vida de uma menina vítima de violência quando se discute a pena por interromper uma gravidez?",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "A reserva de candidaturas foi um passo, mas o registro de nomes que nem sequer receberam votos mostrou a distância entre preencher uma lista e disputar uma cadeira com recursos e apoio partidário. Ao propor igualdade nas cadeiras, queremos que mulheres de diferentes trajetórias tenham condições reais de influir na fiscalização do orçamento, nas políticas de segurança e em todos os assuntos da República.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "A experiência mexicana ajuda a responder a quem nos pede que esperemos a mudança vir sozinha. O texto da coletânea relata que mulheres já eleitas participaram da ampliação da paridade a outros poderes. Ocupar uma cadeira permite acompanhar uma proposta, cobrar que entre em votação e negociar sua aprovação. É essa possibilidade de decidir, além da possibilidade de concorrer, que submetemos hoje às senhoras e aos senhores. Solicitamos a abertura do debate sobre o nosso projeto.",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "No segundo parágrafo, a estatística dos 74% é circunscrita aos projetos analisados e à autoria principal. Apagar esses limites mudaria o sentido do dado."
+        },
+        {
+          "texto": "O exemplo do México volta ao verbo “decidir”: mostra uma consequência observável da presença de mulheres no Legislativo e dá fundamento ao pedido final à Câmara."
+        }
+      ]
+    }
+  },
+  {
+    "sourceKey": "unicamp-2025-carta-sobre-justica-climatica",
+    "before": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Aos leitores deste jornal e às autoridades municipais, nós, estudantes do grêmio, escrevemos porque, depois da última enchente, duas colegas demoraram semanas a voltar à escola. Uma família conseguiu pagar aluguel fora do bairro no dia seguinte. A outra precisou esperar a água baixar para resgatar documentos, limpar a casa e descobrir quais livros ainda podiam ser usados. O nível do rio fora o mesmo nas duas portas. O tempo de recuperação foi muito diferente.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Essa distância ajuda a entender a justiça climática. Quem tem menos renda encontra moradia sobretudo onde o solo é mais barato e o saneamento é precário. Tem menos meios de sair durante a emergência e perde uma parte maior do que possui quando a água entra. E os grupos mais expostos muitas vezes contribuíram menos para as emissões que aquecem o planeta. Cobrar de cada família que resolva sozinha a adaptação ao clima repete, na distribuição do socorro, a desigualdade anterior ao desastre.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "É urgente discutir isso agora porque uma verba para drenagem, uma rota de retirada ou a escolha do terreno de uma escola se decidem muito antes da chuva seguinte. Se apenas as ruas do centro aparecem nas reuniões, nossas colegas continuarão invisíveis até o dia em que uma fotografia da enchente chegar ao jornal.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Convidamos os leitores a levar à próxima audiência do orçamento os nomes das ruas isoladas, das escolas sem passagem segura e dos locais sem abrigo acessível. Pedimos à prefeitura que publique as obras, os prazos e os critérios de prioridade para cada bairro. Queremos cobrar prevenção enquanto todos ainda conseguem chegar à reunião de pés secos. Grêmio estudantil.",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "A leitura pública se justifica pela comparação de duas famílias expostas à mesma enchente. Essa diferença torna compreensível o conceito de justiça climática."
+        },
+        {
+          "texto": "O calendário do orçamento demonstra a urgência. A carta termina com convites distintos aos leitores e à prefeitura, mantendo a voz coletiva do grêmio."
+        }
+      ]
+    },
+    "after": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Aos leitores deste jornal e às autoridades municipais, nós, estudantes do grêmio, escrevemos porque, depois da última enchente, duas colegas demoraram semanas a voltar à escola. Uma família conseguiu pagar aluguel fora do bairro no dia seguinte. A outra precisou esperar a água baixar para resgatar documentos, limpar a casa e descobrir quais livros ainda podiam ser usados. O nível do rio fora o mesmo nas duas portas. O tempo de recuperação foi muito diferente.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Na nossa rua, os prejuízos não acabaram quando o rio voltou ao leito. Repor os livros para uma colega tomou parte do dinheiro que a família usaria no aluguel. A outra voltou à aula porque pôde morar temporariamente em outro bairro. Chamamos isso de injustiça climática: uma cheia alcança muitas casas, mas quem dispõe de menos renda tem menos escolhas para se proteger e para recomeçar. A prevenção precisa chegar primeiro justamente a quem tem menos meios próprios de se recuperar.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "É urgente discutir isso agora porque uma verba para drenagem, uma rota de retirada ou a escolha do terreno de uma escola se decidem muito antes da chuva seguinte. Se apenas as ruas do centro aparecem nas reuniões, nossas colegas continuarão invisíveis até o dia em que uma fotografia da enchente chegar ao jornal.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Convidamos os leitores a levar à próxima audiência do orçamento os nomes das ruas isoladas, das escolas sem passagem segura e dos locais sem abrigo acessível. Pedimos à prefeitura que publique as obras, os prazos e os critérios de prioridade para cada bairro. Queremos cobrar prevenção enquanto todos ainda conseguem chegar à reunião de pés secos. Grêmio estudantil.",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "O mesmo nível de água nas duas portas serve como termo de comparação. O que varia é a possibilidade de sair, recuperar os objetos e voltar a estudar."
+        },
+        {
+          "texto": "Levar à audiência os nomes das ruas isoladas dá aos leitores uma ação executável antes da próxima enchente. É isso que faz da carta uma mobilização pública."
+        }
+      ]
+    }
+  },
+  {
+    "sourceKey": "unicamp-2025-comunicado-escolar-as-familias-sobre-apostas-on-line",
+    "before": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Prezadas famílias e responsáveis, durante o intervalo desta semana encontrei estudantes do Ensino Fundamental reunidos ao redor de um celular. O que parecia um jogo entre colegas envolvia dinheiro. Alguns acompanhavam o resultado e outro esperava uma oportunidade de recuperar o valor que acabara de perder. Escrevo em nome da escola para que possamos conversar sobre o assunto com as crianças e os pré-adolescentes, inclusive com quem estava ali somente para assistir.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Esses aplicativos usam animais coloridos, sons de comemoração e imagens de atletas conhecidos. A aparência familiar pode esconder uma diferença importante: em uma aposta, o dinheiro do lanche pode desaparecer em segundos. Um vídeo que mostra apenas uma vitória omite as tentativas anteriores. Na escola, a expectativa pela rodada seguinte pode atravessar o sinal do intervalo, ocupar a atenção durante a aula e levar um aluno a pedir dinheiro emprestado ao colega. A dívida passa então a fazer parte da convivência da turma.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pedimos que conversem sobre como os anúncios chegam ao celular, verifiquem juntos se há transferências desconhecidas e expliquem por que crianças e adolescentes não podem apostar. Quem já perdeu dinheiro precisa conseguir contar o que aconteceu sem ter de escondê-lo para evitar uma humilhação. Tentar recuperar o valor com outra aposta pode aumentar tanto a perda quanto o sofrimento.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "A coordenação receberá as famílias que desejarem conversar de maneira reservada. Na próxima reunião, abriremos espaço para perguntas e apresentaremos o trabalho de leitura crítica de publicidade que será desenvolvido com as turmas. Contamos com essa parceria. Atenciosamente, a direção.",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "O comunicado identifica a observação que motivou o contato e separa as consequências no convívio escolar dos riscos financeiros e emocionais."
+        },
+        {
+          "texto": "O contraste entre um anúncio de vitória e as perdas invisíveis aproveita a coletânea para orientar as famílias. O convite à escuta preserva as crianças de exposição pública."
+        }
+      ]
+    },
+    "after": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Prezadas famílias e responsáveis, durante o intervalo desta semana encontrei estudantes do Ensino Fundamental reunidos ao redor de um celular. O que parecia um jogo entre colegas envolvia dinheiro. Alguns acompanhavam o resultado e outro esperava uma oportunidade de recuperar o valor que acabara de perder. Escrevo em nome da escola para que possamos conversar sobre o assunto com as crianças e os pré-adolescentes, inclusive com quem estava ali somente para assistir.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Esses aplicativos usam animais coloridos, sons de comemoração e imagens de atletas conhecidos. A aparência familiar pode esconder uma diferença importante: em uma aposta, o dinheiro do lanche pode desaparecer em segundos. Um vídeo que mostra apenas uma vitória omite as tentativas anteriores. Na escola, a expectativa pela rodada seguinte pode atravessar o sinal do intervalo, ocupar a atenção durante a aula e levar um aluno a pedir dinheiro emprestado ao colega. A dívida passa então a fazer parte da convivência da turma.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Conversem primeiro com quem estava olhando a tela, mesmo que seu filho diga que não fez aposta alguma. Perguntem o que apareceu quando alguém perdeu e por que a propaganda mostrava só os ganhadores. Se já houve perda, escutem a criança em particular e procurem a coordenação para combinarmos como ajudá-la. O medo de levar uma bronca na frente dos colegas pode empurrá-la para uma segunda aposta, na esperança de esconder a primeira.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "A coordenação receberá as famílias que desejarem conversar de maneira reservada. Na próxima reunião, abriremos espaço para perguntas e apresentaremos o trabalho de leitura crítica de publicidade que será desenvolvido com as turmas. Contamos com essa parceria. Atenciosamente, a direção.",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "O dinheiro do lanche e a dívida com um colega transformam o risco financeiro em uma questão de convivência escolar. Ambos derivam da cena que motivou o comunicado."
+        },
+        {
+          "texto": "O pedido às famílias começa por uma pergunta que elas podem usar em casa. A direção se apresenta como interlocutora disponível, inclusive para quem só assistiu à aposta."
+        }
+      ]
+    }
+  },
+  {
+    "sourceKey": "unicamp-2025-texto-sobre-alimentacao-e-produtos-ultraprocessados",
+    "before": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Eu soube que o cardápio da escola da minha comunidade tinha mudado antes de ler o papel na parede. Na hora do recreio reconheci o cheiro do peixe que, em casa, aprendi a limpar com minha irmã. Duas crianças perguntaram à cozinheira como ele tinha sido preparado. No dia em que ela só abriu os pacotes de salsicha, ninguém teve nada a perguntar além de quantos pedaços podia pegar.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Quando se faz a compra para muitas crianças, parece prático receber uma caixa que dura meses e exige pouco preparo. Entendo isso porque já ajudei na cozinha em dia em que faltou gente. O problema começa quando a indústria ganha com essa facilidade e nós pagamos por ela todos os dias. Se o almoço e o lanche forem quase sempre produtos com muito sal, gordura ou açúcar, haverá cada vez menos oportunidade de comer alimentos variados. O paladar também aprende com a repetição.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Li que algumas escolas do povo Arara, em Altamira, incluíram preparações como o peixe assado na folha de bananeira e o bolo de milho. O que mais me interessou foi quem pode voltar a participar dessa refeição. Para comprar o peixe, alguém precisa conhecer quem pesca, quando pode fornecê-lo e como guardá-lo. Para preparar um prato da comunidade, vale ouvir quem o faz há anos. A merenda passa a sustentar um trabalho daqui e a transmitir um saber que não cabe na lista de ingredientes.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Se eu pudesse escolher a pergunta da reportagem, perguntaria às crianças quais pratos elas aprenderam a nomear na escola. A resposta diria alguma coisa sobre a saúde delas e muito sobre quem teve lugar naquela cozinha.",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "O depoimento em primeira pessoa parte de uma experiência sensorial e explica como a frequência da merenda industrializada interfere na variedade alimentar."
+        },
+        {
+          "texto": "O exemplo das escolas Arara é atribuído ao seu povo. A reflexão sobre compras, preparo e aprendizado mostra por que a cultura alimentar é coletiva."
+        }
+      ]
+    },
+    "after": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Eu soube que o cardápio da escola da minha comunidade tinha mudado antes de ler o papel na parede. Na hora do recreio reconheci o cheiro do peixe que, em casa, aprendi a limpar com minha irmã. Duas crianças perguntaram à cozinheira como ele tinha sido preparado. No dia em que ela só abriu os pacotes de salsicha, ninguém teve nada a perguntar além de quantos pedaços podia pegar.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Quando se faz a compra para muitas crianças, parece prático receber uma caixa que dura meses e exige pouco preparo. Entendo isso porque já ajudei na cozinha em dia em que faltou gente. O problema começa quando a indústria ganha com essa facilidade e nós pagamos por ela todos os dias. Se o almoço e o lanche forem quase sempre produtos com muito sal, gordura ou açúcar, haverá cada vez menos oportunidade de comer alimentos variados. O paladar também aprende com a repetição.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Li que algumas escolas do povo Arara, em Altamira, incluíram preparações como o peixe assado na folha de bananeira e o bolo de milho. O que mais me interessou foi quem pode voltar a participar dessa refeição. Para comprar o peixe, alguém precisa conhecer quem pesca, quando pode fornecê-lo e como guardá-lo. Para preparar um prato da comunidade, vale ouvir quem o faz há anos. A merenda passa a sustentar um trabalho daqui e a transmitir um saber que não cabe na lista de ingredientes.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Depois daquele almoço, uma das crianças voltou à cozinha para perguntar se o peixe poderia ser preparado de outro jeito. A cozinheira chamou minha irmã para a conversa. Gostaria que a reportagem guardasse essa cena: com a mesma refeição, as crianças puderam variar o que comem e descobrir a quem perguntar sobre o que têm no prato. Para mim, é essa conversa que se perde quando a merenda inteira já chega pronta numa caixa.",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "Quando a narradora reconhece o cheiro antes de ver o cardápio, o debate sobre alimentação começa por uma lembrança sua, própria de um depoimento."
+        },
+        {
+          "texto": "A conversa entre criança, cozinheira e irmã concretiza a transmissão de um saber. Repare como ela retoma a primeira cena e explica o que a compra industrial pode interromper."
+        }
+      ]
+    }
+  },
+  {
+    "sourceKey": "unicamp-2026-depoimento-jornalistico-sobre-violencia-contra-mulheres-na-internet",
+    "before": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Na terceira semana em que acompanhei, como repórter deste jornal, uma comunidade virtual voltada a rapazes, apareceu a foto de uma estudante. Um dos participantes contou que a havia convidado para sair e recebera uma recusa. As primeiras respostas à publicação eram de consolo. A primeira a receber dezenas de manifestações de aprovação, entretanto, sugeria que ela precisava ser punida. Minutos depois, a própria estudante passou a receber ameaças. Vi quando um participante tentou pedir que parassem. O comentário dele foi apagado.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Na manhã seguinte conversei com a jovem, que pediu que eu não publicasse seu nome. Ela havia desistido de ir a uma aula por medo de encontrar quem a ameaçara. É o primeiro fato que desejo registrar nesta série: houve violência, e uma de suas consequências pode ser medida pela cadeira vazia numa sala de aula. Não vou reproduzir a fotografia nem as ameaças. Para contar o que se passou, é desnecessário submetê-la a uma segunda exposição.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ao preparar a reportagem, encontrei na análise do psicanalista Christian Dunker uma pista para entender aquela primeira mudança de tom. Um adolescente envergonhado pela recusa foi acolhido por gente que lhe ofereceu um culpado para o sofrimento. Ele poderia ter encontrado ali companhia para suportar uma frustração. O grupo lhe ensinou a transformar a autonomia de outra pessoa em ofensa.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "O comentário apagado mostra que havia uma disputa possível dentro daquela conversa. Pais e escolas podem ajudar rapazes a sustentá-la. À plataforma cabe interromper ameaças, acolher denúncias e prestar contas das decisões de moderação. A jovem tem o direito de voltar à aula sem que sua segurança dependa de vencer, sozinha, uma multidão.",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "A cronologia e as escolhas de apuração situam o narrador como repórter. A mudança na frequência escolar mostra uma consequência verificável da violência testemunhada."
+        },
+        {
+          "texto": "A análise de Dunker explica o recrutamento pela frustração sem justificar a misoginia. A resposta proposta combina acolhimento de jovens e responsabilidade institucional."
+        }
+      ]
+    },
+    "after": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Na terceira semana em que acompanhei, como repórter deste jornal, uma comunidade virtual voltada a rapazes, apareceu a foto de uma estudante. Um dos participantes contou que a havia convidado para sair e recebera uma recusa. As primeiras respostas à publicação eram de consolo. A primeira a receber dezenas de manifestações de aprovação, entretanto, sugeria que ela precisava ser punida. Minutos depois, a própria estudante passou a receber ameaças. Vi quando um participante tentou pedir que parassem. O comentário dele foi apagado.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Na manhã seguinte conversei com a jovem, que pediu que eu não publicasse seu nome. Ela havia desistido de ir a uma aula por medo de encontrar quem a ameaçara. É o primeiro fato que desejo registrar nesta série: houve violência, e uma de suas consequências pode ser medida pela cadeira vazia numa sala de aula. Não vou reproduzir a fotografia nem as ameaças. Para contar o que se passou, é desnecessário submetê-la a uma segunda exposição.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Na conversa, perguntei a mim mesmo em que momento um rapaz pedindo companhia para lidar com uma recusa ganhara uma plateia disposta a ameaçar alguém. Christian Dunker fala do destino que esses grupos dão ao ressentimento. Vi uma resposta concreta nas duas mensagens: a que defendia a punição continuou à vista, coberta de aprovações; a que pedia que parassem desapareceu. Quem entrasse depois encontraria uma aparente unanimidade. Foi assim que aquela página fez uma ameaça parecer a opinião de todos.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "O comentário apagado mostra que havia uma disputa possível dentro daquela conversa. Pais e escolas podem ajudar rapazes a sustentá-la. À plataforma cabe interromper ameaças, acolher denúncias e prestar contas das decisões de moderação. A jovem tem o direito de voltar à aula sem que sua segurança dependa de vencer, sozinha, uma multidão.",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "Compare as duas mensagens. O repórter pode atestar que uma continuou visível e a outra sumiu. A conclusão sobre a unanimidade aparente nasce dessa observação, sem atribuir uma intenção privada ao moderador."
+        },
+        {
+          "texto": "Ao ligar a cadeira vazia ao pedido de anonimato, o depoimento mostra tanto a consequência da ameaça quanto uma decisão de apuração. Reproduzir a postagem da agressão acrescentaria exposição à vítima."
+        }
+      ]
+    }
+  },
+  {
+    "sourceKey": "unicamp-2026-diario-de-campo-sobre-inteligencia-artificial-e-preservacao-cultural",
+    "before": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "11 de janeiro, caderno de campo. Coube a mim montar, com os dois falantes mais velhos que vieram hoje, a lista de gravações que poderíamos usar na primeira aula. Anotei em cada ficha quem falou, em que ocasião e quem seria autorizado a ouvir. A equipe da universidade trouxe o computador. As pessoas que desenvolvem o programa queriam saber se podiam iniciar a transcrição. Foi a primeira vez no projeto em que a resposta a essa pergunta dependeu de uma ficha escrita por nós.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Houve um silêncio comprido no meio da gravação de uma despedida. O sistema propôs uma palavra para preencher a pausa. Ouvi o trecho três vezes com a pessoa que havia falado. Ela se lembrava de ter parado para esperar a resposta do neto. Não faltava palavra nenhuma. Registramos o silêncio, rejeitamos a sugestão e pedimos uma alteração ao programa: uma transcrição ainda sem conferência terá de aparecer como provisória. Outra gravação foi reservada apenas à família. Vi a pessoa responsável pelo sistema retirá-la da seleção destinada à aula.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Anotei esses dois acontecimentos para lembrar o que deu certo hoje. Produzimos menos minutos de material do que estava previsto, mas conseguimos impedir que uma suposição da máquina virasse exemplo escolar e que uma lembrança familiar passasse a pertencer a todos. Agora sei que o campo “autorização” modifica o destino de um arquivo de verdade.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Quando divulgarmos os primeiros áudios liberados, jovens que moram longe poderão ouvir a mesma despedida, experimentar dizê-la e levar suas perguntas aos falantes. Outros grupos de pesquisa poderão aprender com nosso procedimento sem levar consigo as gravações reservadas. Foi para alcançar precisamente esses dois resultados que valeu a pena desacelerar.",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "As fichas, a escuta repetida e a anotação da pausa mostram o trabalho do narrador no campo e a autoridade dos falantes sobre a interpretação."
+        },
+        {
+          "texto": "O contraste entre áudio escolar e lembrança familiar demonstra um protocolo em funcionamento. O encerramento distingue benefícios para aprendizes e para outros projetos."
+        }
+      ]
+    },
+    "after": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "11 de janeiro, caderno de campo. Coube a mim montar, com os dois falantes mais velhos que vieram hoje, a lista de gravações que poderíamos usar na primeira aula. Anotei em cada ficha quem falou, em que ocasião e quem seria autorizado a ouvir. A equipe da universidade trouxe o computador. As pessoas que desenvolvem o programa queriam saber se podiam iniciar a transcrição. Foi a primeira vez no projeto em que a resposta a essa pergunta dependeu de uma ficha escrita por nós.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Houve um silêncio comprido no meio da gravação de uma despedida. O sistema propôs uma palavra para preencher a pausa. Ouvi o trecho três vezes com a pessoa que havia falado. Ela se lembrava de ter parado para esperar a resposta do neto. Não faltava palavra nenhuma. Registramos o silêncio, rejeitamos a sugestão e pedimos uma alteração ao programa: uma transcrição ainda sem conferência terá de aparecer como provisória. Outra gravação foi reservada apenas à família. Vi a pessoa responsável pelo sistema retirá-la da seleção destinada à aula.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Anotei esses dois acontecimentos para lembrar o que deu certo hoje. Produzimos menos minutos de material do que estava previsto, mas conseguimos impedir que uma suposição da máquina virasse exemplo escolar e que uma lembrança familiar passasse a pertencer a todos. Agora sei que o campo “autorização” modifica o destino de um arquivo de verdade.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Deixei para a equipe de amanhã dois registros. Na pasta da escola ficou a despedida que poderemos ouvir com as crianças, inclusive a pausa em que o neto teria a vez de falar. Na ficha de circulação restrita anotei só quem pode autorizar uma nova consulta. Quando o acervo for apresentado, outros pesquisadores poderão conhecer esse modo de decidir sem precisar ouvir o áudio que a família guardou. Hoje aprendi que também se preserva uma língua respeitando a pessoa que prefere não falar em público.",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "A pausa que o programa preenche indevidamente permite acompanhar observação, hipótese e correção em sequência. O diário registra como se chegou à interpretação."
+        },
+        {
+          "texto": "As duas fichas finais distinguem o que a equipe pode divulgar daquilo que pode ensinar sobre o próprio método. Assim o benefício da pesquisa ultrapassa o grupo sem tornar todo o material público."
+        }
+      ]
+    }
+  },
+  {
+    "sourceKey": "unicamp-2026-manifesto-por-participacao-indigena-na-criacao-de-inteligencia-artificial",
+    "before": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Nós, jovens indígenas que escrevemos a esta revista, reivindicamos um lugar nas equipes que decidem como será desenvolvida a inteligência artificial generativa em nosso estado. Esperar pelo dia do lançamento para nos convidar a testar um aplicativo significa entregar a outros a decisão anterior e decisiva: para quem e para quê ele foi feito?",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Vemos o que essa tecnologia pode oferecer. Uma professora com poucas gravações autorizadas de determinada língua pode preparar exercícios de escuta apoiados na transcrição automática e fazer as correções com as crianças e os falantes mais velhos. Seu trabalho alcançará alunos que moram longe. A utilidade social do sistema, nesse caso, depende de algo que ele sozinho não sabe fazer: distinguir o que pode circular na escola daquilo que deve permanecer numa roda de conversa.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "A crítica de Anápuàka Tupinambá Hãhãhãe aos aplicativos de ensino de línguas indígenas toca nesse ponto. Uma empresa pode apresentar como preservação o ato de recolher vozes, misturar variedades e vender a terceiros o acesso a tudo o que reuniu. Uma frase inventada pela máquina, se aparecer entre exemplos verdadeiros, poderá ser tomada como palavra dos mais velhos. A comunidade passará a corrigir um retrato de si que nunca autorizou.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Exigimos que cada povo possa decidir se participa, quais materiais serão usados e quem terá acesso a eles. Que os termos estejam disponíveis também na língua dos participantes, que haja remuneração pelo trabalho de revisão e que a retirada de um registro possa ser solicitada e acompanhada. Convidamos universidades e financiadores a condicionar recursos a essas decisões. Há futuro para a tecnologia que nos ajuda a ensinar. Sua primeira lição precisa ser ouvir. Coletivo de jovens indígenas.",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "O manifesto combina autoria coletiva, reivindicação pública e destinatários capazes de agir. A aplicação escolar exemplifica um benefício social antes da denúncia dos riscos."
+        },
+        {
+          "texto": "As medidas de consentimento, revisão, remuneração e retirada transformam soberania sobre dados em decisões identificáveis ao longo do projeto."
+        }
+      ]
+    },
+    "after": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Nós, jovens indígenas que escrevemos a esta revista, reivindicamos um lugar nas equipes que decidem como será desenvolvida a inteligência artificial generativa em nosso estado. Esperar pelo dia do lançamento para nos convidar a testar um aplicativo significa entregar a outros a decisão anterior e decisiva: para quem e para quê ele foi feito?",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Vemos o que essa tecnologia pode oferecer. Uma professora com poucas gravações autorizadas de determinada língua pode preparar exercícios de escuta apoiados na transcrição automática e fazer as correções com as crianças e os falantes mais velhos. Seu trabalho alcançará alunos que moram longe. A utilidade social do sistema, nesse caso, depende de algo que ele sozinho não sabe fazer: distinguir o que pode circular na escola daquilo que deve permanecer numa roda de conversa.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "A crítica de Anápuàka Tupinambá Hãhãhãe aos aplicativos de ensino de línguas indígenas toca nesse ponto. Uma empresa pode apresentar como preservação o ato de recolher vozes, misturar variedades e vender a terceiros o acesso a tudo o que reuniu. Uma frase inventada pela máquina, se aparecer entre exemplos verdadeiros, poderá ser tomada como palavra dos mais velhos. A comunidade passará a corrigir um retrato de si que nunca autorizou.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pedimos às universidades e aos financiadores que incluam as comunidades nas decisões de orçamento e de desenho do projeto, quando ainda é possível recusar um uso ou propor outro. O acordo deve dizer, em língua compreensível aos participantes, quem poderá ouvir cada gravação, quem responderá pelas correções e como retirar uma autorização. Pagar pelo trabalho dos revisores também é reconhecer sua autoridade. Quem pretende fazer uma ferramenta para as nossas escolas precisa aceitar que a primeira decisão sobre ela seja nossa.\nColetivo de jovens indígenas",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "Compare testar um aplicativo pronto, no início, com decidir seu orçamento, no fim. A distância entre essas duas ações torna visível o que o manifesto reivindica."
+        },
+        {
+          "texto": "A gravação usada em aula faz a ponte entre o valor social da IA e seus riscos. O acordo proposto responde precisamente ao problema que o exemplo apresentou."
+        }
+      ]
+    }
+  },
+  {
+    "sourceKey": "unicamp-2026-nota-de-esclarecimento-sobre-trabalho-com-carteira-assinada",
+    "before": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "O setor de Recursos Humanos tem ouvido a expressão “virar CLT” empregada como sinônimo de fracasso profissional. Consideramos importante esclarecer aos estagiários o que ela designa. Na linguagem corrente, ser celetista significa exercer um emprego regido pela Consolidação das Leis do Trabalho. O vínculo registrado define obrigações do empregado e do empregador. A sigla informa o regime de um trabalho e nada diz sobre a capacidade ou a ambição de quem o exerce.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "A consolidação aprovada em 1943 reuniu normas construídas após disputas prolongadas sobre o que um empregador poderia exigir. O Dieese recorda que, na indústria, jornadas de dez a doze horas conviviam com multas e ritmos de produção impostos pelas máquinas. Limitar o tempo de serviço deixou de ser uma negociação que cada operário precisava recomeçar, sozinho, no portão da fábrica. Um limite comum ampliou a possibilidade de organizar a vida fora do expediente.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ao longo do tempo, outros direitos vieram integrar a proteção ao emprego formal. O décimo terceiro salário tem uma consequência que alcança também quem vende ao trabalhador. Quando muitas famílias recebem essa parcela no mesmo período, parte da renda circula no comércio e na prestação de serviços. É inadequado, portanto, calcular o efeito de um direito sobre o país olhando exclusivamente a folha de despesas de uma empresa.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Os projetos profissionais de vocês podem tomar rumos diversos. Para compará-los, vale examinar quem assume os custos dos períodos sem trabalho, do descanso e da formação. O RH permanece disponível para conversar sobre essas diferenças entre estágio, emprego e trabalho autônomo. Setor de Recursos Humanos.",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "A nota define a expressão e mantém o registro de um RH que se dirige aos estagiários. O relato histórico dá finalidade aos limites de jornada."
+        },
+        {
+          "texto": "O décimo terceiro aparece como direito incorporado posteriormente. O texto examina um efeito coletivo sobre a circulação de renda sem atribuir toda a legislação trabalhista ao decreto de 1943."
+        }
+      ]
+    },
+    "after": {
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "O setor de Recursos Humanos tem ouvido a expressão “virar CLT” empregada como sinônimo de fracasso profissional. Consideramos importante esclarecer aos estagiários o que ela designa. Na linguagem corrente, ser celetista significa exercer um emprego regido pela Consolidação das Leis do Trabalho. O vínculo registrado define obrigações do empregado e do empregador. A sigla informa o regime de um trabalho e nada diz sobre a capacidade ou a ambição de quem o exerce.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "A consolidação aprovada em 1943 reuniu normas construídas após disputas prolongadas sobre o que um empregador poderia exigir. O Dieese recorda que, na indústria, jornadas de dez a doze horas conviviam com multas e ritmos de produção impostos pelas máquinas. Limitar o tempo de serviço deixou de ser uma negociação que cada operário precisava recomeçar, sozinho, no portão da fábrica. Um limite comum ampliou a possibilidade de organizar a vida fora do expediente.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ao longo do tempo, outros direitos vieram integrar a proteção ao emprego formal. O décimo terceiro salário tem uma consequência que alcança também quem vende ao trabalhador. Quando muitas famílias recebem essa parcela no mesmo período, parte da renda circula no comércio e na prestação de serviços. É inadequado, portanto, calcular o efeito de um direito sobre o país olhando exclusivamente a folha de despesas de uma empresa.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Vocês já devem ter ouvido a pergunta “quanto paga?” ao comparar duas propostas de trabalho. Acrescentem outras duas: quando eu estiver de férias, continuarei recebendo? Se o trabalho acabar antes do previsto, que proteção terei? Estágio, emprego com carteira e trabalho autônomo dão respostas diferentes. O RH pode ajudá-los a ler as condições de cada proposta. É essa comparação que permite fazer planos; chamar um colega de “CLT” como ofensa só nos impede de fazê-la.\nSetor de Recursos Humanos",
+          "role": "body"
+        }
+      ],
+      "comments": [
+        {
+          "texto": "A nota devolve a expressão usada no corredor aos estagiários em forma de perguntas que eles podem fazer ao examinar uma proposta. Isso dá utilidade ao esclarecimento institucional."
+        },
+        {
+          "texto": "O segundo parágrafo situa a consolidação em 1943. A abertura do seguinte, “Ao longo do tempo”, impede que o leitor atribua o décimo terceiro ao mesmo momento."
+        }
+      ]
+    }
+  }
+]

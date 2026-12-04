@@ -1,0 +1,144 @@
+{
+  "exam": {
+    "sourceKey": "uem-pas-2021-etapa-1",
+    "institutionSlug": "uem",
+    "year": 2021,
+    "phase": "Etapa 1",
+    "booklet": "Etapa 1 · Gabarito 1",
+    "title": "PAS/UEM 2021 · Etapa 1 · Gabarito 1",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uem.br/provas/pas21/E1.pdf",
+    "answerUrl": "https://www.vestibular.uem.br/provas/pas21/pasdef.pdf",
+    "questionCount": 1,
+    "metadata": {
+      "totalOriginal": 40,
+      "originalQuestionCount": 40,
+      "originalFormat": "Somatória",
+      "officialKeyVersion": "Gabarito Definitivo",
+      "sourceIndexUrl": "https://cvu.uem.br/provas-gabaritos.html",
+      "sourceSha256": "a5507f43d81e80eea694a4da30b7e747c5676a09e7a1bf1bc16bdd890fe602d4",
+      "includedNumbers": [
+        5
+      ],
+      "candidateQuestionCount": 40
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uem-pas-2021-etapa-1--5",
+      "examSourceKey": "uem-pas-2021-etapa-1",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "page": 6,
+      "sourceUrl": "https://www.vestibular.uem.br/provas/pas21/E1.pdf",
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "No século XV, as Grandes Navegações viabilizaram o projeto expansionista europeu que culminou com a conquista de novas terras, a ampliação da área comercial no território europeu e os avanços tecnológicos na arte de navegar. Sobre as características desse fenômeno histórico, assinale o que for correto. A precoce centralização política de Portugal, a boa localização geográfica dos portos voltados para o Atlântico e o desenvolvimento de técnicas de navegação contribuíram para o pioneirismo português nos oceanos. As caravelas eram embarcações inapropriadas à navegação oceânica, devido a sua grande estrutura e ao seu peso, características que as tornavam muito lentas e, por isso, menos requisitadas do que os demais tipos de navios existentes no período. Os portugueses aperfeiçoaram as técnicas disponíveis para a navegação oceânica de longo curso, difundiram o uso da bússola, desenvolveram o quadrante e aprimoraram o astrolábio. Na segunda metade do século XV, os planos expansionistas portugueses pelos mares levaram à conquista da cidade de Ceuta, localizada no continente asiático. Apesar de inexpressiva do ponto de vista comercial, serviu para Portugal se estabelecer na região e contatar outros povos. Dentre os avanços tecnológicos do período de expansão marítima, o desenvolvimento dos mapas foi uma importante ferramenta de orientação e de identificação de elementos físicos, humanos, econômicos, associados ao espaço geográfico explorado.",
+      "metadata": {
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "parts": [],
+        "why": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A centralização política portuguesa, a localização atlântica dos portos e o desenvolvimento das técnicas náuticas contribuíram para a navegação de longo curso (01 e 04). Mapas permitiam registrar rotas, recursos e características das regiões exploradas (16)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O 02 apresenta a caravela como inadequada à navegação oceânica, invertendo o papel prático dessa embarcação. Ceuta fica no norte da África e sua conquista portuguesa ocorreu em 1415, na primeira metade do século XV; o 08 erra a localização e a cronologia."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A soma das proposições indicadas na grade definitiva é 01 + 04 + 16 = 21."
+          }
+        ],
+        "sourceProvider": "CVU/UEM · Gabarito Definitivo",
+        "sourceUrl": "https://www.vestibular.uem.br/provas/pas21/pasdef.pdf",
+        "sourcePage": 1
+      },
+      "context": null,
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "question",
+          "text": "No século XV, as Grandes Navegações viabilizaram o projeto expansionista europeu que culminou com a conquista de novas terras, a ampliação da área comercial no território europeu e os avanços tecnológicos na arte de navegar. Sobre as características desse fenômeno histórico, assinale o que for correto."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A precoce centralização política de Portugal, a boa localização geográfica dos portos voltados para o Atlântico e o desenvolvimento de técnicas de navegação contribuíram para o pioneirismo português nos oceanos."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "As caravelas eram embarcações inapropriadas à navegação oceânica, devido a sua grande estrutura e ao seu peso, características que as tornavam muito lentas e, por isso, menos requisitadas do que os demais tipos de navios existentes no período."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Os portugueses aperfeiçoaram as técnicas disponíveis para a navegação oceânica de longo curso, difundiram o uso da bússola, desenvolveram o quadrante e aprimoraram o astrolábio."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Na segunda metade do século XV, os planos expansionistas portugueses pelos mares levaram à conquista da cidade de Ceuta, localizada no continente asiático. Apesar de inexpressiva do ponto de vista comercial, serviu para Portugal se estabelecer na região e contatar outros povos."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Dentre os avanços tecnológicos do período de expansão marítima, o desenvolvimento dos mapas foi uma importante ferramenta de orientação e de identificação de elementos físicos, humanos, econômicos, associados ao espaço geográfico explorado."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [],
+      "answer": "21 (01 + 04 + 16)."
+    }
+  ]
+}

@@ -1,0 +1,786 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2015-exame-discursivo-biologia",
+    "institutionSlug": "uerj",
+    "year": 2015,
+    "phase": "2ª fase",
+    "booklet": "Biologia",
+    "kind": "vestibular",
+    "title": "UERJ 2015 · Exame Discursivo · Biologia",
+    "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Biologia.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Biologia.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "questionCount": 10,
+      "originalQuestionCount": 10,
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+      "coverage": "Caderno integral de Biologia, questões 01 a 10.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2015-discursivo-biologia-01",
+      "examSourceKey": "uerj-2015-exame-discursivo-biologia",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual o principal polissacarídeo estrutural da parede vegetal e qual monossacarídeo o constitui? Dê duas funções da parede."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Esquema e descrição de células vegetais no caderno. Consulte o material na página 3 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Biologia.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "A parede celular das plantas Qual o principal polissacarídeo estrutural da parede vegetal e qual monossacarídeo o constitui? Dê duas funções da parede.",
+      "answer": "Celulose, formada por glicose. A parede sustenta a célula e resiste à expansão excessiva por entrada de água, além de oferecer proteção mecânica.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Biologia.pdf",
+      "page": 3,
+      "metadata": {
+        "topic": "A parede celular das plantas",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 3,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Biologia.pdf",
+        "originalNumber": 1,
+        "institution": "UERJ",
+        "edition": 2015,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A parede celular das plantas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As fibras funcionam como estrutura externa à membrana e ajudam a manter forma e turgor."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Biologia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-discursivo-biologia-02",
+      "examSourceKey": "uerj-2015-exame-discursivo-biologia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que nível dispõe da maior energia na base da teia? Identifique-o pela letra e justifique. Quem recicla matéria orgânica e com que letra aparece?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Diagrama de relações tróficas A a F na questão. Consulte o material na página 4 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Biologia.pdf#page=4",
+          "page": 4,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Energia e reciclagem na teia Que nível dispõe da maior energia na base da teia? Identifique-o pela letra e justifique. Quem recicla matéria orgânica e com que letra aparece?",
+      "answer": "Produtores, A, que incorporam energia luminosa. Decompositores, F, que degradam restos orgânicos e devolvem materiais aos ciclos biogeoquímicos.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Biologia.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "Energia e reciclagem na teia",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 4,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Biologia.pdf",
+        "originalNumber": 2,
+        "institution": "UERJ",
+        "edition": 2015,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Energia e reciclagem na teia",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na transferência entre níveis, parte da energia se dissipa como calor. A matéria pode retornar a formas reutilizáveis, diferentemente da energia."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Biologia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-discursivo-biologia-03",
+      "examSourceKey": "uerj-2015-exame-discursivo-biologia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que células secretam a maior parte da leptina e onde ela age no sistema nervoso? Dê dois efeitos relevantes ao balanço energético."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Enunciado sobre o sinal hormonal relacionado aos estoques de gordura. Consulte o material na página 5 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Biologia.pdf#page=5",
+          "page": 5,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Leptina e balanço energético Que células secretam a maior parte da leptina e onde ela age no sistema nervoso? Dê dois efeitos relevantes ao balanço energético.",
+      "answer": "Adipócitos; receptores no hipotálamo. Pode reduzir o apetite e favorecer aumento da termogênese ou do gasto energético.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Biologia.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Leptina e balanço energético",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 5,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Biologia.pdf",
+        "originalNumber": 3,
+        "institution": "UERJ",
+        "edition": 2015,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Leptina e balanço energético",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O sinal leva ao sistema nervoso informação sobre reservas. A questão trata da fisiologia do hormônio, não de uma intervenção clínica para perda de peso."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Biologia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-discursivo-biologia-04",
+      "examSourceKey": "uerj-2015-exame-discursivo-biologia",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Identifique o padrão de dominância e sua associação cromossômica. Que dois traços do diagrama apoiam essa conclusão?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Heredograma de uma síndrome, com gerações e indivíduos afetados assinalados na prova. Consulte o material na página 6 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Biologia.pdf#page=6",
+          "page": 6,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Um padrão no heredograma Identifique o padrão de dominância e sua associação cromossômica. Que dois traços do diagrama apoiam essa conclusão?",
+      "answer": "Recessiva ligada ao X. No heredograma há intervalos de gerações sem afetados e os indivíduos assinalados como afetados são homens.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Biologia.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "Um padrão no heredograma",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 6,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Biologia.pdf",
+        "originalNumber": 4,
+        "institution": "UERJ",
+        "edition": 2015,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "leitura de evidência visual",
+            "conceito ou informação explícita"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Um padrão no heredograma",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A interpretação combina a distribuição entre sexos e a transmissão por pessoas sem manifestação. Um desses indícios isolado não comprova a localização de qualquer gene."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Biologia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-discursivo-biologia-05",
+      "examSourceKey": "uerj-2015-exame-discursivo-biologia",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quais os percentuais de guanina e timina? Justifique."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Molécula de DNA de fita dupla com 16% de citosina. Consulte o material na página 7 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Biologia.pdf#page=7",
+          "page": 7,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Percentuais de bases Quais os percentuais de guanina e timina? Justifique.",
+      "answer": "Guanina 16%; timina 34%.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Biologia.pdf",
+      "page": 7,
+      "metadata": {
+        "topic": "Percentuais de bases",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 7,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Biologia.pdf",
+        "originalNumber": 5,
+        "institution": "UERJ",
+        "edition": 2015,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Percentuais de bases",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "G e C se pareiam em proporções iguais. Restam 68% para A e T, que também se distribuem em partes iguais."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Biologia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-discursivo-biologia-06",
+      "examSourceKey": "uerj-2015-exame-discursivo-biologia",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em que ambiente ele é comum e por quê? Identifique a etapa meiótica no esquema e justifique."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Diagrama do ciclo de um vegetal cuja fase gametofítica é dominante. Consulte o material na página 8 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Biologia.pdf#page=8",
+          "page": 8,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Gametófito e esporófito Em que ambiente ele é comum e por quê? Identifique a etapa meiótica no esquema e justifique.",
+      "answer": "Em locais úmidos, como ocorre com musgos, que precisam de água para o encontro dos gametas. A etapa B forma esporos haploides a partir do esporófito diploide.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Biologia.pdf",
+      "page": 8,
+      "metadata": {
+        "topic": "Gametófito e esporófito",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 8,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Biologia.pdf",
+        "originalNumber": 6,
+        "institution": "UERJ",
+        "edition": 2015,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Gametófito e esporófito",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A mudança de ploidia identifica a meiose. Nas briófitas os gametas são formados pelo gametófito, já haploide."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Biologia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-discursivo-biologia-07",
+      "examSourceKey": "uerj-2015-exame-discursivo-biologia",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Por que a reprodução sexuada pode ser vantajosa na presença de parasitas e a assexuada pode voltar a ser favorecida em outro período?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Situação ecológica sobre alternância de modos de reprodução em caramujos. Consulte o material na página 9 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Biologia.pdf#page=9",
+          "page": 9,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Reprodução de caramujos e parasitismo Por que a reprodução sexuada pode ser vantajosa na presença de parasitas e a assexuada pode voltar a ser favorecida em outro período?",
+      "answer": "A reprodução sexuada amplia a variabilidade dos descendentes e aumenta a chance de que alguns resistam. Sem aquela pressão, a reprodução assexuada pode elevar mais rapidamente o número de indivíduos.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Biologia.pdf",
+      "page": 9,
+      "metadata": {
+        "topic": "Reprodução de caramujos e parasitismo",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 9,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Biologia.pdf",
+        "originalNumber": 7,
+        "institution": "UERJ",
+        "edition": 2015,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Reprodução de caramujos e parasitismo",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O ambiente muda o balanço entre diversidade herdável e velocidade de multiplicação. Não é necessário supor que cada indivíduo escolha o modo reprodutivo visando adaptar a espécie."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Biologia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-discursivo-biologia-08",
+      "examSourceKey": "uerj-2015-exame-discursivo-biologia",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Nomeie a enzima salivar. Qual tubo deixa de ficar azulado e que combinação experimental explica o resultado?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Tabela de tubos com saliva, amido, diferentes temperaturas e pH; iodo marca o amido remanescente. Consulte o material na página 10 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Biologia.pdf#page=10",
+          "page": 10,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "O teste de amido Nomeie a enzima salivar. Qual tubo deixa de ficar azulado e que combinação experimental explica o resultado?",
+      "answer": "Amilase salivar ou ptialina. O tubo 1 combina pH próximo do neutro e 37 °C, permitindo a digestão do amido nas condições do exercício.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Biologia.pdf",
+      "page": 10,
+      "metadata": {
+        "topic": "O teste de amido",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 10,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Biologia.pdf",
+        "originalNumber": 8,
+        "institution": "UERJ",
+        "edition": 2015,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "O teste de amido",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Se a enzima hidrolisou o substrato, o iodo não produz a mesma coloração azul. As demais condições limitam fortemente a atividade."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Biologia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-discursivo-biologia-09",
+      "examSourceKey": "uerj-2015-exame-discursivo-biologia",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A que filo pertence esse animal? Que processo as setas marcam e por que ele importa?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Curva em degraus das dimensões de um animal, com setas nos saltos de tamanho. Consulte o material na página 11 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Biologia.pdf#page=11",
+          "page": 11,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Crescimento em degraus A que filo pertence esse animal? Que processo as setas marcam e por que ele importa?",
+      "answer": "Artrópodes. As setas marcam muda ou ecdise: a troca do exoesqueleto permite a expansão antes de o novo revestimento endurecer.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Biologia.pdf",
+      "page": 11,
+      "metadata": {
+        "topic": "Crescimento em degraus",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 11,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Biologia.pdf",
+        "originalNumber": 9,
+        "institution": "UERJ",
+        "edition": 2015,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["leitura de evidência visual"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Crescimento em degraus",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A limitação física da cutícula explica o crescimento externo descontínuo, característico do gráfico."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Biologia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-discursivo-biologia-10",
+      "examSourceKey": "uerj-2015-exame-discursivo-biologia",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Explique a relação entre tamanho e perda de calor, indique qual animal precisa alimentar-se mais continuamente e selecione a curva de resposta ao frio."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Gráficos comparando mamíferos de diferentes massas e respostas a temperaturas ambientais. Consulte o material na página 12 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Biologia.pdf#page=12",
+          "page": 12,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Taxa metabólica e tamanho corporal Explique a relação entre tamanho e perda de calor, indique qual animal precisa alimentar-se mais continuamente e selecione a curva de resposta ao frio.",
+      "answer": "Animais menores têm maior relação superfície/volume e perdem mais calor proporcionalmente. O musaranho precisa repor energia com frequência. A curva B mostra aumento da taxa metabólica no frio.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Biologia.pdf",
+      "page": 12,
+      "metadata": {
+        "topic": "Taxa metabólica e tamanho corporal",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 12,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Biologia.pdf",
+        "originalNumber": 10,
+        "institution": "UERJ",
+        "edition": 2015,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Taxa metabólica e tamanho corporal",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Nos mamíferos, manter o corpo aquecido exige gasto adicional quando o ambiente esfria. Não confunda taxa metabólica por massa com gasto total do organismo."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Biologia.pdf"
+      }
+    }
+  ]
+}

@@ -1,0 +1,415 @@
+{
+  "exam": {
+    "sourceKey": "uel-2020-primeira-fase-tipo-1",
+    "institutionSlug": "uel",
+    "year": 2020,
+    "phase": "1ª fase",
+    "booklet": "Conhecimentos gerais · Tipo 1",
+    "title": "UEL · 2020 · 1ª fase · Conhecimentos gerais · Tipo 1",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjcyZjdkYTIzY2Q5YzVhZWI5MjQ4OTBlNWY0ZTRiYTQ5MzU1NmUwYTU4ZTljOTJiZTBmN2U2NDY4ZGYxMDlhZTVlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjhlNDg0YjEwYmRmOTcwYzE3MjIzMmNkYmVjNTg2OWQwMTE1M2U4NDliNjk0MTg4Mzk1OWNlMTYzMDFjMWMxNzA5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+    "metadata": {
+      "totalOriginal": 60,
+      "originalQuestionCount": 60,
+      "includedNumbers": [28, 42, 44],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/DivulgacaoProvasGabaritos1FaseVestibularDefinitivo/Selecao/245/Atividade/6379"
+    },
+    "questionCount": 3
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2020-primeira-fase-tipo-1--28",
+      "examSourceKey": "uel-2020-primeira-fase-tipo-1",
+      "number": 28,
+      "code": "28",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "objetiva",
+      "page": 29,
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjcyZjdkYTIzY2Q5YzVhZWI5MjQ4OTBlNWY0ZTRiYTQ5MzU1NmUwYTU4ZTljOTJiZTBmN2U2NDY4ZGYxMDlhZTVlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Em museus como o Louvre, encontram-se objetos produzidos em diversos e determinados modos de produção: utensílios, esculturas, pinturas, entre outras manifestações. Com base nos conhecimentos sobre modos de produção, no pensamento de Marx, considere as afirmativas a seguir. I. O primeiro modo de produção existente na história foi baseado na estrutura homens livres e escravos. II. Modos de produção específicos produzem superestruturas que mantêm íntima ligação com a infraestrutura. III. O modo de produção capitalista é a última estrutura produtiva de classes antes do processo de constituição da sociedade comunista. IV. Os modos de produção possuem leis próprias e existem independentemente das vontades individuais dos homens. Assinale a alternativa correta.",
+      "metadata": {
+        "originalNumber": 28,
+        "sourcePage": 29,
+        "answerSourcePage": 1,
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        },
+        "transcription": {
+          "status": "pending"
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "parts": [],
+        "why": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na concepção marxista, formas comunitárias antecedem as sociedades divididas entre escravizados e homens livres. Isso torna I falsa. As instituições jurídicas, políticas e culturais se relacionam com a organização material da produção, como afirma II."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "III situa o capitalismo no esquema histórico da teoria discutida. IV reconhece que os indivíduos encontram relações de produção já constituídas, que não podem modificar apenas por vontade pessoal. São corretas II, III e IV, alternativa E."
+          }
+        ],
+        "sourcePage": 1,
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjhlNDg0YjEwYmRmOTcwYzE3MjIzMmNkYmVjNTg2OWQwMTE1M2U4NDliNjk0MTg4Mzk1OWNlMTYzMDFjMWMxNzA5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+        "sourceProvider": "COPS / UEL · gabarito definitivo Tipo 1"
+      },
+      "context": null,
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em museus como o Louvre, encontram-se objetos produzidos em diversos e determinados modos de produção: utensílios, esculturas, pinturas, entre outras manifestações."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Com base nos conhecimentos sobre modos de produção, no pensamento de Marx, considere as afirmativas a seguir."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "I. O primeiro modo de produção existente na história foi baseado na estrutura homens livres e escravos."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "II. Modos de produção específicos produzem superestruturas que mantêm íntima ligação com a infraestrutura."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "III. O modo de produção capitalista é a última estrutura produtiva de classes antes do processo de constituição da sociedade comunista."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "IV. Os modos de produção possuem leis próprias e existem independentemente das vontades individuais dos homens."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Assinale a alternativa correta."
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Somente as afirmativas I e II são corretas."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Somente as afirmativas I e IV são corretas."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Somente as afirmativas III e IV são corretas."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Somente as afirmativas I, II e III são corretas."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Somente as afirmativas II, III e IV são corretas."
+            }
+          ]
+        }
+      ],
+      "answer": "E"
+    },
+    {
+      "sourceKey": "uel-2020-primeira-fase-tipo-1--42",
+      "examSourceKey": "uel-2020-primeira-fase-tipo-1",
+      "number": 42,
+      "code": "42",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "objetiva",
+      "page": 43,
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjcyZjdkYTIzY2Q5YzVhZWI5MjQ4OTBlNWY0ZTRiYTQ5MzU1NmUwYTU4ZTljOTJiZTBmN2U2NDY4ZGYxMDlhZTVlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "A mumificação pode ocorrer por processos artificiais ou naturais. No primeiro caso, são retiradas as vísceras e o corpo é embebido em substâncias que podem preservá-lo ao longo do tempo. No segundo, por exemplo, por motivos climáticos, a decomposição do cadáver ocorre parcial ou lentamente, de modo que, nas partes decompostas, ocorre transferência de energia pela ação de agentes decompositores. Com base nos conhecimentos sobre transferência de energia entre diferentes níveis tróficos, assinale a alternativa correta.",
+      "metadata": {
+        "originalNumber": 42,
+        "sourcePage": 43,
+        "answerSourcePage": 2,
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        },
+        "transcription": {
+          "status": "pending"
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "parts": [],
+        "why": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os produtores convertem energia luminosa em energia química. Em cada nível trófico, parte dessa energia é usada na respiração ou dissipada como calor, e parte da biomassa não é consumida ou assimilada pelo nível seguinte."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Por isso, a eficiência de transferência varia conforme os organismos e o ecossistema. A faixa de 5% a 20% apresentada na questão corresponde a D. Os decompositores atuam sobre matéria orgânica e não são a porta de entrada da energia luminosa na cadeia."
+          }
+        ],
+        "sourcePage": 2,
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjhlNDg0YjEwYmRmOTcwYzE3MjIzMmNkYmVjNTg2OWQwMTE1M2U4NDliNjk0MTg4Mzk1OWNlMTYzMDFjMWMxNzA5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+        "sourceProvider": "COPS / UEL · gabarito definitivo Tipo 1"
+      },
+      "context": null,
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A mumificação pode ocorrer por processos artificiais ou naturais. No primeiro caso, são retiradas as vísceras e o corpo é embebido em substâncias que podem preservá-lo ao longo do tempo. No segundo, por exemplo, por motivos climáticos, a decomposição do cadáver ocorre parcial ou lentamente, de modo que, nas partes decompostas, ocorre transferência de energia pela ação de agentes decompositores."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Com base nos conhecimentos sobre transferência de energia entre diferentes níveis tróficos, assinale a alternativa correta."
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Os primeiros componentes da cadeia alimentar são os consumidores, que, por possuírem muita energia armazenada, transferem a biomassa necessária para os demais seres vivos do próximo nível trófico."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A luminosidade do sol é convertida em energia e entra na biosfera por meio dos seres decompositores, os quais, durante os processos de decomposição, reciclam moléculas orgânicas em compostos inorgânicos (\\(\\mathrm{H_2O}\\), \\(\\mathrm{O_2}\\) e \\(\\mathrm{CO_2}\\))."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Quanto mais níveis tróficos uma cadeia alimentar possuir, menor será a sua dissipação energética, uma vez que as menores perdas de energia ocorrem quando a matéria orgânica é transferida de um nível trófico para outro."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A porcentagem de energia efetivamente transferida de um nível trófico para o nível seguinte varia de acordo com os organismos envolvidos na cadeia, situando-se entre 5% e 20%."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "No nível dos consumidores terciários, exemplificado por um herbívoro, considera-se a produtividade primária líquida como a quantidade total de biomassa que esse animal, efetivamente, absorve dos alimentos que ingere."
+            }
+          ]
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "sourceKey": "uel-2020-primeira-fase-tipo-1--44",
+      "examSourceKey": "uel-2020-primeira-fase-tipo-1",
+      "number": 44,
+      "code": "44",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "objetiva",
+      "page": 45,
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjcyZjdkYTIzY2Q5YzVhZWI5MjQ4OTBlNWY0ZTRiYTQ5MzU1NmUwYTU4ZTljOTJiZTBmN2U2NDY4ZGYxMDlhZTVlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Leia o texto a seguir. Esta é uma concepção de ciência que considera a abordagem crítica sua característica mais importante. Para avaliar uma teoria o cientista deve indagar se pode ser criticada - se se expõe a críticas de todos os tipos e, em caso afirmativo, se resiste a essas críticas. POPPER, Karl. Conjecturas e refutações. Trad. Sérgio Bath. Brasília: UnB, 1982. p. 284. Com base no texto e nos conhecimentos sobre a filosofia de Popper, assinale a alternativa correta.",
+      "metadata": {
+        "originalNumber": 44,
+        "sourcePage": 45,
+        "answerSourcePage": 2,
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        },
+        "transcription": {
+          "status": "pending"
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "parts": [],
+        "why": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Popper propõe que uma teoria científica possa entrar em conflito com uma observação possível. Quando uma previsão falha, a crítica e novos testes permitem rever a explicação. A alternativa C é a indicada pela banca por reunir falsificabilidade, teste e revisão."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Há uma imprecisão na redação de C: uma hipótese pode ser científica e ainda assim falsa. Ser falsificável é critério de cientificidade. Resistir aos testes fornece corroboração provisória, sem estabelecer que a teoria seja definitivamente verdadeira."
+          }
+        ],
+        "sourcePage": 2,
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjhlNDg0YjEwYmRmOTcwYzE3MjIzMmNkYmVjNTg2OWQwMTE1M2U4NDliNjk0MTg4Mzk1OWNlMTYzMDFjMWMxNzA5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+        "sourceProvider": "COPS / UEL · gabarito definitivo Tipo 1"
+      },
+      "context": null,
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Leia o texto a seguir."
+        },
+        {
+          "type": "quote",
+          "text": "Esta é uma concepção de ciência que considera a abordagem crítica sua característica mais importante. Para avaliar uma teoria o cientista deve indagar se pode ser criticada - se se expõe a críticas de todos os tipos e, em caso afirmativo, se resiste a essas críticas."
+        },
+        {
+          "type": "source",
+          "text": "POPPER, Karl. Conjecturas e refutações. Trad. Sérgio Bath. Brasília: UnB, 1982. p. 284."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Com base no texto e nos conhecimentos sobre a filosofia de Popper, assinale a alternativa correta."
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A concepção de ciência da qual fala Popper é aquela que possui o princípio de verificabilidade, com proposições rigorosas que procuram corrigir as teorias científicas."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A ciência busca alcançar o conhecimento de tipo essencial, pois ele garante a verdade de uma teoria científica, permitindo o desenvolvimento em direção à verdade objetiva visada pela ciência."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Uma teoria científica é verdadeira se suas proposições são empiricamente falsificáveis via testes, permitindo que sejam autocorrigidas e desenvolvidas na direção de uma verdade objetiva."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Os testes empíricos nas ciências humanas, tais como psicologia e sociologia, visam confirmar seu valor de cientificidade, pois suas teorias são falsificáveis."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A concepção de ciência que Popper sustenta é a passivista ou receptacular, na qual as teorias científicas são elaboradas por meio dos sentidos e o erro surge ao interferirmos nos dados obtidos da experiência."
+            }
+          ]
+        }
+      ],
+      "answer": "C"
+    }
+  ]
+}

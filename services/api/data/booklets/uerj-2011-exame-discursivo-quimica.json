@@ -1,0 +1,783 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2011-exame-discursivo-quimica",
+    "institutionSlug": "uerj",
+    "year": 2011,
+    "phase": "2ª fase",
+    "booklet": "Química",
+    "kind": "vestibular",
+    "title": "UERJ 2011 · Exame Discursivo · Química",
+    "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Quimica.pdf",
+    "answerUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Quimica.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "questionCount": 10,
+      "originalQuestionCount": 10,
+      "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2011/exame_discursivo/ed_provas_e_padroes_de_respostas.php",
+      "coverage": "Caderno integral de Química, questões 01 a 10.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2011-discursivo-quimica-01",
+      "examSourceKey": "uerj-2011-exame-discursivo-quimica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Use estritamente os valores e modos de decaimento atribuídos na tabela para calcular a massa inicial total e identificar os elementos-filhos previstos por esse modelo."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Modelo da tabela da prova: amostras de Po-208 e Ra-224 têm meias-vidas indicadas de 3 e 6 anos e emitem, respectivamente, alfa e beta menos. Após 12 anos restam 50 mg de cada. Consulte o material na página 3 do caderno.",
+          "url": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Quimica.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Meia-vida e emissão nuclear Use estritamente os valores e modos de decaimento atribuídos na tabela para calcular a massa inicial total e identificar os elementos-filhos previstos por esse modelo.",
+      "answer": "1000 mg no total. O modelo prevê Pb para a emissão alfa do polônio e Ac para a emissão beta menos atribuída ao rádio.",
+      "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Quimica.pdf",
+      "page": 3,
+      "metadata": {
+        "topic": "Meia-vida e emissão nuclear",
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2011/exame_discursivo/ed_provas_e_padroes_de_respostas.php",
+        "sourcePage": 3,
+        "answerUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Quimica.pdf",
+        "originalNumber": 1,
+        "institution": "UERJ",
+        "edition": 2011,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "leitura de evidência visual"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Meia-vida e emissão nuclear",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Quatro meias-vidas de Po exigem 50 × 16 = 800 mg iniciais, e duas de Ra, 50 × 4 = 200 mg. Alfa diminui Z em 2 e beta menos aumenta Z em 1. Os dados fornecidos para Ra-224 são hipotéticos."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Quimica.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2011-discursivo-quimica-02",
+      "examSourceKey": "uerj-2011-exame-discursivo-quimica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Identifique o metal e represente uma reação de dupla troca que produza seu carbonato e sulfato de sódio."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "O cátion monovalente do metal tem tantos elétrons quanto o hélio. Consulte o material na página 4 do caderno.",
+          "url": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Quimica.pdf#page=4",
+          "page": 4,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Camada eletrônica e dupla troca Identifique o metal e represente uma reação de dupla troca que produza seu carbonato e sulfato de sódio.",
+      "answer": "Lítio. Na₂CO₃ + Li₂SO₄ → Li₂CO₃ + Na₂SO₄.",
+      "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Quimica.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "Camada eletrônica e dupla troca",
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2011/exame_discursivo/ed_provas_e_padroes_de_respostas.php",
+        "sourcePage": 4,
+        "answerUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Quimica.pdf",
+        "originalNumber": 2,
+        "institution": "UERJ",
+        "edition": 2011,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Camada eletrônica e dupla troca",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O átomo neutro tem três elétrons. Para obter um sal neutro com o ânion carbonato de carga −2 são necessários dois íons Li⁺."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Quimica.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2011-discursivo-quimica-03",
+      "examSourceKey": "uerj-2011-exame-discursivo-quimica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quais formam entre si ligações de hidrogênio como as da água? Nomeie-as e indique a função do composto com maior caráter ácido."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Estruturas A, B, C e D no caderno. A apresenta C₆H₅CH₂OH e D apresenta CH₃ e OH em posição para no anel. Consulte o material na página 5 do caderno.",
+          "url": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Quimica.pdf#page=5",
+          "page": 5,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Interações intermoleculares Quais formam entre si ligações de hidrogênio como as da água? Nomeie-as e indique a função do composto com maior caráter ácido.",
+      "answer": "A, álcool benzílico ou fenilmetanol, e D, 4-metilfenol. O composto mais ácido pertence à função fenol.",
+      "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Quimica.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Interações intermoleculares",
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2011/exame_discursivo/ed_provas_e_padroes_de_respostas.php",
+        "sourcePage": 5,
+        "answerUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Quimica.pdf",
+        "originalNumber": 3,
+        "institution": "UERJ",
+        "edition": 2011,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Interações intermoleculares",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Ambas as moléculas têm O–H. Em D, a hidroxila está ligada diretamente ao anel e o ânion formado na dissociação tem estabilização por ressonância."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Quimica.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2011-discursivo-quimica-04",
+      "examSourceKey": "uerj-2011-exame-discursivo-quimica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Calcule a entalpia de HCHO + ½ O₂ → HCOOH pelas energias de ligação e identifique a geometria em torno do carbono do metanal."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Energias de ligação em kJ/mol: O=O 498, C–H 413, C–O 357, C=O 744 e O–H 462. Consulte o material na página 6 do caderno.",
+          "url": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Quimica.pdf#page=6",
+          "page": 6,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Oxidação do metanal Calcule a entalpia de HCHO + ½ O₂ → HCOOH pelas energias de ligação e identifique a geometria em torno do carbono do metanal.",
+      "answer": "−157 kJ/mol e geometria trigonal plana.",
+      "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Quimica.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "Oxidação do metanal",
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2011/exame_discursivo/ed_provas_e_padroes_de_respostas.php",
+        "sourcePage": 6,
+        "answerUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Quimica.pdf",
+        "originalNumber": 4,
+        "institution": "UERJ",
+        "edition": 2011,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Oxidação do metanal",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em termos líquidos desaparecem C–H e meia O=O, e aparecem C–O e O–H. A diferença é 413 + 249 − 357 − 462. Há três regiões de ligação ao redor do carbono."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Quimica.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2011-discursivo-quimica-05",
+      "examSourceKey": "uerj-2011-exame-discursivo-quimica",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Calcule o novo Kc e indique as fórmulas estruturais das moléculas apolares da equação."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Para N₂ + O₂ ⇌ 2 NO, [NO] passa de 10⁻¹³ a 10⁻⁵ mol/L. No estado inicial Kc = 5 × 10⁻³¹. Admita [N₂] e [O₂] constantes. Consulte o material na página 7 do caderno.",
+          "url": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Quimica.pdf#page=7",
+          "page": 7,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Constante de equilíbrio do NO Calcule o novo Kc e indique as fórmulas estruturais das moléculas apolares da equação.",
+      "answer": "5 × 10⁻¹⁵. As moléculas apolares são N≡N e O=O.",
+      "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Quimica.pdf",
+      "page": 7,
+      "metadata": {
+        "topic": "Constante de equilíbrio do NO",
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2011/exame_discursivo/ed_provas_e_padroes_de_respostas.php",
+        "sourcePage": 7,
+        "answerUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Quimica.pdf",
+        "originalNumber": 5,
+        "institution": "UERJ",
+        "edition": 2011,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Constante de equilíbrio do NO",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O numerador de Kc é [NO]². A concentração de NO cresce por fator 10⁸, portanto Kc cresce por fator 10¹⁶."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Quimica.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2011-discursivo-quimica-06",
+      "examSourceKey": "uerj-2011-exame-discursivo-quimica",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Calcule a velocidade média de formação do produto em g·L⁻¹·min⁻¹ e o rendimento observado do experimento pela curva."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Na curva de reação mais rápida, o metilbenzeno cai de 2,0 para 1,2 mol/L nos quatro minutos iniciais. O ácido formado tem M = 122 g/mol, em proporção 1:1. Consulte o material na página 8 do caderno.",
+          "url": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Quimica.pdf#page=8",
+          "page": 8,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Velocidade de formação de um produto Calcule a velocidade média de formação do produto em g·L⁻¹·min⁻¹ e o rendimento observado do experimento pela curva.",
+      "answer": "24,4 g·L⁻¹·min⁻¹ e 40%.",
+      "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Quimica.pdf",
+      "page": 8,
+      "metadata": {
+        "topic": "Velocidade de formação de um produto",
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2011/exame_discursivo/ed_provas_e_padroes_de_respostas.php",
+        "sourcePage": 8,
+        "answerUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Quimica.pdf",
+        "originalNumber": 6,
+        "institution": "UERJ",
+        "edition": 2011,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Velocidade de formação de um produto",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O consumo de 0,8 mol/L corresponde a 97,6 g/L de produto em quatro minutos. O patamar representa 0,8 dos 2,0 mol/L de reagente inicial."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Quimica.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2011-discursivo-quimica-07",
+      "examSourceKey": "uerj-2011-exame-discursivo-quimica",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Classifique a isomeria entre eles, identifique o que admite isomeria geométrica e conte os carbonos assimétricos produzidos pela adição de Br₂ às duas cadeias laterais."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Fórmulas de dois compostos que diferem pela posição da dupla na cadeia lateral. Consulte o material na página 9 do caderno.",
+          "url": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Quimica.pdf#page=9",
+          "page": 9,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Isomeria de eugenol e isoeugenol Classifique a isomeria entre eles, identifique o que admite isomeria geométrica e conte os carbonos assimétricos produzidos pela adição de Br₂ às duas cadeias laterais.",
+      "answer": "Isomeria de posição. O isoeugenol admite E/Z. Nos dois produtos há três centros assimétricos ao todo.",
+      "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Quimica.pdf",
+      "page": 9,
+      "metadata": {
+        "topic": "Isomeria de eugenol e isoeugenol",
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2011/exame_discursivo/ed_provas_e_padroes_de_respostas.php",
+        "sourcePage": 9,
+        "answerUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Quimica.pdf",
+        "originalNumber": 7,
+        "institution": "UERJ",
+        "edition": 2011,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Isomeria de eugenol e isoeugenol",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A dupla terminal do eugenol produz um centro quiral. Na dupla interna do isoeugenol cada carbono passa a ter quatro ligantes diferentes, originando dois centros."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Quimica.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2011-discursivo-quimica-08",
+      "examSourceKey": "uerj-2011-exame-discursivo-quimica",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Classifique a ligação na molécula e explique o contraste entre os solventes."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "O HCl conduz corrente em solução aquosa e praticamente não conduz em solução de benzeno. Consulte o material na página 10 do caderno.",
+          "url": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Quimica.pdf#page=10",
+          "page": 10,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Ligações e condutividade Classifique a ligação na molécula e explique o contraste entre os solventes.",
+      "answer": "Ligação covalente polar. Em água se formam íons H₃O⁺ e Cl⁻ móveis. No benzeno o HCl permanece predominantemente molecular.",
+      "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Quimica.pdf",
+      "page": 10,
+      "metadata": {
+        "topic": "Ligações e condutividade",
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2011/exame_discursivo/ed_provas_e_padroes_de_respostas.php",
+        "sourcePage": 10,
+        "answerUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Quimica.pdf",
+        "originalNumber": 8,
+        "institution": "UERJ",
+        "edition": 2011,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Ligações e condutividade",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A polaridade da ligação isolada não garante condução. São necessários portadores de carga livres no meio."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Quimica.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2011-discursivo-quimica-09",
+      "examSourceKey": "uerj-2011-exame-discursivo-quimica",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Calcule a massa de polímero e represente sua unidade repetitiva."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "2800 L de propeno ideal a 20 atm e 77 °C são consumidos. Use R = 0,08 L·atm·mol⁻¹·K⁻¹. Consulte o material na página 11 do caderno.",
+          "url": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Quimica.pdf#page=11",
+          "page": 11,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Polipropileno Calcule a massa de polímero e represente sua unidade repetitiva.",
+      "answer": "84 000 g. A unidade repetitiva é [–CH₂–CH(CH₃)–]ₙ.",
+      "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Quimica.pdf",
+      "page": 11,
+      "metadata": {
+        "topic": "Polipropileno",
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2011/exame_discursivo/ed_provas_e_padroes_de_respostas.php",
+        "sourcePage": 11,
+        "answerUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Quimica.pdf",
+        "originalNumber": 9,
+        "institution": "UERJ",
+        "edition": 2011,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Polipropileno",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "n = 20 × 2800/(0,08 × 350) = 2000 mol. Na poliadição, cada mol de monômero acrescenta 42 g sem perda de molécula pequena."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Quimica.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2011-discursivo-quimica-10",
+      "examSourceKey": "uerj-2011-exame-discursivo-quimica",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Determine o pH inicial segundo a hipótese de consumo estequiométrico e indique a semirreação de oxidação do metal."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Na equação do caderno, 3 mol de platina consomem ao todo 16 mol de H⁺. A solução tem 3,2 L e a massa consumida de Pt é 1,17 g, com M = 195 g/mol. Consulte o material na página 12 do caderno.",
+          "url": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Quimica.pdf#page=12",
+          "page": 12,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Oxidação da platina Determine o pH inicial segundo a hipótese de consumo estequiométrico e indique a semirreação de oxidação do metal.",
+      "answer": "pH = 2. Pt → Pt⁴⁺ + 4 e⁻.",
+      "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_Quimica.pdf",
+      "page": 12,
+      "metadata": {
+        "topic": "Oxidação da platina",
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2011/exame_discursivo/ed_provas_e_padroes_de_respostas.php",
+        "sourcePage": 12,
+        "answerUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Quimica.pdf",
+        "originalNumber": 10,
+        "institution": "UERJ",
+        "edition": 2011,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Oxidação da platina",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A massa corresponde a 0,006 mol de Pt, requerendo 0,032 mol de H⁺. Em 3,2 L a concentração é 0,010 mol/L."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_PR_Quimica.pdf"
+      }
+    }
+  ]
+}

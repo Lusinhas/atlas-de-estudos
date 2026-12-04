@@ -1,0 +1,24 @@
+{
+  "name": "@atlas/transport",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "imports": {
+    "#runtime": {
+      "workerd": "./src/worker.ts",
+      "default": "./src/browser.ts"
+    }
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "bun test ./tests"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "typescript": "7.0.2",
+    "@types/bun": "1.4.5",
+    "@cloudflare/workers-types": "5.20261129.1"
+  }
+}

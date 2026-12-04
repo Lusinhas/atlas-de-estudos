@@ -1,0 +1,143 @@
+{
+  "exam": {
+    "sourceKey": "uem-pas-2020-etapa-1",
+    "institutionSlug": "uem",
+    "year": 2020,
+    "phase": "Etapa 1",
+    "booklet": "Etapa 1 · Gabarito 1",
+    "title": "PAS/UEM 2020 · Etapa 1 · Gabarito 1",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uem.br/provas/pas20/e1.pdf",
+    "answerUrl": "https://www.vestibular.uem.br/provas/pas20/pasdef.pdf",
+    "questionCount": 1,
+    "metadata": {
+      "totalOriginal": 40,
+      "originalQuestionCount": 40,
+      "originalFormat": "Somatória",
+      "officialKeyVersion": "Gabarito Definitivo",
+      "sourceIndexUrl": "https://cvu.uem.br/provas-gabaritos.html",
+      "sourceSha256": "e3e9dcc3b20e34046f6ce595ad5e76980e3cb88d5876cf2a66a345eeceb3fde1",
+      "includedNumbers": [
+        5
+      ]
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uem-pas-2020-etapa-1--5",
+      "examSourceKey": "uem-pas-2020-etapa-1",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "page": 6,
+      "sourceUrl": "https://www.vestibular.uem.br/provas/pas20/e1.pdf",
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Na Antiguidade, a luta pelo poder e pela expansão dos territórios levou os povos a empreenderem uma série de guerras pela conquista e pela exploração de várias regiões. Sobre esses povos, assinale o que for correto. No século IV a.C., a Macedônia, situada a norte da Península Balcânica, ganhou força. Aproveitando o enfraquecimento das cidades-Estado gregas devido às constantes guerras, os macedônios, comandados por Alexandre, derrotaram os exércitos gregos. A disputa pelo domínio do Mar Mediterrâneo, entre Roma e Esparta, gerou conflitos que duraram mais de um século e ficaram conhecidos como Guerras Médicas. Durante as Guerras Púnicas, os cartagineses chegaram a atravessar Gibraltar, os Pirineus e os Alpes para atacar Roma, mas foram derrotados e obrigados a voltar para Cartago. Esparta, localizada na Península do Peloponeso, era protegida por um conjunto de montanhas cujos desfiladeiros formavam fortificações naturais. Por volta do século VII a.C., ela conquistou a região que a circundava e solidificou seu espírito guerreiro. Atenas, situada na Península Ática, apresenta relevo bastante movimentado, com colinas e montanhas entrecortadas por pequenas planícies, e solo árido e pedregoso. Mesmo com a baixa fertilidade do solo, a agricultura foi uma das bases da economia ateniense.",
+      "metadata": {
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "parts": [],
+        "why": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A grade aceita 01, 04, 08 e 16. Elas se referem à expansão macedônica, à campanha cartaginesa contra Roma, à organização territorial de Esparta e ao papel da agricultura ateniense. Na vitória macedônica de Queroneia, em 338 a.C., o rei era Filipe II e Alexandre comandou parte do exército; convém distinguir os dois papéis."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O item 02 mistura adversários e conflitos: as Guerras Médicas envolveram gregos e persas; as Guerras Púnicas, Roma e Cartago."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A soma das proposições indicadas na grade definitiva é 01 + 04 + 08 + 16 = 29."
+          }
+        ],
+        "sourceProvider": "CVU/UEM · Gabarito Definitivo",
+        "sourceUrl": "https://www.vestibular.uem.br/provas/pas20/pasdef.pdf",
+        "sourcePage": 1
+      },
+      "context": null,
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "question",
+          "text": "Na Antiguidade, a luta pelo poder e pela expansão dos territórios levou os povos a empreenderem uma série de guerras pela conquista e pela exploração de várias regiões. Sobre esses povos, assinale o que for correto."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "No século IV a.C., a Macedônia, situada a norte da Península Balcânica, ganhou força. Aproveitando o enfraquecimento das cidades-Estado gregas devido às constantes guerras, os macedônios, comandados por Alexandre, derrotaram os exércitos gregos."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A disputa pelo domínio do Mar Mediterrâneo, entre Roma e Esparta, gerou conflitos que duraram mais de um século e ficaram conhecidos como Guerras Médicas."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Durante as Guerras Púnicas, os cartagineses chegaram a atravessar Gibraltar, os Pirineus e os Alpes para atacar Roma, mas foram derrotados e obrigados a voltar para Cartago."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Esparta, localizada na Península do Peloponeso, era protegida por um conjunto de montanhas cujos desfiladeiros formavam fortificações naturais. Por volta do século VII a.C., ela conquistou a região que a circundava e solidificou seu espírito guerreiro."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Atenas, situada na Península Ática, apresenta relevo bastante movimentado, com colinas e montanhas entrecortadas por pequenas planícies, e solo árido e pedregoso. Mesmo com a baixa fertilidade do solo, a agricultura foi uma das bases da economia ateniense."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [],
+      "answer": "29 (01 + 04 + 08 + 16)."
+    }
+  ]
+}

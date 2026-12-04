@@ -1,0 +1,694 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2018-qualificacao-1-frances",
+    "institutionSlug": "uerj",
+    "year": 2018,
+    "phase": "1ª fase",
+    "booklet": "1º Exame de Qualificação · Francês",
+    "title": "UERJ · 2018 · 1º Exame de Qualificação · Francês",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_1eq_prova.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_1eq_gabarito.pdf",
+    "questionCount": 5,
+    "metadata": {
+      "language": "frances",
+      "qualificationExam": 1,
+      "totalOriginal": 60,
+      "originalQuestionCount": 60,
+      "questionCount": 5,
+      "includedNumbers": [26, 27, 28, 29, 30],
+      "sectionSize": 5,
+      "languageRange": [26, 30],
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+      "relatedExamSourceKey": "uerj-2018-qualificacao-1-ingles",
+      "alternativeTo": "ingles"
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2018-qualificacao-1-frances-26",
+      "examSourceKey": "uerj-2018-qualificacao-1-frances",
+      "number": 26,
+      "code": "26",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "kind": "objetiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quels éléments évoluent avec le temps dans le texte sur la science et dans celui sur le corps ?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Francês · leitura de apoio no caderno, página 17.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_1eq_prova.pdf#page=17",
+          "page": 17,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 26 e materiais de apoio no caderno da UERJ, página 18.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_1eq_prova.pdf#page=18",
+          "page": 18,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Quels éléments évoluent avec le temps dans le texte sur la science et dans celui sur le corps ?",
+      "answer": "D",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_1eq_prova.pdf",
+      "page": 18,
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "La vision du monde et la position sociale"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "La créativité et l’image médiatique"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "La symétrie et les traits ethniques"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Les connaissances scientifiques et les normes de beauté"
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "edition": 2018,
+        "institution": "UERJ",
+        "qualificationExam": 1,
+        "originalNumber": 26,
+        "sourcePage": 18,
+        "sourceSupportPages": [17, 18],
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_1eq_gabarito.pdf",
+        "answerSourcePage": 1,
+        "wording": "Adaptação editorial da questão impressa. A prova reúne a íntegra dos materiais de apoio.",
+        "answerProvenance": "Gabarito da UERJ conferido por número e opção de língua.",
+        "sourceMaterialRequired": true,
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/29.pdf",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "facil",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/29.pdf",
+          "sourcePage": 37,
+          "percentCorrect": 70.37,
+          "sourceSha256": "96b5edf092b5579d7a11d03d154b6ab33d4b7ccc7166de50c9b8ec806c603192"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O primeiro artigo trata da mudança das explicações científicas. O segundo mostra o caráter histórico dos padrões segundo os quais se avalia a beleza."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ · Gabarito oficial",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_1eq_gabarito.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2018-qualificacao-1-frances-27",
+      "examSourceKey": "uerj-2018-qualificacao-1-frances",
+      "number": 27,
+      "code": "27",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "objetiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que suggèrent les guillemets autour du verbe « savoir » quand on associe beauté et bonté ?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Francês · leitura de apoio no caderno, página 17.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_1eq_prova.pdf#page=17",
+          "page": 17,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 27 e materiais de apoio no caderno da UERJ, página 18.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_1eq_prova.pdf#page=18",
+          "page": 18,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Que suggèrent les guillemets autour du verbe « savoir » quand on associe beauté et bonté ?",
+      "answer": "D",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_1eq_prova.pdf",
+      "page": 18,
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Un savoir pertinent"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Un savoir rigoureux"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Une conclusion certaine"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Une prétention contestable"
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "edition": 2018,
+        "institution": "UERJ",
+        "qualificationExam": 1,
+        "originalNumber": 27,
+        "sourcePage": 18,
+        "sourceSupportPages": [17, 18],
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_1eq_gabarito.pdf",
+        "answerSourcePage": 1,
+        "wording": "Adaptação editorial da questão impressa. A prova reúne a íntegra dos materiais de apoio.",
+        "answerProvenance": "Gabarito da UERJ conferido por número e opção de língua.",
+        "sourceMaterialRequired": true,
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/29.pdf",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "medio",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/29.pdf",
+          "sourcePage": 37,
+          "percentCorrect": 59.26,
+          "sourceSha256": "96b5edf092b5579d7a11d03d154b6ab33d4b7ccc7166de50c9b8ec806c603192"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A inferência de bondade a partir da aparência não constitui conhecimento comprovado. As aspas tornam visível essa reserva."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ · Gabarito oficial",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_1eq_gabarito.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2018-qualificacao-1-frances-28",
+      "examSourceKey": "uerj-2018-qualificacao-1-frances",
+      "number": 28,
+      "code": "28",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "objetiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dans quel emploi de « on » la substitution par « nous » modifierait-elle le point de vue ?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Francês · leitura de apoio no caderno, página 17.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_1eq_prova.pdf#page=17",
+          "page": 17,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 28 e materiais de apoio no caderno da UERJ, página 18.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_1eq_prova.pdf#page=18",
+          "page": 18,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Dans quel emploi de « on » la substitution par « nous » modifierait-elle le point de vue ?",
+      "answer": "C",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_1eq_prova.pdf",
+      "page": 18,
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "On croyait que la beauté venait de l’intérieur"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "On a l’impression d’une ressemblance générale"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "On ne vous demandera pas si vous avez été opéré"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "On pourra modifier le corps"
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "edition": 2018,
+        "institution": "UERJ",
+        "qualificationExam": 1,
+        "originalNumber": 28,
+        "sourcePage": 18,
+        "sourceSupportPages": [17, 18],
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_1eq_gabarito.pdf",
+        "answerSourcePage": 1,
+        "wording": "Adaptação editorial da questão impressa. A prova reúne a íntegra dos materiais de apoio.",
+        "answerProvenance": "Gabarito da UERJ conferido por número e opção de língua.",
+        "sourceMaterialRequired": true,
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/29.pdf",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "medio",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/29.pdf",
+          "sourcePage": 38,
+          "percentCorrect": 48.15,
+          "sourceSha256": "96b5edf092b5579d7a11d03d154b6ab33d4b7ccc7166de50c9b8ec806c603192"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na terceira frase, o agente indeterminado se contrapõe à pessoa interpelada por “vous”. O pronome não se refere ao grupo formado por enunciador e leitor."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ · Gabarito oficial",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_1eq_gabarito.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2018-qualificacao-1-frances-29",
+      "examSourceKey": "uerj-2018-qualificacao-1-frances",
+      "number": 29,
+      "code": "29",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "objetiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quel présent rapporte un événement situé dans le passé ?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Francês · leitura de apoio no caderno, página 17.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_1eq_prova.pdf#page=17",
+          "page": 17,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 29 e materiais de apoio no caderno da UERJ, página 18.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_1eq_prova.pdf#page=18",
+          "page": 18,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Quel présent rapporte un événement situé dans le passé ?",
+      "answer": "A",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_1eq_prova.pdf",
+      "page": 18,
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Celui qui présente l’origine sociale des premiers clients de la chirurgie esthétique"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Celui qui confirme une idée actuelle"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Celui qui décrit le malaise d’une personne"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Celui qui décrit le vieillissement en général"
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "edition": 2018,
+        "institution": "UERJ",
+        "qualificationExam": 1,
+        "originalNumber": 29,
+        "sourcePage": 18,
+        "sourceSupportPages": [17, 18],
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_1eq_gabarito.pdf",
+        "answerSourcePage": 1,
+        "wording": "Adaptação editorial da questão impressa. A prova reúne a íntegra dos materiais de apoio.",
+        "answerProvenance": "Gabarito da UERJ conferido por número e opção de língua.",
+        "sourceMaterialRequired": true,
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/29.pdf",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "medio",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/29.pdf",
+          "sourcePage": 38,
+          "percentCorrect": 62.22,
+          "sourceSha256": "96b5edf092b5579d7a11d03d154b6ab33d4b7ccc7166de50c9b8ec806c603192"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A indicação de primeiros clientes situa historicamente o episódio. O presente dá vivacidade a um relato de fatos passados."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ · Gabarito oficial",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_1eq_gabarito.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2018-qualificacao-1-frances-30",
+      "examSourceKey": "uerj-2018-qualificacao-1-frances",
+      "number": 30,
+      "code": "30",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "kind": "objetiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dans la phrase proposant de soigner quelqu’un, quel connecteur équivaut à « donc » et qui est désigné par « le » ?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Francês · leitura de apoio no caderno, página 17.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_1eq_prova.pdf#page=17",
+          "page": 17,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 30 e materiais de apoio no caderno da UERJ, página 18.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_1eq_prova.pdf#page=18",
+          "page": 18,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Dans la phrase proposant de soigner quelqu’un, quel connecteur équivaut à « donc » et qui est désigné par « le » ?",
+      "answer": "B",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_1eq_prova.pdf",
+      "page": 18,
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "De plus et l’homme laid"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Alors et l’être malheureux"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "En effet et le corps vieilli"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "D’ailleurs et le monde malade"
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "edition": 2018,
+        "institution": "UERJ",
+        "qualificationExam": 1,
+        "originalNumber": 30,
+        "sourcePage": 18,
+        "sourceSupportPages": [17, 18],
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_1eq_gabarito.pdf",
+        "answerSourcePage": 1,
+        "wording": "Adaptação editorial da questão impressa. A prova reúne a íntegra dos materiais de apoio.",
+        "answerProvenance": "Gabarito da UERJ conferido por número e opção de língua.",
+        "sourceMaterialRequired": true,
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/29.pdf",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "facil",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/29.pdf",
+          "sourcePage": 39,
+          "percentCorrect": 71.85,
+          "sourceSha256": "96b5edf092b5579d7a11d03d154b6ab33d4b7ccc7166de50c9b8ec806c603192"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A conclusão pode ser introduzida por “alors”. O pronome retoma quem sofre por não se achar belo, ou seja, a pessoa infeliz."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ · Gabarito oficial",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_1eq_gabarito.pdf",
+        "sourcePage": 1
+      }
+    }
+  ]
+}

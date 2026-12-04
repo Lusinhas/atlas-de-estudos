@@ -1,0 +1,456 @@
+{
+  "exam": {
+    "sourceKey": "uel-2023-segunda-fase-lingua-portuguesa",
+    "institutionSlug": "uel",
+    "year": 2023,
+    "phase": "2ª fase",
+    "booklet": "Língua Portuguesa e Literaturas",
+    "title": "UEL · 2023 · 2ª fase · Língua Portuguesa e Literaturas",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmODg5OWYyNGEzNTFlZmJiMDE2Y2FkZDZmYmEzOGQ2ODc4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmODg5OWYyNGEzNTFlZmJiMDE2Y2FkZDZmYmEzOGQ2ODc4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==",
+    "questionCount": 4,
+    "metadata": {
+      "totalOriginal": 4,
+      "questionCount": 4,
+      "includedNumbers": [1, 2, 3, 4],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/296/Fase/2/Atividade/18868",
+      "sourceSha256": "f6cbb50bd3d863549970bf676df0bc8606fc5fd01b6afded8d2163a5683f6a95",
+      "nativeCoverage": "Bloco disciplinar completo, com 4 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2023-segunda-fase-lingua-portuguesa--1",
+      "examSourceKey": "uel-2023-segunda-fase-lingua-portuguesa",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Compare Tempo da camisolinha e Primeiro de Maio, de Mário de Andrade."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Em qual dos contos a crítica social se torna mais explícita e por quê?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Explique a ironia do presente da estrela-do-mar em Tempo da camisolinha."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Desigualdade em Contos novos Compare Tempo da camisolinha e Primeiro de Maio, de Mário de Andrade. Em qual dos contos a crítica social se torna mais explícita e por quê? Explique a ironia do presente da estrela-do-mar em Tempo da camisolinha.",
+      "answer": "Em Primeiro de Maio, até o título liga o episódio ao dia do trabalhador. O personagem tratado por um número tenta compreender e participar das manifestações, sob vigilância policial; sua posição de classe organiza o conflito de modo direto. O pescador oferece a estrela como portadora de boa sorte ao filho de um homem socialmente privilegiado. Quem sofre privação entrega simbolicamente ao menino justamente o bem-estar que a ele próprio falta.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmODg5OWYyNGEzNTFlZmJiMDE2Y2FkZDZmYmEzOGQ2ODc4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==",
+      "page": 1,
+      "metadata": {
+        "topic": "Desigualdade em Contos novos",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2023,
+        "sourcePage": 1,
+        "answerSourcePage": 1,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/296/Fase/2/Atividade/18868",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmODg5OWYyNGEzNTFlZmJiMDE2Y2FkZDZmYmEzOGQ2ODc4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=1",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Desigualdade em Contos novos",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Em Primeiro de Maio, até o título liga o episódio ao dia do trabalhador. O personagem tratado por um número tenta compreender e participar das manifestações, sob vigilância policial; sua posição de classe organiza o conflito de modo direto."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O pescador oferece a estrela como portadora de boa sorte ao filho de um homem socialmente privilegiado. Quem sofre privação entrega simbolicamente ao menino justamente o bem-estar que a ele próprio falta."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmODg5OWYyNGEzNTFlZmJiMDE2Y2FkZDZmYmEzOGQ2ODc4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=1",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uel-2023-segunda-fase-lingua-portuguesa--2",
+      "examSourceKey": "uel-2023-segunda-fase-lingua-portuguesa",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Observe o episódio da festa no romance de Paulina Chiziane."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Explique os vínculos de Rami, Vito e Luísa."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Relacione as imagens da lua na janela e da moral como moeda à mudança vivida pela protagonista."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "A transformação de Rami em Niketche Observe o episódio da festa no romance de Paulina Chiziane. Explique os vínculos de Rami, Vito e Luísa. Relacione as imagens da lua na janela e da moral como moeda à mudança vivida pela protagonista.",
+      "answer": "Rami é casada com Tony; Luísa é uma das mulheres de Tony e também se relaciona com Vito. Na festa de Luísa, Rami e Vito se envolvem sexualmente. A abertura por onde entra a luz sugere o alento e a possibilidade de agir fora do papel que Rami ocupava. A moeda de duas faces põe em questão julgamentos desiguais sobre fidelidade e desejo: Rami experimenta aquilo que antes condenava, em resposta às traições do marido.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmODg5OWYyNGEzNTFlZmJiMDE2Y2FkZDZmYmEzOGQ2ODc4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==",
+      "page": 3,
+      "metadata": {
+        "topic": "A transformação de Rami em Niketche",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2023,
+        "sourcePage": 3,
+        "answerSourcePage": 3,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/296/Fase/2/Atividade/18868",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmODg5OWYyNGEzNTFlZmJiMDE2Y2FkZDZmYmEzOGQ2ODc4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=3",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A transformação de Rami em Niketche",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Rami é casada com Tony; Luísa é uma das mulheres de Tony e também se relaciona com Vito. Na festa de Luísa, Rami e Vito se envolvem sexualmente."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A abertura por onde entra a luz sugere o alento e a possibilidade de agir fora do papel que Rami ocupava. A moeda de duas faces põe em questão julgamentos desiguais sobre fidelidade e desejo: Rami experimenta aquilo que antes condenava, em resposta às traições do marido."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmODg5OWYyNGEzNTFlZmJiMDE2Y2FkZDZmYmEzOGQ2ODc4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=3",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "uel-2023-segunda-fase-lingua-portuguesa--3",
+      "examSourceKey": "uel-2023-segunda-fase-lingua-portuguesa",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere os excertos de O seminarista, em que o narrador avalia o modo como família e seminário trataram o afeto de Eugênio por Margarida."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Interprete a avaliação do narrador em relação ao desfecho do romance."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Na hipótese se não puderes e na sequência que pode ser e podes continuar, explique o emprego das formas do verbo poder."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Vocação imposta e formas de poder Considere os excertos de O seminarista, em que o narrador avalia o modo como família e seminário trataram o afeto de Eugênio por Margarida. Interprete a avaliação do narrador em relação ao desfecho do romance. Na hipótese se não puderes e na sequência que pode ser e podes continuar, explique o emprego das formas do verbo poder.",
+      "answer": "O narrador imagina orientações alternativas do padre e uma escuta mais compassiva por parte da mãe. A rigidez dessas autoridades com relação à carreira eclesiástica contribui para o sofrimento de Eugênio e Margarida e antecipa o resultado trágico. Puderes é futuro do subjuntivo, segunda pessoa, exigido pela condição. Pode é presente do indicativo, terceira pessoa, concordando com o afeto retomado pelo relativo. Podes está no presente do indicativo, segunda pessoa, dirigido ao interlocutor.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmODg5OWYyNGEzNTFlZmJiMDE2Y2FkZDZmYmEzOGQ2ODc4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==",
+      "page": 4,
+      "metadata": {
+        "topic": "Vocação imposta e formas de poder",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2023,
+        "sourcePage": 4,
+        "answerSourcePage": 4,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/296/Fase/2/Atividade/18868",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmODg5OWYyNGEzNTFlZmJiMDE2Y2FkZDZmYmEzOGQ2ODc4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=4",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Vocação imposta e formas de poder",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O narrador imagina orientações alternativas do padre e uma escuta mais compassiva por parte da mãe. A rigidez dessas autoridades com relação à carreira eclesiástica contribui para o sofrimento de Eugênio e Margarida e antecipa o resultado trágico."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Puderes é futuro do subjuntivo, segunda pessoa, exigido pela condição. Pode é presente do indicativo, terceira pessoa, concordando com o afeto retomado pelo relativo. Podes está no presente do indicativo, segunda pessoa, dirigido ao interlocutor."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmODg5OWYyNGEzNTFlZmJiMDE2Y2FkZDZmYmEzOGQ2ODc4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=4",
+        "sourcePage": 4
+      }
+    },
+    {
+      "sourceKey": "uel-2023-segunda-fase-lingua-portuguesa--4",
+      "examSourceKey": "uel-2023-segunda-fase-lingua-portuguesa",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Leia as respostas de leitores que comentam seus vínculos sociais no texto da página da questão."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Reescreva o primeiro período da resposta I, retirando bem como e preservando a relação entre os termos."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Que efeito de sentido tem até na resposta II?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Adição e escala argumentativa Leia as respostas de leitores que comentam seus vínculos sociais no texto da página da questão. Reescreva o primeiro período da resposta I, retirando bem como e preservando a relação entre os termos. Que efeito de sentido tem até na resposta II?",
+      "answer": "Uma possibilidade é: “Meu isolamento e a desmotivação para a vida social aumentaram.” A conjunção mantém a adição, e o plural concorda com o novo sujeito composto. Até apresenta sair das redes sociais como o ponto mais inesperado de uma escala. Não é uma simples enumeração: o fato reforça a intensidade do medo e da angústia relatados.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmODg5OWYyNGEzNTFlZmJiMDE2Y2FkZDZmYmEzOGQ2ODc4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==",
+      "page": 5,
+      "metadata": {
+        "topic": "Adição e escala argumentativa",
+        "originalNumber": 4,
+        "institution": "UEL",
+        "edition": 2023,
+        "sourcePage": 5,
+        "answerSourcePage": 5,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/296/Fase/2/Atividade/18868",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmODg5OWYyNGEzNTFlZmJiMDE2Y2FkZDZmYmEzOGQ2ODc4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=5",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Adição e escala argumentativa",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Uma possibilidade é: “Meu isolamento e a desmotivação para a vida social aumentaram.” A conjunção mantém a adição, e o plural concorda com o novo sujeito composto."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Até apresenta sair das redes sociais como o ponto mais inesperado de uma escala. Não é uma simples enumeração: o fato reforça a intensidade do medo e da angústia relatados."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmODg5OWYyNGEzNTFlZmJiMDE2Y2FkZDZmYmEzOGQ2ODc4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=5",
+        "sourcePage": 5
+      }
+    }
+  ]
+}

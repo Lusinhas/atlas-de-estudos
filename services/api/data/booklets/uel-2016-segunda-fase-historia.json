@@ -1,0 +1,419 @@
+{
+  "exam": {
+    "sourceKey": "uel-2016-segunda-fase-historia",
+    "institutionSlug": "uel",
+    "year": 2016,
+    "phase": "2ª fase",
+    "booklet": "História",
+    "title": "UEL · 2016 · 2ª fase · História",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjgzMTIzMmNmOGY2Yzc3MmY3ZGY5MTgyYWZlNDk5Njc1NTk1OTJhZTFhMTgzMDU4M2FmNTNlNDNlZGI3MDlhODllOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjgzMTIzMmNmOGY2Yzc3MmY3ZGY5MTgyYWZlNDk5Njc1NTk1OTJhZTFhMTgzMDU4M2FmNTNlNDNlZGI3MDlhODllOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+    "questionCount": 4,
+    "metadata": {
+      "totalOriginal": 4,
+      "questionCount": 4,
+      "includedNumbers": [1, 2, 3, 4],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/190/Fase/2/Atividade/5255",
+      "sourceSha256": "11a695ca0e63a70815af55b63ec8a876965084a61dac0808b94ab5f315ff388a",
+      "nativeCoverage": "Bloco disciplinar completo, com 4 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2016-segunda-fase-historia--1",
+      "examSourceKey": "uel-2016-segunda-fase-historia",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A canção O bêbado e a equilibrista evoca perseguidos, familiares e exilados. Identifique e explique marcos da redemocratização brasileira depois do golpe de 1964."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Da abertura à redemocratização A canção O bêbado e a equilibrista evoca perseguidos, familiares e exilados. Identifique e explique marcos da redemocratização brasileira depois do golpe de 1964.",
+      "answer": "A abertura dos anos 1970 ocorreu sob pressão de movimentos civis, greves e denúncias da repressão. A anistia de 1979 permitiu o retorno de exilados, mas deixou disputas sobre responsabilização. A campanha Diretas Já mobilizou o país em 1984; a transição presidencial de 1985 ainda ocorreu por eleição indireta. A Constituição de 1988 e a eleição presidencial direta de 1989 consolidaram marcos da nova ordem.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjgzMTIzMmNmOGY2Yzc3MmY3ZGY5MTgyYWZlNDk5Njc1NTk1OTJhZTFhMTgzMDU4M2FmNTNlNDNlZGI3MDlhODllOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 1,
+      "metadata": {
+        "topic": "Da abertura à redemocratização",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2016,
+        "sourcePage": 1,
+        "answerSourcePage": 1,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/190/Fase/2/Atividade/5255",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjgzMTIzMmNmOGY2Yzc3MmY3ZGY5MTgyYWZlNDk5Njc1NTk1OTJhZTFhMTgzMDU4M2FmNTNlNDNlZGI3MDlhODllOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=1",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Da abertura à redemocratização",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A abertura dos anos 1970 ocorreu sob pressão de movimentos civis, greves e denúncias da repressão. A anistia de 1979 permitiu o retorno de exilados, mas deixou disputas sobre responsabilização. A campanha Diretas Já mobilizou o país em 1984; a transição presidencial de 1985 ainda ocorreu por eleição indireta. A Constituição de 1988 e a eleição presidencial direta de 1989 consolidaram marcos da nova ordem."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjgzMTIzMmNmOGY2Yzc3MmY3ZGY5MTgyYWZlNDk5Njc1NTk1OTJhZTFhMTgzMDU4M2FmNTNlNDNlZGI3MDlhODllOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=1",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uel-2016-segunda-fase-historia--2",
+      "examSourceKey": "uel-2016-segunda-fase-historia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O atleta negro norte-americano Jesse Owens venceu provas na Olimpíada de Berlim em 1936."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Por que o êxito do atleta contrariava a propaganda de Hitler?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Identifique e explique dois traços do nazismo."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Jesse Owens em Berlim O atleta negro norte-americano Jesse Owens venceu provas na Olimpíada de Berlim em 1936. Por que o êxito do atleta contrariava a propaganda de Hitler? Identifique e explique dois traços do nazismo.",
+      "answer": "O regime pretendia usar os Jogos para exibir a suposta superioridade ariana. As vitórias de Owens expunham a falsidade política dessa pretensão racial. O racismo de Estado hierarquizava pessoas e fundamentou perseguições, sobretudo antissemitas. O autoritarismo de partido único suprimiu a oposição e subordinou instituições e propaganda à autoridade do líder.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjgzMTIzMmNmOGY2Yzc3MmY3ZGY5MTgyYWZlNDk5Njc1NTk1OTJhZTFhMTgzMDU4M2FmNTNlNDNlZGI3MDlhODllOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 2,
+      "metadata": {
+        "topic": "Jesse Owens em Berlim",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2016,
+        "sourcePage": 2,
+        "answerSourcePage": 2,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/190/Fase/2/Atividade/5255",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjgzMTIzMmNmOGY2Yzc3MmY3ZGY5MTgyYWZlNDk5Njc1NTk1OTJhZTFhMTgzMDU4M2FmNTNlNDNlZGI3MDlhODllOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=2",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Jesse Owens em Berlim",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O regime pretendia usar os Jogos para exibir a suposta superioridade ariana. As vitórias de Owens expunham a falsidade política dessa pretensão racial."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O racismo de Estado hierarquizava pessoas e fundamentou perseguições, sobretudo antissemitas. O autoritarismo de partido único suprimiu a oposição e subordinou instituições e propaganda à autoridade do líder."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjgzMTIzMmNmOGY2Yzc3MmY3ZGY5MTgyYWZlNDk5Njc1NTk1OTJhZTFhMTgzMDU4M2FmNTNlNDNlZGI3MDlhODllOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=2",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "uel-2016-segunda-fase-historia--3",
+      "examSourceKey": "uel-2016-segunda-fase-historia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A questão relata um linchamento em Guarujá desencadeado por boatos contra uma mulher."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O que se entendia por bruxaria entre a Baixa Idade Média e o início da Modernidade europeia?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Compare aquele contexto com o episódio brasileiro, sem tratá-los como idênticos."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Acusação de bruxaria e violência coletiva A questão relata um linchamento em Guarujá desencadeado por boatos contra uma mulher. O que se entendia por bruxaria entre a Baixa Idade Média e o início da Modernidade europeia? Compare aquele contexto com o episódio brasileiro, sem tratá-los como idênticos.",
+      "answer": "Atribuíam-se a certas pessoas poderes sobrenaturais maléficos ou alianças demoníacas para explicar doenças e outros infortúnios. Acusações, com frequência contra mulheres, podiam dar origem a interrogatórios e punições mesmo sem prova do fato alegado. Nos dois casos o medo converte uma pessoa em culpada por rumores e preconceitos. O linchamento contemporâneo, porém, não é um julgamento religioso da Europa moderna; é violência coletiva situada em outro ambiente jurídico e de circulação de informações.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjgzMTIzMmNmOGY2Yzc3MmY3ZGY5MTgyYWZlNDk5Njc1NTk1OTJhZTFhMTgzMDU4M2FmNTNlNDNlZGI3MDlhODllOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 3,
+      "metadata": {
+        "topic": "Acusação de bruxaria e violência coletiva",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2016,
+        "sourcePage": 3,
+        "answerSourcePage": 3,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/190/Fase/2/Atividade/5255",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjgzMTIzMmNmOGY2Yzc3MmY3ZGY5MTgyYWZlNDk5Njc1NTk1OTJhZTFhMTgzMDU4M2FmNTNlNDNlZGI3MDlhODllOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=3",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Acusação de bruxaria e violência coletiva",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Atribuíam-se a certas pessoas poderes sobrenaturais maléficos ou alianças demoníacas para explicar doenças e outros infortúnios. Acusações, com frequência contra mulheres, podiam dar origem a interrogatórios e punições mesmo sem prova do fato alegado."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Nos dois casos o medo converte uma pessoa em culpada por rumores e preconceitos. O linchamento contemporâneo, porém, não é um julgamento religioso da Europa moderna; é violência coletiva situada em outro ambiente jurídico e de circulação de informações."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjgzMTIzMmNmOGY2Yzc3MmY3ZGY5MTgyYWZlNDk5Njc1NTk1OTJhZTFhMTgzMDU4M2FmNTNlNDNlZGI3MDlhODllOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=3",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "uel-2016-segunda-fase-historia--4",
+      "examSourceKey": "uel-2016-segunda-fase-historia",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Compare os documentos sobre a industrialização inglesa apresentados no caderno."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Explique o contexto e as principais transformações da Revolução Industrial."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Diferencie as avaliações dos autores dos textos."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Avaliações históricas da Revolução Industrial Compare os documentos sobre a industrialização inglesa apresentados no caderno. Explique o contexto e as principais transformações da Revolução Industrial. Diferencie as avaliações dos autores dos textos.",
+      "answer": "Capital mercantil acumulado, carvão, mudanças agrárias e mecanização favoreceram a produção fabril na Inglaterra. A concentração de máquinas e trabalhadores nas cidades ampliou a produtividade e instituiu novas formas de disciplina e conflito entre capital e trabalho. O primeiro texto põe em evidência efeitos sociais da industrialização, como miséria e insegurança dos trabalhadores. Ashton enfatiza a expansão produtiva e argumenta que a ausência de industrialização também pode perpetuar privação. As duas perspectivas selecionam efeitos e escalas de comparação diferentes.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjgzMTIzMmNmOGY2Yzc3MmY3ZGY5MTgyYWZlNDk5Njc1NTk1OTJhZTFhMTgzMDU4M2FmNTNlNDNlZGI3MDlhODllOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 4,
+      "metadata": {
+        "topic": "Avaliações históricas da Revolução Industrial",
+        "originalNumber": 4,
+        "institution": "UEL",
+        "edition": 2016,
+        "sourcePage": 4,
+        "answerSourcePage": 4,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/190/Fase/2/Atividade/5255",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjgzMTIzMmNmOGY2Yzc3MmY3ZGY5MTgyYWZlNDk5Njc1NTk1OTJhZTFhMTgzMDU4M2FmNTNlNDNlZGI3MDlhODllOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=4",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Avaliações históricas da Revolução Industrial",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Capital mercantil acumulado, carvão, mudanças agrárias e mecanização favoreceram a produção fabril na Inglaterra. A concentração de máquinas e trabalhadores nas cidades ampliou a produtividade e instituiu novas formas de disciplina e conflito entre capital e trabalho."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O primeiro texto põe em evidência efeitos sociais da industrialização, como miséria e insegurança dos trabalhadores. Ashton enfatiza a expansão produtiva e argumenta que a ausência de industrialização também pode perpetuar privação. As duas perspectivas selecionam efeitos e escalas de comparação diferentes."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjgzMTIzMmNmOGY2Yzc3MmY3ZGY5MTgyYWZlNDk5Njc1NTk1OTJhZTFhMTgzMDU4M2FmNTNlNDNlZGI3MDlhODllOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=4",
+        "sourcePage": 4
+      }
+    }
+  ]
+}

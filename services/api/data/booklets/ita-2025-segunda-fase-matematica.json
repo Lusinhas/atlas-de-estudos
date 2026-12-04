@@ -1,0 +1,772 @@
+{
+  "exam": {
+    "sourceKey": "ita-2025-segunda-fase-matematica",
+    "institutionSlug": "ita",
+    "year": 2025,
+    "phase": "2ª fase",
+    "booklet": "Matemática",
+    "title": "ITA 2025 · 2ª fase · Matemática",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2025_2f.pdf",
+    "answerUrl": null,
+    "questionCount": 10,
+    "metadata": {
+      "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+      "questionCount": 10,
+      "coverage": "Caderno completo em redação matemática independente. Numeração e dados da edição preservados.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "ita-2025-segunda-fase-matematica--1",
+      "examSourceKey": "ita-2025-segunda-fase-matematica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual par (a, b) faz x⁵⁷ + ax¹⁴ + bx⁷ + 1 ser congruente a 2x + 1 módulo x² − x + 1?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Resto de polinômio Qual par (a, b) faz x⁵⁷ + ax¹⁴ + bx⁷ + 1 ser congruente a 2x + 1 módulo x² − x + 1?",
+      "answer": "a = −1 e b = 3.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2025_2f.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Resto de polinômio",
+        "institution": "ITA",
+        "edition": 2025,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "originalNumber": 1,
+        "sourcePage": 2,
+        "wording": "Redação independente do Atlas a partir dos dados matemáticos do item original.",
+        "answerProvenance": "Resolução editorial do Atlas.",
+        "answerUrl": null,
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "f8570648540658e700eca8c9531527367b5798cbb14fc65a4c00ee23c9ba6ca4",
+            "skill": "Resto de polinômio"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No quociente por x² − x + 1, temos x² = x − 1, x³ = −1 e x⁶ = 1."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A expressão reduz-se a −1 + a(x − 1) + bx + 1 = (a + b)x − a. A igualdade dos termos constantes dá a = −1; a dos coeficientes de x dá b = 3."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Resto de polinômio",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2025-segunda-fase-matematica--2",
+      "examSourceKey": "ita-2025-segunda-fase-matematica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma elipse de excentricidade 1/√2, com semieixo maior horizontal de medida √2, tem centro (r, 0), r > 0. Ajuste r para que a maior inclinação y/x de um ponto da elipse em relação à origem seja 1."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Reta tangente a uma elipse Uma elipse de excentricidade 1/√2, com semieixo maior horizontal de medida √2, tem centro (r, 0), r > 0. Ajuste r para que a maior inclinação y/x de um ponto da elipse em relação à origem seja 1.",
+      "answer": "r = √3.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2025_2f.pdf",
+      "page": 3,
+      "metadata": {
+        "topic": "Reta tangente a uma elipse",
+        "institution": "ITA",
+        "edition": 2025,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "originalNumber": 2,
+        "sourcePage": 3,
+        "wording": "Redação independente do Atlas a partir dos dados matemáticos do item original.",
+        "answerProvenance": "Resolução editorial do Atlas.",
+        "answerUrl": null,
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "7f64c11a04f4ea9c32b7fa0a4ed1df7e4af5058bee064467a260056a0dfa0e2b",
+            "skill": "Reta tangente a uma elipse"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A distância focal ao centro vale 1 e o semieixo menor também vale 1. Assim, (x − r)²/2 + y² = 1."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na inclinação extrema, a reta y = x tangencia a curva. A substituição dá 3x² − 2rx + r² − 2 = 0, com discriminante 24 − 8r². A raiz positiva de 24 − 8r² = 0 é √3. Como √3 > √2, a elipse fica toda à direita da origem; a simetria garante que a tangente superior dá o máximo."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Reta tangente a uma elipse",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2025-segunda-fase-matematica--3",
+      "examSourceKey": "ita-2025-segunda-fase-matematica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para ângulos u e v no intervalo [π/2, 3π/2], são dados sen u − sen v = 1/4 e sen u − 2 sen v + cos v = 3/4. Encontre sen(u + v)."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Seno da soma Para ângulos u e v no intervalo [π/2, 3π/2], são dados sen u − sen v = 1/4 e sen u − 2 sen v + cos v = 3/4. Encontre sen(u + v).",
+      "answer": "(5 + √7)/8.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2025_2f.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "Seno da soma",
+        "institution": "ITA",
+        "edition": 2025,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "originalNumber": 3,
+        "sourcePage": 4,
+        "wording": "Redação independente do Atlas a partir dos dados matemáticos do item original.",
+        "answerProvenance": "Resolução editorial do Atlas.",
+        "answerUrl": null,
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "65c9edad6b5026cccb4f020b43d7ecf9529e4ea95473e88d33f8ea81dc85b3d5",
+            "skill": "Seno da soma"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A diferença das igualdades fornece cos v = sen v + 1/2. Com sen²v + cos²v = 1 e cos v ≤ 0, obtêm-se sen v = (−1 − √7)/4 e cos v = (1 − √7)/4."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A primeira igualdade dá sen u = −√7/4. No intervalo dado, cos u = −3/4. Inserindo na fórmula sen u cos v + cos u sen v, resulta (5 + √7)/8."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Seno da soma",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2025-segunda-fase-matematica--4",
+      "examSourceKey": "ita-2025-segunda-fase-matematica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um triângulo tem lados 6, 10 e 14. Calcule o ex-raio associado ao lado 14, ao qual o excírculo é tangente."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Ex-raio de um triângulo Um triângulo tem lados 6, 10 e 14. Calcule o ex-raio associado ao lado 14, ao qual o excírculo é tangente.",
+      "answer": "15√3.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2025_2f.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Ex-raio de um triângulo",
+        "institution": "ITA",
+        "edition": 2025,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "originalNumber": 4,
+        "sourcePage": 5,
+        "wording": "Redação independente do Atlas a partir dos dados matemáticos do item original.",
+        "answerProvenance": "Resolução editorial do Atlas.",
+        "answerUrl": null,
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "154c6b487a6613b01dd139e2b2c5da78dcb3ddf3a884db3937f231ac5eede7da",
+            "skill": "Ex-raio de um triângulo"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O semiperímetro é 15. A fórmula de Heron dá área √(15·9·5·1) = 15√3."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Decompondo a área com o excentro, vale Δ = r(15 − 14). Assim, r = 15√3."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Ex-raio de um triângulo",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2025-segunda-fase-matematica--5",
+      "examSourceKey": "ita-2025-segunda-fase-matematica",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual dígito inicia a representação decimal de 3¹⁰⁰? Adote log₁₀2 ≈ 0,3010, log₁₀3 ≈ 0,4771 e log₁₀7 ≈ 0,8450."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Ordem de grandeza e logaritmos Qual dígito inicia a representação decimal de 3¹⁰⁰? Adote log₁₀2 ≈ 0,3010, log₁₀3 ≈ 0,4771 e log₁₀7 ≈ 0,8450.",
+      "answer": "5.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2025_2f.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "Ordem de grandeza e logaritmos",
+        "institution": "ITA",
+        "edition": 2025,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "originalNumber": 5,
+        "sourcePage": 6,
+        "wording": "Redação independente do Atlas a partir dos dados matemáticos do item original.",
+        "answerProvenance": "Resolução editorial do Atlas.",
+        "answerUrl": null,
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "840d9234ef05724eb317ecf9a6cb60fc172c7d08bf6d1c900540439a91cf6f9e",
+            "skill": "Ordem de grandeza e logaritmos"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O logaritmo é aproximadamente 47,71. A parte significativa do número, após dividir por 10⁴⁷, tem logaritmo próximo de 0,71."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Como log₁₀5 ≈ 0,6990 e log₁₀6 ≈ 0,7781, o valor significativo fica entre 5 e 6."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Ordem de grandeza e logaritmos",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2025-segunda-fase-matematica--6",
+      "examSourceKey": "ita-2025-segunda-fase-matematica",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em lançamentos independentes de uma moeda equilibrada, seja T o índice do lançamento da quarta cara. Para quais inteiros n a probabilidade de T = n é máxima?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Tempo de espera pela quarta cara Em lançamentos independentes de uma moeda equilibrada, seja T o índice do lançamento da quarta cara. Para quais inteiros n a probabilidade de T = n é máxima?",
+      "answer": "n = 6 ou n = 7.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2025_2f.pdf",
+      "page": 7,
+      "metadata": {
+        "topic": "Tempo de espera pela quarta cara",
+        "institution": "ITA",
+        "edition": 2025,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "originalNumber": 6,
+        "sourcePage": 7,
+        "wording": "Redação independente do Atlas a partir dos dados matemáticos do item original.",
+        "answerProvenance": "Resolução editorial do Atlas.",
+        "answerUrl": null,
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "660f26c773fbb902b0f572f4825edef3cdf9071e7e63f4d0884abc9653afaf09",
+            "skill": "Tempo de espera pela quarta cara"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para n ≥ 4, os n − 1 primeiros lançamentos precisam conter três caras, e o último precisa ser cara. Portanto P(T=n) = C(n−1,3)/2ⁿ."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A razão entre o termo seguinte e o atual é n/[2(n − 3)]. Ela supera 1 antes de n = 6, vale 1 em n = 6 e fica abaixo de 1 depois. Os dois máximos são consecutivos."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Tempo de espera pela quarta cara",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2025-segunda-fase-matematica--7",
+      "examSourceKey": "ita-2025-segunda-fase-matematica",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O gráfico de x³ + ax² + b encontra o eixo horizontal em dois pontos distintos e o eixo vertical em (0, b). Determine (a, b) para que haja uma raiz dupla e os três pontos formem um triângulo retângulo."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Raiz dupla e perpendicularidade O gráfico de x³ + ax² + b encontra o eixo horizontal em dois pontos distintos e o eixo vertical em (0, b). Determine (a, b) para que haja uma raiz dupla e os três pontos formem um triângulo retângulo.",
+      "answer": "(a, b) = (−3t/2, t³/2), com t = ±√[4]{2}.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2025_2f.pdf",
+      "page": 8,
+      "metadata": {
+        "topic": "Raiz dupla e perpendicularidade",
+        "institution": "ITA",
+        "edition": 2025,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "originalNumber": 7,
+        "sourcePage": 8,
+        "wording": "Redação independente do Atlas a partir dos dados matemáticos do item original.",
+        "answerProvenance": "Resolução editorial do Atlas.",
+        "answerUrl": null,
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "47927b2f66472f865bf494c55fb9717078b5b96d2e86bdac0e52222211465a93",
+            "skill": "Raiz dupla e perpendicularidade"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Chame de t a raiz dupla e de u a simples. O termo em x é nulo, logo t² + 2tu = 0. A opção t = 0 degeneraria o triângulo; portanto u = −t/2. Pelas relações de Viète, a = −3t/2 e b = t³/2."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os interceptos horizontais são não nulos, o que exclui um ângulo reto nesses vértices. Em (0,b), o produto escalar dos vetores (t,−b) e (u,−b) deve ser zero. Daí −t²/2 + t⁶/4 = 0, ou t⁴ = 2. Os dois sinais satisfazem as hipóteses."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Raiz dupla e perpendicularidade",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2025-segunda-fase-matematica--8",
+      "examSourceKey": "ita-2025-segunda-fase-matematica",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para cada ordem k de 1 a 2025, forme a matriz cuja entrada (i, j) é o maior entre i e j; os índices começam em 1. Some os 2025 determinantes."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Determinante por operações elementares Para cada ordem k de 1 a 2025, forme a matriz cuja entrada (i, j) é o maior entre i e j; os índices começam em 1. Some os 2025 determinantes.",
+      "answer": "1013.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2025_2f.pdf",
+      "page": 9,
+      "metadata": {
+        "topic": "Determinante por operações elementares",
+        "institution": "ITA",
+        "edition": 2025,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "originalNumber": 8,
+        "sourcePage": 9,
+        "wording": "Redação independente do Atlas a partir dos dados matemáticos do item original.",
+        "answerProvenance": "Resolução editorial do Atlas.",
+        "answerUrl": null,
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "edacf08b44af1bd722e797763e4611963c18bbd7db217cef86d1cd93b6b81d3d",
+            "skill": "Determinante por operações elementares"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "De cima para baixo, substitua cada linha, exceto a última, por ela mesma menos a linha seguinte. Na linha i, as posições até a coluna i passam a valer −1, e as demais, zero."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A matriz se torna triangular inferior, com último elemento diagonal k. O determinante é (−1)ᵏ⁻¹k. Os primeiros 2024 termos somam −1012, e o termo final é 2025."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Determinante por operações elementares",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2025-segunda-fase-matematica--9",
+      "examSourceKey": "ita-2025-segunda-fase-matematica",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Conte as matrizes quadradas inteiras de ordem 5 para as quais a transposta coincide com a inversa."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Matrizes ortogonais inteiras Conte as matrizes quadradas inteiras de ordem 5 para as quais a transposta coincide com a inversa.",
+      "answer": "3840.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2025_2f.pdf",
+      "page": 10,
+      "metadata": {
+        "topic": "Matrizes ortogonais inteiras",
+        "institution": "ITA",
+        "edition": 2025,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "originalNumber": 9,
+        "sourcePage": 10,
+        "wording": "Redação independente do Atlas a partir dos dados matemáticos do item original.",
+        "answerProvenance": "Resolução editorial do Atlas.",
+        "answerUrl": null,
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "6705ca228fb4eb6e237584cda10c73b478617b25241122ddaadc1bb078c64b77",
+            "skill": "Matrizes ortogonais inteiras"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Cada linha tem norma 1 e coordenadas inteiras. Exatamente uma entrada pode ser não nula, e ela deve valer 1 ou −1."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As linhas são ortogonais entre si, logo usam colunas diferentes para essas entradas. Há 5! permutações das colunas e 2⁵ escolhas independentes de sinais."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Matrizes ortogonais inteiras",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2025-segunda-fase-matematica--10",
+      "examSourceKey": "ita-2025-segunda-fase-matematica",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere a sombra ortogonal de um cubo de aresta 2 num plano cuja normal segue uma diagonal espacial do cubo. Qual a área da sombra?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Área projetada de um cubo Considere a sombra ortogonal de um cubo de aresta 2 num plano cuja normal segue uma diagonal espacial do cubo. Qual a área da sombra?",
+      "answer": "4√3.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2025_2f.pdf",
+      "page": 11,
+      "metadata": {
+        "topic": "Área projetada de um cubo",
+        "institution": "ITA",
+        "edition": 2025,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "originalNumber": 10,
+        "sourcePage": 11,
+        "wording": "Redação independente do Atlas a partir dos dados matemáticos do item original.",
+        "answerProvenance": "Resolução editorial do Atlas.",
+        "answerUrl": null,
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "d293275b7b144ae3d5fdd4766ceb0d55a4f09d15f057144ebf4747b9da668865",
+            "skill": "Área projetada de um cubo"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma normal unitária paralela à diagonal tem componentes de módulo 1/√3 ao longo das três arestas."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As três faces voltadas para o plano cobrem a sombra, com interiores projetados disjuntos. Cada face de área 4 contribui com 4/√3. A soma é 12/√3."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Área projetada de um cubo",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "exam": {
+    "sourceKey": "uel-2018-primeira-fase-tipo-1",
+    "year": 2018,
+    "institutionSlug": "uel",
+    "phase": "1ª fase",
+    "kind": "vestibular",
+    "booklet": "Conhecimentos gerais · Tipo 1",
+    "title": "UEL · 2018 · 1ª fase · Conhecimentos gerais · Tipo 1",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmNlNmRlMzAwOGNmNGYyYmNiNzk0ZDI1YmExOTlmZjhmMGNjM2ZhMDJkM2YwMTE4OThlYjVhMGE4ZTFhYjk3NjJlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjM4MmZiNjM4NTdjN2ZjODRhNmM3MzUxYmI1NjYxYzFlZjE5NTkxNTdmNjljZGU5YWY4NzM2MzRjMzBmOGE5Y2U5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+    "questionCount": 1,
+    "metadata": {
+      "totalOriginal": 60,
+      "originalQuestionCount": 60,
+      "includedNumbers": [32],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/DivulgacaoProvasGabaritos1FaseVestibularDefinitivo/Selecao/218/Atividade/5772"
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2018-primeira-fase-tipo-1--32",
+      "examSourceKey": "uel-2018-primeira-fase-tipo-1",
+      "number": 32,
+      "code": "32",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "objetiva",
+      "page": 26,
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmNlNmRlMzAwOGNmNGYyYmNiNzk0ZDI1YmExOTlmZjhmMGNjM2ZhMDJkM2YwMTE4OThlYjVhMGE4ZTFhYjk3NjJlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Sócrates, Giordano Bruno e Galileu foram pensadores que defenderam a liberdade de pensamento frente às restrições impostas pela tradição. Na Apologia de Sócrates, a acusação contra o filósofo é assim enunciada: Sócrates [...] é culpado de corromper os moços e não acreditar nos deuses que a cidade admite, além de aceitar divindades novas (24b-c). Ao final do escrito de Platão, Sócrates diz aos juízes: Mas, está na hora de nos irmos: eu, para morrer; vós, para viver. A quem tocou a melhor parte, é o que nenhum de nós pode saber, exceto a divindade. (42a). (PLATÃO. Apologia de Sócrates. Trad. Carlos Alberto Nunes. Belém: EDUFPA, 2001. p. 122-23; 147.) Com base no texto e nos conhecimentos sobre a disputa entre filosofia e tradição presente na condenação de Sócrates, assinale a alternativa correta.",
+      "metadata": {
+        "originalNumber": 32,
+        "sourcePage": 26,
+        "answerSourcePage": 1,
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "parts": [],
+        "why": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os acusadores associam a investigação de Sócrates à corrupção dos jovens e à impiedade. Sua fala final põe em questão a certeza que sustentaria o medo da morte: os juízes tampouco sabem se viver é a melhor sorte."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Ao aceitar a pena, Sócrates mantém a disposição de examinar crenças recebidas, inclusive a de que morrer seria necessariamente um mal. Essa é a leitura expressa em E. A aceitação da sentença não equivale a declarar verdadeiras as acusações."
+          }
+        ],
+        "sourceProvider": "COPS / UEL · gabarito definitivo",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjM4MmZiNjM4NTdjN2ZjODRhNmM3MzUxYmI1NjYxYzFlZjE5NTkxNTdmNjljZGU5YWY4NzM2MzRjMzBmOGE5Y2U5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+        "sourcePage": 1
+      },
+      "context": null,
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Sócrates, Giordano Bruno e Galileu foram pensadores que defenderam a liberdade de pensamento frente às restrições impostas pela tradição. Na [i]Apologia de Sócrates[/i], a acusação contra o filósofo é assim enunciada:"
+        },
+        {
+          "type": "quote",
+          "text": "Sócrates [...] é culpado de corromper os moços e não acreditar nos deuses que a cidade admite, além de aceitar divindades novas (24b-c)."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Ao final do escrito de Platão, Sócrates diz aos juízes:"
+        },
+        {
+          "type": "quote",
+          "text": "Mas, está na hora de nos irmos: eu, para morrer; vós, para viver. A quem tocou a melhor parte, é o que nenhum de nós pode saber, exceto a divindade. (42a)."
+        },
+        {
+          "type": "source",
+          "text": "(PLATÃO. [i]Apologia de Sócrates[/i]. Trad. Carlos Alberto Nunes. Belém: EDUFPA, 2001. p. 122-23; 147.)"
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Com base no texto e nos conhecimentos sobre a disputa entre filosofia e tradição presente na condenação de Sócrates, assinale a alternativa correta."
+        }
+      ],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O desprezo socrático pela vida, implícito na resignação à sua pena, é reforçado pelo reconhecimento da soberania do poder dos juízes."
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A aceitação do veredito dos juízes que o condenaram à morte evidencia que Sócrates consentiu com os argumentos dos acusadores."
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A acusação a Sócrates pauta-se na identificação da insuficiência dos seus argumentos, e a corrupção que provoca resulta das contradições do seu pensamento."
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A crítica de Sócrates à tradição sustenta-se no repúdio às instituições que devem ser abandonadas em benefício da liberdade de pensamento."
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A sentença de morte foi aceita por Sócrates porque morrer não é um mal em si e o livre pensar permite apreender essa verdade."
+            }
+          ]
+        }
+      ],
+      "answer": "E"
+    }
+  ]
+}

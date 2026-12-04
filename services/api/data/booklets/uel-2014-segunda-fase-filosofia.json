@@ -1,0 +1,296 @@
+{
+  "exam": {
+    "sourceKey": "uel-2014-segunda-fase-filosofia",
+    "institutionSlug": "uel",
+    "year": 2014,
+    "phase": "2ª fase",
+    "booklet": "Filosofia",
+    "title": "UEL · 2014 · 2ª fase · Filosofia",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmYjMyMDM5MjZhYjY3MzhlY2IyNzk3NDdlMTA0ZTM2MTI5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmYjMyMDM5MjZhYjY3MzhlY2IyNzk3NDdlMTA0ZTM2MTI5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+    "questionCount": 4,
+    "metadata": {
+      "totalOriginal": 4,
+      "questionCount": 4,
+      "includedNumbers": [1, 2, 3, 4],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/146/Fase/2/Atividade/8096",
+      "sourceSha256": "c6e43bcf6c0e1d4d4fe1bd23cd2b8a2886ddd768f55450bda3c14a6f4ffab4c2",
+      "nativeCoverage": "Bloco disciplinar completo, com 4 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2014-segunda-fase-filosofia--1",
+      "examSourceKey": "uel-2014-segunda-fase-filosofia",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Interprete filosoficamente a proposição de Tales de Mileto que toma a água como princípio de tudo, no contexto da passagem do mito ao logos."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "A água como princípio em Tales Interprete filosoficamente a proposição de Tales de Mileto que toma a água como princípio de tudo, no contexto da passagem do mito ao logos.",
+      "answer": "O ponto decisivo é buscar na própria natureza um princípio comum às múltiplas coisas e às suas transformações. A água funciona como arché, fundamento unificador, e não como personagem divina numa genealogia do mundo. A base da explicação passa a ser um argumento discutível por outros pensadores, mesmo que sua conclusão física seja contestada.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmYjMyMDM5MjZhYjY3MzhlY2IyNzk3NDdlMTA0ZTM2MTI5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+      "page": 1,
+      "metadata": {
+        "topic": "A água como princípio em Tales",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2014,
+        "sourcePage": 1,
+        "answerSourcePage": 2,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/146/Fase/2/Atividade/8096",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmYjMyMDM5MjZhYjY3MzhlY2IyNzk3NDdlMTA0ZTM2MTI5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==#page=2",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A água como princípio em Tales",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O ponto decisivo é buscar na própria natureza um princípio comum às múltiplas coisas e às suas transformações. A água funciona como arché, fundamento unificador, e não como personagem divina numa genealogia do mundo. A base da explicação passa a ser um argumento discutível por outros pensadores, mesmo que sua conclusão física seja contestada."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmYjMyMDM5MjZhYjY3MzhlY2IyNzk3NDdlMTA0ZTM2MTI5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==#page=2",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "uel-2014-segunda-fase-filosofia--2",
+      "examSourceKey": "uel-2014-segunda-fase-filosofia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A partir dos trechos do livro IV de Emílio e da tirinha, explique a relação entre consciência, natureza e liberdade na moral de Rousseau."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Consciência e liberdade em Rousseau A partir dos trechos do livro IV de Emílio e da tirinha, explique a relação entre consciência, natureza e liberdade na moral de Rousseau.",
+      "answer": "A consciência é um sentimento moral natural que inclina a aprovar o bem e reprovar o mal; não é simples repetição das convenções sociais. A razão permite perceber relações e consequências, mas não substitui a consciência. A pessoa é livre para ouvir esse juízo ou agir contra ele, cedendo às paixões ou à opinião dos outros. Por isso pode ser responsabilizada por suas escolhas.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmYjMyMDM5MjZhYjY3MzhlY2IyNzk3NDdlMTA0ZTM2MTI5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+      "page": 3,
+      "metadata": {
+        "topic": "Consciência e liberdade em Rousseau",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2014,
+        "sourcePage": 3,
+        "answerSourcePage": 4,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/146/Fase/2/Atividade/8096",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmYjMyMDM5MjZhYjY3MzhlY2IyNzk3NDdlMTA0ZTM2MTI5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==#page=4",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Consciência e liberdade em Rousseau",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A consciência é um sentimento moral natural que inclina a aprovar o bem e reprovar o mal; não é simples repetição das convenções sociais. A razão permite perceber relações e consequências, mas não substitui a consciência. A pessoa é livre para ouvir esse juízo ou agir contra ele, cedendo às paixões ou à opinião dos outros. Por isso pode ser responsabilizada por suas escolhas."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmYjMyMDM5MjZhYjY3MzhlY2IyNzk3NDdlMTA0ZTM2MTI5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==#page=4",
+        "sourcePage": 4
+      }
+    },
+    {
+      "sourceKey": "uel-2014-segunda-fase-filosofia--3",
+      "examSourceKey": "uel-2014-segunda-fase-filosofia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Como Aristóteles relaciona o cidadão e a cidade em A política?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Cidadania e pólis em Aristóteles Como Aristóteles relaciona o cidadão e a cidade em A política?",
+      "answer": "A pólis completa formas anteriores de associação, como família e aldeia, e existe em vista de uma vida boa, não só da sobrevivência. O cidadão não se define apenas por morar no território: participa de deliberações e julgamentos públicos. Essa participação permite discutir o justo e o bem comum, embora a cidadania histórica descrita por Aristóteles fosse restrita.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmYjMyMDM5MjZhYjY3MzhlY2IyNzk3NDdlMTA0ZTM2MTI5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+      "page": 5,
+      "metadata": {
+        "topic": "Cidadania e pólis em Aristóteles",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2014,
+        "sourcePage": 5,
+        "answerSourcePage": 6,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/146/Fase/2/Atividade/8096",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmYjMyMDM5MjZhYjY3MzhlY2IyNzk3NDdlMTA0ZTM2MTI5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==#page=6",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Cidadania e pólis em Aristóteles",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A pólis completa formas anteriores de associação, como família e aldeia, e existe em vista de uma vida boa, não só da sobrevivência. O cidadão não se define apenas por morar no território: participa de deliberações e julgamentos públicos. Essa participação permite discutir o justo e o bem comum, embora a cidadania histórica descrita por Aristóteles fosse restrita."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmYjMyMDM5MjZhYjY3MzhlY2IyNzk3NDdlMTA0ZTM2MTI5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==#page=6",
+        "sourcePage": 6
+      }
+    },
+    {
+      "sourceKey": "uel-2014-segunda-fase-filosofia--4",
+      "examSourceKey": "uel-2014-segunda-fase-filosofia",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Com base em Adorno e Horkheimer, defina indústria cultural e explique uma forma contemporânea de sua presença."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Indústria cultural no presente Com base em Adorno e Horkheimer, defina indústria cultural e explique uma forma contemporânea de sua presença.",
+      "answer": "O conceito designa a produção e a circulação de bens culturais submetidas à lógica industrial e comercial. Fórmulas repetidas permitem vender como novidade experiências muito semelhantes. Por exemplo, séries produzidas para reter públicos podem variar personagens e repetir a mesma estrutura narrativa. A crítica diz respeito à padronização do consumo e ao espaço reduzido para formar um juízo autônomo.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmYjMyMDM5MjZhYjY3MzhlY2IyNzk3NDdlMTA0ZTM2MTI5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+      "page": 7,
+      "metadata": {
+        "topic": "Indústria cultural no presente",
+        "originalNumber": 4,
+        "institution": "UEL",
+        "edition": 2014,
+        "sourcePage": 7,
+        "answerSourcePage": 8,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/146/Fase/2/Atividade/8096",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmYjMyMDM5MjZhYjY3MzhlY2IyNzk3NDdlMTA0ZTM2MTI5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==#page=8",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Indústria cultural no presente",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O conceito designa a produção e a circulação de bens culturais submetidas à lógica industrial e comercial. Fórmulas repetidas permitem vender como novidade experiências muito semelhantes. Por exemplo, séries produzidas para reter públicos podem variar personagens e repetir a mesma estrutura narrativa. A crítica diz respeito à padronização do consumo e ao espaço reduzido para formar um juízo autônomo."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmYjMyMDM5MjZhYjY3MzhlY2IyNzk3NDdlMTA0ZTM2MTI5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==#page=8",
+        "sourcePage": 8
+      }
+    }
+  ]
+}

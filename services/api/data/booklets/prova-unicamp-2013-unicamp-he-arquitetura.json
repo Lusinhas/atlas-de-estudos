@@ -1,0 +1,298 @@
+{
+  "exam": {
+    "sourceKey": "prova-unicamp-2013-unicamp-he-arquitetura",
+    "institutionSlug": "unicamp",
+    "year": 2013,
+    "phase": "Habilidades específicas",
+    "booklet": "Arquitetura",
+    "kind": "vestibular",
+    "title": "Unicamp · 2013 · Habilidades específicas · Arquitetura",
+    "sourceUrl": "https://www.comvest.unicamp.br/vest2013/F2/provas/he/arquitetura2013.pdf",
+    "answerUrl": null,
+    "questionCount": 4,
+    "metadata": {
+      "group": "cadernos",
+      "bookId": "2013-unicamp-he-arquitetura",
+      "label": "Habilidades específicas · Arquitetura",
+      "aliases": [],
+      "wholeOnly": false,
+      "officialArchive": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2013/1a-fase-2a-fase-habilidades-especificas-2013/",
+      "pageCount": 5,
+      "totalOriginal": 4,
+      "coverage": "Todas as propostas deste documento específico. As opções de escolha e a numeração impressa estão indicadas em cada atividade.",
+      "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2013/",
+      "questionCount": 4
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "prova-unicamp-2013-unicamp-he-arquitetura--1",
+      "examSourceKey": "prova-unicamp-2013-unicamp-he-arquitetura",
+      "number": 1,
+      "code": "1.1",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Partindo das seis vistas da cadeira de Rietveld, represente à mão livre a estrutura com os apoios de braço, retirando os planos de encosto e assento. Numere as peças conforme a regra de equivalência do caderno."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, página 1."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "A armação de Rietveld Partindo das seis vistas da cadeira de Rietveld, represente à mão livre a estrutura com os apoios de braço, retirando os planos de encosto e assento. Numere as peças conforme a regra de equivalência do caderno.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/vest2013/F2/provas/he/arquitetura2013.pdf",
+      "page": 1,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2013/",
+        "originalLabel": "1.1",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "1",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A armação de Rietveld",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Retire somente as duas superfícies largas. Os sarrafos que as sustentavam continuam atravessando a estrutura. Desenhe seus prolongamentos para além dos encontros. Faça uma chave de identificação usando a seção e o comprimento vistos nas projeções. Peças de mesmas dimensões recebem o mesmo número, inclusive quando estão em lados opostos. Essa conferência evita confundir uma barra parcialmente encoberta com uma peça curta."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2013-unicamp-he-arquitetura--2",
+      "examSourceKey": "prova-unicamp-2013-unicamp-he-arquitetura",
+      "number": 2,
+      "code": "1.2",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A partir da cadeira pintada por Van Gogh, desenhe planta, frente, fundo, as duas laterais e a vista inferior. Preserve proporções e ligações entre os componentes."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, página 2."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Seis vistas de uma cadeira pintada A partir da cadeira pintada por Van Gogh, desenhe planta, frente, fundo, as duas laterais e a vista inferior. Preserve proporções e ligações entre os componentes.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/vest2013/F2/provas/he/arquitetura2013.pdf",
+      "page": 2,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2013/",
+        "originalLabel": "1.2",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "2",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Seis vistas de uma cadeira pintada",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Use a largura do assento para dimensionar frente, fundo e planta. Os montantes traseiros sobem acima do assento e recebem as travessas do encosto. Os dianteiros terminam junto ao assento. Vistos por baixo, surgem as travessas e os apoios que a palha esconde na vista superior. Uma mesma ligação deve aparecer à mesma altura na vista frontal e nas laterais."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2013-unicamp-he-arquitetura--3",
+      "examSourceKey": "prova-unicamp-2013-unicamp-he-arquitetura",
+      "number": 3,
+      "code": "2",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Mostre em duas perspectivas a experiência de um pedestre nos espaços de Isfahan apresentados no texto e na figura. Use grafite."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, páginas 3–4."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Do bazar ao eixo do jardim Mostre em duas perspectivas a experiência de um pedestre nos espaços de Isfahan apresentados no texto e na figura. Use grafite.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/vest2013/F2/provas/he/arquitetura2013.pdf",
+      "page": 3,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2013/",
+        "originalLabel": "2",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "3–4",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["argumentação em perspectivas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Do bazar ao eixo do jardim",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para o bazar, faça uma passagem que dobra parcialmente atrás de uma banca. O destino só se insinua, entre figuras próximas e mercadorias à altura dos olhos. Para a avenida-jardim, alinhe copa das árvores, canais e pavimentação em direção a um marco visível no fim do eixo. Um horizonte de pedestre semelhante nos dois desenhos faz a diferença de traçado, e não uma mudança de altitude, explicar as duas experiências."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2013-unicamp-he-arquitetura--4",
+      "examSourceKey": "prova-unicamp-2013-unicamp-he-arquitetura",
+      "number": 4,
+      "code": "3",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A partir da casa imaginada por Thoreau, desenhe à mão livre e em cores uma perspectiva de seu interior."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "A casa imaginada em Walden A partir da casa imaginada por Thoreau, desenhe à mão livre e em cores uma perspectiva de seu interior.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/vest2013/F2/provas/he/arquitetura2013.pdf",
+      "page": 5,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2013/",
+        "originalLabel": "3",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A casa imaginada em Walden",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Situe o observador numa sala em que cozinhar, comer e conversar são atividades visíveis entre si. O fogo e o forno dão um foco luminoso. Uma porta aberta no chão, perto da mesa, sugere o acesso à adega. Vigas contínuas e o piso que prossegue sob os utensílios fazem o espaço parecer um interior compartilhado, mesmo com vários usos."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

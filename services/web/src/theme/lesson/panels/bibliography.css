@@ -1,0 +1,76 @@
+.bibliography {
+  list-style: none;
+  margin: 0;
+  padding: 0 12px 4px;
+}
+.bibliographyRow {
+  display: grid;
+  grid-template-columns: minmax(0, 1.04fr) minmax(0, 1.5fr);
+  align-items: start;
+  gap: 0.26rem clamp(1rem, 3vw, 2rem);
+  padding: 0.79rem 0.1rem;
+  border-top: 1px solid #dbe3ec;
+  overflow-wrap: anywhere;
+}
+.citationWork,
+.citationWork > a {
+  display: grid;
+  align-content: start;
+  gap: 0.16rem;
+}
+.citationWork > a {
+  justify-self: start;
+  color: #294b7c;
+  text-decoration: none;
+}
+.bibliographyRow[data-compact] {
+  grid-template-columns: minmax(0, 1fr);
+  padding-block: 0.58rem;
+}
+.bibliographyRow[data-compact] .citationWork > a {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.15rem 0.65rem;
+}
+.bibliographyRow[data-compact] .citationWork {
+  grid-column: 1 / -1;
+}
+.workTitle {
+  color: #294063;
+  font: 660 0.99rem / 1.38 var(--book-face);
+}
+.citationWork small {
+  color: #52647a;
+  font: 475 0.85rem / 1.46 var(--book-face);
+}
+.citationWork .sourceLocation {
+  color: #566a81;
+  font-size: 0.8rem;
+}
+.citationNote {
+  color: #3a4d67;
+  font: 430 0.96rem / 1.52 var(--book-face);
+}
+.citationNote p {
+  margin: 0;
+}
+.citationNote p + p {
+  margin-top: 0.4em;
+}
+.sourceArrow {
+  color: #597699;
+  font-size: 0.78em;
+  white-space: nowrap;
+}
+.citationWork a:is(:hover, :focus-visible) .workTitle {
+  color: #234f90;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+@container lesson-column (max-width: 36rem) {
+  .bibliographyRow {
+    grid-template-columns: minmax(0, 1fr);
+    padding-block: 0.72rem;
+  }
+}

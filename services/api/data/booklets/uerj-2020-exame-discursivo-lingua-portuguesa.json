@@ -1,0 +1,833 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2020-exame-discursivo-lingua-portuguesa",
+    "institutionSlug": "uerj",
+    "year": 2020,
+    "phase": "2ª fase",
+    "booklet": "Língua Portuguesa e Literaturas",
+    "title": "UERJ 2020 · Exame Discursivo · Língua Portuguesa e Literaturas",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_LPL.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_LPL.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "questionCount": 10,
+      "originalQuestionCount": 10,
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+      "coverage": "Questões 01–10 da prova específica de Língua Portuguesa e Literaturas (integral).",
+      "sectionPages": [3, 13],
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2020-discursivo-lingua-portuguesa-01",
+      "examSourceKey": "uerj-2020-exame-discursivo-lingua-portuguesa",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A que personagem se pode relacionar o verso sobre ser viúvo de si próprio e como a epígrafe antecipa sua história?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Mia Couto, Antes de nascer o mundo; epígrafe de Sophia de Mello Breyner Andresen. Caderno oficial, página 3.",
+          "url": "https://www.vestibular.uerj.br/2020_ED_LPL.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "O viúvo da epígrafe A que personagem se pode relacionar o verso sobre ser viúvo de si próprio e como a epígrafe antecipa sua história?",
+      "answer": "Silvestre Vitalício. A morte da esposa o leva à culpa e a um isolamento emocional e físico que ele estende aos filhos.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 3,
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_LPL.pdf",
+      "metadata": {
+        "topic": "O viúvo da epígrafe",
+        "originalNumber": 1,
+        "edition": 2020,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "sourceSupportPages": [3],
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_LPL.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "O viúvo da epígrafe",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O verso ultrapassa a condição civil de viúvo e sugere uma perda de si, reconhecível pelas escolhas do personagem."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_PR_LPL.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-discursivo-lingua-portuguesa-02",
+      "examSourceKey": "uerj-2020-exame-discursivo-lingua-portuguesa",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Por qual processo foi criado Jesusalém? Interprete dois sentidos dos elementos do nome e ligue-os ao projeto de Vitalício."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Mia Couto, Antes de nascer o mundo, sobre a fundação de Jesusalém. Caderno oficial, página 4.",
+          "url": "https://www.vestibular.uerj.br/2020_ED_LPL.pdf#page=4",
+          "page": 4,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 2 e trechos destacados, página 5.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/2020_ED_LPL.pdf#page=5",
+          "page": 5
+        }
+      ],
+      "searchText": "Um nome para outro mundo Por qual processo foi criado Jesusalém? Interprete dois sentidos dos elementos do nome e ligue-os ao projeto de Vitalício.",
+      "answer": "É composição por justaposição de Jesus e além. Pode sugerir um lugar distante ou outro mundo, e também um espaço para além de Jesus. Vitalício deseja romper com o mundo anterior e criar outro.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_LPL.pdf",
+      "metadata": {
+        "topic": "Um nome para outro mundo",
+        "originalNumber": 2,
+        "edition": 2020,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "sourceSupportPages": [4],
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_LPL.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Um nome para outro mundo",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A referência bíblica convive com sentidos espaciais e simbólicos de além. O topônimo já enuncia o projeto de separação."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_PR_LPL.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-discursivo-lingua-portuguesa-03",
+      "examSourceKey": "uerj-2020-exame-discursivo-lingua-portuguesa",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que diferenças introduzem os demonstrativos e as formas de haver na descrição de Jesusalém? Por que a construção original se ajusta ao narrador?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Mia Couto, Antes de nascer o mundo, sobre a fundação de Jesusalém. Caderno oficial, página 4.",
+          "url": "https://www.vestibular.uerj.br/2020_ED_LPL.pdf#page=4",
+          "page": 4,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 3 e trechos destacados, página 6.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/2020_ED_LPL.pdf#page=6",
+          "page": 6
+        }
+      ],
+      "searchText": "Esta terra ou aquela? Que diferenças introduzem os demonstrativos e as formas de haver na descrição de Jesusalém? Por que a construção original se ajusta ao narrador?",
+      "answer": "Aquela e haveria marcam distância e possibilidade. Esta e há aproximam a cena e a apresentam com maior certeza. O narrador relata a experiência de longe e põe em questão a promessa.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 6,
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_LPL.pdf",
+      "metadata": {
+        "topic": "Esta terra ou aquela?",
+        "originalNumber": 3,
+        "edition": 2020,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "sourceSupportPages": [4],
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_LPL.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Esta terra ou aquela?",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A dêixis e o tempo verbal funcionam juntos: a troca muda a posição em relação ao espaço narrado e à validade da afirmação."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_PR_LPL.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-discursivo-lingua-portuguesa-04",
+      "examSourceKey": "uerj-2020-exame-discursivo-lingua-portuguesa",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que relação há entre as duas orações sobre viver só e não adoecer? Reescreva começando pela segunda oração."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Mia Couto, Antes de nascer o mundo, sobre a fundação de Jesusalém. Caderno oficial, página 4.",
+          "url": "https://www.vestibular.uerj.br/2020_ED_LPL.pdf#page=4",
+          "page": 4,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 4 e trechos destacados, página 7.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/2020_ED_LPL.pdf#page=7",
+          "page": 7
+        }
+      ],
+      "searchText": "A solidão como causa Que relação há entre as duas orações sobre viver só e não adoecer? Reescreva começando pela segunda oração.",
+      "answer": "Causa e consequência. Uma reescrita é “Nem doença sofríamos porque ali existíamos sós”.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 7,
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_LPL.pdf",
+      "metadata": {
+        "topic": "A solidão como causa",
+        "originalNumber": 4,
+        "edition": 2020,
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "sourceSupportPages": [4],
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_LPL.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "A solidão como causa",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A nova ordem mantém a solidão como causa, agora introduzida por conectivo causal explícito."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_PR_LPL.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-discursivo-lingua-portuguesa-05",
+      "examSourceKey": "uerj-2020-exame-discursivo-lingua-portuguesa",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Além do jogo, que campo de significados aparece na alfabetização de Mwanito? Dê duas passagens que o comprovem."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Mia Couto, Antes de nascer o mundo, aprendizagem de Mwanito. Caderno oficial, página 8.",
+          "url": "https://www.vestibular.uerj.br/2020_ED_LPL.pdf#page=8",
+          "page": 8,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 5 e trechos destacados, página 9.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/2020_ED_LPL.pdf#page=9",
+          "page": 9
+        }
+      ],
+      "searchText": "Um vocabulário para aprender a ler Além do jogo, que campo de significados aparece na alfabetização de Mwanito? Dê duas passagens que o comprovem.",
+      "answer": "O campo da guerra. Exemplos: “A minha primeira escola era um paiol” e “Esta é a sua arma”.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 9,
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_LPL.pdf",
+      "metadata": {
+        "topic": "Um vocabulário para aprender a ler",
+        "originalNumber": 5,
+        "edition": 2020,
+        "sourcePage": 9,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "sourceSupportPages": [8],
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_LPL.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Um vocabulário para aprender a ler",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Vocábulos usados para aprender a ler passam a evocar instalações e objetos bélicos. A tarefa aqui é reconhecer a relação lexical no romance."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_PR_LPL.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-discursivo-lingua-portuguesa-06",
+      "examSourceKey": "uerj-2020-exame-discursivo-lingua-portuguesa",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Com que intenção Mwanito pergunta onde escrever e com que intenção Ntunzi pergunta se há outro papel?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Mia Couto, Antes de nascer o mundo, aprendizagem de Mwanito. Caderno oficial, página 8.",
+          "url": "https://www.vestibular.uerj.br/2020_ED_LPL.pdf#page=8",
+          "page": 8,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 6 e trechos destacados, página 9.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/2020_ED_LPL.pdf#page=9",
+          "page": 9
+        }
+      ],
+      "searchText": "Duas intenções de perguntar Com que intenção Mwanito pergunta onde escrever e com que intenção Ntunzi pergunta se há outro papel?",
+      "answer": "Mwanito de fato pede informação. Ntunzi usa a pergunta para reafirmar enfaticamente a resposta que já deu.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 9,
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_LPL.pdf",
+      "metadata": {
+        "topic": "Duas intenções de perguntar",
+        "originalNumber": 6,
+        "edition": 2020,
+        "sourcePage": 9,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "sourceSupportPages": [8],
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_LPL.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Duas intenções de perguntar",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A pontuação é igual, mas o contexto distingue pergunta informativa e pergunta retórica."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_PR_LPL.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-discursivo-lingua-portuguesa-07",
+      "examSourceKey": "uerj-2020-exame-discursivo-lingua-portuguesa",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Explique o papel dos dois-pontos depois de sonho e depois de menos penosa nos exemplos destacados."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Mia Couto, Antes de nascer o mundo, diálogo sobre os vivos e os mortos. Caderno oficial, página 10.",
+          "url": "https://www.vestibular.uerj.br/2020_ED_LPL.pdf#page=10",
+          "page": 10,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 7 e trechos destacados, página 11.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/2020_ED_LPL.pdf#page=11",
+          "page": 11
+        }
+      ],
+      "searchText": "Os dois empregos dos dois-pontos Explique o papel dos dois-pontos depois de sonho e depois de menos penosa nos exemplos destacados.",
+      "answer": "No primeiro, introduzem um aposto que esclarece o sonho, escapar de Jesusalém. No segundo, a oração seguinte explica causalmente por que a reclusão era menos penosa.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 11,
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_LPL.pdf",
+      "metadata": {
+        "topic": "Os dois empregos dos dois-pontos",
+        "originalNumber": 7,
+        "edition": 2020,
+        "sourcePage": 11,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "sourceSupportPages": [10],
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_LPL.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Os dois empregos dos dois-pontos",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Substituir a pontuação por porque funciona no segundo caso; no primeiro o segmento nomeia o conteúdo do termo anterior."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_PR_LPL.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-discursivo-lingua-portuguesa-08",
+      "examSourceKey": "uerj-2020-exame-discursivo-lingua-portuguesa",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que termos Ntunzi contrapõe e depois funde? Transcreva a forma da fusão e explique-a."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Mia Couto, Antes de nascer o mundo, diálogo sobre os vivos e os mortos. Caderno oficial, página 10.",
+          "url": "https://www.vestibular.uerj.br/2020_ED_LPL.pdf#page=10",
+          "page": 10,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 8 e trechos destacados, página 11.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/2020_ED_LPL.pdf#page=11",
+          "page": 11
+        }
+      ],
+      "searchText": "Uma existência entre dois estados Que termos Ntunzi contrapõe e depois funde? Transcreva a forma da fusão e explique-a.",
+      "answer": "Vivos e mortos. A expressão “Nós, os mortos-vivos” reúne os dois termos: os moradores de Jesusalém vivem em tal isolamento que se assemelham aos mortos.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 11,
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_LPL.pdf",
+      "metadata": {
+        "topic": "Uma existência entre dois estados",
+        "originalNumber": 8,
+        "edition": 2020,
+        "sourcePage": 11,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "sourceSupportPages": [10],
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_LPL.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Uma existência entre dois estados",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A fusão não descreve morte física; avalia as condições de existência que a reclusão impõe."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_PR_LPL.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-discursivo-lingua-portuguesa-09",
+      "examSourceKey": "uerj-2020-exame-discursivo-lingua-portuguesa",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que recurso repete três elementos na fala de Vitalício, quais são eles e qual seu papel ao longo da narrativa?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Mia Couto, Antes de nascer o mundo, fragmentos finais da prova. Caderno oficial, páginas 12 e 13.",
+          "url": "https://www.vestibular.uerj.br/2020_ED_LPL.pdf#page=12",
+          "page": 12,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "A fronteira de Silvestre Que recurso repete três elementos na fala de Vitalício, quais são eles e qual seu papel ao longo da narrativa?",
+      "answer": "Repetição lexical de fronteira, medo e culpa. O medo e a culpa movem Silvestre e sustentam o limite que ele impõe entre Jesusalém e a cidade.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 12,
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_LPL.pdf",
+      "metadata": {
+        "topic": "A fronteira de Silvestre",
+        "originalNumber": 9,
+        "edition": 2020,
+        "sourcePage": 12,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "sourceSupportPages": [12, 13],
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_LPL.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "A fronteira de Silvestre",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A distância espacial se revela insuficiente para explicar o isolamento. A insistência nos substantivos evidencia sua origem afetiva."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_PR_LPL.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-discursivo-lingua-portuguesa-10",
+      "examSourceKey": "uerj-2020-exame-discursivo-lingua-portuguesa",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que personagens assumem a função de transmitir conhecimentos e de que modo se afastam da figura tradicional do ancião que os transmite oralmente?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Mia Couto, Antes de nascer o mundo, fragmentos finais da prova. Caderno oficial, páginas 12 e 13.",
+          "url": "https://www.vestibular.uerj.br/2020_ED_LPL.pdf#page=12",
+          "page": 12,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Quem transmite os saberes? Que personagens assumem a função de transmitir conhecimentos e de que modo se afastam da figura tradicional do ancião que os transmite oralmente?",
+      "answer": "Ntunzi o faz apesar de jovem. Marta é mulher, escreve seu relato e provém de outra cultura.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 13,
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_LPL.pdf",
+      "metadata": {
+        "topic": "Quem transmite os saberes?",
+        "originalNumber": 10,
+        "edition": 2020,
+        "sourcePage": 13,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "sourceSupportPages": [12, 13],
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_LPL.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Quem transmite os saberes?",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Compare idade, meio de transmissão e posição cultural para perceber como o romance reelabora a figura tradicional."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_PR_LPL.pdf",
+        "sourcePage": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,774 @@
+{
+  "exam": {
+    "sourceKey": "ime-2017-segunda-fase-matematica",
+    "institutionSlug": "ime",
+    "year": 2017,
+    "phase": "2ª fase",
+    "booklet": "Matemática",
+    "title": "IME 2016/2017 · 2ª fase · Matemática",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas16_17/CFG-Matematica-2016-2017.pdf",
+    "answerUrl": null,
+    "applicationYear": 2016,
+    "questionCount": 10,
+    "metadata": {
+      "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+      "originalQuestionCount": 10,
+      "questionCount": 10,
+      "coverage": "Caderno completo em formulação independente. Numeração, dados e objetivos matemáticos do original preservados.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "ime-2017-segunda-fase-matematica--1",
+      "examSourceKey": "ime-2017-segunda-fase-matematica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Gire no sentido horário as quatro entradas de uma matriz 2×2: as linhas (a,b) e (c,d) tornam-se (c,a) e (d,b). Quais matrizes simétricas reais têm quadrado igual ao resultado desse giro?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Rotação das entradas de matriz simétrica Gire no sentido horário as quatro entradas de uma matriz 2×2: as linhas (a,b) e (c,d) tornam-se (c,a) e (d,b). Quais matrizes simétricas reais têm quadrado igual ao resultado desse giro?",
+      "answer": "As matrizes de linhas (a,b),(b,a) para (a,b)=(0,0),(0,1),(1/2,1/2) ou (−1/2,1/2).",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas16_17/CFG-Matematica-2016-2017.pdf",
+      "page": 1,
+      "metadata": {
+        "topic": "Rotação das entradas de matriz simétrica",
+        "institution": "IME",
+        "edition": "2016/2017",
+        "originalNumber": 1,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "e791d1a50a5c6b5057f6687939664cae99d71abafeb765d9c68ab4835cc1eb91",
+            "skill": "Rotação das entradas de matriz simétrica"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "De M simétrica vem c=b. Como M² também é simétrica, o giro precisa cumprir a=d. Pelas entradas da diagonal e fora dela, ficam a²+b²=b e 2ab=a."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Se a=0, b é zero ou 1. Caso contrário b=1/2 e a²=1/4. Verificar os quatro pares conclui."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Rotação das entradas de matriz simétrica",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2017-segunda-fase-matematica--2",
+      "examSourceKey": "ime-2017-segunda-fase-matematica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quais reais satisfazem 9x²/[1−√(3x+1)]²>4?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Racionalização e desigualdade Quais reais satisfazem 9x²/[1−√(3x+1)]²>4?",
+      "answer": "x>0.",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas16_17/CFG-Matematica-2016-2017.pdf",
+      "page": 1,
+      "metadata": {
+        "topic": "Racionalização e desigualdade",
+        "institution": "IME",
+        "edition": "2016/2017",
+        "originalNumber": 2,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "daea4a724510757eff32ced45b067d0b95a4da7f190f5f0ef1d0a54772f7c132",
+            "skill": "Racionalização e desigualdade"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na expressão original x≥−1/3 e x≠0. Como 3x=(√(3x+1)−1)(√(3x+1)+1), o quociente se reduz ao quadrado de √(3x+1)+1."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A base desse quadrado é positiva. Para superar 4, a raiz tem de ser maior que 1, o que equivale a x>0."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Racionalização e desigualdade",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2017-segunda-fase-matematica--3",
+      "examSourceKey": "ime-2017-segunda-fase-matematica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Resolva em reais o sistema log₃(log de base √3 de x) − log de base √3 de (log₃y)=1 e [y∛x]²=3¹⁴³."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Sistema de logaritmos iterados Resolva em reais o sistema log₃(log de base √3 de x) − log de base √3 de (log₃y)=1 e [y∛x]²=3¹⁴³.",
+      "answer": "x=3^(363/2), y=3¹¹.",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas16_17/CFG-Matematica-2016-2017.pdf",
+      "page": 1,
+      "metadata": {
+        "topic": "Sistema de logaritmos iterados",
+        "institution": "IME",
+        "edition": "2016/2017",
+        "originalNumber": 3,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "61d865b1e621877c195ea74e194e33bf579906725861482e57616a0c61c6e583",
+            "skill": "Sistema de logaritmos iterados"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Tome u=log₃x e v=log₃y. O domínio exige u,v>0. A primeira igualdade vai para log₃(2u)−2log₃v=1, ou 2u=3v²."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Aplicando log₃ na segunda, 2v+2u/3=143. Portanto (v−11)(v+13)=0. O valor positivo determina v=11 e u=363/2."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Sistema de logaritmos iterados",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2017-segunda-fase-matematica--4",
+      "examSourceKey": "ime-2017-segunda-fase-matematica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Classifique em função real de m o sistema (m−2)x+2y−z=m+1, 2x+my+2z=m²+2 e 2mx+2(m+1)y+(m+1)z=m³+3."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Classificação de sistema paramétrico Classifique em função real de m o sistema (m−2)x+2y−z=m+1, 2x+my+2z=m²+2 e 2mx+2(m+1)y+(m+1)z=m³+3.",
+      "answer": "Única solução para m fora de {0,1,2}; infinitas em m=0; nenhuma em m=1 ou m=2.",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas16_17/CFG-Matematica-2016-2017.pdf",
+      "page": 1,
+      "metadata": {
+        "topic": "Classificação de sistema paramétrico",
+        "institution": "IME",
+        "edition": "2016/2017",
+        "originalNumber": 4,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "f6799095e67f7004395d69a8b69c25f091ea4d2359d0c994f27fc1f72b00d136",
+            "skill": "Classificação de sistema paramétrico"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O determinante dos coeficientes é m(m−1)(m−2), por expansão na primeira linha. Assim só os três zeros exigem estudo à parte."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para m=0, a terceira equação é a soma das duas primeiras, que são independentes. Para m=1, cinco vezes a terceira linha dos coeficientes equivale a seis vezes a primeira mais oito vezes a segunda; os termos independentes dão 20 de um lado e 36 do outro. Para m=2 ela é a primeira mais duas vezes a segunda nos coeficientes, mas 11≠3+2·6."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Classificação de sistema paramétrico",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2017-segunda-fase-matematica--5",
+      "examSourceKey": "ime-2017-segunda-fase-matematica",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Com a,b,c inteiros positivos, sabe-se que (a+bi)³+(47+ci)=0. Calcule os três números."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Parte real de um cubo e divisores Com a,b,c inteiros positivos, sabe-se que (a+bi)³+(47+ci)=0. Calcule os três números.",
+      "answer": "a=1, b=4, c=52.",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas16_17/CFG-Matematica-2016-2017.pdf",
+      "page": 1,
+      "metadata": {
+        "topic": "Parte real de um cubo e divisores",
+        "institution": "IME",
+        "edition": "2016/2017",
+        "originalNumber": 5,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "b7dbfc85300825ce8f8d8eacaad67ea0e25967758f8fbc5a11b846a15b8d0d41",
+            "skill": "Parte real de um cubo e divisores"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A parte real dá a(3b²−a²)=47. Como 47 é primo, a=1 ou 47. O segundo caso implicaria 3b²=2210, impossível."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No primeiro caso b²=16. A parte imaginária fornece c=b³−3a²b=64−12."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Parte real de um cubo e divisores",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2017-segunda-fase-matematica--6",
+      "examSourceKey": "ime-2017-segunda-fase-matematica",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No triângulo ABC, A é a origem, G=(3,2) é o baricentro e O=(55/18,5/6) é o circuncentro. Encontre (a) a equação do círculo circunscrito e (b) B e C."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Círculo e triângulo a partir de centros No triângulo ABC, A é a origem, G=(3,2) é o baricentro e O=(55/18,5/6) é o circuncentro. Encontre (a) a equação do círculo circunscrito e (b) B e C.",
+      "answer": "(a) x²+y²−(55/9)x−(5/3)y=0. (b) (6,2) e (3,4), em qualquer ordem.",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas16_17/CFG-Matematica-2016-2017.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Círculo e triângulo a partir de centros",
+        "institution": "IME",
+        "edition": "2016/2017",
+        "originalNumber": 6,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "a16aa72db9f2e0d4c14572cd238d8dd46ed9d9cae83bf5d3a5b6eb3d9b8f3887",
+            "skill": "Círculo e triângulo a partir de centros"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O círculo passa pela origem e tem centro O, portanto sua equação é |(x,y)−O|²=|O|². O ponto médio M de BC é (9/2,3) porque B+C=3G."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A direção de OM é paralela a (2,3), logo BC tem direção (3,−2). Escreva os extremos como M±t(3,−2). A igualdade das distâncias ao centro dá 13t²=|O|²−|M−O|²=13/4."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Círculo e triângulo a partir de centros",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2017-segunda-fase-matematica--7",
+      "examSourceKey": "ime-2017-segunda-fase-matematica",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em pontos onde os denominadores abaixo estão definidos, cos x/cos y + sen x/sen y = −1. Calcule (3cos y+cos 3y)/cos x + (3sen y−sen 3y)/sen x."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Quocientes trigonométricos Em pontos onde os denominadores abaixo estão definidos, cos x/cos y + sen x/sen y = −1. Calcule (3cos y+cos 3y)/cos x + (3sen y−sen 3y)/sen x.",
+      "answer": "4.",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas16_17/CFG-Matematica-2016-2017.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Quocientes trigonométricos",
+        "institution": "IME",
+        "edition": "2016/2017",
+        "originalNumber": 7,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "7b69f14b1fa079435a4bc695b9b17d98472795ebe4f4df8bc53c54567e4d01f5",
+            "skill": "Quocientes trigonométricos"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Ponha u=cos x/cos y, v=sen x/sen y, c=cos²y e s=sen²y. Então u+v=−1, c+s=1 e cu²+sv²=1."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Subtraindo as duas últimas identidades e fatorando u²−1 e v²−1 com u+1=−v e v+1=−u, obtém-se uv=cv+su. Portanto c/u+s/v=1. Pelas fórmulas de arco triplo, a expressão procurada é 4(c/u+s/v)."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Quocientes trigonométricos",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2017-segunda-fase-matematica--8",
+      "examSourceKey": "ime-2017-segunda-fase-matematica",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para o conjunto A={1,2,3,4}, (a) conte as aplicações A→A com precisamente dois valores na imagem; (b) sorteie independentemente, com reposição, duas aplicações f,g entre as 256. Qual a probabilidade de f∘g ser constante?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Frequentar imagens e composição constante Para o conjunto A={1,2,3,4}, (a) conte as aplicações A→A com precisamente dois valores na imagem; (b) sorteie independentemente, com reposição, duas aplicações f,g entre as 256. Qual a probabilidade de f∘g ser constante?",
+      "answer": "(a) 84. (b) 275/2048.",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas16_17/CFG-Matematica-2016-2017.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Frequentar imagens e composição constante",
+        "institution": "IME",
+        "edition": "2016/2017",
+        "originalNumber": 8,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "288ac6fee4fae2211fbae58fdf567b7169be261233aa5dd06c40228ae7f20a83",
+            "skill": "Frequentar imagens e composição constante"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para (a), escolha o par de saídas em 6 modos e use as 2⁴−2 sequências que empregam as duas: são 84."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para (b), classifique g pelo tamanho k da imagem. As quantidades para k=1,2,3,4 são 4,84,144,24. De fato, há 4·3!·S(4,3)=144 para k=3, ou, diretamente, 4 escolhas de trio vezes (3⁴−3·2⁴+3)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para cada g de imagem com k elementos, a chance de f ter valor igual nesses k pontos é 4^(1−k). Some essas chances ponderadas pelas quantidades e divida por 256."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Frequentar imagens e composição constante",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2017-segunda-fase-matematica--9",
+      "examSourceKey": "ime-2017-segunda-fase-matematica",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em um triângulo de base BC=a, a bissetriz interna AD satisfaz AD²=BD·DC. A mediana AM vale √(AB·AC). Determine os lados AB e AC."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Mediana e bissetriz em função da base Em um triângulo de base BC=a, a bissetriz interna AD satisfaz AD²=BD·DC. A mediana AM vale √(AB·AC). Determine os lados AB e AC.",
+      "answer": "3a√2/4 e a√2/4, em qualquer ordem.",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas16_17/CFG-Matematica-2016-2017.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Mediana e bissetriz em função da base",
+        "institution": "IME",
+        "edition": "2016/2017",
+        "originalNumber": 9,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "e20da2360690a6a2dc844904b5306be80bc66fc3cfc491886fdaae12dc11c8d4",
+            "skill": "Mediana e bissetriz em função da base"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Se b=AC e c=AB, a identidade da bissetriz dá AD²=bc−BD·DC. Portanto bc=2BD·DC. Como BD e DC repartem a na razão c:b, segue (b+c)²=2a²."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A identidade de Apolônio fornece 4AM²=2b²+2c²−a². Usando AM²=bc vem (b−c)²=a²/2. Soma e diferença determinam os dois lados."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Mediana e bissetriz em função da base",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2017-segunda-fase-matematica--10",
+      "examSourceKey": "ime-2017-segunda-fase-matematica",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A seção axial de um cone equilátero é equilátera. Duas esferas coaxiais tangenciam internamente sua superfície lateral; a maior, de raio R, toca a base. A menor está acima dela e tem raio r=R(√3−1)/(√3+1). Um plano secante ao cone é tangente a ambas como na seção elíptica de Dandelin. Qual a maior distância entre dois pontos da curva de corte?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Plano tangente a duas esferas no cone A seção axial de um cone equilátero é equilátera. Duas esferas coaxiais tangenciam internamente sua superfície lateral; a maior, de raio R, toca a base. A menor está acima dela e tem raio r=R(√3−1)/(√3+1). Um plano secante ao cone é tangente a ambas como na seção elíptica de Dandelin. Qual a maior distância entre dois pontos da curva de corte?",
+      "answer": "(3−√3)R.",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas16_17/CFG-Matematica-2016-2017.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Plano tangente a duas esferas no cone",
+        "institution": "IME",
+        "edition": "2016/2017",
+        "originalNumber": 10,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "855e72e6ffe6b8785ba7b068cc11c922a138b9439b9f3c66e7110f64c22c1544",
+            "skill": "Plano tangente a duas esferas no cone"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os pontos de contato do plano com as esferas são os focos da elipse. Para qualquer ponto X do corte, seus segmentos tangentes às esferas têm os mesmos comprimentos que os segmentos tangentes traçados na geratriz por X."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Assim, a soma das distâncias aos focos é a distância entre os dois anéis de contato medida sobre uma geratriz, e essa soma é o diâmetro maior da elipse. Para uma esfera de raio ρ, o centro dista 2ρ do vértice, pois o semiângulo do cone é 30°. O contato na geratriz dista √3ρ do vértice."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O diâmetro é √3(R−r), que se simplifica para (3−√3)R."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Plano tangente a duas esferas no cone",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,2581 @@
+{
+  "exam": {
+    "sourceKey": "uem-2019-verao-matematica",
+    "institutionSlug": "uem",
+    "year": 2019,
+    "phase": "Prova 2",
+    "booklet": "Verão · Matemática · Gabarito 1",
+    "title": "UEM · Verão 2019 · Matemática",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uem.br/provas/ve19/P2G1-MAT.pdf",
+    "answerUrl": "https://www.vestibular.uem.br/provas/ve19/gabdef.pdf",
+    "questionCount": 15,
+    "metadata": {
+      "originalFormat": "Somatória",
+      "officialKeyVersion": "Gabarito 1",
+      "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+      "coverage": "PDF oficial da seção específica de Matemática na Prova 2. Os 15 itens usam duas numerações, conforme a posição da disciplina no caderno do candidato.",
+      "questionCount": 15,
+      "includedRange": [21, 35],
+      "alternateRange": [36, 50],
+      "totalOriginal": 50
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uem-2019-verao-matematica--21",
+      "examSourceKey": "uem-2019-verao-matematica",
+      "number": 21,
+      "code": "21/36",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "√2/(1 + √2) = 2 − √2."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "√7 = 2 + √3."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A raiz sexta de 9 é a raiz cúbica de 3."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "(2³⁰)³⁰ = (2¹⁰⁰)⁹."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "24¹²⁵ = 8¹²⁵ + 16¹²⁵."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Igualdades envolvendo raízes e potências Responda pela soma dos códigos das afirmações verdadeiras. √2/(1 + √2) = 2 − √2. √7 = 2 + √3. A raiz sexta de 9 é a raiz cúbica de 3. (2³⁰)³⁰ = (2¹⁰⁰)⁹. 24¹²⁵ = 8¹²⁵ + 16¹²⁵.",
+      "answer": "13 (01 + 04 + 08).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve19/P2G1-MAT.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 21,
+        "originalFormat": "Somatória",
+        "sourcePage": 3,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve19/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "04", "08"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "alternateOriginalNumber": 36,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Igualdades envolvendo raízes e potências",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Multiplique por √2 − 1 no numerador e no denominador."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Ao quadrado, o lado direito é 7 + 4√3."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. 9^(1/6) = 3^(2/6)."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Ambos valem 2⁹⁰⁰."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A expansão de (8 + 16)¹²⁵ tem outros termos positivos além dos dois extremos."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM",
+        "sourcePage": null,
+        "sourceUrl": "https://www.vestibular.uem.br/provas/ve19/gabdef.pdf"
+      }
+    },
+    {
+      "sourceKey": "uem-2019-verao-matematica--22",
+      "examSourceKey": "uem-2019-verao-matematica",
+      "number": 22,
+      "code": "22/37",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Uma única função afim g satisfaz g(1) = 1 e g(0) = −1."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Alguma função real tem como gráfico uma elipse completa."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Nenhuma função real pode satisfazer f(x) = f(−x) para todo x."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Para f(x) = x + ∛121 e g(x) = x − ¹²¹√3, f ∘ g = g ∘ f."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se h: ℝ → ℝ é sobrejetora, existe r: ℝ → ℝ tal que h(r(x)) = x para todo x."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Funções e inversa à direita Responda pela soma dos códigos das afirmações verdadeiras. Uma única função afim g satisfaz g(1) = 1 e g(0) = −1. Alguma função real tem como gráfico uma elipse completa. Nenhuma função real pode satisfazer f(x) = f(−x) para todo x. Para f(x) = x + ∛121 e g(x) = x − ¹²¹√3, f ∘ g = g ∘ f. Se h: ℝ → ℝ é sobrejetora, existe r: ℝ → ℝ tal que h(r(x)) = x para todo x.",
+      "answer": "25 (01 + 08 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve19/P2G1-MAT.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 22,
+        "originalFormat": "Somatória",
+        "sourcePage": 3,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve19/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "08", "16"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "alternateOriginalNumber": 37,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "leitura de evidência visual",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Funções e inversa à direita",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Os dados determinam a reta g(x) = 2x − 1."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Uma reta vertical corta a elipse em dois pontos para abscissas entre seus extremos."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. f(x) = x² é contraexemplo."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Cada função soma uma constante. A soma das duas constantes independe da ordem."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Escolha para cada x uma das pré-imagens em h e defina r(x) como essa escolha."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM",
+        "sourcePage": null,
+        "sourceUrl": "https://www.vestibular.uem.br/provas/ve19/gabdef.pdf"
+      }
+    },
+    {
+      "sourceKey": "uem-2019-verao-matematica--23",
+      "examSourceKey": "uem-2019-verao-matematica",
+      "number": 23,
+      "code": "23/38",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma cidade tem 2 milhões de habitantes: 25% de 0 a 19 anos, 50% de 20 a 59 e os restantes de 60 anos ou mais. As parcelas masculinas em cada faixa são 40%, 45% e 30%, respectivamente; as demais são femininas. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Há 200 mil homens de 0 a 19 anos."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A faixa de 60 ou mais tem o maior número absoluto de mulheres."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A chance de sortear um homem ou alguém com 60 ou mais é 57,5%."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Os homens fora da faixa de 20 a 59 superam em número os que estão nela."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "As mulheres são 60% da população."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "População distribuída por faixas etárias Uma cidade tem 2 milhões de habitantes: 25% de 0 a 19 anos, 50% de 20 a 59 e os restantes de 60 anos ou mais. As parcelas masculinas em cada faixa são 40%, 45% e 30%, respectivamente; as demais são femininas. Responda pela soma dos códigos das afirmações verdadeiras. Há 200 mil homens de 0 a 19 anos. A faixa de 60 ou mais tem o maior número absoluto de mulheres. A chance de sortear um homem ou alguém com 60 ou mais é 57,5%. Os homens fora da faixa de 20 a 59 superam em número os que estão nela. As mulheres são 60% da população.",
+      "answer": "21 (01 + 04 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve19/P2G1-MAT.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 23,
+        "originalFormat": "Somatória",
+        "sourcePage": 3,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve19/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "04", "16"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "alternateOriginalNumber": 38,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "População distribuída por faixas etárias",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. 0,40·500.000 = 200.000."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. São 300, 550 e 350 mil mulheres nas faixas; a do meio tem o maior total."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Há 800 mil homens e 500 mil pessoas com 60 ou mais, incluindo 150 mil homens. A união soma 1.150 mil de 2.000 mil."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Fora são 200 + 150 = 350 mil, ante 450 mil dentro."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. As 1.200 mil mulheres correspondem a 60%."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM",
+        "sourcePage": null,
+        "sourceUrl": "https://www.vestibular.uem.br/provas/ve19/gabdef.pdf"
+      }
+    },
+    {
+      "sourceKey": "uem-2019-verao-matematica--24",
+      "examSourceKey": "uem-2019-verao-matematica",
+      "number": 24,
+      "code": "24/39",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "É possível um triângulo retângulo de perímetro 1 cm e área 1 cm²."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A área de qualquer triângulo é menor que o produto de dois de seus lados."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Não há triângulo com lados na razão 1:2:4."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A hipotenusa é sempre menor que duas vezes o cateto menor."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O triângulo sempre ocupa mais de um quarto do seu circundisco."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Restrições nas medidas de triângulos Responda pela soma dos códigos das afirmações verdadeiras. É possível um triângulo retângulo de perímetro 1 cm e área 1 cm². A área de qualquer triângulo é menor que o produto de dois de seus lados. Não há triângulo com lados na razão 1:2:4. A hipotenusa é sempre menor que duas vezes o cateto menor. O triângulo sempre ocupa mais de um quarto do seu circundisco.",
+      "answer": "06 (02 + 04).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve19/P2G1-MAT.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 24,
+        "originalFormat": "Somatória",
+        "sourcePage": 4,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve19/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["02", "04"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "alternateOriginalNumber": 39,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Restrições nas medidas de triângulos",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Os catetos seriam menores que 1 cm, e a área, metade do produto, seria menor que 1/2 cm²."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Para lados a,b, a área é ab sen θ/2 ≤ ab/2 < ab."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A soma das duas menores proporções seria 3, inferior a 4."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Com catetos 1 e 3, a hipotenusa √10 excede 2."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. No mesmo círculo fixado, três vértices distintos podem se aproximar entre si e formar área arbitrariamente pequena."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM",
+        "sourcePage": null,
+        "sourceUrl": "https://www.vestibular.uem.br/provas/ve19/gabdef.pdf"
+      }
+    },
+    {
+      "sourceKey": "uem-2019-verao-matematica--25",
+      "examSourceKey": "uem-2019-verao-matematica",
+      "number": 25,
+      "code": "25/40",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se v é a linha (1,−1,4), então vvᵀ = vᵀv."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "−2(1,1/2,−5) + 3(−1,−2/3,−4) = (−5,−3,−2)."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A identidade de ordem 3 tem o mesmo determinante que a matriz de linhas (1,0,1),(0,1,0),(−1,0,1)."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A matriz de linhas (2,0,−1),(1,1,−2) menos a transposta da matriz de linhas (1,2),(−1,−2),(0,4) tem linhas (1,1,−1),(−1,3,−6)."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Para A de ordem 2 × 3 e B,C de ordem 3 × 1, vale A(2B − 3C) = 2AB − 3AC."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Produtos e transpostas de matrizes Responda pela soma dos códigos das afirmações verdadeiras. Se v é a linha (1,−1,4), então vvᵀ = vᵀv. −2(1,1/2,−5) + 3(−1,−2/3,−4) = (−5,−3,−2). A identidade de ordem 3 tem o mesmo determinante que a matriz de linhas (1,0,1),(0,1,0),(−1,0,1). A matriz de linhas (2,0,−1),(1,1,−2) menos a transposta da matriz de linhas (1,2),(−1,−2),(0,4) tem linhas (1,1,−1),(−1,3,−6). Para A de ordem 2 × 3 e B,C de ordem 3 × 1, vale A(2B − 3C) = 2AB − 3AC.",
+      "answer": "26 (02 + 08 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve19/P2G1-MAT.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 25,
+        "originalFormat": "Somatória",
+        "sourcePage": 4,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve19/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["02", "08", "16"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "alternateOriginalNumber": 40,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "dificil",
+          "criteria": [
+            "integração de conceitos avançados",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Produtos e transpostas de matrizes",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O primeiro produto tem ordem 1 e o segundo ordem 3."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. As componentes são −2 − 3, −1 − 2 e 10 − 12."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A expansão pela linha do meio dá determinante 2 no segundo caso, e 1 na identidade."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Após transpor, subtraem-se as linhas (1,−1,0) e (2,−2,4) das respectivas linhas dadas."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Os produtos têm dimensões compatíveis e a multiplicação é distributiva."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM",
+        "sourcePage": null,
+        "sourceUrl": "https://www.vestibular.uem.br/provas/ve19/gabdef.pdf"
+      }
+    },
+    {
+      "sourceKey": "uem-2019-verao-matematica--26",
+      "examSourceKey": "uem-2019-verao-matematica",
+      "number": 26,
+      "code": "26/41",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Três pirâmides de mesmo volume têm por bases regulares um triângulo, um quadrado e um hexágono, nessa ordem. As bases têm igual perímetro. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A pirâmide de base quadrada é a de maior altura."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A base hexagonal é a de maior área."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Para algum volume positivo em cm³, todas as alturas em cm são números racionais."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A altura da terceira é dois terços da altura da primeira."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se a aresta lateral AV da pirâmide quadrada é perpendicular a AB e AD da base ABCD, então todas as faces laterais são retângulas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Pirâmides com perímetros de base iguais Três pirâmides de mesmo volume têm por bases regulares um triângulo, um quadrado e um hexágono, nessa ordem. As bases têm igual perímetro. Responda pela soma dos códigos das afirmações verdadeiras. A pirâmide de base quadrada é a de maior altura. A base hexagonal é a de maior área. Para algum volume positivo em cm³, todas as alturas em cm são números racionais. A altura da terceira é dois terços da altura da primeira. Se a aresta lateral AV da pirâmide quadrada é perpendicular a AB e AD da base ABCD, então todas as faces laterais são retângulas.",
+      "answer": "26 (02 + 08 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve19/P2G1-MAT.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 26,
+        "originalFormat": "Somatória",
+        "sourcePage": 4,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve19/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["02", "08", "16"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "alternateOriginalNumber": 41,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Pirâmides com perímetros de base iguais",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A menor base é a triangular, e a ela corresponde a maior altura."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Para perímetro p, as áreas são √3p²/36, p²/16 e √3p²/24, respectivamente."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A razão entre as alturas triangular e quadrada é a razão inversa das áreas, irracional, o que exclui três alturas racionais positivas."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A razão de áreas triangular/hexagonal é 24/36, e as alturas são inversamente proporcionais às bases."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. AV é normal ao plano; ABV e ADV são retos em A. As arestas BC e CD, paralelas a AD e AB, também são perpendiculares a BV e DV, respectivamente."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM",
+        "sourcePage": null,
+        "sourceUrl": "https://www.vestibular.uem.br/provas/ve19/gabdef.pdf"
+      }
+    },
+    {
+      "sourceKey": "uem-2019-verao-matematica--27",
+      "examSourceKey": "uem-2019-verao-matematica",
+      "number": 27,
+      "code": "27/42",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "log₃12 = log₂8."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "3^(log₉16) = 4."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "log₂₅61 é o inverso de log₆₁25."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "(log 3) elevado a log de 3 na base log 3 é igual a 3 (log decimal)."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "log 8 − log 4 = log 4."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Logaritmos em bases diferentes Responda pela soma dos códigos das afirmações verdadeiras. log₃12 = log₂8. 3^(log₉16) = 4. log₂₅61 é o inverso de log₆₁25. (log 3) elevado a log de 3 na base log 3 é igual a 3 (log decimal). log 8 − log 4 = log 4.",
+      "answer": "14 (02 + 04 + 08).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve19/P2G1-MAT.pdf",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 27,
+        "originalFormat": "Somatória",
+        "sourcePage": 5,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve19/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["02", "04", "08"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "alternateOriginalNumber": 42,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Logaritmos em bases diferentes",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. log₂8 = 3, mas 3³ = 27."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. De 9ᵗ = 16 segue 3ᵗ = 4."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Vale a fórmula de mudança de base."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A base log 3 é positiva e diferente de 1; elevar a base ao logaritmo correspondente restitui 3."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A diferença vale log(8/4) = log 2."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM",
+        "sourcePage": null,
+        "sourceUrl": "https://www.vestibular.uem.br/provas/ve19/gabdef.pdf"
+      }
+    },
+    {
+      "sourceKey": "uem-2019-verao-matematica--28",
+      "examSourceKey": "uem-2019-verao-matematica",
+      "number": 28,
+      "code": "28/43",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Para todo a real, x² + y² − 2a(x + y) = 0 é uma circunferência que passa pela origem."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se círculos de centros (a,0) e (b,0) têm dois pontos comuns, eles são simétricos em relação ao eixo x."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A reta 3x + 4y = 6 tem inclinação 4."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Os pontos (4,0), (0,6) e (2,4) são colineares."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "As retas 2x + 4y + 3 = 0 e y = 3x − 5 são concorrentes."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Retas e circunferências no plano Responda pela soma dos códigos das afirmações verdadeiras. Para todo a real, x² + y² − 2a(x + y) = 0 é uma circunferência que passa pela origem. Se círculos de centros (a,0) e (b,0) têm dois pontos comuns, eles são simétricos em relação ao eixo x. A reta 3x + 4y = 6 tem inclinação 4. Os pontos (4,0), (0,6) e (2,4) são colineares. As retas 2x + 4y + 3 = 0 e y = 3x − 5 são concorrentes.",
+      "answer": "18 (02 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve19/P2G1-MAT.pdf",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 28,
+        "originalFormat": "Somatória",
+        "sourcePage": 5,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve19/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["02", "16"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "alternateOriginalNumber": 43,
+        "officialCorrection": "O gabarito definitivo assinala retificação.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Retas e circunferências no plano",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Quando a = 0, o conjunto se reduz à origem e não constitui circunferência de raio positivo."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Refletir no eixo x preserva os dois círculos e permuta os dois pontos comuns."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Ao isolar y, o coeficiente é −3/4."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Entre os dois primeiros, a abscissa média x = 2 corresponderia a y = 3."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. As inclinações são −1/2 e 3; as retas se cruzam."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM",
+        "sourcePage": null,
+        "sourceUrl": "https://www.vestibular.uem.br/provas/ve19/gabdef.pdf"
+      }
+    },
+    {
+      "sourceKey": "uem-2019-verao-matematica--29",
+      "examSourceKey": "uem-2019-verao-matematica",
+      "number": 29,
+      "code": "29/44",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Os vértices são A = (1,1), B = (−1,1), C = (−1,−1), D = (1,−1). Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "ABCD é losango."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O disco circunscrito tem área 2π."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O círculo de centro A e raio √3 corta cada eixo em dois pontos."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O perímetro da circunferência inscrita mede π/2."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Os círculos de raio 1 centrados em B e D são tangentes."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Círculos de um quadrado no plano Os vértices são A = (1,1), B = (−1,1), C = (−1,−1), D = (1,−1). Responda pela soma dos códigos das afirmações verdadeiras. ABCD é losango. O disco circunscrito tem área 2π. O círculo de centro A e raio √3 corta cada eixo em dois pontos. O perímetro da circunferência inscrita mede π/2. Os círculos de raio 1 centrados em B e D são tangentes.",
+      "answer": "07 (01 + 02 + 04).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve19/P2G1-MAT.pdf",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 29,
+        "originalFormat": "Somatória",
+        "sourcePage": 5,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve19/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "02", "04"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "alternateOriginalNumber": 44,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Círculos de um quadrado no plano",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Trata-se de um quadrado, que tem quatro lados iguais."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O circunraio é √2."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O centro está a distância 1 de cada eixo, menor que o raio."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O raio inscrito é 1, logo o perímetro vale 2π."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A distância BD = 2√2 supera a soma dos raios."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM",
+        "sourcePage": null,
+        "sourceUrl": "https://www.vestibular.uem.br/provas/ve19/gabdef.pdf"
+      }
+    },
+    {
+      "sourceKey": "uem-2019-verao-matematica--30",
+      "examSourceKey": "uem-2019-verao-matematica",
+      "number": 30,
+      "code": "30/45",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Dois planos com três pontos distintos em comum são necessariamente coincidentes."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Quatro pontos distintos não colineares sempre determinam dois planos distintos que se cortam."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Retas reversas nunca são coplanares."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Para planos distintos e paralelos α e β, alguma reta de α intercepta β."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Toda reta do plano que passe pelo pé de sua perpendicular r forma 90° com r."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Geometria de incidência Responda pela soma dos códigos das afirmações verdadeiras. Dois planos com três pontos distintos em comum são necessariamente coincidentes. Quatro pontos distintos não colineares sempre determinam dois planos distintos que se cortam. Retas reversas nunca são coplanares. Para planos distintos e paralelos α e β, alguma reta de α intercepta β. Toda reta do plano que passe pelo pé de sua perpendicular r forma 90° com r.",
+      "answer": "20 (04 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve19/P2G1-MAT.pdf",
+      "page": 6,
+      "metadata": {
+        "originalNumber": 30,
+        "originalFormat": "Somatória",
+        "sourcePage": 6,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve19/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["04", "16"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "alternateOriginalNumber": 45,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Geometria de incidência",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Os três podem estar sobre a reta de interseção dos planos."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Os vértices de um quadrado estão em um único plano e cada trio determina justamente esse mesmo plano."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A ausência de plano que contenha as duas retas é parte da definição."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Uma interseção dessas seria um ponto comum aos dois planos paralelos."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. É a propriedade da normal ao plano."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM",
+        "sourcePage": null,
+        "sourceUrl": "https://www.vestibular.uem.br/provas/ve19/gabdef.pdf"
+      }
+    },
+    {
+      "sourceKey": "uem-2019-verao-matematica--31",
+      "examSourceKey": "uem-2019-verao-matematica",
+      "number": 31,
+      "code": "31/46",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Na PG iniciada por x² − 1, x − 1 e (x − 1)/(x + 1), o termo 2020 é (x − 1)(x + 1)^(−2018), onde a sequência está definida."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se áreas de círculos concêntricos formam uma PG, os perímetros também formam uma PG."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se uma PA tem primeiro termo 3 e razão 9, seus pontos (n,aₙ) pertencem a y = x²."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Uma PA de primeiro termo e razão ímpares só contém ímpares."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Uma PG de primeiro termo e razão inteiros pares só contém pares."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Progressões e medidas de círculos Responda pela soma dos códigos das afirmações verdadeiras. Na PG iniciada por x² − 1, x − 1 e (x − 1)/(x + 1), o termo 2020 é (x − 1)(x + 1)^(−2018), onde a sequência está definida. Se áreas de círculos concêntricos formam uma PG, os perímetros também formam uma PG. Se uma PA tem primeiro termo 3 e razão 9, seus pontos (n,aₙ) pertencem a y = x². Uma PA de primeiro termo e razão ímpares só contém ímpares. Uma PG de primeiro termo e razão inteiros pares só contém pares.",
+      "answer": "19 (01 + 02 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve19/P2G1-MAT.pdf",
+      "page": 6,
+      "metadata": {
+        "originalNumber": 31,
+        "originalFormat": "Somatória",
+        "sourcePage": 6,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve19/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "02", "16"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "alternateOriginalNumber": 46,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Progressões e medidas de círculos",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A partir do segundo termo multiplica-se 2.018 vezes pela razão 1/(x + 1)."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O perímetro é proporcional à raiz quadrada da área; a razão dos perímetros é a raiz da razão das áreas."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Em n = 1 o valor seria 1 pelo gráfico e 3 pela PA."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O segundo termo é soma de dois ímpares e é par."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Cada termo é o primeiro par multiplicado por uma potência inteira da razão."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM",
+        "sourcePage": null,
+        "sourceUrl": "https://www.vestibular.uem.br/provas/ve19/gabdef.pdf"
+      }
+    },
+    {
+      "sourceKey": "uem-2019-verao-matematica--32",
+      "examSourceKey": "uem-2019-verao-matematica",
+      "number": 32,
+      "code": "32/47",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "(3 + i)⁸(1 + 3i)⁸ = 10⁸."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Não há z complexo que satisfaça 3z + i conj(z) = 7 − 3i."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se n é par, (1 − i)²ⁿ é igual a um dos números +2ⁿ ou −2ⁿ."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Os complexos com partes real e imaginária iguais formam uma circunferência."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se os módulos de z + 1 e de conj(z) − 2i são iguais, o ponto (Re z, Im z) pertence a uma reta."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Cálculos no plano complexo Responda pela soma dos códigos das afirmações verdadeiras. (3 + i)⁸(1 + 3i)⁸ = 10⁸. Não há z complexo que satisfaça 3z + i conj(z) = 7 − 3i. Se n é par, (1 − i)²ⁿ é igual a um dos números +2ⁿ ou −2ⁿ. Os complexos com partes real e imaginária iguais formam uma circunferência. Se os módulos de z + 1 e de conj(z) − 2i são iguais, o ponto (Re z, Im z) pertence a uma reta.",
+      "answer": "21 (01 + 04 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve19/P2G1-MAT.pdf",
+      "page": 6,
+      "metadata": {
+        "originalNumber": 32,
+        "originalFormat": "Somatória",
+        "sourcePage": 6,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve19/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "04", "16"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "alternateOriginalNumber": 47,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Cálculos no plano complexo",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O produto das bases é 10i e i⁸ = 1."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Escrevendo z = x + iy, resolve-se 3x + y = 7 e x + 3y = −3, resultando em z = 3 − 2i."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. (1 − i)² = −2i. Para n par, iⁿ vale 1 ou −1."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Trata-se da reta y = x."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Os módulos são as distâncias a (−1,0) e (0,−2); o conjunto equidistante é a mediatriz."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM",
+        "sourcePage": null,
+        "sourceUrl": "https://www.vestibular.uem.br/provas/ve19/gabdef.pdf"
+      }
+    },
+    {
+      "sourceKey": "uem-2019-verao-matematica--33",
+      "examSourceKey": "uem-2019-verao-matematica",
+      "number": 33,
+      "code": "33/48",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Para um polinômio de grau ímpar com todos os coeficientes ímpares, p(3) é ímpar."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se graus de P, Q, R são 10, 5, 2, então P + Q + R e 3QR têm o mesmo grau."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se as raízes de um polinômio são todas não reais, algum coeficiente necessariamente é não real."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se 2, −3 e −5 são raízes, o polinômio é necessariamente a(x − 2)(x + 3)(x + 5), com a real constante."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O quociente de (x⁷ + 3x⁶ + x + 3) por (x + 3) é x⁶ + 1."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Coeficientes e raízes de polinômios Responda pela soma dos códigos das afirmações verdadeiras. Para um polinômio de grau ímpar com todos os coeficientes ímpares, p(3) é ímpar. Se graus de P, Q, R são 10, 5, 2, então P + Q + R e 3QR têm o mesmo grau. Se as raízes de um polinômio são todas não reais, algum coeficiente necessariamente é não real. Se 2, −3 e −5 são raízes, o polinômio é necessariamente a(x − 2)(x + 3)(x + 5), com a real constante. O quociente de (x⁷ + 3x⁶ + x + 3) por (x + 3) é x⁶ + 1.",
+      "answer": "16 (16).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve19/P2G1-MAT.pdf",
+      "page": 7,
+      "metadata": {
+        "originalNumber": 33,
+        "originalFormat": "Somatória",
+        "sourcePage": 7,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve19/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["16"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "alternateOriginalNumber": 48,
+        "officialCorrection": "O gabarito definitivo assinala retificação.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Coeficientes e raízes de polinômios",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Há um número par de termos, todos ímpares em x = 3, e sua soma é par."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Os graus são respectivamente 10 e 7."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. x² + 1 tem coeficientes reais e só raízes não reais."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Podem existir mais raízes ou multiplicidades maiores; por exemplo, multiplique o produto indicado por x."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Ao agrupar, o dividendo é x⁶(x + 3) + (x + 3)."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM",
+        "sourcePage": null,
+        "sourceUrl": "https://www.vestibular.uem.br/provas/ve19/gabdef.pdf"
+      }
+    },
+    {
+      "sourceKey": "uem-2019-verao-matematica--34",
+      "examSourceKey": "uem-2019-verao-matematica",
+      "number": 34,
+      "code": "34/49",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para cadeiras, a etiqueta contém duas vogais entre cinco e quatro dígitos entre 0 e 4. Para mesas, as duas letras são escolhidas entre dez consoantes e os quatro dígitos entre 5 e 9. As posições são ordenadas, e repetição é permitida salvo restrição expressa. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O número de etiquetas de mesas é o dobro do de cadeiras."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Restringir mesas a letras distintas e dígitos distintos dá 10!/8! + 5! etiquetas."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Restringir cadeiras a letras distintas e dígitos distintos dá (5!)²/6 etiquetas."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Para cadeiras usando somente O e U e quatro dígitos distintos existem 480 etiquetas."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Há 500 etiquetas de mesa com os quatro dígitos idênticos."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Etiquetas de uma escola Para cadeiras, a etiqueta contém duas vogais entre cinco e quatro dígitos entre 0 e 4. Para mesas, as duas letras são escolhidas entre dez consoantes e os quatro dígitos entre 5 e 9. As posições são ordenadas, e repetição é permitida salvo restrição expressa. Responda pela soma dos códigos das afirmações verdadeiras. O número de etiquetas de mesas é o dobro do de cadeiras. Restringir mesas a letras distintas e dígitos distintos dá 10!/8! + 5! etiquetas. Restringir cadeiras a letras distintas e dígitos distintos dá (5!)²/6 etiquetas. Para cadeiras usando somente O e U e quatro dígitos distintos existem 480 etiquetas. Há 500 etiquetas de mesa com os quatro dígitos idênticos.",
+      "answer": "28 (04 + 08 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve19/P2G1-MAT.pdf",
+      "page": 7,
+      "metadata": {
+        "originalNumber": 34,
+        "originalFormat": "Somatória",
+        "sourcePage": 7,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve19/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["04", "08", "16"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "alternateOriginalNumber": 49,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Etiquetas de uma escola",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A razão é 10²/5² = 4."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Os dois totais devem ser multiplicados: 10·9·5!, não somados."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. As escolhas são 5·4 para as letras e 5·4·3·2 = 5! para os dígitos. O produto vale 2.400, igual a (5!)²/6."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Há 2² pares de vogais e 5! sequências de dígitos."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. As letras dão 10² possibilidades, e há cinco escolhas do dígito repetido."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM",
+        "sourcePage": null,
+        "sourceUrl": "https://www.vestibular.uem.br/provas/ve19/gabdef.pdf"
+      }
+    },
+    {
+      "sourceKey": "uem-2019-verao-matematica--35",
+      "examSourceKey": "uem-2019-verao-matematica",
+      "number": 35,
+      "code": "35/50",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Em uma quadra retangular de 40 m por 20 m, a diagonal e o lado de 40 m formam ângulo menor que π/6."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Em um triângulo retângulo, o maior ângulo agudo tem tangente 3, a hipotenusa mede 3x + 1 e o cateto menor mede x. O cateto maior mede 3 + √10."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A função seno é crescente em todo o seu domínio."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A imagem de módulo(2cos x) − 1 é [−1,3]."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Não existe x real com sen x = −2."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Triângulos e trigonometria Responda pela soma dos códigos das afirmações verdadeiras. Em uma quadra retangular de 40 m por 20 m, a diagonal e o lado de 40 m formam ângulo menor que π/6. Em um triângulo retângulo, o maior ângulo agudo tem tangente 3, a hipotenusa mede 3x + 1 e o cateto menor mede x. O cateto maior mede 3 + √10. A função seno é crescente em todo o seu domínio. A imagem de módulo(2cos x) − 1 é [−1,3]. Não existe x real com sen x = −2.",
+      "answer": "17 (01 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve19/P2G1-MAT.pdf",
+      "page": 7,
+      "metadata": {
+        "originalNumber": 35,
+        "originalFormat": "Somatória",
+        "sourcePage": 7,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve19/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "16"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "alternateOriginalNumber": 50,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Triângulos e trigonometria",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A tangente do ângulo é 1/2, menor que tan(π/6) = 1/√3."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O maior cateto mede 3x e a hipotenusa x√10. Logo x = 1/(√10 − 3) = 3 + √10, que é o menor cateto, não o maior."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O seno, por exemplo, diminui de π/2 a π."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O módulo varia de 0 a 2, então a imagem vai de −1 a 1."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O seno real sempre pertence a [−1,1]."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM",
+        "sourcePage": null,
+        "sourceUrl": "https://www.vestibular.uem.br/provas/ve19/gabdef.pdf"
+      }
+    }
+  ]
+}

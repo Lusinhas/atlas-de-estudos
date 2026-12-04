@@ -1,0 +1,764 @@
+{
+  "exam": {
+    "sourceKey": "ime-2021-segunda-fase-matematica",
+    "institutionSlug": "ime",
+    "year": 2021,
+    "phase": "2ª fase",
+    "booklet": "Matemática",
+    "title": "IME 2020/2021 · 2ª fase · Matemática",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/provas-anteriores/2020-2021/Prova_discursiva_de_Matematica.pdf",
+    "answerUrl": null,
+    "applicationYear": 2020,
+    "questionCount": 10,
+    "metadata": {
+      "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+      "originalQuestionCount": 10,
+      "questionCount": 10,
+      "coverage": "Caderno completo em formulação independente. Numeração, dados e objetivos matemáticos do original preservados.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "ime-2021-segunda-fase-matematica--1",
+      "examSourceKey": "ime-2021-segunda-fase-matematica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A matriz de linhas (1,3,1,2), (1,k,0,2), (2,1,0,3) e (4,1,−1,3) tem determinante 24. Determine os valores reais de k."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Determinante em função de uma entrada A matriz de linhas (1,3,1,2), (1,k,0,2), (2,1,0,3) e (4,1,−1,3) tem determinante 24. Determine os valores reais de k.",
+      "answer": "k=5.",
+      "sourceUrl": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/provas-anteriores/2020-2021/Prova_discursiva_de_Matematica.pdf",
+      "page": 1,
+      "metadata": {
+        "topic": "Determinante em função de uma entrada",
+        "institution": "IME",
+        "edition": "2020/2021",
+        "originalNumber": 1,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "9a2427840703b1e9e8805dd99238edd288a4763be2b2a2c94709358f8310cc59",
+            "skill": "Determinante em função de uma entrada"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Expanda pela terceira coluna. O primeiro menor (linhas 2,3,4 e colunas 1,2,4) vale 6k−4; o menor da última linha, colunas 1,2,4, vale 3−k. Os sinais dos dois termos, já considerando a entrada −1, são positivos."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Portanto 5k−1=24, com única solução."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Determinante em função de uma entrada",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2021-segunda-fase-matematica--2",
+      "examSourceKey": "ime-2021-segunda-fase-matematica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Resolva √(log₃x+1) + log de base 1/3 de x² dividido por 3, mais 7/3, estritamente maior que zero."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Substituição por raiz de logaritmo Resolva √(log₃x+1) + log de base 1/3 de x² dividido por 3, mais 7/3, estritamente maior que zero.",
+      "answer": "1/3 ≤ x < 6561.",
+      "sourceUrl": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/provas-anteriores/2020-2021/Prova_discursiva_de_Matematica.pdf",
+      "page": 1,
+      "metadata": {
+        "topic": "Substituição por raiz de logaritmo",
+        "institution": "IME",
+        "edition": "2020/2021",
+        "originalNumber": 2,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "660d295e4f1d7eea0468ff50a915b23d7dac43efd5814716e82605337c513dc2",
+            "skill": "Substituição por raiz de logaritmo"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Ponha s=√(log₃x+1)≥0, de modo que log₃x=s²−1. Multiplicando por 3, a desigualdade vira −2s²+3s+9>0."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As raízes são −3/2 e 3. A faixa admissível é 0≤s<3; portanto −1≤log₃x<8."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Substituição por raiz de logaritmo",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2021-segunda-fase-matematica--3",
+      "examSourceKey": "ime-2021-segunda-fase-matematica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma PA crescente de inteiros entre 3 e 46, inclusive, tem razão inteira p>2. Dela podem ser escolhidos três termos em PG de razão inteira q>2, q≠p. Qual dessas PA tem a maior soma?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "PA de soma máxima contendo uma PG Uma PA crescente de inteiros entre 3 e 46, inclusive, tem razão inteira p>2. Dela podem ser escolhidos três termos em PG de razão inteira q>2, q≠p. Qual dessas PA tem a maior soma?",
+      "answer": "(4,8,12,16,20,24,28,32,36,40,44), cuja soma é 264.",
+      "sourceUrl": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/provas-anteriores/2020-2021/Prova_discursiva_de_Matematica.pdf",
+      "page": 1,
+      "metadata": {
+        "topic": "PA de soma máxima contendo uma PG",
+        "institution": "IME",
+        "edition": "2020/2021",
+        "originalNumber": 3,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "b0adaa64c276988f535f1be4cf60ae2e81fe4908e724f784bdbe08de5fd29dac",
+            "skill": "PA de soma máxima contendo uma PG"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Se o menor termo da PG é t, então t≥3 e tq²≤46. Isso obriga q=3 e t∈{3,4,5}. Para que t,3t,9t estejam na PA, p deve dividir 2t."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Tomando p>2 diferente de 3, os pares (t,p) ficam (3,6),(4,4),(4,8),(5,5),(5,10). Para cada par, some todos os inteiros de 3 a 46 congruentes a t módulo p: retirar qualquer termo só reduziria a soma. As somas são 192,264,144,225,125."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "PA de soma máxima contendo uma PG",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2021-segunda-fase-matematica--4",
+      "examSourceKey": "ime-2021-segunda-fase-matematica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Reescreva 1−y+y²−⋯−y¹⁹+y²⁰ como polinômio em x=y+1. Qual é o coeficiente de x³?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Coeficiente depois de uma translação Reescreva 1−y+y²−⋯−y¹⁹+y²⁰ como polinômio em x=y+1. Qual é o coeficiente de x³?",
+      "answer": "−5985.",
+      "sourceUrl": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/provas-anteriores/2020-2021/Prova_discursiva_de_Matematica.pdf",
+      "page": 1,
+      "metadata": {
+        "topic": "Coeficiente depois de uma translação",
+        "institution": "IME",
+        "edition": "2020/2021",
+        "originalNumber": 4,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "f3f22140bb4759c2b3f1d9f2fa5b2a98e7d2152af6e0334b9fdf4d9551373c94",
+            "skill": "Coeficiente depois de uma translação"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A expressão vira a soma de (1−x)ᵏ para 0≤k≤20. Para k≥3 a contribuição do termo cúbico é −C(k,3)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Pela identidade de Pascal, a soma de C(k,3) de k=3 a 20 é C(21,4)=5985."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Coeficiente depois de uma translação",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2021-segunda-fase-matematica--5",
+      "examSourceKey": "ime-2021-segunda-fase-matematica",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual lugar geométrico h=(4+w+2i)/(2−wi) percorre quando w assume todos os valores reais?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Imagem de uma reta por transformação complexa Qual lugar geométrico h=(4+w+2i)/(2−wi) percorre quando w assume todos os valores reais?",
+      "answer": "Circunferência de centro 1+i e raio 1, excluído o ponto i.",
+      "sourceUrl": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/provas-anteriores/2020-2021/Prova_discursiva_de_Matematica.pdf",
+      "page": 1,
+      "metadata": {
+        "topic": "Imagem de uma reta por transformação complexa",
+        "institution": "IME",
+        "edition": "2020/2021",
+        "originalNumber": 5,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "b188983ca8dbe8a9edccd1b1c61636099ec1bd73232cbd40de89a94cd4ba3e9b",
+            "skill": "Imagem de uma reta por transformação complexa"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Escreva h=i+4/(2−wi) e ponha h−i=u+iv. A condição Re(4/(u+iv))=2 equivale a u²+v²=2u."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A equação descreve (u−1)²+v²=1. A solução u=v=0 não pode provir da fração; em todas as outras, a parte imaginária de 4/(u+iv) determina um w real."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Imagem de uma reta por transformação complexa",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2021-segunda-fase-matematica--6",
+      "examSourceKey": "ime-2021-segunda-fase-matematica",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Cada embalagem traz uma das quatro letras de CROK, independentemente e com igual chance. Uma coleção com as quatro letras rende pelo menos um prêmio. Após dez embalagens, qual é a probabilidade de já ter uma coleção completa?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Coleção de cupons com quatro letras Cada embalagem traz uma das quatro letras de CROK, independentemente e com igual chance. Uma coleção com as quatro letras rende pelo menos um prêmio. Após dez embalagens, qual é a probabilidade de já ter uma coleção completa?",
+      "answer": "102315/131072, cerca de 78,1%.",
+      "sourceUrl": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/provas-anteriores/2020-2021/Prova_discursiva_de_Matematica.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Coleção de cupons com quatro letras",
+        "institution": "IME",
+        "edition": "2020/2021",
+        "originalNumber": 6,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "0b485ebd794182965f3b3ce4ce8cc905a5e460d658ecc16ff799e0d31e912150",
+            "skill": "Coleção de cupons com quatro letras"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Há 4¹⁰ sequências. Para excluir as que deixam faltar alguma letra, use inclusão-exclusão. Existem 3¹⁰ sem uma letra especificada, 2¹⁰ sem duas e 1 sem três."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O total favorável é 4¹⁰−4·3¹⁰+6·2¹⁰−4. Divida por 4¹⁰ e simplifique."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Coleção de cupons com quatro letras",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2021-segunda-fase-matematica--7",
+      "examSourceKey": "ime-2021-segunda-fase-matematica",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um triângulo tem 2 sen A = sen B + sen C. Mostre que cot(B/2)·cot(C/2) é inteiro e identifique-o."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Meios ângulos e lei dos senos Um triângulo tem 2 sen A = sen B + sen C. Mostre que cot(B/2)·cot(C/2) é inteiro e identifique-o.",
+      "answer": "3.",
+      "sourceUrl": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/provas-anteriores/2020-2021/Prova_discursiva_de_Matematica.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Meios ângulos e lei dos senos",
+        "institution": "IME",
+        "edition": "2020/2021",
+        "originalNumber": 7,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "86394c59b8a058c87e6c0fe6e30712b540b7a5bebab87c0b2cb2d3e35f4d7661",
+            "skill": "Meios ângulos e lei dos senos"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Pela lei dos senos, b+c=2a e o semiperímetro s é 3a/2. Se r é o inraio, a tangência do incírculo dá cot(B/2)=(s−b)/r e cot(C/2)=(s−c)/r."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Da fórmula de Heron e de Δ=rs, resulta r²=(s−a)(s−b)(s−c)/s. O produto vale s/(s−a)=3."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Meios ângulos e lei dos senos",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2021-segunda-fase-matematica--8",
+      "examSourceKey": "ime-2021-segunda-fase-matematica",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma reta por (3,3) encontra o eixo x em A e o eixo y em B. P pertence à reta AB e AP mede AB/3. Identifique o lugar de P e suas equações."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Trissecção interna e externa de uma reta Uma reta por (3,3) encontra o eixo x em A e o eixo y em B. P pertence à reta AB e AP mede AB/3. Identifique o lugar de P e suas equações.",
+      "answer": "Para A e B distintos, união das hipérboles xy−x−2y=0 e xy+x−4y=0, excluindo (0,0). Se se aceitar a coincidência dos interceptos na reta y=x como caso degenerado, a origem é acrescentada.",
+      "sourceUrl": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/provas-anteriores/2020-2021/Prova_discursiva_de_Matematica.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Trissecção interna e externa de uma reta",
+        "institution": "IME",
+        "edition": "2020/2021",
+        "originalNumber": 8,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "5c56732467f1a6579f928c9f8b8d27fdb952f8d2c376b13d9c0f05bc4f854467",
+            "skill": "Trissecção interna e externa de uma reta"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Escreva A=(a,0), B=(0,b). A reta dos interceptos impõe 3/a+3/b=1. Há dois pontos com AP=AB/3 na reta."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No sentido de B, P=(2a/3,b/3), o que leva a 2/x+1/y=1. No sentido contrário, P=(4a/3,−b/3), levando a 4/x−1/y=1. Multiplique por xy para obter as equações. A parametrização é reversível fora da origem."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Trissecção interna e externa de uma reta",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2021-segunda-fase-matematica--9",
+      "examSourceKey": "ime-2021-segunda-fase-matematica",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "D∈AB, E∈BC e F∈AC satisfazem BD=3AD, CE=3BE e AF=3CF. Faça P=AE∩CD, Q=AE∩BF e R=BF∩CD. Que fração de [ABC] é [PQR]?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Razão de áreas entre cevianas D∈AB, E∈BC e F∈AC satisfazem BD=3AD, CE=3BE e AF=3CF. Faça P=AE∩CD, Q=AE∩BF e R=BF∩CD. Que fração de [ABC] é [PQR]?",
+      "answer": "4/13.",
+      "sourceUrl": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/provas-anteriores/2020-2021/Prova_discursiva_de_Matematica.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Razão de áreas entre cevianas",
+        "institution": "IME",
+        "edition": "2020/2021",
+        "originalNumber": 9,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "05ce4e1816cbd9a95ff1c35c6332db2280d94b98eb84da49f9bf14d010e75ba2",
+            "skill": "Razão de áreas entre cevianas"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Transformações afins preservam divisões de segmentos e razões de áreas. Tome A=(0,0), B=(1,0), C=(0,1). Assim D=(1/4,0), E=(3/4,1/4) e F=(0,3/4)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As retas são y=x/3, y=1−4x e y=3(1−x)/4. Cruzando-as vêm P=(3,1)/13, Q=(9,3)/13 e R=(1,9)/13. O módulo do determinante dos deslocamentos a partir de P é 52/169=4/13; [ABC]=1/2 cancela o fator 1/2 da área de PQR."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Razão de áreas entre cevianas",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2021-segunda-fase-matematica--10",
+      "examSourceKey": "ime-2021-segunda-fase-matematica",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Num paralelepípedo ABCD–EFGH todas as arestas medem a. Os planos de ABFE e ABCD formam 60°, o ângulo em E da face ABFE mede 120° e o ângulo em E da face superior EFGH é θ. Calcule o volume."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Volume de paralelepípedo oblíquo Num paralelepípedo ABCD–EFGH todas as arestas medem a. Os planos de ABFE e ABCD formam 60°, o ângulo em E da face ABFE mede 120° e o ângulo em E da face superior EFGH é θ. Calcule o volume.",
+      "answer": "(3/4)a³ sen θ.",
+      "sourceUrl": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/provas-anteriores/2020-2021/Prova_discursiva_de_Matematica.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Volume de paralelepípedo oblíquo",
+        "institution": "IME",
+        "edition": "2020/2021",
+        "originalNumber": 10,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "5bb7acceb35c0974877caab723af90a02f132facf0d4b07dd2f73d2bd812d0ad",
+            "skill": "Volume de paralelepípedo oblíquo"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A base é um losango de área a² sen θ, pois é congruente à face superior. Dentro da face ABFE, a distância entre as retas paralelas AB e EF vale a sen 120°."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A componente dessa distância perpendicular à base é h=a sen 120°·sen 60°=3a/4. Multiplique h pela área da base."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Volume de paralelepípedo oblíquo",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

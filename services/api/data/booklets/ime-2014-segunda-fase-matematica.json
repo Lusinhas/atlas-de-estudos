@@ -1,0 +1,764 @@
+{
+  "exam": {
+    "sourceKey": "ime-2014-segunda-fase-matematica",
+    "institutionSlug": "ime",
+    "year": 2014,
+    "phase": "2ª fase",
+    "booklet": "Matemática",
+    "title": "IME 2013/2014 · 2ª fase · Matemática",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas13_14/CFG_Mat_2013_2014.pdf",
+    "answerUrl": null,
+    "applicationYear": 2013,
+    "questionCount": 10,
+    "metadata": {
+      "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+      "originalQuestionCount": 10,
+      "questionCount": 10,
+      "coverage": "Caderno completo em formulação independente. Numeração, dados e objetivos matemáticos do original preservados.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "ime-2014-segunda-fase-matematica--1",
+      "examSourceKey": "ime-2014-segunda-fase-matematica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um polinômio P(x)=x⁵−3x⁴+10x³−30x²+81x−243 tem raízes complexas simétricas e uma raiz real igual ao módulo delas. Determine os cinco zeros."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Raízes conjugadas e simétricas Um polinômio P(x)=x⁵−3x⁴+10x³−30x²+81x−243 tem raízes complexas simétricas e uma raiz real igual ao módulo delas. Determine os cinco zeros.",
+      "answer": "3 e os quatro números ±√2 ± i√7, com sinais independentes.",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas13_14/CFG_Mat_2013_2014.pdf",
+      "page": 1,
+      "metadata": {
+        "topic": "Raízes conjugadas e simétricas",
+        "institution": "IME",
+        "edition": "2013/2014",
+        "originalNumber": 1,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "1a1a9321f1d2394a30b0853299f8f0ea75aaf69e23bb1a01fdf904ad24ae2734",
+            "skill": "Raízes conjugadas e simétricas"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Agrupe os termos para obter (x−3)(x⁴+10x²+81). Da segunda parcela resulta x²=−5±2i√14."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As quatro combinações de ±√2 e ±i√7 têm esses quadrados. Todas têm módulo 3, e, com a raiz 3, completam o grau do polinômio."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Raízes conjugadas e simétricas",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2014-segunda-fase-matematica--2",
+      "examSourceKey": "ime-2014-segunda-fase-matematica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Seja ω=exp(2πi/3). Qual o determinante da matriz com linhas (1,ω,0,i), (i,1,−i,ω²), (1−i,ω,i−1,1) e (0,ω,1,i)?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Dependência de colunas complexas Seja ω=exp(2πi/3). Qual o determinante da matriz com linhas (1,ω,0,i), (i,1,−i,ω²), (1−i,ω,i−1,1) e (0,ω,1,i)?",
+      "answer": "0.",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas13_14/CFG_Mat_2013_2014.pdf",
+      "page": 1,
+      "metadata": {
+        "topic": "Dependência de colunas complexas",
+        "institution": "IME",
+        "edition": "2013/2014",
+        "originalNumber": 2,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "9b50ab3793112b2778a91e09860ada001e3795c1089ba69be305acde34ef6d53",
+            "skill": "Dependência de colunas complexas"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A soma das colunas 1 e 3 é o vetor v=(1,0,0,1). Temos C₂−ωv=(0,1,ω,0) e C₄−iv=(0,ω²,1,0)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Como ω³=1, o último vetor é ω² vezes o penúltimo. As colunas são dependentes."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Dependência de colunas complexas",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2014-segunda-fase-matematica--3",
+      "examSourceKey": "ime-2014-segunda-fase-matematica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para quais inteiros positivos n vale n² = Σ[j=1 até n] Π[k=0 até j−1](j−k)?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Soma de fatoriais e quadrados Para quais inteiros positivos n vale n² = Σ[j=1 até n] Π[k=0 até j−1](j−k)?",
+      "answer": "1 e 3.",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas13_14/CFG_Mat_2013_2014.pdf",
+      "page": 1,
+      "metadata": {
+        "topic": "Soma de fatoriais e quadrados",
+        "institution": "IME",
+        "edition": "2013/2014",
+        "originalNumber": 3,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "aa9bc469f05445e79b8d12c675ace0ec9e86b956ff11c184cde250984d31571b",
+            "skill": "Soma de fatoriais e quadrados"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O produto interno é j!. Para n=1,2,3 as somas são 1,3,9, respectivamente. A soma para n=4 é 33, maior que 16."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A partir daí, o novo fatorial (n+1)! supera 2n+1, incremento do quadrado. Por indução, a soma permanece maior."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Soma de fatoriais e quadrados",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2014-segunda-fase-matematica--4",
+      "examSourceKey": "ime-2014-segunda-fase-matematica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Resolva, admitindo apenas logaritmos reais definidos: log de base cos x de sen²x, multiplicado pelo log de base cos²x de sen x, é igual a 4."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Logaritmos em bases trigonométricas Resolva, admitindo apenas logaritmos reais definidos: log de base cos x de sen²x, multiplicado pelo log de base cos²x de sen x, é igual a 4.",
+      "answer": "x = arcsen((√5−1)/2) + 2kπ, k inteiro.",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas13_14/CFG_Mat_2013_2014.pdf",
+      "page": 1,
+      "metadata": {
+        "topic": "Logaritmos em bases trigonométricas",
+        "institution": "IME",
+        "edition": "2013/2014",
+        "originalNumber": 4,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "c70f2b17ea108f4fcdac6bd1319310c1eaeaecd90fc9b0ef4e9158c0bc861a5e",
+            "skill": "Logaritmos em bases trigonométricas"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O domínio exige sen x e cos x estritamente entre 0 e 1. O produto se reduz a [ln(sen x)/ln(cos x)]². Os logaritmos são ambos negativos, então seu quociente é 2."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Daí sen x=cos²x=1−sen²x. A única raiz admissível é (√5−1)/2. O cosseno positivo seleciona apenas o ângulo no primeiro quadrante em cada volta."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Logaritmos em bases trigonométricas",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2014-segunda-fase-matematica--5",
+      "examSourceKey": "ime-2014-segunda-fase-matematica",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em um prisma reto, a base é um retângulo ABCD. O ponto médio de uma aresta maior da base é projetado ortogonalmente sobre AC em P, e P é projetado na face paralela superior em N. Conhecendo k=|NA²−NC²|, ache a menor aresta da base."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Projeções no prisma reto Em um prisma reto, a base é um retângulo ABCD. O ponto médio de uma aresta maior da base é projetado ortogonalmente sobre AC em P, e P é projetado na face paralela superior em N. Conhecendo k=|NA²−NC²|, ache a menor aresta da base.",
+      "answer": "√k.",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas13_14/CFG_Mat_2013_2014.pdf",
+      "page": 1,
+      "metadata": {
+        "topic": "Projeções no prisma reto",
+        "institution": "IME",
+        "edition": "2013/2014",
+        "originalNumber": 5,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "f4c5e5550bd4f271ae7081ae73f9f50403aec9f289061b24e1a406733ce7f121",
+            "skill": "Projeções no prisma reto"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Escreva A=(0,0,0), C=(u,v,0) com u o maior lado. Por simetria, tome o ponto médio M=(u/2,0,0). Se d=C−A, a projeção implica P·d=M·d. A componente vertical de N também não altera esse produto."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "NA²−NC²=2N·d−|d|²=u²−(u²+v²)=−v². O valor absoluto dá o quadrado do lado menor."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Projeções no prisma reto",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2014-segunda-fase-matematica--6",
+      "examSourceKey": "ime-2014-segunda-fase-matematica",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Calcule a raiz cúbica da seguinte diferença decimal. O primeiro número tem 89 algarismos, começa por 370370 e prossegue com a repetição desse padrão, terminando em 037. O segundo consiste em 30 algarismos 1 seguidos de 30 zeros."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Padrão decimal e cubo perfeito Calcule a raiz cúbica da seguinte diferença decimal. O primeiro número tem 89 algarismos, começa por 370370 e prossegue com a repetição desse padrão, terminando em 037. O segundo consiste em 30 algarismos 1 seguidos de 30 zeros.",
+      "answer": "(10³⁰−1)/3, ou o número com 30 algarismos 3.",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas13_14/CFG_Mat_2013_2014.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Padrão decimal e cubo perfeito",
+        "institution": "IME",
+        "edition": "2013/2014",
+        "originalNumber": 6,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "5d1f907a5f15ed70a9a9313dc227240840a4600de29c821d9d40b662a7b65f6e",
+            "skill": "Padrão decimal e cubo perfeito"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Ponha t=10³⁰. Como 1/27=0,037037…, o inteiro de 89 algarismos é (t³−1)/27. O outro é t(t−1)/9."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A diferença é (t³−3t²+3t−1)/27 = [(t−1)/3]³."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Padrão decimal e cubo perfeito",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2014-segunda-fase-matematica--7",
+      "examSourceKey": "ime-2014-segunda-fase-matematica",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Mantenha fixo o lado BC de comprimento a. O ortocentro H percorre uma reta paralela a BC à distância a/4. (a) Determine o lugar do terceiro vértice A. (b) Investigue o mínimo da área quando A e H estão no mesmo semiplano em relação a BC."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Lugar do vértice para uma reta de ortocentros Mantenha fixo o lado BC de comprimento a. O ortocentro H percorre uma reta paralela a BC à distância a/4. (a) Determine o lugar do terceiro vértice A. (b) Investigue o mínimo da área quando A e H estão no mesmo semiplano em relação a BC.",
+      "answer": "(a) Em eixos B=(−a/2,0), C=(a/2,0), H na reta y=a/4: a parábola y=a−4x²/a, excetuados B e C. (b) Não existe área mínima positiva; o ínfimo é zero.",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas13_14/CFG_Mat_2013_2014.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Lugar do vértice para uma reta de ortocentros",
+        "institution": "IME",
+        "edition": "2013/2014",
+        "originalNumber": 7,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "b15b70ae69b0228b7bc45e7c1310f13090e45103fb3ae4ba7810ff4358b62113",
+            "skill": "Lugar do vértice para uma reta de ortocentros"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A altura que parte de A é vertical, logo A=(x,y) e H=(x,a/4). Como BH é perpendicular a AC, temos (x+a/2)(x−a/2)+(a/4)y=0. Reciprocamente, a equação garante as duas alturas em qualquer posição não degenerada."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No mesmo semiplano, |x|<a/2 e a área é ay/2=a²/2−2x². Ela se aproxima de zero por valores positivos quando x tende a a/2. Nas extremidades o triângulo deixa de existir. A posição x=0 dá máximo, não mínimo."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Lugar do vértice para uma reta de ortocentros",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2014-segunda-fase-matematica--8",
+      "examSourceKey": "ime-2014-segunda-fase-matematica",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Nove estudantes podem entregar a atividade sozinhos ou em duplas. Quantas divisões do conjunto de estudantes são possíveis, sem distinguir ordem das duplas nem dos parceiros?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Partições em blocos de um ou dois Nove estudantes podem entregar a atividade sozinhos ou em duplas. Quantas divisões do conjunto de estudantes são possíveis, sem distinguir ordem das duplas nem dos parceiros?",
+      "answer": "2620.",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas13_14/CFG_Mat_2013_2014.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Partições em blocos de um ou dois",
+        "institution": "IME",
+        "edition": "2013/2014",
+        "originalNumber": 8,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "8c563deba5ab52c3e895e069766dcea8d7f5b002649d10b8d3a6cd1c29c24055",
+            "skill": "Partições em blocos de um ou dois"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Defina F(n) para n estudantes e use F(0)=F(1)=1. Um estudante fixo trabalha sozinho em F(n−1) divisões, ou escolhe um dos n−1 colegas e os restantes formam F(n−2) divisões."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Iterando F(n)=F(n−1)+(n−1)F(n−2), obtêm-se para n de 2 a 9 os valores 2,4,10,26,76,232,764 e 2620."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Partições em blocos de um ou dois",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2014-segunda-fase-matematica--9",
+      "examSourceKey": "ime-2014-segunda-fase-matematica",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quais pares reais satisfazem √x−√y=log₃(y/x) junto com 2ˣ⁺²+8ˣ=5·4ʸ?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Sistema exponencial e comparação de sinais Quais pares reais satisfazem √x−√y=log₃(y/x) junto com 2ˣ⁺²+8ˣ=5·4ʸ?",
+      "answer": "(2,2).",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas13_14/CFG_Mat_2013_2014.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Sistema exponencial e comparação de sinais",
+        "institution": "IME",
+        "edition": "2013/2014",
+        "originalNumber": 9,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "6e5ae825631836f53c17f8e3405dc17b64f4d92017fa573f3e149a1fce2f0754",
+            "skill": "Sistema exponencial e comparação de sinais"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O domínio força x,y>0. Se x>y, os dois lados da primeira igualdade têm sinais opostos; o mesmo ocorre se x<y. Logo x=y."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Faça t=2ˣ>1. A segunda igualdade fica 4t+t³=5t², ou t(t−1)(t−4)=0. Só t=4 serve, e a substituição confirma o par."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Sistema exponencial e comparação de sinais",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2014-segunda-fase-matematica--10",
+      "examSourceKey": "ime-2014-segunda-fase-matematica",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para um triângulo de área S, semiperímetro p, inraio r e circunraio R, prove a estimativa 2√3·S/9 ≤ rR ≤ 2p²/27."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Extremos do produto entre inraio e circunraio Para um triângulo de área S, semiperímetro p, inraio r e circunraio R, prove a estimativa 2√3·S/9 ≤ rR ≤ 2p²/27.",
+      "answer": "As duas desigualdades valem, com igualdade no triângulo equilátero.",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas13_14/CFG_Mat_2013_2014.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Extremos do produto entre inraio e circunraio",
+        "institution": "IME",
+        "edition": "2013/2014",
+        "originalNumber": 10,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "f3767182bd020821c8fa549af0c75a0a92e136d4e8516186b01a8425b78a742b",
+            "skill": "Extremos do produto entre inraio e circunraio"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para a estimativa superior, use S=pr e 4RS=abc, onde a,b,c são os lados. Segue rR=abc/(4p). Pela média aritmético-geométrica, abc≤(2p/3)³."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para a inferior, a lei dos senos dá p/R=sen A+sen B+sen C. Pela concavidade do seno em [0,π] essa soma não supera 3 sen(π/3). Inverta e multiplique por S, usando rR = S·R/p."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Extremos do produto entre inraio e circunraio",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,774 @@
+{
+  "exam": {
+    "sourceKey": "ime-2016-segunda-fase-matematica",
+    "institutionSlug": "ime",
+    "year": 2016,
+    "phase": "2ª fase",
+    "booklet": "Matemática",
+    "title": "IME 2015/2016 · 2ª fase · Matemática",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas15_16/CFG-Matematica-2015-2016.pdf",
+    "answerUrl": null,
+    "applicationYear": 2015,
+    "questionCount": 10,
+    "metadata": {
+      "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+      "originalQuestionCount": 10,
+      "questionCount": 10,
+      "coverage": "Caderno completo em formulação independente. Numeração, dados e objetivos matemáticos do original preservados.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "ime-2016-segunda-fase-matematica--1",
+      "examSourceKey": "ime-2016-segunda-fase-matematica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma PA com 25 termos inteiros tem razão não nula. Seus termos de índices 1,2,10 formam uma PG, e o mesmo vale para os de índices 6,j,25, em cada caso na ordem indicada. Encontre j."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Índice de um termo médio geométrico Uma PA com 25 termos inteiros tem razão não nula. Seus termos de índices 1,2,10 formam uma PG, e o mesmo vale para os de índices 6,j,25, em cada caso na ordem indicada. Encontre j.",
+      "answer": "j=12.",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas15_16/CFG-Matematica-2015-2016.pdf",
+      "page": 1,
+      "metadata": {
+        "topic": "Índice de um termo médio geométrico",
+        "institution": "IME",
+        "edition": "2015/2016",
+        "originalNumber": 1,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "99385c0ab66522342fc81eb20780243bae3f0c42a45052f33ab8ef4761f5dca7",
+            "skill": "Índice de um termo médio geométrico"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Se r é a razão da PA, (a₁+r)²=a₁(a₁+9r) dá a₁=r/7. Cada aₖ é assim (7k−6)r/7."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O segundo termo médio geométrico exige (7j−6)²=36·169. Para j≥1 vale 7j−6=78, logo j=12."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Índice de um termo médio geométrico",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2016-segunda-fase-matematica--2",
+      "examSourceKey": "ime-2016-segunda-fase-matematica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Parta de f₀(x)=1/(1−x) e defina fₙ=f₀∘fₙ₋₁ para n≥1. Calcule f₂₀₁₆(2016)."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Iteração de uma transformação racional Parta de f₀(x)=1/(1−x) e defina fₙ=f₀∘fₙ₋₁ para n≥1. Calcule f₂₀₁₆(2016).",
+      "answer": "−1/2015.",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas15_16/CFG-Matematica-2015-2016.pdf",
+      "page": 1,
+      "metadata": {
+        "topic": "Iteração de uma transformação racional",
+        "institution": "IME",
+        "edition": "2015/2016",
+        "originalNumber": 2,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "c8f1db43f42cd9e048725489e2801e7297ddd120ebe236f0ca383ee4872c5b12",
+            "skill": "Iteração de uma transformação racional"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Se F(x)=1/(1−x), a segunda aplicação dá (x−1)/x, e a terceira retorna a x sempre que as operações estão definidas. O número 2016 não é 0 nem 1 e o ciclo fica bem definido."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em f₂₀₁₆ há 2017 aplicações de F. Como 2017 deixa resto 1 na divisão por 3, o valor é F(2016)."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Iteração de uma transformação racional",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2016-segunda-fase-matematica--3",
+      "examSourceKey": "ime-2016-segunda-fase-matematica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Determine o complexo z para o qual o argumento de 2z/[i·conj(z)] é 3π/4 e log₃(2z+2conj(z)+1)=2."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Argumento e parte real Determine o complexo z para o qual o argumento de 2z/[i·conj(z)] é 3π/4 e log₃(2z+2conj(z)+1)=2.",
+      "answer": "z=2−2(1+√2)i.",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas15_16/CFG-Matematica-2015-2016.pdf",
+      "page": 1,
+      "metadata": {
+        "topic": "Argumento e parte real",
+        "institution": "IME",
+        "edition": "2015/2016",
+        "originalNumber": 3,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "1c2e066cf171c57b1d8c14e39922eb13fbdbea6dfcba7eed41222c70223f1349",
+            "skill": "Argumento e parte real"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O logaritmo implica 4Re(z)+1=9, portanto Re(z)=2. Para θ=arg z, a condição angular é 2θ−π/2 ≡3π/4 (módulo 2π)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Assim θ é congruente a 5π/8 módulo π. Sua tangente é −(1+√2), logo Im(z) é essa tangente multiplicada pela parte real."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Argumento e parte real",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2016-segunda-fase-matematica--4",
+      "examSourceKey": "ime-2016-segunda-fase-matematica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na matriz quadrada de ordem 2016, a entrada (i,j) é C(i+j−2,j−1), com índices a partir de 1. Calcule o determinante."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Determinante da matriz de Pascal Na matriz quadrada de ordem 2016, a entrada (i,j) é C(i+j−2,j−1), com índices a partir de 1. Calcule o determinante.",
+      "answer": "1.",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas15_16/CFG-Matematica-2015-2016.pdf",
+      "page": 1,
+      "metadata": {
+        "topic": "Determinante da matriz de Pascal",
+        "institution": "IME",
+        "edition": "2015/2016",
+        "originalNumber": 4,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "30d8493689fc43cc3236c3280a1e2241d2188024f4b895a746b143c479ec457a",
+            "skill": "Determinante da matriz de Pascal"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Considere a triangular inferior L com entrada C(i−1,k−1) na posição (i,k), interpretando como zero os índices fora da faixa. Sua diagonal é toda 1."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Por Vandermonde, Σₖ C(i−1,k−1) C(j−1,k−1)=C(i+j−2,j−1). A matriz dada é LLᵀ, com determinante (det L)²=1."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Determinante da matriz de Pascal",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2016-segunda-fase-matematica--5",
+      "examSourceKey": "ime-2016-segunda-fase-matematica",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Resolva em ângulos reais a igualdade sen x·[1+tan x·tan(x/2)] = 4−cot x, respeitando o domínio das funções."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Trigo: equação com arco metade Resolva em ângulos reais a igualdade sen x·[1+tan x·tan(x/2)] = 4−cot x, respeitando o domínio das funções.",
+      "answer": "x=π/12+kπ ou x=5π/12+kπ, k ∈ ℤ.",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas15_16/CFG-Matematica-2015-2016.pdf",
+      "page": 1,
+      "metadata": {
+        "topic": "Trigo: equação com arco metade",
+        "institution": "IME",
+        "edition": "2015/2016",
+        "originalNumber": 5,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "236feb0cae64d68329e58b4453ec6c6975c8e2be3fc28e7dae3a3387c0fc2e6a",
+            "skill": "Trigo: equação com arco metade"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Use tan(x/2)=(1−cos x)/sen x. O colchete vira 1/cos x, logo t=tan x deve satisfazer t+1/t=4."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As raízes 2−√3 e 2+√3 são as tangentes de 15° e 75°. Nenhuma das famílias obtidas anula os denominadores da equação original."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Trigo: equação com arco metade",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2016-segunda-fase-matematica--6",
+      "examSourceKey": "ime-2016-segunda-fase-matematica",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Determine todos os pares inteiros (m,n) com n²−7m²=(5m−2n)²+49."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Fatores inteiros de 49 Determine todos os pares inteiros (m,n) com n²−7m²=(5m−2n)²+49.",
+      "answer": "(7,21), (13,51), (37,99) e seus opostos.",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas15_16/CFG-Matematica-2015-2016.pdf",
+      "page": 1,
+      "metadata": {
+        "topic": "Fatores inteiros de 49",
+        "institution": "IME",
+        "edition": "2015/2016",
+        "originalNumber": 6,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "440b5b72dd523e1dc74c7c98f124bf537515b62b5bf090bf46cfffca37573627",
+            "skill": "Fatores inteiros de 49"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A equação equivale a (n−4m)(3n−8m)=−49. Denote os fatores por u e v. Reconstrua m=(v−3u)/4 e n=v−2u."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os únicos candidatos para u são ±1, ±7, ±49, cada qual com v=−49/u. A substituição produz os seis pares indicados, todos inteiros."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Fatores inteiros de 49",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2016-segunda-fase-matematica--7",
+      "examSourceKey": "ime-2016-segunda-fase-matematica",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Três pessoas lançam um dado justo. Um 6 dá a vitória imediata; um 1 passa a vez ao participante à direita; em cada um dos outros quatro resultados a vez passa à esquerda. Qual a chance de vitória de quem começa?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Dado com salto de jogador Três pessoas lançam um dado justo. Um 6 dá a vitória imediata; um 1 passa a vez ao participante à direita; em cada um dos outros quatro resultados a vez passa à esquerda. Qual a chance de vitória de quem começa?",
+      "answer": "32/79.",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas15_16/CFG-Matematica-2015-2016.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Dado com salto de jogador",
+        "institution": "IME",
+        "edition": "2015/2016",
+        "originalNumber": 7,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "e8b1ebe69839af5f06dadaf154008124ea00f012568d9498bd58f41c6b2ecfe1",
+            "skill": "Dado com salto de jogador"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Sejam A,B,C as chances de vitória do jogador inicial quando a vez pertence, respectivamente, a ele, ao vizinho da esquerda e ao da direita. Condicione ao próximo lançamento: 6A=1+4B+C, 6B=4C+A e 6C=4A+B."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As duas últimas equações dão B=11A/16 e C=25A/32. Inserindo esses valores na primeira, resta 79A=32."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Dado com salto de jogador",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2016-segunda-fase-matematica--8",
+      "examSourceKey": "ime-2016-segunda-fase-matematica",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma circunferência unitária rola sem escorregar por dentro de x²+y²=16, partindo do contato (4,0). Acompanhe o ponto P da circunferência menor que tocava esse local no início. Seja α a direção polar do centro móvel. (a) Dê P em função de α. (b) Elimine α para descrever o percurso de uma volta completa."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Hipocicloide de quatro pontas Uma circunferência unitária rola sem escorregar por dentro de x²+y²=16, partindo do contato (4,0). Acompanhe o ponto P da circunferência menor que tocava esse local no início. Seja α a direção polar do centro móvel. (a) Dê P em função de α. (b) Elimine α para descrever o percurso de uma volta completa.",
+      "answer": "(a) x=4cos³α, y=4sen³α. (b) |x|^(2/3)+|y|^(2/3)=4^(2/3).",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas15_16/CFG-Matematica-2015-2016.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Hipocicloide de quatro pontas",
+        "institution": "IME",
+        "edition": "2015/2016",
+        "originalNumber": 8,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "05ff897396dd24c6b116b0a64233e6a7f22a5c0014061ca0facece886568c73d",
+            "skill": "Hipocicloide de quatro pontas"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O centro móvel percorre o círculo de raio 3, com coordenadas (3cos α,3sen α). Para que o contato tenha velocidade zero, a circunferência unitária gira no sentido oposto a uma velocidade angular três vezes maior que a de α."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Some ao centro o vetor (cos 3α,−sen 3α) e use as identidades de arco triplo. A identidade sen²α+cos²α=1 produz a equação cartesiana. Cada ponto dessa curva fornece sen α e cos α pelas raízes cúbicas com sinal, garantindo o percurso integral."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Hipocicloide de quatro pontas",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2016-segunda-fase-matematica--9",
+      "examSourceKey": "ime-2016-segunda-fase-matematica",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma corda AB cruza um diâmetro de uma circunferência de raio 2 em C′ a 45°, com AC′=1+√3 cm. Chame de C a extremidade do diâmetro mais afastada de C′. O prolongamento de AO, passando pelo centro O, encontra BC em A′. Determine BA′/A′C."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Razão de divisão entre cordas Uma corda AB cruza um diâmetro de uma circunferência de raio 2 em C′ a 45°, com AC′=1+√3 cm. Chame de C a extremidade do diâmetro mais afastada de C′. O prolongamento de AO, passando pelo centro O, encontra BC em A′. Determine BA′/A′C.",
+      "answer": "2√3/(√6+√2), equivalente a (3√2−√6)/2.",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas15_16/CFG-Matematica-2015-2016.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Razão de divisão entre cordas",
+        "institution": "IME",
+        "edition": "2015/2016",
+        "originalNumber": 9,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "d9efa4a304f3dfa1b6c1b2360e129fa92621258b41adee6ce213690b73f05193",
+            "skill": "Razão de divisão entre cordas"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Tome C′ como origem, AB horizontal e A=(−1−√3,0). Oriente o eixo vertical para que o diâmetro esteja em y=x; então O=(h,h). De OA=2 saem h=−1 ou −√3. O outro contato da corda tem abscissa 2h+1+√3, que deve ser positiva; logo h=−1."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Portanto B=(√3−1,0) e C=(−1−√2,−1−√2). Parametrize A′=B+t(C−B). Na reta AO, um ponto pode ser escrito como A+s(√3,−1); igualar as ordenadas dá s=t(1+√2)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Igualar também as abscissas fornece t=2√3/(2√3+√6+√2). O quociente pedido vale t/(1−t)."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Razão de divisão entre cordas",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2016-segunda-fase-matematica--10",
+      "examSourceKey": "ime-2016-segunda-fase-matematica",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Num cubo de aresta a com base ABCD, um cone tem base circular inscrita em ABCD e ápice no centro da face oposta. H pertence à face superior e se projeta sobre D. Qual é a área cortada no cone pelo plano ABH?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Área de seção elíptica Num cubo de aresta a com base ABCD, um cone tem base circular inscrita em ABCD e ápice no centro da face oposta. H pertence à face superior e se projeta sobre D. Qual é a área cortada no cone pelo plano ABH?",
+      "answer": "πa²√6/18.",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas15_16/CFG-Matematica-2015-2016.pdf",
+      "page": 2,
+      "metadata": {
+        "topic": "Área de seção elíptica",
+        "institution": "IME",
+        "edition": "2015/2016",
+        "originalNumber": 10,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "wording": "Redação matemática independente do Atlas a partir dos dados do item original.",
+        "answerProvenance": "Derivação editorial do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "7b76dff03799313799fb5e61babae3ee9fdb426ef8810027818e9816178bd38c",
+            "skill": "Área de seção elíptica"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Use A=(0,0,0), B=(a,0,0), D=(0,a,0); o plano ABH é z=y. Na altura z, o círculo horizontal tem centro horizontal (a/2,a/2) e raio (a−z)/2."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Projetada na base, a borda da seção obedece a 4(x−a/2)²+3(y−a/3)²=a²/3, após substituir z=y. Os semieixos são a/(2√3) e a/3; a faixa 0≤y≤2a/3 está toda dentro do cone."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A área projetada é πa²/(6√3). O plano tem inclinação 45°, de modo que a área real é √2 vezes a projetada."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Área de seção elíptica",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,392 @@
+{
+  "exam": {
+    "sourceKey": "uem-2015-inverno-prova-3-sociologia",
+    "institutionSlug": "uem",
+    "year": 2015,
+    "phase": "Prova 3",
+    "booklet": "Inverno · Prova 3 - Sociologia · Gabarito 1",
+    "title": "Vestibular de Inverno 2015 · Prova 3 - Sociologia · Gabarito 1",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uem.br/anteriores/2015-I/sociologia_g1.pdf",
+    "answerUrl": "https://www.vestibular.uem.br/anteriores/2015-I/gabdefp3.pdf",
+    "questionCount": 3,
+    "metadata": {
+      "totalOriginal": 20,
+      "originalQuestionCount": 20,
+      "originalFormat": "Somatória",
+      "officialKeyVersion": "Gabarito Definitivo Histórico",
+      "sourceIndexUrl": "https://cvu.uem.br/provas-gabaritos.html",
+      "sourceSha256": "5f898ea2d4ceb621d58cb63c27cd89de111b75b9b89a84cd18e97f4977e25cd4",
+      "includedNumbers": [
+        8,
+        14,
+        16
+      ]
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uem-2015-inverno-prova-3-sociologia--8",
+      "examSourceKey": "uem-2015-inverno-prova-3-sociologia",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2015-I/sociologia_g1.pdf",
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "“Os colegiais de ambos os sexos que expõem suas qualidades com avidez e entusiasmo na esperança de atrair a atenção para eles e, quem sabe, obter o reconhecimento e a aprovação exigidos para permanecer no jogo da sociabilidade; os clientes potenciais com necessidade de ampliar seus registros de gastos e limites de crédito para obter um serviço melhor; os pretensos imigrantes lutando para acumular pontuação, como prova da existência de uma demanda por seus serviços, para que seus requerimentos sejam levados em consideração – todas as três categorias de pessoas, aparentemente tão distintas, são aliciadas, estimuladas ou forçadas a promover uma mercadoria atraente e desejável. Para tanto, fazem o máximo possível e usam os melhores recursos que têm à disposição para aumentar o valor de mercado dos produtos que estão vendendo. E os produtos que [as três categorias] são encorajadas a colocar no mercado, promover e vender são elas mesmas.” (BAUMAN, Z. “O segredo mais bem-guardado da sociedade de consumo”, in CASTRO, C. Textos básicos de sociologia. De Karl Marx a Zygmunt Bauman, Zahar: Rio de Janeiro, 2014, p. 115). A partir da leitura do trecho acima e do tratamento que a sociologia tem dado às relações entre mercado e consumo, assinale o que for correto. A transformação de pessoas em mercadoria é uma forma aguda de expressão da transformação das pessoas em coisas assinalada por Karl Marx em sua análise sobre o fetiche da mercadoria. Ser atraente e desejável é um valor que influencia a ação de uma parte significativa dos indivíduos nas sociedades contemporâneas, o que, por sua vez, pode ser considerado um fenômeno sociológico. Há forças de coerção em nossa sociedade que se orientam pela autovalorização exacerbada dos indivíduos e por certos padrões de aparência. As teorias sociológicas não são capazes de explicar fenômenos relacionados aos indivíduos e à individualização porque tratam exclusivamente de fenômenos coletivos. A necessidade de aceitação verificada entre adolescentes, o desejo de imigrar e a busca de ampliação de crédito são fenômenos irrelevantes em termos sociológicos.",
+      "metadata": {
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "parts": [],
+        "why": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O excerto relaciona exposição de si e valorização segundo padrões de mercado. A mercantilização das pessoas pode ser lida em articulação com o fetichismo (01), e a busca por desejabilidade pode ser estudada sociologicamente (02). Pressões coletivas relativas à aparência condicionam condutas que parecem puramente individuais (04)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os itens 08 e 16 excluem da análise sociológica experiências individuais, expectativas de aceitação ou deslocamentos. São justamente as ligações entre essas experiências e as relações sociais que a investigação procura explicar."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A soma das proposições indicadas na grade definitiva é 01 + 02 + 04 = 07."
+          }
+        ],
+        "sourceProvider": "CVU/UEM · Gabarito Definitivo Histórico",
+        "sourceUrl": "https://www.vestibular.uem.br/anteriores/2015-I/gabdefp3.pdf",
+        "sourcePage": 5
+      },
+      "context": null,
+      "statement": [
+        {
+          "type": "quote",
+          "text": "Os colegiais de ambos os sexos que expõem suas qualidades com avidez e entusiasmo na esperança de atrair a atenção para eles e, quem sabe, obter o reconhecimento e a aprovação exigidos para permanecer no jogo da sociabilidade; os clientes potenciais com necessidade de ampliar seus registros de gastos e limites de crédito para obter um serviço melhor; os pretensos imigrantes lutando para acumular pontuação, como prova da existência de uma demanda por seus serviços, para que seus requerimentos sejam levados em consideração – todas as três categorias de pessoas, aparentemente tão distintas, são aliciadas, estimuladas ou forçadas a promover uma mercadoria atraente e desejável. Para tanto, fazem o máximo possível e usam os melhores recursos que têm à disposição para aumentar o valor de mercado dos produtos que estão vendendo. E os produtos que [as três categorias] são encorajadas a colocar no mercado, promover e vender são elas mesmas.",
+          "attribution": "(BAUMAN, Z. “O segredo mais bem-guardado da sociedade de consumo”, in CASTRO, C. Textos básicos de sociologia. De Karl Marx a Zygmunt Bauman, Zahar: Rio de Janeiro, 2014, p. 115)."
+        },
+        {
+          "type": "paragraph",
+          "role": "question",
+          "text": "A partir da leitura do trecho acima e do tratamento que a sociologia tem dado às relações entre mercado e consumo, assinale o que for correto."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A transformação de pessoas em mercadoria é uma forma aguda de expressão da transformação das pessoas em coisas assinalada por Karl Marx em sua análise sobre o fetiche da mercadoria."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Ser atraente e desejável é um valor que influencia a ação de uma parte significativa dos indivíduos nas sociedades contemporâneas, o que, por sua vez, pode ser considerado um fenômeno sociológico."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Há forças de coerção em nossa sociedade que se orientam pela autovalorização exacerbada dos indivíduos e por certos padrões de aparência."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "As teorias sociológicas não são capazes de explicar fenômenos relacionados aos indivíduos e à individualização porque tratam exclusivamente de fenômenos coletivos."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A necessidade de aceitação verificada entre adolescentes, o desejo de imigrar e a busca de ampliação de crédito são fenômenos irrelevantes em termos sociológicos."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [],
+      "answer": "07 (01 + 02 + 04)."
+    },
+    {
+      "sourceKey": "uem-2015-inverno-prova-3-sociologia--14",
+      "examSourceKey": "uem-2015-inverno-prova-3-sociologia",
+      "number": 14,
+      "code": "14",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "page": 7,
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2015-I/sociologia_g1.pdf",
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "“Na atualidade, os principais movimentos sociais atuam por meio de redes sociais, locais, regionais, nacionais e internacionais ou transnacionais, e utilizam-se muito dos novos meios de comunicação e informação, como a internet.” (GOHN, M. G. Movimentos sociais na contemporaneidade, In Revista Brasileira de Educação. v.16, n.47, 2011, p. 335-6). Considerando o trecho citado e o tema dos movimentos sociais, assinale o que for correto. Movimentos sociais são ações coletivas de caráter sociopolítico que não precisam se sustentar em organizações formalmente instituídas, como partidos políticos ou sindicatos. Com o facebook, as antigas práticas adotadas pelos movimentos sociais durante o século XX foram abandonadas e novas formas de organização coletiva tomaram o seu lugar. Ciberativismo é uma prática utilizada por diversos movimentos sociais da atualidade para gerar novos processos de mobilização social e de identificação coletiva. A principal função dos movimentos sociais é agregar diferentes pessoas que estão insatisfeitas com o governo e pretendem criticá-lo por meio das redes sociais. Movimentos sociais têm o potencial de catalisar interesses distintos de grupos ou de classes, por vezes antagônicas, em favor de uma agenda política comum.",
+      "metadata": {
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "parts": [],
+        "why": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A ação coletiva organizada não precisa se identificar com um único partido ou sindicato (01). O ciberativismo pode ampliar a circulação de mensagens e a formação de identidades coletivas (04). Mobilizações podem reunir demandas diferentes em torno de uma agenda política comum (16)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O 02 pressupõe que o uso da internet extinguiu formas anteriores de participação. O 08 reduz a finalidade dos movimentos à agregação de usuários de redes, deixando de lado reivindicações e disputas por mudanças sociais."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A soma das proposições indicadas na grade definitiva é 01 + 04 + 16 = 21."
+          }
+        ],
+        "sourceProvider": "CVU/UEM · Gabarito Definitivo Histórico",
+        "sourceUrl": "https://www.vestibular.uem.br/anteriores/2015-I/gabdefp3.pdf",
+        "sourcePage": 5
+      },
+      "context": null,
+      "statement": [
+        {
+          "type": "quote",
+          "text": "Na atualidade, os principais movimentos sociais atuam por meio de redes sociais, locais, regionais, nacionais e internacionais ou transnacionais, e utilizam-se muito dos novos meios de comunicação e informação, como a internet.",
+          "attribution": "(GOHN, M. G. Movimentos sociais na contemporaneidade, In Revista Brasileira de Educação. v.16, n.47, 2011, p. 335-6)."
+        },
+        {
+          "type": "paragraph",
+          "role": "question",
+          "text": "Considerando o trecho citado e o tema dos movimentos sociais, assinale o que for correto."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Movimentos sociais são ações coletivas de caráter sociopolítico que não precisam se sustentar em organizações formalmente instituídas, como partidos políticos ou sindicatos."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Com o facebook, as antigas práticas adotadas pelos movimentos sociais durante o século XX foram abandonadas e novas formas de organização coletiva tomaram o seu lugar."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Ciberativismo é uma prática utilizada por diversos movimentos sociais da atualidade para gerar novos processos de mobilização social e de identificação coletiva."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A principal função dos movimentos sociais é agregar diferentes pessoas que estão insatisfeitas com o governo e pretendem criticá-lo por meio das redes sociais."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Movimentos sociais têm o potencial de catalisar interesses distintos de grupos ou de classes, por vezes antagônicas, em favor de uma agenda política comum."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [],
+      "answer": "21 (01 + 04 + 16)."
+    },
+    {
+      "sourceKey": "uem-2015-inverno-prova-3-sociologia--16",
+      "examSourceKey": "uem-2015-inverno-prova-3-sociologia",
+      "number": 16,
+      "code": "16",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "page": 8,
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2015-I/sociologia_g1.pdf",
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "“A história da sociologia caracteriza-se pelo relacionamento ambivalente com a biologia e outras disciplinas que dizem respeito ao meio ambiente natural (...) De um lado, o pensamento sociológico é fortemente influenciado pelas imagens de desenvolvimento, evolução e adaptação de organismos (...) Paralelamente, o desenvolvimento da teoria sociológica segue um modelo principalmente moldado pelas reações contra o simplismo biológico de vários tipos (especialmente o darwinismo social e o determinismo ambiental).” (BUTTEL, F. A sociologia e o meio ambiente: um caminho tortuoso rumo à ecologia humana, In Perspectivas. V.15, 1992. p. 69). Considerando o trecho citado e os estudos sociológicos sobre natureza e cultura, assinale o que for correto. Para a sociologia, as culturas humanas são transmitidas por meio de processos de socialização e não por heranças genéticas. Segundo Comte, a biologia é a forma mais evoluída de explicação das sociedades por causa da maior precisão de suas pesquisas. Ao comparar a sociedade com um organismo, Durkheim propôs modelos de explicação das relações de solidariedade que contribuem para compreender os processos de coesão e de desagregação social. Do ponto de vista da sociologia, diferenças entre grupos humanos são o resultado de valores e de práticas culturais sobre o mundo social. Ao opor cultura e natureza, a sociologia contemporânea propõe a naturalização da vida social por meio de explicações que determinem a influência do meio ambiente no comportamento dos indivíduos.",
+      "metadata": {
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "parts": [],
+        "why": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O item 01 distingue transmissão cultural de herança genética. Durkheim empregou a analogia do organismo para discutir interdependência e integração, inclusive problemas de desagregação (04). As diferenças entre coletividades devem ser investigadas como fatos sociais e históricos (08)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O 02 coloca a biologia como explicação superior da sociedade em Comte. O 16 inverte a crítica sociológica à naturalização das desigualdades e dos comportamentos."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A soma das proposições indicadas na grade definitiva é 01 + 04 + 08 = 13."
+          }
+        ],
+        "sourceProvider": "CVU/UEM · Gabarito Definitivo Histórico",
+        "sourceUrl": "https://www.vestibular.uem.br/anteriores/2015-I/gabdefp3.pdf",
+        "sourcePage": 5
+      },
+      "context": null,
+      "statement": [
+        {
+          "type": "quote",
+          "text": "A história da sociologia caracteriza-se pelo relacionamento ambivalente com a biologia e outras disciplinas que dizem respeito ao meio ambiente natural (...) De um lado, o pensamento sociológico é fortemente influenciado pelas imagens de desenvolvimento, evolução e adaptação de organismos (...) Paralelamente, o desenvolvimento da teoria sociológica segue um modelo principalmente moldado pelas reações contra o simplismo biológico de vários tipos (especialmente o darwinismo social e o determinismo ambiental).",
+          "attribution": "(BUTTEL, F. A sociologia e o meio ambiente: um caminho tortuoso rumo à ecologia humana, In Perspectivas. V.15, 1992. p. 69)."
+        },
+        {
+          "type": "paragraph",
+          "role": "question",
+          "text": "Considerando o trecho citado e os estudos sociológicos sobre natureza e cultura, assinale o que for correto."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Para a sociologia, as culturas humanas são transmitidas por meio de processos de socialização e não por heranças genéticas."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Segundo Comte, a biologia é a forma mais evoluída de explicação das sociedades por causa da maior precisão de suas pesquisas."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Ao comparar a sociedade com um organismo, Durkheim propôs modelos de explicação das relações de solidariedade que contribuem para compreender os processos de coesão e de desagregação social."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Do ponto de vista da sociologia, diferenças entre grupos humanos são o resultado de valores e de práticas culturais sobre o mundo social."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Ao opor cultura e natureza, a sociologia contemporânea propõe a naturalização da vida social por meio de explicações que determinem a influência do meio ambiente no comportamento dos indivíduos."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [],
+      "answer": "13 (01 + 04 + 08)."
+    }
+  ]
+}

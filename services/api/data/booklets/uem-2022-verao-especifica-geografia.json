@@ -1,0 +1,1717 @@
+{
+  "exam": {
+    "sourceKey": "uem-2022-verao-especifica-geografia",
+    "institutionSlug": "uem",
+    "year": 2022,
+    "phase": "Prova única",
+    "booklet": "Verão · Conhecimentos específicos · Geografia",
+    "title": "UEM · 2022 · Conhecimentos específicos · Geografia",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uem.br/provas/ve22/P1.pdf",
+    "answerUrl": "https://www.vestibular.uem.br/provas/ve22/gabdef.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "totalOriginal": 50,
+      "includedNumbers": [31, 32, 33, 34, 35, 36, 37, 38, 39, 40],
+      "questionCount": 10,
+      "nativeCoverage": "Bloco integral de uma disciplina de conhecimentos específicos, com 10 números próprios e posições conforme o curso. Não constitui prova de 50 questões sozinho.",
+      "originalFormat": "Somatória",
+      "officialKeyVersion": "Gabarito definitivo da CVU",
+      "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+      "sourceSha256": "e0a7e6be2b6fe70221d5377bb8ef0bc96a3e2e25f677a04755fb88136a797b2d",
+      "coverage": "Bloco integral de uma disciplina de conhecimentos específicos, com 10 números próprios e posições conforme o curso. Não constitui prova de 50 questões sozinho.",
+      "courseManual": "https://www.vestibular.uem.br/manuais/manual_candidato_30.pdf#page=24",
+      "sectionSize": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uem-2022-verao-especifica-geografia--31",
+      "examSourceKey": "uem-2022-verao-especifica-geografia",
+      "number": 31,
+      "code": "31",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Relacione latitude, altitude, oceanos e movimentos terrestres às variações do clima. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A faixa de contato entre massas de ar distintas forma uma frente."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Correntes frias nasceriam em baixas latitudes e aqueceriam as costas polares."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Subir uma montanha elevaria a temperatura pela maior proximidade do Sol."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A inclinação do eixo terrestre combinada à translação produz a sucessão das estações."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A amplitude térmica tenderia a ser maior na costa que no interior."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Fatores climáticos Relacione latitude, altitude, oceanos e movimentos terrestres às variações do clima. A faixa de contato entre massas de ar distintas forma uma frente. Correntes frias nasceriam em baixas latitudes e aqueceriam as costas polares. Subir uma montanha elevaria a temperatura pela maior proximidade do Sol. A inclinação do eixo terrestre combinada à translação produz a sucessão das estações. A amplitude térmica tenderia a ser maior na costa que no interior.",
+      "answer": "09 (01 + 08).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve22/P1.pdf",
+      "page": 32,
+      "metadata": {
+        "originalNumber": 31,
+        "originalFormat": "Somatória",
+        "sourcePage": 32,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve22/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["01", "08"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Fatores climáticos",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A fronteira separa volumes de ar com propriedades como temperatura e umidade diferentes."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Em geral as correntes que levam águas superficiais frias a latitudes menores vêm de latitudes mais altas; também há ressurgência."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Na troposfera, a pressão diminui com a altura e o ar ascendente se expande e esfria. A diferença de distância ao Sol é desprezível."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Durante a órbita, mudam o ângulo de incidência da luz e a duração do dia em cada hemisfério."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A água armazena e libera calor lentamente, moderando as oscilações térmicas costeiras."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2022-verao-especifica-geografia--32",
+      "examSourceKey": "uem-2022-verao-especifica-geografia",
+      "number": 32,
+      "code": "32",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Identifique os usos e a cronologia dos recursos de representação espacial. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Latitudes, longitudes e projeções teriam começado a figurar em mapas com a invenção da imprensa no século XX."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "As portulanas eram cartas náuticas utilizadas no começo das grandes viagens oceânicas."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Os satélites de mapeamento usariam sobretudo sensores ativos de ondas de rádio."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Um SIG combina equipamentos e programas capazes de processar informação localizada por coordenadas."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A série norte-americana Landsat, iniciada na década de 1970, constituiu um programa de longa duração de observação terrestre."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Das cartas portulanas ao sensoriamento remoto Identifique os usos e a cronologia dos recursos de representação espacial. Latitudes, longitudes e projeções teriam começado a figurar em mapas com a invenção da imprensa no século XX. As portulanas eram cartas náuticas utilizadas no começo das grandes viagens oceânicas. Os satélites de mapeamento usariam sobretudo sensores ativos de ondas de rádio. Um SIG combina equipamentos e programas capazes de processar informação localizada por coordenadas. A série norte-americana Landsat, iniciada na década de 1970, constituiu um programa de longa duração de observação terrestre.",
+      "answer": "26 (02 + 08 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve22/P1.pdf",
+      "page": 32,
+      "metadata": {
+        "originalNumber": 32,
+        "originalFormat": "Somatória",
+        "sourcePage": 32,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve22/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["02", "08", "16"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Das cartas portulanas ao sensoriamento remoto",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Há sistemas de coordenadas e projeções na cartografia antiga; a imprensa europeia de tipos móveis é do século XV."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Portos, rumos e contornos litorâneos nelas representados orientavam os navegadores."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O radar é ativo, mas numerosos sistemas ópticos de mapeamento recebem a radiação refletida ou emitida pela superfície."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A referência espacial permite cruzar camadas, consultar atributos e mapear resultados."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O primeiro satélite foi lançado em 1972; sucessivas missões mantiveram o registro sistemático da superfície continental."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2022-verao-especifica-geografia--33",
+      "examSourceKey": "uem-2022-verao-especifica-geografia",
+      "number": 33,
+      "code": "33",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Verifique quais características correspondem à localização do estado. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O Paraná confronta com estados do Sul, Sudeste e Centro-Oeste e com países do Mercosul."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O Trópico de Câncer separaria climas subtropicais ao norte e tropicais ao sul do Paraná."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A Serra do Mar separa drenagens que seguem diretamente para o Atlântico de drenagens do interior da bacia do Paraná."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Planícies e chapadas distribuídas por todo o território formariam a maior parte do relevo paranaense."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A floresta com araucárias seria a mata dos Cocais e ocorreria sobretudo abaixo de 300 metros."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Fronteiras, relevo e vegetação do Paraná Verifique quais características correspondem à localização do estado. O Paraná confronta com estados do Sul, Sudeste e Centro-Oeste e com países do Mercosul. O Trópico de Câncer separaria climas subtropicais ao norte e tropicais ao sul do Paraná. A Serra do Mar separa drenagens que seguem diretamente para o Atlântico de drenagens do interior da bacia do Paraná. Planícies e chapadas distribuídas por todo o território formariam a maior parte do relevo paranaense. A floresta com araucárias seria a mata dos Cocais e ocorreria sobretudo abaixo de 300 metros.",
+      "answer": "05 (01 + 04).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve22/P1.pdf",
+      "page": 32,
+      "metadata": {
+        "originalNumber": 33,
+        "originalFormat": "Somatória",
+        "sourcePage": 32,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve22/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["01", "04"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Fronteiras, relevo e vegetação do Paraná",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Santa Catarina, São Paulo e Mato Grosso do Sul são vizinhos nacionais; Argentina e Paraguai são vizinhos internacionais."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O paralelo que cruza o estado é o Trópico de Capricórnio. A transição climática não é uma fronteira abrupta."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O sentido do escoamento em vertentes opostas distingue os dois grandes conjuntos hidrográficos."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Os planaltos predominam no interior; a planície litorânea ocupa área relativamente pequena."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A floresta ombrófila mista associa-se aos planaltos mais frescos. A mata dos Cocais é outra formação."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2022-verao-especifica-geografia--34",
+      "examSourceKey": "uem-2022-verao-especifica-geografia",
+      "number": 34,
+      "code": "34",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Diferencie movimento continental, tipo de limite e intemperismo. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A deriva continental admite a antiga união de terras em um supercontinente chamado Pangeia."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A litosfera é formada por placas de dimensões e espessuras desiguais."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O intemperismo físico alteraria a composição química dos minerais pela ação da água e do ar."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Em limites transformantes as placas deslizam lateralmente."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Andes e Filipinas integrariam um cinturão vulcânico chamado Círculo de Fogo do Atlântico."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Placas tectônicas e modelagem do relevo Diferencie movimento continental, tipo de limite e intemperismo. A deriva continental admite a antiga união de terras em um supercontinente chamado Pangeia. A litosfera é formada por placas de dimensões e espessuras desiguais. O intemperismo físico alteraria a composição química dos minerais pela ação da água e do ar. Em limites transformantes as placas deslizam lateralmente. Andes e Filipinas integrariam um cinturão vulcânico chamado Círculo de Fogo do Atlântico.",
+      "answer": "11 (01 + 02 + 08).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve22/P1.pdf",
+      "page": 32,
+      "metadata": {
+        "originalNumber": 34,
+        "originalFormat": "Somatória",
+        "sourcePage": 32,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve22/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["01", "02", "08"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Placas tectônicas e modelagem do relevo",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A fragmentação e o deslocamento continental ajudam a explicar correspondências entre margens atualmente separadas."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Elas incluem porções oceânicas e continentais, cuja estrutura e idade variam."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A fragmentação mecânica pode conservar a composição; dissolução e oxidação são processos químicos."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O deslocamento relativo é aproximadamente paralelo à fronteira, sem criação ou consumo sistemático de litosfera."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O cinturão acompanha as margens do Pacífico, com numerosos limites de subducção."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2022-verao-especifica-geografia--35",
+      "examSourceKey": "uem-2022-verao-especifica-geografia",
+      "number": 35,
+      "code": "35",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Examine redes fluviais, nascentes e aproveitamento hidrelétrico. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Um sistema de drenagem inclui curso principal, afluentes e tributários destes."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A bacia Amazônica é a maior do mundo, ocupa vários países e tem cabeceiras andinas no Peru."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O São Francisco nasceria na Serra da Capivara, no Tocantins, e teria sua foz entre Maranhão e Ceará."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Áreas mais elevadas na fronteira entre bacias podem dividir o escoamento superficial."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "No recorte brasileiro da questão, a bacia Platina reunia a maior capacidade hidrelétrica instalada."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Bacias sul-americanas e divisores de água Examine redes fluviais, nascentes e aproveitamento hidrelétrico. Um sistema de drenagem inclui curso principal, afluentes e tributários destes. A bacia Amazônica é a maior do mundo, ocupa vários países e tem cabeceiras andinas no Peru. O São Francisco nasceria na Serra da Capivara, no Tocantins, e teria sua foz entre Maranhão e Ceará. Áreas mais elevadas na fronteira entre bacias podem dividir o escoamento superficial. No recorte brasileiro da questão, a bacia Platina reunia a maior capacidade hidrelétrica instalada.",
+      "answer": "27 (01 + 02 + 08 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve22/P1.pdf",
+      "page": 32,
+      "metadata": {
+        "originalNumber": 35,
+        "originalFormat": "Somatória",
+        "sourcePage": 32,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve22/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["01", "02", "08", "16"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Bacias sul-americanas e divisores de água",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A rede conecta canais menores aos maiores até uma saída comum."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Parte da descarga que cruza o Brasil rumo ao Atlântico vem dos Andes."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A nascente histórica fica na Serra da Canastra, em Minas Gerais; a foz está entre Alagoas e Sergipe."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A água em cada vertente tende a seguir para uma rede de drenagem diferente."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O intenso aproveitamento do rio Paraná e de seus afluentes diferencia potência já instalada de potencial ainda inexplorado."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2022-verao-especifica-geografia--36",
+      "examSourceKey": "uem-2022-verao-especifica-geografia",
+      "number": 36,
+      "code": "36",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere a trajetória política do território ucraniano e o contexto do conflito tratado pela prova. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A república soviética ucraniana esteve entre as fundadoras da URSS na década de 1920."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Rússia e Ucrânia participaram dos acordos de criação da CEI quando a URSS se desfez no início dos anos 1990."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O conflito teria começado pelo anúncio de retirada da Ucrânia da União Econômica Eurasiática."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Um acordo de venda de gás ucraniano à Rússia teria recebido apoio unânime e acabado com o separatismo."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A prova aponta diferenças regionais de língua e religião, com maior presença do ucraniano e do greco-catolicismo em áreas ocidentais e do russo e da ortodoxia em áreas orientais."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Ucrânia, União Soviética e diferenciação regional Considere a trajetória política do território ucraniano e o contexto do conflito tratado pela prova. A república soviética ucraniana esteve entre as fundadoras da URSS na década de 1920. Rússia e Ucrânia participaram dos acordos de criação da CEI quando a URSS se desfez no início dos anos 1990. O conflito teria começado pelo anúncio de retirada da Ucrânia da União Econômica Eurasiática. Um acordo de venda de gás ucraniano à Rússia teria recebido apoio unânime e acabado com o separatismo. A prova aponta diferenças regionais de língua e religião, com maior presença do ucraniano e do greco-catolicismo em áreas ocidentais e do russo e da ortodoxia em áreas orientais.",
+      "answer": "19 (01 + 02 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve22/P1.pdf",
+      "page": 33,
+      "metadata": {
+        "originalNumber": 36,
+        "originalFormat": "Somatória",
+        "sourcePage": 33,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve22/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["01", "02", "16"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Ucrânia, União Soviética e diferenciação regional",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A união de 1922 incluiu, entre outras, as repúblicas russas e ucraniana."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Os acordos de dezembro de 1991 ajudam a datar a transição, independentemente da participação posterior nas instituições da CEI."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A Ucrânia não era integrante dessa união; portanto não poderia dela sair para desencadear a crise."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A direção tradicional do fornecimento russo e a continuidade das disputas contradizem o enunciado."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A banca considerou esses contrastes históricos. São tendências regionais: nem todo o oeste é católico nem todo o leste fala exclusivamente russo."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2022-verao-especifica-geografia--37",
+      "examSourceKey": "uem-2022-verao-especifica-geografia",
+      "number": 37,
+      "code": "37",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Julgue as interpretações sobre território, comércio exterior e circulação marítima. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A ascensão da China à posição de potência econômica alterou o panorama geopolítico."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Movimentos de contestação em regiões autônomas como Tibete e Mongólia Interior figuram entre as questões territoriais chinesas."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O mar do Sul da China reúne rotas comerciais movimentadas e recursos de petróleo e gás."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O fluxo central de minério de ferro entre Brasil e China seria a exportação chinesa para o Brasil."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O peso do consumo doméstico teria tornado a China imune à crise mundial de 2008."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "China, comércio e poder regional Julgue as interpretações sobre território, comércio exterior e circulação marítima. A ascensão da China à posição de potência econômica alterou o panorama geopolítico. Movimentos de contestação em regiões autônomas como Tibete e Mongólia Interior figuram entre as questões territoriais chinesas. O mar do Sul da China reúne rotas comerciais movimentadas e recursos de petróleo e gás. O fluxo central de minério de ferro entre Brasil e China seria a exportação chinesa para o Brasil. O peso do consumo doméstico teria tornado a China imune à crise mundial de 2008.",
+      "answer": "07 (01 + 02 + 04).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve22/P1.pdf",
+      "page": 33,
+      "metadata": {
+        "originalNumber": 37,
+        "originalFormat": "Somatória",
+        "sourcePage": 33,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve22/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["01", "02", "04"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "China, comércio e poder regional",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Sua expansão industrial e comercial aumentou sua presença nas cadeias produtivas e nas relações entre Estados."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Autonomia administrativa e reivindicações culturais ou independentistas são dimensões distintas desses conflitos."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. As passagens marítimas e o interesse no subsolo contribuem para a importância econômica da área."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O Brasil fornece minério à indústria chinesa; a direção proposta está invertida."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A exposição a exportações e cadeias globais transmitiu parte do choque externo à economia chinesa."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2022-verao-especifica-geografia--38",
+      "examSourceKey": "uem-2022-verao-especifica-geografia",
+      "number": 38,
+      "code": "38",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Relacione infraestrutura, concentração industrial e localização de mercados. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A ampliação das redes de energia, transporte e comunicação favoreceu a dispersão industrial."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Até a década de 1930 o Sudeste já respondia por mais da metade do valor da produção industrial brasileira."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A Zona Franca de Manaus teria reforçado a concentração industrial nacional nos polos já dominantes."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Comércio e serviços tenderiam a distribuir-se de modo oposto à população."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O atacado alimentar tende a concentrar-se em cidades de médio e grande porte."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Distribuição espacial da indústria e dos serviços Relacione infraestrutura, concentração industrial e localização de mercados. A ampliação das redes de energia, transporte e comunicação favoreceu a dispersão industrial. Até a década de 1930 o Sudeste já respondia por mais da metade do valor da produção industrial brasileira. A Zona Franca de Manaus teria reforçado a concentração industrial nacional nos polos já dominantes. Comércio e serviços tenderiam a distribuir-se de modo oposto à população. O atacado alimentar tende a concentrar-se em cidades de médio e grande porte.",
+      "answer": "19 (01 + 02 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve22/P1.pdf",
+      "page": 33,
+      "metadata": {
+        "originalNumber": 38,
+        "originalFormat": "Somatória",
+        "sourcePage": 33,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve22/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["01", "02", "16"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Distribuição espacial da indústria e dos serviços",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A infraestrutura permitiu instalar atividades em novos centros mantendo conexão com fornecedores e consumidores."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A acumulação de capital, a infraestrutura e os mercados urbanos contribuíram para essa concentração."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A política criou um polo na região Norte, fora do núcleo industrial tradicional do Sudeste."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Em geral acompanham a demanda e a hierarquia urbana, embora existam diferenças de acesso e especialização."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Esses centros articulam demanda, armazenagem, transporte e redistribuição regional."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2022-verao-especifica-geografia--39",
+      "examSourceKey": "uem-2022-verao-especifica-geografia",
+      "number": 39,
+      "code": "39",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Avalie pesquisa agropecuária, combustíveis e formas de produção no Brasil. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Criada na década de 1970, a Embrapa contribuiu para ganhos de produtividade no setor agropecuário."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O Brasil produz etanol de cana como alternativa aos combustíveis fósseis desde a década de 1970."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A pegada hídrica de um produto considera a água doce usada direta e indiretamente em sua cadeia."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O avanço da fronteira agrícola garantiria a diversificação dos alimentos consumidos no país."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "No padrão tradicional, a bovinocultura brasileira seria intensiva e a avicultura, extensiva."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Modernização agrícola e uso de recursos Avalie pesquisa agropecuária, combustíveis e formas de produção no Brasil. Criada na década de 1970, a Embrapa contribuiu para ganhos de produtividade no setor agropecuário. O Brasil produz etanol de cana como alternativa aos combustíveis fósseis desde a década de 1970. A pegada hídrica de um produto considera a água doce usada direta e indiretamente em sua cadeia. O avanço da fronteira agrícola garantiria a diversificação dos alimentos consumidos no país. No padrão tradicional, a bovinocultura brasileira seria intensiva e a avicultura, extensiva.",
+      "answer": "07 (01 + 02 + 04).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve22/P1.pdf",
+      "page": 33,
+      "metadata": {
+        "originalNumber": 39,
+        "originalFormat": "Somatória",
+        "sourcePage": 33,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve22/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["01", "02", "04"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Modernização agrícola e uso de recursos",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A pesquisa em cultivares, manejo e adaptação às condições locais pode elevar a produção por área."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O Proálcool ampliou essa política em 1975. Já existia produção de álcool anteriormente."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O indicador abrange também etapas anteriores à entrega ao consumidor."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A expansão de monoculturas e commodities não implica diversificação do abastecimento interno."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A pecuária bovina a pasto tem forte tradição extensiva e a avicultura comercial emprega amplamente criação intensiva."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2022-verao-especifica-geografia--40",
+      "examSourceKey": "uem-2022-verao-especifica-geografia",
+      "number": 40,
+      "code": "40",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Relacione recursos e instalações às suas localizações. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O Aquífero Guarani estender-se-ia do litoral do Paraná à plataforma oceânica."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Itaipu seria uma usina argentino-brasileira situada no rio Iguaçu."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O Paraná teria a maior capacidade hidrelétrica instalada entre os estados brasileiros no recorte da prova."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A faixa carbonífera do sul do Brasil alcança o Paraná, onde se explora carvão mineral."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Palmas recebeu a primeira usina eólica do Sul do país."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Energia, água subterrânea e carvão no Paraná Relacione recursos e instalações às suas localizações. O Aquífero Guarani estender-se-ia do litoral do Paraná à plataforma oceânica. Itaipu seria uma usina argentino-brasileira situada no rio Iguaçu. O Paraná teria a maior capacidade hidrelétrica instalada entre os estados brasileiros no recorte da prova. A faixa carbonífera do sul do Brasil alcança o Paraná, onde se explora carvão mineral. Palmas recebeu a primeira usina eólica do Sul do país.",
+      "answer": "24 (08 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve22/P1.pdf",
+      "page": 33,
+      "metadata": {
+        "originalNumber": 40,
+        "originalFormat": "Somatória",
+        "sourcePage": 33,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve22/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["08", "16"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Energia, água subterrânea e carvão no Paraná",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Sua ocorrência está ligada a rochas sedimentares da bacia do Paraná, no interior do continente."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A usina é de Brasil e Paraguai e está no rio Paraná."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O gabarito rejeita essa liderança. A presença de grandes usinas como Itaipu, por si, não determina o primeiro lugar no total estadual."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Depósitos sedimentares antigos deram origem a jazidas aproveitadas em áreas como Figueira."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O empreendimento paranaense foi pioneiro no aproveitamento regional dos ventos para gerar eletricidade."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,384 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2013-exame-discursivo-portugues-instrumental",
+    "institutionSlug": "uerj",
+    "year": 2013,
+    "phase": "2ª fase",
+    "booklet": "Língua Portuguesa Instrumental com Redação",
+    "title": "UERJ 2013 · Língua Portuguesa Instrumental com Redação",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_LPI.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_LPI.pdf",
+    "questionCount": 5,
+    "metadata": {
+      "questionCount": 5,
+      "originalQuestionCount": 5,
+      "pageCount": 8,
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+      "coverage": "As cinco questões discursivas. A proposta de redação do mesmo caderno está na Oficina de redação.",
+      "totalOriginal": 5
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2013-exame-discursivo-portugues-instrumental-01",
+      "examSourceKey": "uerj-2013-exame-discursivo-portugues-instrumental",
+      "number": 1,
+      "code": "01",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O artigo sobre aceleração apresenta os pontos de vista de Carl Honoré e James Gleick. Em que eles divergem?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "provider": "UERJ",
+          "text": "Língua Portuguesa Instrumental com Redação · texto ou figura de apoio, página 2.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_LPI.pdf#page=2",
+          "page": 2
+        }
+      ],
+      "searchText": "Pode-se mudar o ritmo do tempo vivido? O artigo sobre aceleração apresenta os pontos de vista de Carl Honoré e James Gleick. Em que eles divergem?",
+      "answer": null,
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 2,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_LPI.pdf",
+      "metadata": {
+        "originalNumber": 1,
+        "sourcePage": 2,
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": [2],
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "wording": "Questão adaptada pelo Atlas; o texto ou desenho indicado integra a prova original.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Pode-se mudar o ritmo do tempo vivido?",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Honoré considera possível mudar de critério: dar prioridade à qualidade das experiências em vez de acumular o maior número delas. Gleick entende que a sociedade já escolheu como viver o tempo. Uma posição abre espaço para rever o ritmo; a outra trata esse ritmo como consequência de uma escolha já feita."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ · padrão de respostas",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_LPI.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2013-exame-discursivo-portugues-instrumental-02",
+      "examSourceKey": "uerj-2013-exame-discursivo-portugues-instrumental",
+      "number": 2,
+      "code": "02",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Por que a expressão que atribui sorte a quem atravessa a rua é irônica no contexto do artigo?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "provider": "UERJ",
+          "text": "Língua Portuguesa Instrumental com Redação · texto ou figura de apoio, página 2.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_LPI.pdf#page=2",
+          "page": 2
+        }
+      ],
+      "searchText": "A sorte do pedestre Por que a expressão que atribui sorte a quem atravessa a rua é irônica no contexto do artigo?",
+      "answer": null,
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 3,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_LPI.pdf",
+      "metadata": {
+        "originalNumber": 2,
+        "sourcePage": 3,
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": [2],
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "wording": "Questão adaptada pelo Atlas; o texto ou desenho indicado integra a prova original.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "A sorte do pedestre",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A expressão é “mais sorte”. O botão parece dar poder ao pedestre para obter o sinal verde, mas apertá-lo alivia sobretudo a impaciência. A aparente vantagem se desfaz quando se percebe que o gesto não apressa a travessia."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ · padrão de respostas",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_LPI.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2013-exame-discursivo-portugues-instrumental-03",
+      "examSourceKey": "uerj-2013-exame-discursivo-portugues-instrumental",
+      "number": 3,
+      "code": "03",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que marca gramatical inclui o autor e seu leitor nos hábitos criticados? Dê um exemplo."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "provider": "UERJ",
+          "text": "Língua Portuguesa Instrumental com Redação · texto ou figura de apoio, página 2.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_LPI.pdf#page=2",
+          "page": 2
+        }
+      ],
+      "searchText": "Uma crítica que inclui quem escreve Que marca gramatical inclui o autor e seu leitor nos hábitos criticados? Dê um exemplo.",
+      "answer": null,
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 3,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_LPI.pdf",
+      "metadata": {
+        "originalNumber": 3,
+        "sourcePage": 3,
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": [2],
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "wording": "Questão adaptada pelo Atlas; o texto ou desenho indicado integra a prova original.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Uma crítica que inclui quem escreve",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A primeira pessoa do plural inclui ambos. O possessivo em “nossa paciência” atribui a impaciência a um grupo de que o próprio enunciador participa. Assim, ele examina um hábito compartilhado."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ · padrão de respostas",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_LPI.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2013-exame-discursivo-portugues-instrumental-04",
+      "examSourceKey": "uerj-2013-exame-discursivo-portugues-instrumental",
+      "number": 4,
+      "code": "04",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que crítica as tartarugas fazem ao modo de vida do casal no carro? Por que a escolha das personagens reforça o sentido?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "provider": "UERJ",
+          "text": "Língua Portuguesa Instrumental com Redação · texto ou figura de apoio, página 4.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_LPI.pdf#page=4",
+          "page": 4
+        }
+      ],
+      "searchText": "O comentário das tartarugas Que crítica as tartarugas fazem ao modo de vida do casal no carro? Por que a escolha das personagens reforça o sentido?",
+      "answer": null,
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 4,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_LPI.pdf",
+      "metadata": {
+        "originalNumber": 4,
+        "sourcePage": 4,
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": [4],
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "wording": "Questão adaptada pelo Atlas; o texto ou desenho indicado integra a prova original.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "O comentário das tartarugas",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O casal se apressa tanto para alcançar o que vem depois que deixa de viver plenamente o momento atual. O ritmo que associamos à tartaruga contrasta visualmente com a velocidade do automóvel e torna a crítica perceptível antes mesmo de relermos os balões."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ · padrão de respostas",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_LPI.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2013-exame-discursivo-portugues-instrumental-05",
+      "examSourceKey": "uerj-2013-exame-discursivo-portugues-instrumental",
+      "number": 5,
+      "code": "05",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Compare o sentido habitual de “perder tempo” com o que a expressão ganha no poema da prova."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "provider": "UERJ",
+          "text": "Língua Portuguesa Instrumental com Redação · texto ou figura de apoio, página 5.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_LPI.pdf#page=5",
+          "page": 5
+        }
+      ],
+      "searchText": "Perder tempo no poema Compare o sentido habitual de “perder tempo” com o que a expressão ganha no poema da prova.",
+      "answer": null,
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_LPI.pdf",
+      "metadata": {
+        "originalNumber": 5,
+        "sourcePage": 5,
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": [5],
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "wording": "Questão adaptada pelo Atlas; o texto ou desenho indicado integra a prova original.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Perder tempo no poema",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na acepção cotidiana, perde tempo quem desperdiça algo que poderia render um resultado. O poema valoriza a possibilidade de acompanhar o ritmo da vida. Abrir mão de medir cada minuto pode significar aproveitar melhor o tempo disponível."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ · padrão de respostas",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_LPI.pdf",
+        "sourcePage": 1
+      }
+    }
+  ]
+}

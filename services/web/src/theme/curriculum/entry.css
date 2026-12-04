@@ -1,0 +1,27 @@
+.strategyEntry {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem 1rem;
+  padding: clamp(1rem, 2vw, 1.5rem);
+  border: 1px solid #acc4df;
+  border-radius: 14px;
+  background: #edf4ff;
+  box-shadow: var(--panel-shadow);
+}
+.strategyEntry > svg {
+  flex: none;
+  color: #365e96;
+}
+.strategyEntry > div {
+  flex: 1 1 20rem;
+}
+.strategyEntry h2 {
+  margin: 0;
+  color: #243e67;
+  font: 710 1.25rem / 1.3 var(--text);
+}
+.strategyEntry p {
+  margin: 0.25rem 0 0;
+  color: #415879;
+}

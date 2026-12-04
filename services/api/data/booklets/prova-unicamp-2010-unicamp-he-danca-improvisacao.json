@@ -1,0 +1,305 @@
+{
+  "exam": {
+    "sourceKey": "prova-unicamp-2010-unicamp-he-danca-improvisacao",
+    "institutionSlug": "unicamp",
+    "year": 2010,
+    "phase": "Habilidades específicas",
+    "booklet": "Dança · Improvisação dirigida",
+    "kind": "vestibular",
+    "title": "Unicamp · 2010 · Habilidades específicas · Dança · Improvisação dirigida",
+    "sourceUrl": "https://www.comvest.unicamp.br/vest_anteriores/2010/download/comentadas/danca.pdf",
+    "answerUrl": null,
+    "questionCount": 4,
+    "metadata": {
+      "group": "cadernos",
+      "bookId": "2010-unicamp-he-danca-improvisacao",
+      "label": "Habilidades específicas · Dança · Improvisação dirigida",
+      "aliases": [],
+      "wholeOnly": false,
+      "officialArchive": "https://www.comvest.unicamp.br/vestibulares-anteriores/",
+      "pageCount": 6,
+      "totalOriginal": 4,
+      "coverage": "Todas as propostas deste documento específico. As opções de escolha e a numeração impressa estão indicadas em cada atividade.",
+      "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2010/",
+      "questionCount": 4
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "prova-unicamp-2010-unicamp-he-danca-improvisacao--1",
+      "examSourceKey": "prova-unicamp-2010-unicamp-he-danca-improvisacao",
+      "number": 1,
+      "code": "Parte 1",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na parte técnica, a banca conduziu exercícios com bambus para as turmas A/B e faixas de borracha para C/D. Acompanhe a sequência demonstrada, observando respiração, apoios, transferência de peso e deslocamento. O relatório descreve a tarefa presencial."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, páginas 4–5."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Seguir uma sequência conduzida Na parte técnica, a banca conduziu exercícios com bambus para as turmas A/B e faixas de borracha para C/D. Acompanhe a sequência demonstrada, observando respiração, apoios, transferência de peso e deslocamento. O relatório descreve a tarefa presencial.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/vest_anteriores/2010/download/comentadas/danca.pdf",
+      "page": 4,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2010/",
+        "originalLabel": "Parte 1",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "4–5",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Seguir uma sequência conduzida",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Como preparação, use a trajetória do objeto para marcar uma direção no espaço. Transfira o peso para o novo apoio antes de prolongar o gesto e deixe o retorno iniciar a mudança seguinte. A sequência continua reconhecível quando muda de velocidade porque a relação entre apoio, centro e objeto se mantém. A demonstração e o acompanhamento musical ao vivo faziam parte da prova original."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2010-unicamp-he-danca-improvisacao--2",
+      "examSourceKey": "prova-unicamp-2010-unicamp-he-danca-improvisacao",
+      "number": 2,
+      "code": "Parte 2",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na improvisação dirigida, transforme os estímulos da banca em movimentos que variem apoios, direção e nível, explorando o chão e o espaço alto."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, página 5."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Responder às imagens da improvisação Na improvisação dirigida, transforme os estímulos da banca em movimentos que variem apoios, direção e nível, explorando o chão e o espaço alto.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/vest_anteriores/2010/download/comentadas/danca.pdf",
+      "page": 5,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2010/",
+        "originalLabel": "Parte 2",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "5",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Responder às imagens da improvisação",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para a imagem de algo que derrete, deixe uma articulação ceder e transmita a mudança de tônus para outra região. Ao mudar para uma ação de pressionar, prolongue a pressão até ela alterar o apoio no chão. A passagem entre ações, e não uma sucessão de poses para ilustrar palavras, evidencia a transformação pedida."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2010-unicamp-he-danca-improvisacao--3",
+      "examSourceKey": "prova-unicamp-2010-unicamp-he-danca-improvisacao",
+      "number": 3,
+      "code": "Parte 3",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Reelabore os movimentos demonstrados na etapa de Dança do Brasil, com atenção ao peso, à relação da bacia com o solo, aos apoios dos pés e ao ritmo apresentado."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, página 5."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Peso e apoio na Dança do Brasil Reelabore os movimentos demonstrados na etapa de Dança do Brasil, com atenção ao peso, à relação da bacia com o solo, aos apoios dos pés e ao ritmo apresentado.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/vest_anteriores/2010/download/comentadas/danca.pdf",
+      "page": 5,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2010/",
+        "originalLabel": "Parte 3",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "5",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Peso e apoio na Dança do Brasil",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Marque o pulso por uma transferência de peso sentida no corpo inteiro. Observe em que momento o apoio muda de pé e como essa mudança repercute na bacia e no tronco. Uma resposta musicalmente clara pode manter a pulsação nas pernas enquanto outra parte do corpo sustenta uma frase mais longa. A referência de movimento deve ser confrontada com a descrição da banca."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2010-unicamp-he-danca-improvisacao--4",
+      "examSourceKey": "prova-unicamp-2010-unicamp-he-danca-improvisacao",
+      "number": 4,
+      "code": "Parte 4",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Crie um estudo individual a partir de duas ou três ações do seu grupo e de uma das duas trilhas oferecidas. A/B trabalharam flutuar, chicotear, atirar e recolher. C/D trabalharam torcer, deslizar, cortar e espalhar. Identifique as ações antes da apresentação."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, página 5."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Compor um estudo de aproximadamente um minuto Crie um estudo individual a partir de duas ou três ações do seu grupo e de uma das duas trilhas oferecidas. A/B trabalharam flutuar, chicotear, atirar e recolher. C/D trabalharam torcer, deslizar, cortar e espalhar. Identifique as ações antes da apresentação.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/vest_anteriores/2010/download/comentadas/danca.pdf",
+      "page": 5,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2010/",
+        "originalLabel": "Parte 4",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "5",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Compor um estudo de aproximadamente um minuto",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma possibilidade para C/D começa com uma torção pequena no antebraço. Ela chega ao tronco e provoca um deslocamento deslizante. Repita a frase na direção contrária e termine espalhando a ação para além do centro do corpo. Uma pausa antes da última expansão faz o público perceber a transformação. O desenho temporal deve ser ajustado à trilha efetivamente escolhida."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

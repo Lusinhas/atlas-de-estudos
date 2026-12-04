@@ -1,0 +1,713 @@
+{
+  "exam": {
+    "sourceKey": "uem-2023-inverno-lingua-espanhol",
+    "institutionSlug": "uem",
+    "year": 2023,
+    "phase": "Prova única",
+    "booklet": "Inverno · Língua estrangeira · Espanhol",
+    "title": "UEM · Inverno 2023 · Língua estrangeira · Espanhol",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uem.br/provas/in23/P1.pdf",
+    "answerUrl": "https://www.vestibular.uem.br/provas/in23/gabdef.pdf",
+    "questionCount": 4,
+    "metadata": {
+      "totalOriginal": 50,
+      "includedNumbers": [11, 12, 13, 14],
+      "questionCount": 4,
+      "nativeCoverage": "Opção alternativa de língua estrangeira do mesmo caderno, números 11–14. São 4 questões próprias. As demais questões comuns são compartilhadas com a versão de referência.",
+      "originalFormat": "Somatória",
+      "officialKeyVersion": "Gabarito definitivo da CVU",
+      "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+      "sourceSha256": "10515bc37b3809a32c71821fcd98a0ee6120c04e92f78baed93f6b426b26a920",
+      "coverage": "Opção alternativa de língua estrangeira do mesmo caderno, números 11–14. São 4 questões próprias. As demais questões comuns são compartilhadas com a versão de referência.",
+      "relatedExamSourceKey": "uem-2023-inverno-matematica",
+      "language": "espanhol",
+      "alternativeTo": "ingles",
+      "sectionSize": 4
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uem-2023-inverno-lingua-espanhol--11",
+      "examSourceKey": "uem-2023-inverno-lingua-espanhol",
+      "number": 11,
+      "code": "11",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Lee el texto El juego del dinero en las páginas 9–10. Valora la información que da sobre su público y sus recomendaciones. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "El artículo ofrecería exactamente cuatro consejos financieros para una familia."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Nosotras, al principio, permite inferir que la revista se dirige sobre todo a lectoras."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Revisar la cuenta de un bar o restaurante serviría para evitar propinas y todo tipo de cargo adicional."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "El título indicaría que los lectores son personas que juegan al azar desde la infancia."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "El texto ofrece ideas sencillas sobre la gestión doméstica del dinero."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Tema y público del artículo Lee el texto El juego del dinero en las páginas 9–10. Valora la información que da sobre su público y sus recomendaciones. El artículo ofrecería exactamente cuatro consejos financieros para una familia. Nosotras, al principio, permite inferir que la revista se dirige sobre todo a lectoras. Revisar la cuenta de un bar o restaurante serviría para evitar propinas y todo tipo de cargo adicional. El título indicaría que los lectores son personas que juegan al azar desde la infancia. El texto ofrece ideas sencillas sobre la gestión doméstica del dinero.",
+      "answer": "18 (02 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/in23/P1.pdf",
+      "page": 10,
+      "metadata": {
+        "originalNumber": 11,
+        "originalFormat": "Somatória",
+        "sourcePage": 10,
+        "answerUrl": "https://www.vestibular.uem.br/provas/in23/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["02", "16"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "language": "espanhol",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Tema y público del artículo",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O número e o recorte exclusivamente familiar não correspondem à organização das recomendações do texto."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A marca de primeira pessoa plural no feminino aproxima a voz que escreve do público a que se dirige."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Conferir uma fatura permite encontrar cobranças indevidas; não elimina automaticamente os valores devidos ou as gorjetas escolhidas."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Jogo é empregado no título para abordar administração de dinheiro, não como identificação de apostadores."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A finalidade prática aparece nas orientações sobre pagamento e revisão de cobranças."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2023-inverno-lingua-espanhol--12",
+      "examSourceKey": "uem-2023-inverno-lingua-espanhol",
+      "number": 12,
+      "code": "12",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Contesta según lo que recomienda el artículo de las páginas 9–10, sin convertirlo en una regla financiera universal. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "El apartado que aconseja no pagar de inmediato discute en qué momento efectuar pagos."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Un recibo puede incluir pequeños cobros erróneos que pasarían inadvertidos sin revisión."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "El artículo garantizaría que dejar el dinero en el banco hace crecer la fortuna del lector."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Contratar a un contador para el seguro del automóvil sería el camino que el texto propone para ahorrar."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "La autora desaconseja pagar automáticamente las cuentas en cuanto llegan."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Interpretación de los consejos financieros Contesta según lo que recomienda el artículo de las páginas 9–10, sin convertirlo en una regla financiera universal. El apartado que aconseja no pagar de inmediato discute en qué momento efectuar pagos. Un recibo puede incluir pequeños cobros erróneos que pasarían inadvertidos sin revisión. El artículo garantizaría que dejar el dinero en el banco hace crecer la fortuna del lector. Contratar a un contador para el seguro del automóvil sería el camino que el texto propone para ahorrar. La autora desaconseja pagar automáticamente las cuentas en cuanto llegan.",
+      "answer": "19 (01 + 02 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/in23/P1.pdf",
+      "page": 10,
+      "metadata": {
+        "originalNumber": 12,
+        "originalFormat": "Somatória",
+        "sourcePage": 10,
+        "answerUrl": "https://www.vestibular.uem.br/provas/in23/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["01", "02", "16"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "language": "espanhol",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Interpretación de los consejos financieros",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O título do trecho anuncia uma recomendação sobre o momento de movimentar o dinheiro."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Conferir as parcelas da conta permite identificar importâncias que não deveriam ter sido cobradas."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A matéria recomenda analisar usos e custos do dinheiro, sem apresentar o banco como garantia de enriquecimento."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Atribui-se à autora um serviço profissional específico que não é a orientação apresentada."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Na leitura, a recomendação pede examinar o momento e as condições do pagamento, não descumprir vencimentos."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2023-inverno-lingua-espanhol--13",
+      "examSourceKey": "uem-2023-inverno-lingua-espanhol",
+      "number": 13,
+      "code": "13",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Observa las formas del artículo en las páginas 9–10. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Tendrás y saldrás estarían en subjuntivo, en segunda persona plural."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Haz y cámbiate son imperativos de segunda persona singular."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Costos altísimos reúne un sustantivo plural y un adjetivo en grado superlativo."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "En un 7%, la cifra va precedida por un artículo indefinido masculino singular."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Pudo haber sido utilizado comenzaría con presente de indicativo y tendría después dos infinitivos."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Verbos y superlativo Observa las formas del artículo en las páginas 9–10. Tendrás y saldrás estarían en subjuntivo, en segunda persona plural. Haz y cámbiate son imperativos de segunda persona singular. Costos altísimos reúne un sustantivo plural y un adjetivo en grado superlativo. En un 7%, la cifra va precedida por un artículo indefinido masculino singular. Pudo haber sido utilizado comenzaría con presente de indicativo y tendría después dos infinitivos.",
+      "answer": "14 (02 + 04 + 08).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/in23/P1.pdf",
+      "page": 10,
+      "metadata": {
+        "originalNumber": 13,
+        "originalFormat": "Somatória",
+        "sourcePage": 10,
+        "answerUrl": "https://www.vestibular.uem.br/provas/in23/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["02", "04", "08"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "language": "espanhol",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Verbos y superlativo",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Son formas de futuro del indicativo en segunda persona singular, tú, dos verbos tener e salir."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Haz corresponde a hacer; cámbiate combina o imperativo com pronome átono."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O sufixo −ísimo marca o superlativo absoluto; o plural concorda com o nome."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Un acompanha a expressão nominal de porcentagem."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Pudo é pretérito; haber é infinitivo, enquanto sido e utilizado são particípios."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2023-inverno-lingua-espanhol--14",
+      "examSourceKey": "uem-2023-inverno-lingua-espanhol",
+      "number": 14,
+      "code": "14",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Consulta los ejemplos de las páginas 9–10 y examina cada interpretación. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se percatan es presente de indicativo de percatarse y equivale a darse cuenta."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Ahorra sería presente de subjuntivo de un verbo cuyo sentido es evitar ganancias."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Sí de la línea 9 sería un pronombre personal distinguido por tilde de la conjunción si."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Alquilamos es primera persona plural de alquilar y se refiere a usar algo a cambio de pago, como una vivienda o un servicio."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Sumas, como nombre en plural, se relaciona con sumar; sumamos puede ser la forma de primera persona plural del presente."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Valores de palabras del español Consulta los ejemplos de las páginas 9–10 y examina cada interpretación. Se percatan es presente de indicativo de percatarse y equivale a darse cuenta. Ahorra sería presente de subjuntivo de un verbo cuyo sentido es evitar ganancias. Sí de la línea 9 sería un pronombre personal distinguido por tilde de la conjunción si. Alquilamos es primera persona plural de alquilar y se refiere a usar algo a cambio de pago, como una vivienda o un servicio. Sumas, como nombre en plural, se relaciona con sumar; sumamos puede ser la forma de primera persona plural del presente.",
+      "answer": "25 (01 + 08 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/in23/P1.pdf",
+      "page": 10,
+      "metadata": {
+        "originalNumber": 14,
+        "originalFormat": "Somatória",
+        "sourcePage": 10,
+        "answerUrl": "https://www.vestibular.uem.br/provas/in23/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["01", "08", "16"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "language": "espanhol",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Valores de palabras del español",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O verbo pronominal expressa perceber ou notar e a forma indicada é terceira pessoa plural."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O subjuntivo correspondente seria ahorre; ahorrar é poupar, e não evitar ganhos."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A forma tônica no contexto é afirmativa. A oposição gráfica entre sí e si existe, mas isso não a torna pronome pessoal nesse trecho."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O sentido é alugar; a terminação −amos inclui o grupo que fala."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Há correspondência entre o valor nominal de quantias ou somas e a operação de adicionar expressa pelo verbo."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

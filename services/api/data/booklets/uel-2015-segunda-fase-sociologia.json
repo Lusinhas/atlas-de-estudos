@@ -1,0 +1,336 @@
+{
+  "exam": {
+    "sourceKey": "uel-2015-segunda-fase-sociologia",
+    "institutionSlug": "uel",
+    "year": 2015,
+    "phase": "2ª fase",
+    "booklet": "Sociologia",
+    "title": "UEL · 2015 · 2ª fase · Sociologia",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwN2U5OTc4MTE4Y2ZhODEzODlkYWE4ODA4NWE1ZjZmM2M4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwN2U5OTc4MTE4Y2ZhODEzODlkYWE4ODA4NWE1ZjZmM2M4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+    "questionCount": 4,
+    "metadata": {
+      "totalOriginal": 4,
+      "questionCount": 4,
+      "includedNumbers": [1, 2, 3, 4],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/176/Fase/2/Atividade/17507",
+      "sourceSha256": "5b109df2403f483795f73f5649ef1e4c264f23c0122b8170273427be65387691",
+      "nativeCoverage": "Bloco disciplinar completo, com 4 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2015-segunda-fase-sociologia--1",
+      "examSourceKey": "uel-2015-segunda-fase-sociologia",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Compare as formulações dos dois autores nos textos da questão."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Apresente um traço característico da análise de cada autor."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Indique duas aproximações entre as análises."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Modernidade em Marx e Bauman Compare as formulações dos dois autores nos textos da questão. Apresente um traço característico da análise de cada autor. Indique duas aproximações entre as análises.",
+      "answer": "Marx relaciona a transformação constante das relações sociais à expansão do capitalismo e à necessidade de revolucionar a produção. Bauman destaca a privatização da busca de segurança e a fragilidade dos vínculos na modernidade líquida. Ambos descrevem a perda de estabilidade de formas sociais antes tomadas como duradouras e a insegurança gerada pelas mudanças aceleradas. Isso não torna idênticas as explicações de classe de Marx e as de individualização de Bauman.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwN2U5OTc4MTE4Y2ZhODEzODlkYWE4ODA4NWE1ZjZmM2M4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+      "page": 1,
+      "metadata": {
+        "topic": "Modernidade em Marx e Bauman",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2015,
+        "sourcePage": 1,
+        "answerSourcePage": 2,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/176/Fase/2/Atividade/17507",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwN2U5OTc4MTE4Y2ZhODEzODlkYWE4ODA4NWE1ZjZmM2M4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==#page=2",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Modernidade em Marx e Bauman",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Marx relaciona a transformação constante das relações sociais à expansão do capitalismo e à necessidade de revolucionar a produção. Bauman destaca a privatização da busca de segurança e a fragilidade dos vínculos na modernidade líquida."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Ambos descrevem a perda de estabilidade de formas sociais antes tomadas como duradouras e a insegurança gerada pelas mudanças aceleradas. Isso não torna idênticas as explicações de classe de Marx e as de individualização de Bauman."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwN2U5OTc4MTE4Y2ZhODEzODlkYWE4ODA4NWE1ZjZmM2M4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==#page=2",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "uel-2015-segunda-fase-sociologia--2",
+      "examSourceKey": "uel-2015-segunda-fase-sociologia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Explique, a partir das duas regras metodológicas indicadas no caderno, a relação entre indivíduo e sociedade para Durkheim. Dê um exemplo."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Fato social e explicação em Durkheim Explique, a partir das duas regras metodológicas indicadas no caderno, a relação entre indivíduo e sociedade para Durkheim. Dê um exemplo.",
+      "answer": "As maneiras coletivas de agir preexistem ao indivíduo e se impõem a ele. A causa de um fato social deve ser investigada em condições sociais anteriores, e sua função, na relação que mantém com a vida coletiva. A língua, por exemplo, não nasce do desejo de um único falante; suas convenções o constrangem e possibilitam comunicação partilhada.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwN2U5OTc4MTE4Y2ZhODEzODlkYWE4ODA4NWE1ZjZmM2M4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+      "page": 3,
+      "metadata": {
+        "topic": "Fato social e explicação em Durkheim",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2015,
+        "sourcePage": 3,
+        "answerSourcePage": 4,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/176/Fase/2/Atividade/17507",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwN2U5OTc4MTE4Y2ZhODEzODlkYWE4ODA4NWE1ZjZmM2M4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==#page=4",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Fato social e explicação em Durkheim",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As maneiras coletivas de agir preexistem ao indivíduo e se impõem a ele. A causa de um fato social deve ser investigada em condições sociais anteriores, e sua função, na relação que mantém com a vida coletiva. A língua, por exemplo, não nasce do desejo de um único falante; suas convenções o constrangem e possibilitam comunicação partilhada."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwN2U5OTc4MTE4Y2ZhODEzODlkYWE4ODA4NWE1ZjZmM2M4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==#page=4",
+        "sourcePage": 4
+      }
+    },
+    {
+      "sourceKey": "uel-2015-segunda-fase-sociologia--3",
+      "examSourceKey": "uel-2015-segunda-fase-sociologia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Extraia do texto sobre a vida caipira três traços do bairro rural como unidade sociológica."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "O bairro rural em Antonio Candido Extraia do texto sobre a vida caipira três traços do bairro rural como unidade sociológica.",
+      "answer": "Há uma base territorial em que os moradores reconhecem determinada localidade; um sentimento de pertencimento distingue os vizinhos de quem é de fora; e vínculos de cooperação se materializam em trabalho coletivo, festas e ajuda recíproca. O bairro não é apenas uma divisão administrativa.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwN2U5OTc4MTE4Y2ZhODEzODlkYWE4ODA4NWE1ZjZmM2M4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+      "page": 5,
+      "metadata": {
+        "topic": "O bairro rural em Antonio Candido",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2015,
+        "sourcePage": 5,
+        "answerSourcePage": 6,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/176/Fase/2/Atividade/17507",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwN2U5OTc4MTE4Y2ZhODEzODlkYWE4ODA4NWE1ZjZmM2M4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==#page=6",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "O bairro rural em Antonio Candido",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Há uma base territorial em que os moradores reconhecem determinada localidade; um sentimento de pertencimento distingue os vizinhos de quem é de fora; e vínculos de cooperação se materializam em trabalho coletivo, festas e ajuda recíproca. O bairro não é apenas uma divisão administrativa."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwN2U5OTc4MTE4Y2ZhODEzODlkYWE4ODA4NWE1ZjZmM2M4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==#page=6",
+        "sourcePage": 6
+      }
+    },
+    {
+      "sourceKey": "uel-2015-segunda-fase-sociologia--4",
+      "examSourceKey": "uel-2015-segunda-fase-sociologia",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Indique pelo menos três traços da modernização brasileira descrita por Gilberto Freyre no excerto de Sobrados e mucambos."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Modernização e persistência do patriarcado Indique pelo menos três traços da modernização brasileira descrita por Gilberto Freyre no excerto de Sobrados e mucambos.",
+      "answer": "A expansão urbana e comercial desloca parte do poder dos domínios rurais; setores burgueses e patriarcais entram em disputa e também fazem acomodações; e práticas como favor, apadrinhamento e privilégio continuam a atravessar relações públicas e privadas. A modernização econômica, assim, não produz ruptura completa com a estrutura social anterior.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwN2U5OTc4MTE4Y2ZhODEzODlkYWE4ODA4NWE1ZjZmM2M4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+      "page": 7,
+      "metadata": {
+        "topic": "Modernização e persistência do patriarcado",
+        "originalNumber": 4,
+        "institution": "UEL",
+        "edition": 2015,
+        "sourcePage": 7,
+        "answerSourcePage": 8,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/176/Fase/2/Atividade/17507",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwN2U5OTc4MTE4Y2ZhODEzODlkYWE4ODA4NWE1ZjZmM2M4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==#page=8",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Modernização e persistência do patriarcado",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A expansão urbana e comercial desloca parte do poder dos domínios rurais; setores burgueses e patriarcais entram em disputa e também fazem acomodações; e práticas como favor, apadrinhamento e privilégio continuam a atravessar relações públicas e privadas. A modernização econômica, assim, não produz ruptura completa com a estrutura social anterior."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwN2U5OTc4MTE4Y2ZhODEzODlkYWE4ODA4NWE1ZjZmM2M4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==#page=8",
+        "sourcePage": 8
+      }
+    }
+  ]
+}

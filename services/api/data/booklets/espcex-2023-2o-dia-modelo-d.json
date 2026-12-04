@@ -1,0 +1,844 @@
+{
+  "exam": {
+    "sourceKey": "espcex-2023-2o-dia-modelo-d",
+    "institutionSlug": "espcex",
+    "year": 2023,
+    "phase": "2º dia",
+    "booklet": "Modelo D",
+    "title": "EsPCEx 2023/2024 · 2º dia · Modelo D",
+    "kind": "vestibular",
+    "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/provas2023.zip",
+    "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/provas2023.zip",
+    "metadata": {
+      "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+      "archiveMember": "provas2023/2023 PROVA MODELO D_FINAL.pdf",
+      "yearType": "concurso",
+      "includedNumbers": [1, 5, 6, 9, 17, 18]
+    },
+    "questionCount": 6
+  },
+  "questions": [
+    {
+      "sourceKey": "espcex-2023-2o-dia-modelo-d--1",
+      "examSourceKey": "espcex-2023-2o-dia-modelo-d",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dado o sistema:"
+        },
+        {
+          "type": "formula",
+          "display": true,
+          "tex": "\\begin{cases}10x+50y+30z=300\\\\20x+140y+80z=500\\end{cases}"
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Sendo \\(x,y,z\\in\\mathbb R\\), então o valor de \\(x+y+z\\) é igual a:"
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "20"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "30"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "40"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "50"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "60"
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/provas2023.zip",
+      "page": 2,
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "kind": "editorial",
+        "title": "A soma determinada por duas equações",
+        "author": "Atlas de Estudos",
+        "parts": [],
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Divida a primeira equação por 10 e a segunda por 20. As duas passam a ter o mesmo coeficiente de \\(x\\)."
+          },
+          {
+            "type": "formula",
+            "display": true,
+            "tex": "\\begin{aligned}x+5y+3z&=30,\\\\x+7y+4z&=25.\\end{aligned}"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Subtrair a primeira da segunda dá \\(2y+z=-5\\). Essa combinação aparece duas vezes no excesso de \\(x+5y+3z\\) sobre a soma pedida."
+          },
+          {
+            "type": "formula",
+            "display": true,
+            "tex": "x+y+z=(x+5y+3z)-2(2y+z)=30-2(-5)=40."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A soma fica determinada mesmo sem conhecer cada incógnita separadamente. Alternativa C."
+          }
+        ],
+        "why": null,
+        "sourceProvider": "ESPCEX · gabarito definitivo",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/provas2023.zip",
+        "sourcePage": 1
+      },
+      "metadata": {
+        "originalNumber": 1,
+        "sourcePage": 2,
+        "difficultySource": "Estimativa editorial do Atlas",
+        "originalAnswer": "C",
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "searchText": "Dado o sistema:  Sendo \\(x,y,z\\in\\mathbb R\\), então o valor de \\(x+y+z\\) é igual a:"
+    },
+    {
+      "sourceKey": "espcex-2023-2o-dia-modelo-d--5",
+      "examSourceKey": "espcex-2023-2o-dia-modelo-d",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em um polígono regular \\(ABCDEFG\\ldots\\), as interseções da mediatriz relativa ao lado \\(CD\\) com a bissetriz interna relativa ao vértice \\(A\\) e com o lado \\(CD\\) são, respectivamente, os pontos \\(O_1\\) e \\(M_1\\). Sabendo que o ângulo \\(A\\widehat{O_1}M_1\\) é igual a 75º e que o lado \\(BC\\) está contido no interior do ângulo \\(A\\widehat{O_1}M_1\\), o número de diagonais do polígono \\(ABCDEFG\\ldots\\) é igual a:"
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "35"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "44"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "54"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "65"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "77"
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/provas2023.zip",
+      "page": 4,
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "kind": "editorial",
+        "title": "O ângulo entre o raio de um vértice e o apótema",
+        "author": "Atlas de Estudos",
+        "parts": [],
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Num polígono regular, tanto a mediatriz de um lado quanto a bissetriz de um vértice passam pelo centro. Assim, \\(O_1\\) é o centro, e \\(M_1\\) é o ponto médio de \\(CD\\). Seja \\(\\theta\\) o ângulo central correspondente a um lado."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Percorrendo a partir de \\(A\\) o setor que contém \\(BC\\), passamos por \\(AB\\), \\(BC\\) e metade do setor de \\(CD\\). O ângulo dado contém, portanto, dois ângulos centrais completos e mais meio."
+          },
+          {
+            "type": "formula",
+            "display": true,
+            "tex": "\\frac52\\theta=75^\\circ\\quad\\Longrightarrow\\quad\\theta=30^\\circ,\\qquad n=\\frac{360^\\circ}{30^\\circ}=12."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Cada um dos 12 vértices pode ser ligado por diagonal aos nove vértices que não são ele próprio nem seus vizinhos. Essa contagem registra cada diagonal em duas extremidades."
+          },
+          {
+            "type": "formula",
+            "display": true,
+            "tex": "D=\\frac{12(12-3)}{2}=54."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O polígono tem 54 diagonais, alternativa C."
+          }
+        ],
+        "why": null,
+        "sourceProvider": "ESPCEX · gabarito definitivo",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/provas2023.zip",
+        "sourcePage": 1
+      },
+      "metadata": {
+        "originalNumber": 5,
+        "sourcePage": 4,
+        "difficultySource": "Estimativa editorial do Atlas",
+        "originalAnswer": "C",
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil"
+        }
+      },
+      "searchText": "Em um polígono regular \\(ABCDEFG\\ldots\\), as interseções da mediatriz relativa ao lado \\(CD\\) com a bissetriz interna relativa ao vértice \\(A\\) e com o lado \\(CD\\) são, respectivamente, os pontos \\(O_1\\) e \\(M_1\\). Sabendo que o ângulo \\(A\\widehat{O_1}M_1\\) é igual a 75º e que o lado \\(BC\\) está contido no interior do ângulo \\(A\\widehat{O_1}M_1\\), o número de diagonais do polígono \\(ABCDEFG\\ldots\\) é igual a:"
+    },
+    {
+      "sourceKey": "espcex-2023-2o-dia-modelo-d--6",
+      "examSourceKey": "espcex-2023-2o-dia-modelo-d",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Analise o gráfico da função \\(f(x)\\) abaixo:"
+        },
+        {
+          "type": "figure",
+          "asset": {
+            "key": "media/8040fca86eeb21e26a01b29f.webp",
+            "alt": "Gráfico de dois trechos de uma função, com pontos abertos e fechados e os eixos x e f(x)."
+          },
+          "layout": "wide"
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Pode-se afirmar que os conjuntos domínio e imagem de \\(f\\), respectivamente chamados de \\(D(f)\\) e \\(\\operatorname{Im}(f)\\), são:"
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(D(f)=[1,3)\\) e \\(\\operatorname{Im}(f)=[-2,-1]\\cup[1,2]\\)"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(D(f)=[1,3)\\) e \\(\\operatorname{Im}(f)=(-2,-1]\\cup[1,2]\\)"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(D(f)=[1,3)\\) e \\(\\operatorname{Im}(f)=[-2,-1]\\cup(1,2]\\)"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(D(f)=[1,2)\\cup(2,3]\\) e \\(\\operatorname{Im}(f)=(-2,-1]\\cup[1,2]\\)"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(D(f)=[1,2)\\cup(2,3]\\) e \\(\\operatorname{Im}(f)=[-2,2]\\)"
+            }
+          ]
+        }
+      ],
+      "answer": "A",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/provas2023.zip",
+      "page": 4,
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "kind": "editorial",
+        "title": "Leia o domínio e a imagem nas duas partes do gráfico",
+        "author": "Atlas de Estudos",
+        "parts": [],
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Leia os valores de \\(x\\) ocupados pelos dois trechos. O ramo de cima começa em um ponto fechado em \\(x=1\\) e termina antes de \\(x=2\\). O ramo de baixo inclui \\(x=2\\) e termina em um ponto aberto em \\(x=3\\)."
+          },
+          {
+            "type": "formula",
+            "display": true,
+            "tex": "D(f)=[1,2)\\cup[2,3)=[1,3)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Agora leia as alturas atingidas. O ramo superior atinge 1 no início e 2 no ponto mais alto, passando por todas as alturas intermediárias. O ramo inferior inclui tanto \\(-1\\) quanto \\(-2\\). Não há pontos entre \\(-1\\) e 1."
+          },
+          {
+            "type": "formula",
+            "display": true,
+            "tex": "\\operatorname{Im}(f)=[-2,-1]\\cup[1,2]."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A alternativa que reúne os dois conjuntos é A."
+          }
+        ],
+        "why": null,
+        "sourceProvider": "ESPCEX · gabarito definitivo",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/provas2023.zip",
+        "sourcePage": 1
+      },
+      "metadata": {
+        "originalNumber": 6,
+        "sourcePage": 4,
+        "difficultySource": "Estimativa editorial do Atlas",
+        "originalAnswer": "A",
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "searchText": "Analise o gráfico da função \\(f(x)\\) abaixo:  Pode-se afirmar que os conjuntos domínio e imagem de \\(f\\), respectivamente chamados de \\(D(f)\\) e \\(\\operatorname{Im}(f)\\), são:"
+    },
+    {
+      "sourceKey": "espcex-2023-2o-dia-modelo-d--9",
+      "examSourceKey": "espcex-2023-2o-dia-modelo-d",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere as retas \\(r:-\\dfrac{x}{2}+2y-3=0\\) e \\(s:ax+by+c=0\\). Sabendo que \\(r\\perp s\\) e que \\(P(2,2)\\in s\\), assinale a opção que contém valores corretos possíveis para \\(a\\), \\(b\\) e \\(c\\) respectivamente:"
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(4,1,10\\)"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(4,1,-10\\)"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(-4,-1,-10\\)"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(-4,1,10\\)"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(4,-1,10\\)"
+            }
+          ]
+        }
+      ],
+      "answer": "B",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/provas2023.zip",
+      "page": 6,
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "kind": "editorial",
+        "title": "Inclinação da perpendicular pelo ponto dado",
+        "author": "Atlas de Estudos",
+        "parts": [],
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Isole \\(y\\) na equação de \\(r\\). O coeficiente angular dessa reta é \\(1/4\\). Como o produto dos coeficientes angulares de duas retas perpendiculares não verticais é \\(-1\\), a inclinação de \\(s\\) é \\(-4\\)."
+          },
+          {
+            "type": "formula",
+            "display": true,
+            "tex": "y=\\frac14x+\\frac32,\\qquad m_s=-4."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Use a forma ponto-inclinação para escrever a reta perpendicular que passa por \\((2,2)\\)."
+          },
+          {
+            "type": "formula",
+            "display": true,
+            "tex": "y-2=-4(x-2)\\quad\\Longrightarrow\\quad4x+y-10=0."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma escolha possível é \\((a,b,c)=(4,1,-10)\\), alternativa B."
+          }
+        ],
+        "why": null,
+        "sourceProvider": "ESPCEX · gabarito definitivo",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/provas2023.zip",
+        "sourcePage": 1
+      },
+      "metadata": {
+        "originalNumber": 9,
+        "sourcePage": 6,
+        "difficultySource": "Estimativa editorial do Atlas",
+        "originalAnswer": "B",
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "searchText": "Considere as retas \\(r:-\\dfrac{x}{2}+2y-3=0\\) e \\(s:ax+by+c=0\\). Sabendo que \\(r\\perp s\\) e que \\(P(2,2)\\in s\\), assinale a opção que contém valores corretos possíveis para \\(a\\), \\(b\\) e \\(c\\) respectivamente:"
+    },
+    {
+      "sourceKey": "espcex-2023-2o-dia-modelo-d--17",
+      "examSourceKey": "espcex-2023-2o-dia-modelo-d",
+      "number": 17,
+      "code": "17",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere as circunferências \\(\\lambda_1:x^2+y^2-2x-4y+1=0\\) e \\(\\lambda_2:x^2+y^2+4x-10y+13=0\\). Qual a posição relativa de \\(\\lambda_1\\) e \\(\\lambda_2\\)?"
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Uma interior à outra."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Tangentes interiormente."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Exteriores."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Tangentes exteriormente."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Secantes."
+            }
+          ]
+        }
+      ],
+      "answer": "E",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/provas2023.zip",
+      "page": 10,
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "kind": "editorial",
+        "title": "Compare a distância entre centros com os raios",
+        "author": "Atlas de Estudos",
+        "parts": [],
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Complete os quadrados em cada equação para identificar centros e raios."
+          },
+          {
+            "type": "formula",
+            "display": true,
+            "tex": "\\begin{aligned}\\lambda_1:\\ &(x-1)^2+(y-2)^2=4,\\\\\\lambda_2:\\ &(x+2)^2+(y-5)^2=16.\\end{aligned}"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os centros são \\((1,2)\\) e \\((-2,5)\\), e os raios medem 2 e 4. A distância entre os centros é"
+          },
+          {
+            "type": "formula",
+            "display": true,
+            "tex": "d=\\sqrt{(1+2)^2+(2-5)^2}=\\sqrt{18}."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Temos \\(4-2<\\sqrt{18}<4+2\\). A distância entre os centros fica estritamente entre a diferença e a soma dos raios, por isso as circunferências se cortam em dois pontos. Alternativa E."
+          }
+        ],
+        "why": null,
+        "sourceProvider": "ESPCEX · gabarito definitivo",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/provas2023.zip",
+        "sourcePage": 1
+      },
+      "metadata": {
+        "originalNumber": 17,
+        "sourcePage": 10,
+        "difficultySource": "Estimativa editorial do Atlas",
+        "originalAnswer": "E",
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "searchText": "Considere as circunferências \\(\\lambda_1:x^2+y^2-2x-4y+1=0\\) e \\(\\lambda_2:x^2+y^2+4x-10y+13=0\\). Qual a posição relativa de \\(\\lambda_1\\) e \\(\\lambda_2\\)?"
+    },
+    {
+      "sourceKey": "espcex-2023-2o-dia-modelo-d--18",
+      "examSourceKey": "espcex-2023-2o-dia-modelo-d",
+      "number": 18,
+      "code": "18",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A fim de proporcionar a seus militares melhores condições para a prática de Treinamento Físico Militar, um Batalhão do Exército Brasileiro planeja construir uma pista de corrida. Sabe-se que a pista deverá ser limitada por duas elipses, conforme ilustrado pela figura abaixo. A largura da pista ainda será definida, mas já existe a determinação de que a distância de P1 a P2 seja de 120 metros. Planeja-se também instalar um mastro em cada foco da elipse interior, representados na figura pelos pontos R1 e R2, para que posteriormente o Batalhão possa hastear bandeiras. A ordem é que os mastros possuam a distância de 80 metros entre si. Considere a equação da elipse interior como \\(\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1\\)."
+        },
+        {
+          "type": "figure",
+          "asset": {
+            "key": "media/eda04c488c52d45ffe43c1f0.webp",
+            "alt": "Duas elipses delimitam a pista. P1 e P2 são as extremidades do eixo maior da elipse interna. R1 e R2 marcam seus focos."
+          },
+          "layout": "wide"
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Assinale a alternativa que contém o valor, em metros, de \\(a+b\\):"
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(60+20\\sqrt5\\)"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(60+40\\sqrt5\\)"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(60+100\\sqrt5\\)"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(40\\)"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(80\\)"
+            }
+          ]
+        }
+      ],
+      "answer": "A",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/provas2023.zip",
+      "page": 10,
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "kind": "editorial",
+        "title": "Relacione os focos com os semieixos da pista",
+        "author": "Atlas de Estudos",
+        "parts": [],
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os pontos P1 e P2 são as extremidades do eixo maior da elipse interna. Sua distância de 120 metros dá \\(a=60\\,\\mathrm m\\). Os mastros estão nos focos, cuja distância é \\(2c=80\\,\\mathrm m\\). Portanto, cada foco dista \\(c=40\\,\\mathrm m\\) do centro."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A relação entre a distância focal e os semieixos é \\(c^2=a^2-b^2\\). Isole o quadrado do semieixo menor."
+          },
+          {
+            "type": "formula",
+            "display": true,
+            "tex": "b^2=60^2-40^2=2\\,000\\,\\mathrm m^2\\quad\\Longrightarrow\\quad b=20\\sqrt5\\,\\mathrm m."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Logo, \\(a+b=(60+20\\sqrt5)\\,\\mathrm m\\), alternativa A."
+          }
+        ],
+        "why": null,
+        "sourceProvider": "ESPCEX · gabarito definitivo",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/provas2023.zip",
+        "sourcePage": 1
+      },
+      "metadata": {
+        "originalNumber": 18,
+        "sourcePage": 10,
+        "difficultySource": "Estimativa editorial do Atlas",
+        "originalAnswer": "A",
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "searchText": "A fim de proporcionar a seus militares melhores condições para a prática de Treinamento Físico Militar, um Batalhão do Exército Brasileiro planeja construir uma pista de corrida. Sabe-se que a pista deverá ser limitada por duas elipses, conforme ilustrado pela figura abaixo. A largura da pista ainda será definida, mas já existe a determinação de que a distância de P1 a P2 seja de 120 metros. Planeja-se também instalar um mastro em cada foco da elipse interior, representados na figura pelos pontos R1 e R2, para que posteriormente o Batalhão possa hastear bandeiras. A ordem é que os mastros possuam a distância de 80 metros entre si. Considere a equação da elipse interior como \\(\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1\\).  Assinale a alternativa que contém o valor, em metros, de \\(a+b\\):"
+    }
+  ]
+}

@@ -1,0 +1,316 @@
+{
+  "exam": {
+    "sourceKey": "fuvest-2015-fau-geometria-e-funcoes",
+    "institutionSlug": "fuvest",
+    "year": 2015,
+    "phase": "Habilidades específicas",
+    "booklet": "FAU · Geometria e funções",
+    "title": "Fuvest · 2015 · FAU · Geometria e funções",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.fau.usp.br/wp-content/uploads/2021/02/Geometria_2015.pdf",
+    "answerUrl": null,
+    "questionCount": 4,
+    "metadata": {
+      "sourceIndexUrl": "https://www.fau.usp.br/ensino/graduacao/apoio-ao-aluno/secretaria-cg/",
+      "sourceSha256": "ab54cb5f4dc220eca966113ffa3cc69dd4ae939474db612b0159863d9d16ea77",
+      "originalQuestionCount": 4,
+      "includedNumbers": [1, 2, 3, 4],
+      "pendingNumbers": [],
+      "coverage": "Caderno de geometria da FAU/USP completo, com as 4 questões e as respectivas partes do exame de ingresso.",
+      "totalOriginal": 4
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "fuvest-2015-fau-geometria-e-funcoes--1",
+      "examSourceKey": "fuvest-2015-fau-geometria-e-funcoes",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Com régua e compasso construa um pentágono regular com lado de 10 cm. Inscreva a estrela de cinco pontas ligando vértices alternados e faça a concordância de raio 1 cm entre pares de arestas que formam o ângulo obtuso nas reentrâncias. Marque centros e tangências sem apagar as auxiliares."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Pentagrama regular e arredondamento das reentrâncias Com régua e compasso construa um pentágono regular com lado de 10 cm. Inscreva a estrela de cinco pontas ligando vértices alternados e faça a concordância de raio 1 cm entre pares de arestas que formam o ângulo obtuso nas reentrâncias. Marque centros e tangências sem apagar as auxiliares.",
+      "answer": null,
+      "sourceUrl": "https://www.fau.usp.br/wp-content/uploads/2021/02/Geometria_2015.pdf",
+      "page": 2,
+      "metadata": {
+        "originalNumber": 1,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.fau.usp.br/ensino/graduacao/apoio-ao-aluno/secretaria-cg/",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "wording": "Enunciado adaptado a partir da prova da FAU/USP.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Pentagrama regular e arredondamento das reentrâncias",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Seja AB=10 cm. Para construir a diagonal d do pentágono, forme um triângulo retângulo com catetos 10 e 5: sua hipotenusa mede 5√5. Some 5 cm para obter d=5(1+√5), a diagonal de um pentágono regular com lado 10."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No mesmo lado de AB, obtenha C pelas circunferências de centros B e A e raios 10 e d; obtenha E simetricamente, trocando os centros. O ponto D é a interseção das circunferências de raio 10 e centros C e E mais afastada de AB. Una os cinco lados e, em seguida, as diagonais A–C–E–B–D–A."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Nas cinco reentrâncias, desloque paralelamente os dois lados do ângulo obtuso em 1 cm para dentro do setor a arredondar. A interseção das paralelas dá o centro. Projete-o perpendicularmente sobre os lados, marque os dois pés e trace entre eles o arco de raio 1 cm. Repita por rotação de 72°."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "fuvest-2015-fau-geometria-e-funcoes--2",
+      "examSourceKey": "fuvest-2015-fau-geometria-e-funcoes",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Desenhe AB=40 cm. No triângulo com CA=320 cm e CB=350 cm, localize sobre AB o ponto D atingido pela bissetriz interna do ângulo em C. Use semelhança de triângulos e mantenha visível a construção."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Bissetriz por divisão proporcional de um segmento Desenhe AB=40 cm. No triângulo com CA=320 cm e CB=350 cm, localize sobre AB o ponto D atingido pela bissetriz interna do ângulo em C. Use semelhança de triângulos e mantenha visível a construção.",
+      "answer": null,
+      "sourceUrl": "https://www.fau.usp.br/wp-content/uploads/2021/02/Geometria_2015.pdf",
+      "page": 2,
+      "metadata": {
+        "originalNumber": 2,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.fau.usp.br/ensino/graduacao/apoio-ao-aluno/secretaria-cg/",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "wording": "Enunciado adaptado a partir da prova da FAU/USP.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Bissetriz por divisão proporcional de um segmento",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O teorema da bissetriz dá AD/DB=CA/CB=32/35. Assim, o objetivo é repartir AB em 67 partes proporcionais, tomando 32 delas a partir de A; não é preciso desenhar o vértice C longe da folha."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Trace a partir de A uma semirreta oblíqua e assinale nela U e V com AU:UV=32:35, em uma escala conveniente. Ligue V a B e, por U, trace a paralela a VB. Ela encontra AB em D. Por semelhança, AD/AB=32/67, logo AD=1280/67 cm e DB=1400/67 cm."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "fuvest-2015-fau-geometria-e-funcoes--3",
+      "examSourceKey": "fuvest-2015-fau-geometria-e-funcoes",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Desenhe as faces da pirâmide de base retangular ABCD, AB=10 cm e BC=7 cm. O vértice E fica a 12 cm do plano da base; seu pé G é o vértice oposto a A de um quadrado de lado 2 cm apoiado em AB e AD. Mostre as construções auxiliares."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Verdadeira grandeza das faces de uma pirâmide oblíqua Desenhe as faces da pirâmide de base retangular ABCD, AB=10 cm e BC=7 cm. O vértice E fica a 12 cm do plano da base; seu pé G é o vértice oposto a A de um quadrado de lado 2 cm apoiado em AB e AD. Mostre as construções auxiliares.",
+      "answer": null,
+      "sourceUrl": "https://www.fau.usp.br/wp-content/uploads/2021/02/Geometria_2015.pdf",
+      "page": 2,
+      "metadata": {
+        "originalNumber": 3,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.fau.usp.br/ensino/graduacao/apoio-ao-aluno/secretaria-cg/",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "wording": "Enunciado adaptado a partir da prova da FAU/USP.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Verdadeira grandeza das faces de uma pirâmide oblíqua",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Adote A=(0,0), B=(10,0), C=(10,7), D=(0,7) no plano e G=(2,2). As distâncias do pé aos vértices têm quadrados 8, 68, 89 e 29. Como EG é perpendicular à base, as quatro arestas laterais medem EA=√152, EB=√212, EC=√233 e ED=√173 cm."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para construí-las sem arredondar, utilize triângulos retângulos de catetos 12 e GA, GB, GC, GD. Trace o retângulo da base e abra sobre cada lado uma face: por exemplo, sobre AB intercepte, no exterior, os arcos de centro A e raio EA e de centro B e raio EB. Repita em BC, CD e DA com os raios apropriados. Cada triângulo terá os três lados em verdadeira grandeza."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "fuvest-2015-fau-geometria-e-funcoes--4",
+      "examSourceKey": "fuvest-2015-fau-geometria-e-funcoes",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Desenhe nos eixos fornecidos o sólido de vértices A=(0,0,0), B=(5,0,0), C=(7,6,0), D=(0,4,0) e E=(0,4,6). Represente na mesma perspectiva o polígono recortado pelo plano que passa por (0,0,8), (8,0,0) e (0,8,0)."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A figura ou a folha de respostas integra a questão. Consulte o original da FAU/USP."
+        },
+        {
+          "type": "source",
+          "provider": "FAU/USP",
+          "text": "Eixos impressos na folha de resposta da questão 4, página 6.",
+          "url": "https://www.fau.usp.br/wp-content/uploads/2021/02/Geometria_2015.pdf#page=6"
+        }
+      ],
+      "searchText": "Seção de uma pirâmide por plano de interceptos iguais Desenhe nos eixos fornecidos o sólido de vértices A=(0,0,0), B=(5,0,0), C=(7,6,0), D=(0,4,0) e E=(0,4,6). Represente na mesma perspectiva o polígono recortado pelo plano que passa por (0,0,8), (8,0,0) e (0,8,0).",
+      "answer": null,
+      "sourceUrl": "https://www.fau.usp.br/wp-content/uploads/2021/02/Geometria_2015.pdf",
+      "page": 2,
+      "metadata": {
+        "originalNumber": 4,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.fau.usp.br/ensino/graduacao/apoio-ao-aluno/secretaria-cg/",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "wording": "Enunciado adaptado a partir da prova da FAU/USP.",
+        "sourceMaterialRequired": true,
+        "sourcePages": [2, 6],
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Seção de uma pirâmide por plano de interceptos iguais",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O sólido é a pirâmide de base ABCD e vértice E. Seu plano de corte é x+y+z=8. A soma das coordenadas vale 0, 5, 13, 4 e 10 nos vértices A, B, C, D e E; portanto as arestas atravessadas são BC, CD, DE, EA e EB."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Interpola-se em cada aresta. Por exemplo, em BC o parâmetro medido de B é (8−5)/(13−5)=3/8, dando (23/4,9/4,0). Seguindo em ordem pela seção, os outros pontos são (28/9,44/9,0), (0,4,4), (0,16/5,24/5) e (2,12/5,18/5). Una esses cinco pontos em sequência, marcando as partes ocultas conforme a perspectiva."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

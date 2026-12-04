@@ -1,0 +1,862 @@
+{
+  "exam": {
+    "sourceKey": "ita-2020-segunda-fase-matematica",
+    "institutionSlug": "ita",
+    "year": 2020,
+    "phase": "2ª fase",
+    "booklet": "Matemática",
+    "title": "ITA 2020 · 2ª fase · Matemática",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2020_2f.pdf",
+    "answerUrl": null,
+    "questionCount": 10,
+    "metadata": {
+      "questionCount": 10,
+      "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+      "coverage": "Conjunto integral de questões do PDF independente de Matemática publicado no acervo de segunda fase do ITA.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "ita-2020-segunda-fase-matematica--1",
+      "examSourceKey": "ita-2020-segunda-fase-matematica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A circunferência λ passa por P = (1, 1), Q = (13, 1) e R = (7, 9)."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Determine a equação de λ."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Encontre os vértices de um quadrado ABCD circunscrito a λ se R for o ponto médio de AB."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Quadrado circunscrito a uma circunferência A circunferência λ passa por P = (1, 1), Q = (13, 1) e R = (7, 9). Determine a equação de λ. Encontre os vértices de um quadrado ABCD circunscrito a λ se R for o ponto médio de AB.",
+      "answer": "a) (x − 7)² + (y − 11/4)² = 625/16. b) (3/4, 9), (53/4, 9), (53/4, −7/2), (3/4, −7/2), em ordem cíclica.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2020_2f.pdf",
+      "page": 1,
+      "metadata": {
+        "originalNumber": 1,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "wording": "Redação independente a partir dos dados matemáticos da questão.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "b4f6bf4301076332899b9bf912dc4a41b5ad5fc5e67756cc61863cd4ae195b6f",
+            "skill": "Quadrado circunscrito a uma circunferência"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A mediatriz de PQ é x = 7. Para o centro (7, k), igualar as distâncias a P e R dá 36 + (k − 1)² = (9 − k)², isto é, k = 11/4. O raio é 9 − 11/4 = 25/4."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O raio até R é vertical, logo AB é horizontal. Os lados verticais têm x = 7 ± 25/4. Os horizontais têm y = 11/4 ± 25/4. Tome as quatro interseções."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "title": "Quadrado circunscrito a uma circunferência",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2020-segunda-fase-matematica--2",
+      "examSourceKey": "ita-2020-segunda-fase-matematica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Sabe-se que três dados comuns independentes mostraram soma 9. Qual a probabilidade condicional de que os três resultados sejam ímpares?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Três dados sob condição Sabe-se que três dados comuns independentes mostraram soma 9. Qual a probabilidade condicional de que os três resultados sejam ímpares? ",
+      "answer": "7/25.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2020_2f.pdf",
+      "page": 1,
+      "metadata": {
+        "originalNumber": 2,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "wording": "Redação independente a partir dos dados matemáticos da questão.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "c908e7f4cb6312e22a710a483f743b0ff9a2d20e32952e840f389dbcd2556a01",
+            "skill": "Três dados sob condição"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Há C(8,2) = 28 triplas ordenadas de inteiros positivos de soma 9. Retire as três permutações de (7, 1, 1), que não podem sair nos dados."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Entre as 25 restantes, (3, 3, 3) e as seis permutações de (1, 3, 5) são as sete triplas completamente ímpares."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Três dados sob condição",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2020-segunda-fase-matematica--3",
+      "examSourceKey": "ita-2020-segunda-fase-matematica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quais números primos podem ser escritos como a³ + b³ para naturais positivos a e b?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Primo como soma de cubos Quais números primos podem ser escritos como a³ + b³ para naturais positivos a e b? ",
+      "answer": "Somente 2.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2020_2f.pdf",
+      "page": 1,
+      "metadata": {
+        "originalNumber": 3,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "wording": "Redação independente a partir dos dados matemáticos da questão.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "723ab8672453a23c3f94873dd4f74c1e2e64d5b0952afc11bc569152c639832a",
+            "skill": "Primo como soma de cubos"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A soma fatora como (a + b)[(a − b)² + ab]. O primeiro fator é pelo menos 2. Para o produto ser primo, o segundo deve ser 1. Como ab ≥ 1, isso exige a = b = 1, que produz 2."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Primo como soma de cubos",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2020-segunda-fase-matematica--4",
+      "examSourceKey": "ita-2020-segunda-fase-matematica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "As inclinações k para as quais y = kx encontra a parábola y = x² + ax + b são exatamente k ≤ 2 ou k ≥ 6. Determine a e b."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Retas que encontram a parábola As inclinações k para as quais y = kx encontra a parábola y = x² + ax + b são exatamente k ≤ 2 ou k ≥ 6. Determine a e b. ",
+      "answer": "a = 4 e b = 1.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2020_2f.pdf",
+      "page": 1,
+      "metadata": {
+        "originalNumber": 4,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "wording": "Redação independente a partir dos dados matemáticos da questão.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "5ea5011ce8bffd5abf79ad8d11deeab6c245981aef4d158dc6b927404b14abc6",
+            "skill": "Retas que encontram a parábola"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O discriminante da equação de interseção é (k − a)² − 4b. Ele precisa ser não negativo fora do intervalo (2, 6), com raízes nos seus extremos."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O eixo de simetria da quadrática é a = (2 + 6)/2 = 4. Substituir k = 6 na condição de tangência dá 4b = 4."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Retas que encontram a parábola",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2020-segunda-fase-matematica--5",
+      "examSourceKey": "ita-2020-segunda-fase-matematica",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Seja f(x) = x⁶ − 10x⁴ − 4x³ + 25x² + 20x + 28."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Encontre α e β com f(x) = (x³ − 5x + α)² + β."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Qual o mínimo global de f?"
+                }
+              ]
+            },
+            {
+              "label": "c",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Em quais abscissas o mínimo é atingido?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Mínimo de um polinômio de sexto grau Seja f(x) = x⁶ − 10x⁴ − 4x³ + 25x² + 20x + 28. Encontre α e β com f(x) = (x³ − 5x + α)² + β. Qual o mínimo global de f? Em quais abscissas o mínimo é atingido?",
+      "answer": "a) α = −2, β = 24. b) 24. c) x = −2, 1 − √2 ou 1 + √2.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2020_2f.pdf",
+      "page": 1,
+      "metadata": {
+        "originalNumber": 5,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "wording": "Redação independente a partir dos dados matemáticos da questão.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "8276d11da4e74905c56b48629d41321d7db537dea052fe7078d630ff3c5c99c8",
+            "skill": "Mínimo de um polinômio de sexto grau"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O termo cúbico na expansão é 2αx³. Assim α = −2. O constante é α² + β = 28, de onde β = 24."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O quadrado é não negativo e zera, por exemplo, em x = −2. Logo o menor valor é 24."
+              }
+            ]
+          },
+          {
+            "label": "c",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Fatore x³ − 5x − 2 = (x + 2)(x² − 2x − 1). Esses fatores dão as três abscissas."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "title": "Mínimo de um polinômio de sexto grau",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2020-segunda-fase-matematica--6",
+      "examSourceKey": "ita-2020-segunda-fase-matematica",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para −π/2 ≤ α ≤ π/2, o número z satisfaz 4z² − 4z sen α + 1 = 0. Determine, em função de α, os valores possíveis das duas expressões."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule 2z + 1/(2z)."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule (2z)¹⁵ + 1/(2z)¹⁵."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Potências de um número de módulo unitário Para −π/2 ≤ α ≤ π/2, o número z satisfaz 4z² − 4z sen α + 1 = 0. Determine, em função de α, os valores possíveis das duas expressões. Calcule 2z + 1/(2z). Calcule (2z)¹⁵ + 1/(2z)¹⁵.",
+      "answer": "a) 2 sen α. b) −2 sen(15α).",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2020_2f.pdf",
+      "page": 1,
+      "metadata": {
+        "originalNumber": 6,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "wording": "Redação independente a partir dos dados matemáticos da questão.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "e42fba43d627977fb1345a95ebdccd00c227f4fa11b485febcd0d3a42b54a339",
+            "skill": "Potências de um número de módulo unitário"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Com u = 2z a equação é u² − 2u sen α + 1 = 0. O termo constante impede u = 0; dividindo por u obtém-se a resposta."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "As raízes para u são sen α ± i cos α, isto é, exp[±i(π/2 − α)]. A soma pedida vale 2 cos(15π/2 − 15α), que se reduz a −2 sen(15α) em ambos os casos."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "title": "Potências de um número de módulo unitário",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2020-segunda-fase-matematica--7",
+      "examSourceKey": "ita-2020-segunda-fase-matematica",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Os vértices de H são as raízes de (w − √3)⁶ + 64 = 0. Multiplicar H por um número complexo z produz um hexágono com vértices consecutivos −1 + i√3, 1 − i√3 e 5 − i√3, nessa ordem. Determine z."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Transformação de um hexágono no plano complexo Os vértices de H são as raízes de (w − √3)⁶ + 64 = 0. Multiplicar H por um número complexo z produz um hexágono com vértices consecutivos −1 + i√3, 1 − i√3 e 5 − i√3, nessa ordem. Determine z. ",
+      "answer": "z = √3 + i.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2020_2f.pdf",
+      "page": 1,
+      "metadata": {
+        "originalNumber": 7,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "wording": "Redação independente a partir dos dados matemáticos da questão.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "e706db74035527246f6c3f83e1ce480cf2e1f92d1eb3f3f7dde51ee4c1fbb66e",
+            "skill": "Transformação de um hexágono no plano complexo"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "H é regular, de centro √3 e raio 2. No hexágono imagem, o lado do segundo ao terceiro ponto tem comprimento 4 e é horizontal. A orientação desses três pontos é anti-horária; o centro fica acima do ponto médio desse lado, à distância 2√3."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O centro da imagem é então 3 + i√3. Ele também vale z√3, e a divisão fornece √3 + i. Seu módulo 2 e argumento π/6 transformam os vértices de H nos vértices do hexágono dado."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Transformação de um hexágono no plano complexo",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2020-segunda-fase-matematica--8",
+      "examSourceKey": "ita-2020-segunda-fase-matematica",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma circunferência de centro O passa por A. A está no meio de OB e M pertence à circunferência, com ângulo AOM de 100°. Na tangente por M, D e E são as projeções ortogonais de A e B, respectivamente. Determine o ângulo AEB em graus."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Projeção em uma tangente Uma circunferência de centro O passa por A. A está no meio de OB e M pertence à circunferência, com ângulo AOM de 100°. Na tangente por M, D e E são as projeções ortogonais de A e B, respectivamente. Determine o ângulo AEB em graus. ",
+      "answer": "40°.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2020_2f.pdf",
+      "page": 1,
+      "metadata": {
+        "originalNumber": 8,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "wording": "Redação independente a partir dos dados matemáticos da questão.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "4ab4455869f018ce3223090ff797598cd519579f47f3c6a39d142ea8993638ff",
+            "skill": "Projeção em uma tangente"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Tome OA = 1 e os vetores unitários u = OA e n = OM, de modo que u·n = cos 100°. A tangente satisfaz X·n = 1. Logo E = 2u + (1 − 2u·n)n e EB tem a direção de −n."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Temos E − A = n + (u − 2(u·n)n). O segundo vetor entre parênteses é unitário e seu produto com n é −cos 100° = cos 80°. A soma dos dois unitários bissecta o ângulo de 80°. Inverter os sentidos de ambos conserva o ângulo, dando AEB = 40°."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Projeção em uma tangente",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2020-segunda-fase-matematica--9",
+      "examSourceKey": "ita-2020-segunda-fase-matematica",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Encontre cada inteiro k entre 0 e 200 para o qual x³ − x² − k possui exatamente uma raiz inteira distinta, indicando também a raiz."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Parâmetros para uma única raiz inteira Encontre cada inteiro k entre 0 e 200 para o qual x³ − x² − k possui exatamente uma raiz inteira distinta, indicando também a raiz. ",
+      "answer": "Pares (k, raiz): (4, 2), (18, 3), (48, 4), (100, 5) e (180, 6).",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2020_2f.pdf",
+      "page": 1,
+      "metadata": {
+        "originalNumber": 9,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "wording": "Redação independente a partir dos dados matemáticos da questão.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "f02471bd41b18281205cec786862e07101023271da91ee2b2dd2afe408e5a411",
+            "skill": "Parâmetros para uma única raiz inteira"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para uma raiz inteira n, k = n²(n − 1). Com k > 0, n deve ser pelo menos 2. A expressão é estritamente crescente nos inteiros a partir de 2, garantindo unicidade."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para n de 2 a 6 os valores são 4, 18, 48, 100 e 180; em n = 7 já se alcança 294. Em k = 0 há duas raízes inteiras distintas, 0 e 1."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Parâmetros para uma única raiz inteira",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2020-segunda-fase-matematica--10",
+      "examSourceKey": "ita-2020-segunda-fase-matematica",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma pirâmide reta tem base hexagonal regular de lado ℓ. As faces laterais formam 75° com a base. Determine o raio da esfera que passa pelos seus vértices."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Esfera circunscrita a uma pirâmide Uma pirâmide reta tem base hexagonal regular de lado ℓ. As faces laterais formam 75° com a base. Determine o raio da esfera que passa pelos seus vértices. ",
+      "answer": "R = (14√3 − 3)ℓ/12.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2020_2f.pdf",
+      "page": 1,
+      "metadata": {
+        "originalNumber": 10,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "wording": "Redação independente a partir dos dados matemáticos da questão.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "29c2f1c7ac0ad443977ca3bf97275107d40e451201d7632f95575197503b7dd9",
+            "skill": "Esfera circunscrita a uma pirâmide"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O apótema da base é √3ℓ/2. Na secção perpendicular ao meio de uma aresta, a altura H vale (√3ℓ/2)tan 75° = (3 + 2√3)ℓ/2."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No eixo da pirâmide, o centro da esfera fica a distância R do ápice. A distância quadrática a um vértice da base é ℓ² + (H − R)² = R². Portanto R = (H² + ℓ²)/(2H). Substituir H e racionalizar fornece o valor indicado."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Esfera circunscrita a uma pirâmide",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

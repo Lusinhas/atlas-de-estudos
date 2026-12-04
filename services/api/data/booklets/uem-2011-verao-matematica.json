@@ -1,0 +1,3403 @@
+{
+  "exam": {
+    "sourceKey": "uem-2011-verao-matematica",
+    "institutionSlug": "uem",
+    "year": 2011,
+    "phase": "Prova 3",
+    "booklet": "Verão · Matemática · Gabarito 1",
+    "title": "UEM · Verão 2011 · Matemática",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uem.br/anteriores/2011-V/uemV2011p3g1Matematica.pdf",
+    "answerUrl": "https://www.vestibular.uem.br/anteriores/2011-V/gabaritop3.html",
+    "questionCount": 20,
+    "metadata": {
+      "originalFormat": "Somatória",
+      "officialKeyVersion": "Gabarito 1",
+      "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2011-V/index.html",
+      "coverage": "Todas as questões do PDF específico publicado pela Comissão do Vestibular Unificado.",
+      "questionCount": 20,
+      "totalOriginal": 20
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uem-2011-verao-matematica--1",
+      "examSourceKey": "uem-2011-verao-matematica",
+      "number": 1,
+      "code": "01",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um natural é quadrado perfeito quando é quadrado de outro natural. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Há dois quadrados perfeitos que diferem em 730."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se um quadrado perfeito é divisível por 7, também é por 49."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O produto de dois quadrados perfeitos é quadrado perfeito."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A soma de dois quadrados perfeitos é sempre um quadrado perfeito."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "1.025.710 é quadrado perfeito."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Quadrados perfeitos Um natural é quadrado perfeito quando é quadrado de outro natural. Responda pela soma dos códigos das afirmações verdadeiras. Há dois quadrados perfeitos que diferem em 730. Se um quadrado perfeito é divisível por 7, também é por 49. O produto de dois quadrados perfeitos é quadrado perfeito. A soma de dois quadrados perfeitos é sempre um quadrado perfeito. 1.025.710 é quadrado perfeito.",
+      "answer": "06 (02 + 04).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2011-V/uemV2011p3g1Matematica.pdf",
+      "page": 2,
+      "metadata": {
+        "originalNumber": 1,
+        "originalFormat": "Somatória",
+        "sourcePage": 2,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2011-V/gabaritop3.html",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2011-V/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["02", "04"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Quadrados perfeitos",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Módulo 4, quadrados deixam resto 0 ou 1. Sua diferença nunca deixa resto 2, ao contrário de 730."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Se 7 divide n², o primo 7 divide n e 49 divide n²."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. a²b² = (ab)²."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. 1 + 1 = 2 não é quadrado."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Um quadrado terminado em zero tem pelo menos dois zeros finais, pois sua raiz seria múltipla de 10."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM",
+        "sourcePage": null,
+        "sourceUrl": "https://www.vestibular.uem.br/anteriores/2011-V/gabaritop3.html"
+      }
+    },
+    {
+      "sourceKey": "uem-2011-verao-matematica--2",
+      "examSourceKey": "uem-2011-verao-matematica",
+      "number": 2,
+      "code": "02",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "r₁ passa por (2,0) e (0,2); r₂ tem equação x/4 − y/4 = 1; r₃ é αx + y − 4 = 0. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Com α = 8/3 as três retas têm um ponto em comum."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "r₁ é perpendicular a r₂."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Para α = 3 o triângulo formado pelas interseções tem área 2."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Não existe α para o qual r₂ e r₃ sejam paralelas."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Com α = 2, o ângulo agudo de r₂ e r₃ é 75°."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Interseções de três retas r₁ passa por (2,0) e (0,2); r₂ tem equação x/4 − y/4 = 1; r₃ é αx + y − 4 = 0. Responda pela soma dos códigos das afirmações verdadeiras. Com α = 8/3 as três retas têm um ponto em comum. r₁ é perpendicular a r₂. Para α = 3 o triângulo formado pelas interseções tem área 2. Não existe α para o qual r₂ e r₃ sejam paralelas. Com α = 2, o ângulo agudo de r₂ e r₃ é 75°.",
+      "answer": "06 (02 + 04).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2011-V/uemV2011p3g1Matematica.pdf",
+      "page": 2,
+      "metadata": {
+        "originalNumber": 2,
+        "originalFormat": "Somatória",
+        "sourcePage": 2,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2011-V/gabaritop3.html",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2011-V/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["02", "04"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Interseções de três retas",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O cruzamento das primeiras é (3,−1). Ele exige 3α − 1 = 4, ou α = 5/3."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. As inclinações são −1 e 1."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Os vértices são (3,−1), (1,1) e (2,−2). O determinante em módulo é 4, com metade 2."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. α = −1 dá inclinação 1 à terceira também."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A tangente do ângulo é o módulo de (1 + 2)/(1 − 2), igual a 3; a de 75° é 2 + √3."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM",
+        "sourcePage": null,
+        "sourceUrl": "https://www.vestibular.uem.br/anteriores/2011-V/gabaritop3.html"
+      }
+    },
+    {
+      "sourceKey": "uem-2011-verao-matematica--3",
+      "examSourceKey": "uem-2011-verao-matematica",
+      "number": 3,
+      "code": "03",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A pirâmide ABCDE tem base quadrada ABCD e ápice E equidistante dos quatro vértices da base. O é a interseção das diagonais. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "As faces laterais são todas isósceles."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se OE = OA, então todas as arestas têm a mesma medida."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se OE mede √15/2 vezes o lado da base, a área lateral de ABE supera a área da base inteira."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Dobrar o lado da base e reduzir a altura pela metade conserva o volume."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se o valor numérico do volume em cm³ é igual ao da área da base em cm², a altura mede 3 cm."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Pirâmide de base quadrada A pirâmide ABCDE tem base quadrada ABCD e ápice E equidistante dos quatro vértices da base. O é a interseção das diagonais. Responda pela soma dos códigos das afirmações verdadeiras. As faces laterais são todas isósceles. Se OE = OA, então todas as arestas têm a mesma medida. Se OE mede √15/2 vezes o lado da base, a área lateral de ABE supera a área da base inteira. Dobrar o lado da base e reduzir a altura pela metade conserva o volume. Se o valor numérico do volume em cm³ é igual ao da área da base em cm², a altura mede 3 cm.",
+      "answer": "19 (01 + 02 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2011-V/uemV2011p3g1Matematica.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 3,
+        "originalFormat": "Somatória",
+        "sourcePage": 3,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2011-V/gabaritop3.html",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2011-V/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "02", "16"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Pirâmide de base quadrada",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Cada face possui dois segmentos de E aos vértices da base, de mesma medida."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Para base de lado s, OA = s/√2. Então EA² = OE² + OA² = s²."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O apótema lateral é √[(15/4 + 1/4)s²] = 2s, dando área da face igual a s²."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A área quadruplica; com metade da altura o volume dobra."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. De V = Ah/3 e V = A em valores numéricos, vem h = 3."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM",
+        "sourcePage": null,
+        "sourceUrl": "https://www.vestibular.uem.br/anteriores/2011-V/gabaritop3.html"
+      }
+    },
+    {
+      "sourceKey": "uem-2011-verao-matematica--4",
+      "examSourceKey": "uem-2011-verao-matematica",
+      "number": 4,
+      "code": "04",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em uma circunferência de raio 6 cm, A, B e C são três pontos equidistantes dois a dois. D é um quarto ponto distinto. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A área de ABC excede metade da área do círculo."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "ABD tem área estritamente menor que ABC."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "ABC é isósceles."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se ABD for isósceles, AB é seu maior lado."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A área do disco é menor que 100 cm²."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Quatro marcas numa circunferência Em uma circunferência de raio 6 cm, A, B e C são três pontos equidistantes dois a dois. D é um quarto ponto distinto. Responda pela soma dos códigos das afirmações verdadeiras. A área de ABC excede metade da área do círculo. ABD tem área estritamente menor que ABC. ABC é isósceles. Se ABD for isósceles, AB é seu maior lado. A área do disco é menor que 100 cm².",
+      "answer": "14 (02 + 04 + 08).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2011-V/uemV2011p3g1Matematica.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 4,
+        "originalFormat": "Somatória",
+        "sourcePage": 3,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2011-V/gabaritop3.html",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2011-V/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["02", "04", "08"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Quatro marcas numa circunferência",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O equilátero tem lado 6√3 e área 27√3, abaixo de 18π."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Com base AB fixa, a maior distância da circunferência à reta AB ocorre exclusivamente em C, no meio do arco maior."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O equilátero também satisfaz a definição de isósceles."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Com D distinto de C, o isósceles fica com AD = BD no meio do arco menor; nessa posição AB é o maior lado."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A área é 36π cm², superior a 100."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM",
+        "sourcePage": null,
+        "sourceUrl": "https://www.vestibular.uem.br/anteriores/2011-V/gabaritop3.html"
+      }
+    },
+    {
+      "sourceKey": "uem-2011-verao-matematica--5",
+      "examSourceKey": "uem-2011-verao-matematica",
+      "number": 5,
+      "code": "05",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere (ax² + x + 2)(bx + c), para a,b,c reais e b não nulo. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se c = 0 e a > 1/8, há duas raízes não reais."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A equação tem ao menos uma raiz real."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Com a < 0, todas as suas raízes são reais."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se a = b = 1, as raízes são (−1 ± i√7)/2 e −c."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se a = b = c = −1, há três raízes distintas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Fatoração de um polinômio Considere (ax² + x + 2)(bx + c), para a,b,c reais e b não nulo. Responda pela soma dos códigos das afirmações verdadeiras. Se c = 0 e a > 1/8, há duas raízes não reais. A equação tem ao menos uma raiz real. Com a < 0, todas as suas raízes são reais. Se a = b = 1, as raízes são (−1 ± i√7)/2 e −c. Se a = b = c = −1, há três raízes distintas.",
+      "answer": "15 (01 + 02 + 04 + 08).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2011-V/uemV2011p3g1Matematica.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 5,
+        "originalFormat": "Somatória",
+        "sourcePage": 4,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2011-V/gabaritop3.html",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2011-V/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "02", "04", "08"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Fatoração de um polinômio",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O discriminante do fator quadrático é 1 − 8a < 0."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O fator linear fornece −c/b."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O discriminante do quadrático excede 1."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O quadrático é x² + x + 2; use Bhaskara. O outro fator é x + c."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Nesse caso o quadrático se anula em −1 e 2, e a raiz do fator linear também é −1."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM",
+        "sourcePage": null,
+        "sourceUrl": "https://www.vestibular.uem.br/anteriores/2011-V/gabaritop3.html"
+      }
+    },
+    {
+      "sourceKey": "uem-2011-verao-matematica--6",
+      "examSourceKey": "uem-2011-verao-matematica",
+      "number": 6,
+      "code": "06",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No quadro de quatro produtos, B dura um terço a mais que C. D dura 7/10 do prazo de A; C dura 3/5 do de A. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se C dura 60 dias, A dura 100."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "D tem prazo inferior ao de C."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A é o de maior prazo."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A soma dos prazos de A e C é maior que a de B e D."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "B com 80 dias implica D com 75."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Prazos de validade em proporção No quadro de quatro produtos, B dura um terço a mais que C. D dura 7/10 do prazo de A; C dura 3/5 do de A. Responda pela soma dos códigos das afirmações verdadeiras. Se C dura 60 dias, A dura 100. D tem prazo inferior ao de C. A é o de maior prazo. A soma dos prazos de A e C é maior que a de B e D. B com 80 dias implica D com 75.",
+      "answer": "13 (01 + 04 + 08).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2011-V/uemV2011p3g1Matematica.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 6,
+        "originalFormat": "Somatória",
+        "sourcePage": 4,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2011-V/gabaritop3.html",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2011-V/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "04", "08"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Prazos de validade em proporção",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. C = 0,6A."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Os prazos de D e C são 0,7A e 0,6A."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. As frações relativas a A são 1, 0,8, 0,6 e 0,7."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. As duas somas são 1,6A e 1,5A."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Nesse caso A dura 100 dias, e D, 70."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM",
+        "sourcePage": null,
+        "sourceUrl": "https://www.vestibular.uem.br/anteriores/2011-V/gabaritop3.html"
+      }
+    },
+    {
+      "sourceKey": "uem-2011-verao-matematica--7",
+      "examSourceKey": "uem-2011-verao-matematica",
+      "number": 7,
+      "code": "07",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "João percorre 6 km em 40 min diariamente. Pedro corre por meia hora, começando com 3 km no primeiro dia e aumentando a distância em 0,5 km por dia até o décimo quinto; então reinicia o ciclo. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "As velocidades médias de Pedro nos 15 primeiros dias formam PG."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "No quarto dia, os dois tiveram a mesma velocidade média."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "No décimo dia, Pedro percorreu 7,5 km."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Após os primeiros 13 dias as distâncias acumuladas são iguais."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Nas primeiras duas semanas e mais um dia, a diferença acumulada ultrapassa 10 km."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Dois treinos de corrida João percorre 6 km em 40 min diariamente. Pedro corre por meia hora, começando com 3 km no primeiro dia e aumentando a distância em 0,5 km por dia até o décimo quinto; então reinicia o ciclo. Responda pela soma dos códigos das afirmações verdadeiras. As velocidades médias de Pedro nos 15 primeiros dias formam PG. No quarto dia, os dois tiveram a mesma velocidade média. No décimo dia, Pedro percorreu 7,5 km. Após os primeiros 13 dias as distâncias acumuladas são iguais. Nas primeiras duas semanas e mais um dia, a diferença acumulada ultrapassa 10 km.",
+      "answer": "14 (02 + 04 + 08).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2011-V/uemV2011p3g1Matematica.pdf",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 7,
+        "originalFormat": "Somatória",
+        "sourcePage": 5,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2011-V/gabaritop3.html",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2011-V/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["02", "04", "08"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Dois treinos de corrida",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. As velocidades são 6, 7, 8, … km/h, uma PA, não uma PG."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Pedro fez 4,5 km em meia hora, logo 9 km/h, o mesmo que João."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. 3 + 9·0,5 = 7,5."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. No dia 13 Pedro atinge 9 km, e a média do primeiro e último é 6 km, igual à distância diária de João."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Em 15 dias a média de Pedro é (3 + 10)/2 = 6,5 e a vantagem é 7,5 km."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM",
+        "sourcePage": null,
+        "sourceUrl": "https://www.vestibular.uem.br/anteriores/2011-V/gabaritop3.html"
+      }
+    },
+    {
+      "sourceKey": "uem-2011-verao-matematica--8",
+      "examSourceKey": "uem-2011-verao-matematica",
+      "number": 8,
+      "code": "08",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "λ₁ tem centro C = (1,1) e contém a origem O. A é sua outra interseção com o eixo y. λ₂ tem centro O e raio duas vezes o de λ₁; corta o eixo x em B e D. Use π ≈ 3,14 e √2 ≈ 1,41. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O disco de λ₂ tem o dobro da área do de λ₁."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "As circunferências se tangenciam em (2,2)."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A área de ABD supera a do disco de λ₁."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A equação de λ₁ é x² + y² − 2x − 2y = 0."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "COB e COD têm áreas iguais."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Tangência de círculos e áreas λ₁ tem centro C = (1,1) e contém a origem O. A é sua outra interseção com o eixo y. λ₂ tem centro O e raio duas vezes o de λ₁; corta o eixo x em B e D. Use π ≈ 3,14 e √2 ≈ 1,41. Responda pela soma dos códigos das afirmações verdadeiras. O disco de λ₂ tem o dobro da área do de λ₁. As circunferências se tangenciam em (2,2). A área de ABD supera a do disco de λ₁. A equação de λ₁ é x² + y² − 2x − 2y = 0. COB e COD têm áreas iguais.",
+      "answer": "26 (02 + 08 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2011-V/uemV2011p3g1Matematica.pdf",
+      "page": 6,
+      "metadata": {
+        "originalNumber": 8,
+        "originalFormat": "Somatória",
+        "sourcePage": 6,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2011-V/gabaritop3.html",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2011-V/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["02", "08", "16"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Tangência de círculos e áreas",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Dobrar o raio quadruplica a área."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Os centros distam √2, diferença dos raios. (2,2) está em ambas."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A = (0,2), BD = 4√2 e a área é 4√2, menor que 2π."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Abra (x − 1)² + (y − 1)² = 2."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. OB e OD são bases de mesmo comprimento na mesma reta, com altura comum a partir de C."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM",
+        "sourcePage": null,
+        "sourceUrl": "https://www.vestibular.uem.br/anteriores/2011-V/gabaritop3.html"
+      }
+    },
+    {
+      "sourceKey": "uem-2011-verao-matematica--9",
+      "examSourceKey": "uem-2011-verao-matematica",
+      "number": 9,
+      "code": "09",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere f(x) = 5x − √2 e g(x) = x² − 6x + 1, ambas de ℝ em ℝ. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "f leva todo racional a um irracional."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "g tem apenas uma raiz real."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "As duas funções crescem em [0,+∞)."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O gráfico de f ∘ g é uma parábola."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Ambas têm inversa global."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Uma função afim e uma quadrática Considere f(x) = 5x − √2 e g(x) = x² − 6x + 1, ambas de ℝ em ℝ. Responda pela soma dos códigos das afirmações verdadeiras. f leva todo racional a um irracional. g tem apenas uma raiz real. As duas funções crescem em [0,+∞). O gráfico de f ∘ g é uma parábola. Ambas têm inversa global.",
+      "answer": "09 (01 + 08).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2011-V/uemV2011p3g1Matematica.pdf",
+      "page": 6,
+      "metadata": {
+        "originalNumber": 9,
+        "originalFormat": "Somatória",
+        "sourcePage": 6,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2011-V/gabaritop3.html",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2011-V/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "08"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "leitura de evidência visual",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Uma função afim e uma quadrática",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Um racional menos √2 é irracional."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O discriminante é 36 − 4 = 32."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. g decresce de 0 até seu vértice em 3."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. 5g(x) − √2 é de segundo grau."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. g não é injetora; por exemplo g(0) = g(6)."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM",
+        "sourcePage": null,
+        "sourceUrl": "https://www.vestibular.uem.br/anteriores/2011-V/gabaritop3.html"
+      }
+    },
+    {
+      "sourceKey": "uem-2011-verao-matematica--10",
+      "examSourceKey": "uem-2011-verao-matematica",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere como código válido qualquer pintura em preto ou branco das células de uma grade quadrada, em posições fixas. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Existem exatamente 3.200 códigos de tamanho 40 × 40."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Na grade 17 × 17, a fração com as quatro células de canto da mesma cor é 1/8."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Em uma grade 10 × 10 com 70 brancas e 30 pretas, a probabilidade de sortear duas células distintas da mesma cor é menor que 70%."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se dois mosaicos 10 × 10 coincidem em 40% das células e, entre as coincidências, 60% são brancas, as coincidências pretas ocupam 16% do mosaico."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Há no máximo dois mosaicos de uma dimensão fixada em que todas as células que dividem um lado tenham cores opostas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Contagem de mosaicos binários Considere como código válido qualquer pintura em preto ou branco das células de uma grade quadrada, em posições fixas. Responda pela soma dos códigos das afirmações verdadeiras. Existem exatamente 3.200 códigos de tamanho 40 × 40. Na grade 17 × 17, a fração com as quatro células de canto da mesma cor é 1/8. Em uma grade 10 × 10 com 70 brancas e 30 pretas, a probabilidade de sortear duas células distintas da mesma cor é menor que 70%. Se dois mosaicos 10 × 10 coincidem em 40% das células e, entre as coincidências, 60% são brancas, as coincidências pretas ocupam 16% do mosaico. Há no máximo dois mosaicos de uma dimensão fixada em que todas as células que dividem um lado tenham cores opostas.",
+      "answer": "30 (02 + 04 + 08 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2011-V/uemV2011p3g1Matematica.pdf",
+      "page": 7,
+      "metadata": {
+        "originalNumber": 10,
+        "originalFormat": "Somatória",
+        "sourcePage": 7,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2011-V/gabaritop3.html",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2011-V/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["02", "04", "08", "16"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Contagem de mosaicos binários",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Há 2¹⁶⁰⁰ configurações."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Dentre as 16 atribuições aos quatro cantos, duas usam uma única cor."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A razão é [70·69 + 30·29]/(100·99), inferior a 0,70."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Coincidências pretas ocupam 0,40·0,40 = 0,16 do total."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A primeira cor determina toda a coloração xadrez; há duas escolhas iniciais."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM",
+        "sourcePage": null,
+        "sourceUrl": "https://www.vestibular.uem.br/anteriores/2011-V/gabaritop3.html"
+      }
+    },
+    {
+      "sourceKey": "uem-2011-verao-matematica--11",
+      "examSourceKey": "uem-2011-verao-matematica",
+      "number": 11,
+      "code": "11",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Escreva z = −3/2 + (3√3/2)i e w = 3(cos θ + i sen θ), para 0 ≤ θ < 2π. A barra denota conjugação. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O módulo de z·w·conj(z) é módulo(w)³."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Em θ = π/3, conj(w) = z."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "z⁴ = 27z."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se θ = π/2, [z·conj(w)/w]¹⁰ = z¹⁰."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O módulo de w³·conj(z)³·conj(w)³·z³ é módulo(w)⁹·módulo(z)⁹."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Complexos de módulo três Escreva z = −3/2 + (3√3/2)i e w = 3(cos θ + i sen θ), para 0 ≤ θ < 2π. A barra denota conjugação. Responda pela soma dos códigos das afirmações verdadeiras. O módulo de z·w·conj(z) é módulo(w)³. Em θ = π/3, conj(w) = z. z⁴ = 27z. Se θ = π/2, [z·conj(w)/w]¹⁰ = z¹⁰. O módulo de w³·conj(z)³·conj(w)³·z³ é módulo(w)⁹·módulo(z)⁹.",
+      "answer": "13 (01 + 04 + 08).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2011-V/uemV2011p3g1Matematica.pdf",
+      "page": 8,
+      "metadata": {
+        "originalNumber": 11,
+        "originalFormat": "Somatória",
+        "sourcePage": 8,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2011-V/gabaritop3.html",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2011-V/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "04", "08"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Complexos de módulo três",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Cada fator tem módulo 3."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. As partes reais de conj(w) e de z têm sinais opostos."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. z tem argumento 2π/3 e módulo 3; sua terceira potência é 27."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Nesse caso w = 3i e conj(w)/w = −1, eliminado pela potência par."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A multiplicação dos módulos produz potências de ordem 6 para cada, e não de ordem 9."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM",
+        "sourcePage": null,
+        "sourceUrl": "https://www.vestibular.uem.br/anteriores/2011-V/gabaritop3.html"
+      }
+    },
+    {
+      "sourceKey": "uem-2011-verao-matematica--12",
+      "examSourceKey": "uem-2011-verao-matematica",
+      "number": 12,
+      "code": "12",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O lucro em milhões é f(x) = ax² + bx + c, durante 0 ≤ x ≤ 15 meses. Os valores em x = 0, 1 e 15 são 2, 3 e 7. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Nos meses 14 e 8 os lucros coincidem."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O máximo ocorre no mês 10."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O lucro máximo é superior a 7,5 milhões."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Os lucros durante os 15 meses variaram apenas de 2 a 7 milhões."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A parábola é côncava para baixo."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Lucro quadrático mensal O lucro em milhões é f(x) = ax² + bx + c, durante 0 ≤ x ≤ 15 meses. Os valores em x = 0, 1 e 15 são 2, 3 e 7. Responda pela soma dos códigos das afirmações verdadeiras. Nos meses 14 e 8 os lucros coincidem. O máximo ocorre no mês 10. O lucro máximo é superior a 7,5 milhões. Os lucros durante os 15 meses variaram apenas de 2 a 7 milhões. A parábola é côncava para baixo.",
+      "answer": "21 (01 + 04 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2011-V/uemV2011p3g1Matematica.pdf",
+      "page": 8,
+      "metadata": {
+        "originalNumber": 12,
+        "originalFormat": "Somatória",
+        "sourcePage": 8,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2011-V/gabaritop3.html",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2011-V/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "04", "16"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Lucro quadrático mensal",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Os dados dão c = 2, a = −1/21 e b = 22/21. O eixo de simetria é 11, ponto médio de 8 e 14."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O máximo ocorre em 11."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. f(11) = 2 + 121/21 ≈ 7,76."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O vértice supera 7."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O coeficiente a é negativo."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM",
+        "sourcePage": null,
+        "sourceUrl": "https://www.vestibular.uem.br/anteriores/2011-V/gabaritop3.html"
+      }
+    },
+    {
+      "sourceKey": "uem-2011-verao-matematica--13",
+      "examSourceKey": "uem-2011-verao-matematica",
+      "number": 13,
+      "code": "13",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Sejam t = AB, u = BC, v = AC, com t ≤ u ≤ v e α o ângulo ABC. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "v/u = u/t implica u < 2t."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A área não supera ut/2."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se M é o meio de AB e AMC e BMC são congruentes, ABC é isósceles."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Para α = π/3, v² = (t + u)² + tu."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se t + v = 2u e o triângulo é acutângulo, u < 4t/3."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Razões e lados de um triângulo Sejam t = AB, u = BC, v = AC, com t ≤ u ≤ v e α o ângulo ABC. Responda pela soma dos códigos das afirmações verdadeiras. v/u = u/t implica u < 2t. A área não supera ut/2. Se M é o meio de AB e AMC e BMC são congruentes, ABC é isósceles. Para α = π/3, v² = (t + u)² + tu. Se t + v = 2u e o triângulo é acutângulo, u < 4t/3.",
+      "answer": "23 (01 + 02 + 04 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2011-V/uemV2011p3g1Matematica.pdf",
+      "page": 9,
+      "metadata": {
+        "originalNumber": 13,
+        "originalFormat": "Somatória",
+        "sourcePage": 9,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2011-V/gabaritop3.html",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2011-V/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "02", "04", "16"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "cálculo ou transformação",
+            "comparação ou inferência",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Razões e lados de um triângulo",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Faça q = u/t. Da proporção v = q²t, e da desigualdade triangular q² < 1 + q, resultando em q < 2."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A área é ut sen α/2."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Além da base comum CM e de AM = BM, a congruência implica AC = BC (inclusive pela igualdade dos perímetros)."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Pela lei dos cossenos, v² = t² + u² − ut."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Para o maior lado v = 2u − t vale v² < t² + u²; ao expandir, 3u² < 4ut."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM",
+        "sourcePage": null,
+        "sourceUrl": "https://www.vestibular.uem.br/anteriores/2011-V/gabaritop3.html"
+      }
+    },
+    {
+      "sourceKey": "uem-2011-verao-matematica--14",
+      "examSourceKey": "uem-2011-verao-matematica",
+      "number": 14,
+      "code": "14",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No espaço, r e s são retas paralelas distintas e t é uma terceira reta. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se r é perpendicular ao plano α, s também é."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se t intercepta r, também intercepta s."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Qualquer plano que contenha s contém r."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se t é perpendicular a r, então é perpendicular ou ortogonal a s."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se todas as três retas são paralelas distintas, existe um plano que contém as três."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Retas paralelas no espaço No espaço, r e s são retas paralelas distintas e t é uma terceira reta. Responda pela soma dos códigos das afirmações verdadeiras. Se r é perpendicular ao plano α, s também é. Se t intercepta r, também intercepta s. Qualquer plano que contenha s contém r. Se t é perpendicular a r, então é perpendicular ou ortogonal a s. Se todas as três retas são paralelas distintas, existe um plano que contém as três.",
+      "answer": "09 (01 + 08).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2011-V/uemV2011p3g1Matematica.pdf",
+      "page": 9,
+      "metadata": {
+        "originalNumber": 14,
+        "originalFormat": "Somatória",
+        "sourcePage": 9,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2011-V/gabaritop3.html",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2011-V/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "08"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Retas paralelas no espaço",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Retas paralelas têm a mesma direção normal ao plano."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Uma transversal espacial pode sair do plano das paralelas e encontrar só r."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A reta s está em vários planos; apenas um deles contém as duas paralelas."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A perpendicularidade entre direções permanece ao trocar r pela paralela s, cruzem-se ou não t e s."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Três verticais passando por três pontos horizontais não colineares não estão no mesmo plano."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM",
+        "sourcePage": null,
+        "sourceUrl": "https://www.vestibular.uem.br/anteriores/2011-V/gabaritop3.html"
+      }
+    },
+    {
+      "sourceKey": "uem-2011-verao-matematica--15",
+      "examSourceKey": "uem-2011-verao-matematica",
+      "number": 15,
+      "code": "15",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Numa turma de 21 meninos e 27 meninas, 15 tiraram menos de 6 em Matemática (8 meninos) e 12 em Língua Portuguesa (6 meninas). Três estudantes ficaram abaixo de 6 nas duas. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A probabilidade de um menino ter menos de 6 em ambas é 25%."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Um estudante sorteado tem 50% de chance de obter pelo menos 6 nas duas."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Entre os meninos, a proporção que chegou a 6 em Matemática é 13/21."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se os três que foram mal nas duas são meninos, toda menina chegou a 6 em pelo menos uma prova."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Entre as meninas, a proporção que tirou menos de 6 em Matemática é 8/21."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Aproveitamento em duas provas Numa turma de 21 meninos e 27 meninas, 15 tiraram menos de 6 em Matemática (8 meninos) e 12 em Língua Portuguesa (6 meninas). Três estudantes ficaram abaixo de 6 nas duas. Responda pela soma dos códigos das afirmações verdadeiras. A probabilidade de um menino ter menos de 6 em ambas é 25%. Um estudante sorteado tem 50% de chance de obter pelo menos 6 nas duas. Entre os meninos, a proporção que chegou a 6 em Matemática é 13/21. Se os três que foram mal nas duas são meninos, toda menina chegou a 6 em pelo menos uma prova. Entre as meninas, a proporção que tirou menos de 6 em Matemática é 8/21.",
+      "answer": "14 (02 + 04 + 08).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2011-V/uemV2011p3g1Matematica.pdf",
+      "page": 10,
+      "metadata": {
+        "originalNumber": 15,
+        "originalFormat": "Somatória",
+        "sourcePage": 10,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2011-V/gabaritop3.html",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2011-V/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["02", "04", "08"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Aproveitamento em duas provas",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. No máximo 3 dos 21 meninos poderiam ter ficado abaixo em ambas."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A união dos resultados abaixo é 15 + 12 − 3 = 24 dos 48; o complemento também tem 24."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Dos 21, apenas 8 ficaram abaixo."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Não haveria menina abaixo de 6 nas duas simultaneamente."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. São 7 meninas abaixo entre 27, pois 15 − 8 = 7."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM",
+        "sourcePage": null,
+        "sourceUrl": "https://www.vestibular.uem.br/anteriores/2011-V/gabaritop3.html"
+      }
+    },
+    {
+      "sourceKey": "uem-2011-verao-matematica--16",
+      "examSourceKey": "uem-2011-verao-matematica",
+      "number": 16,
+      "code": "16",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um funil tronco-cônico de altura 6 cm tem raios das aberturas 2 cm e 0,5 cm. Despreze a espessura. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O volume supera 30 cm³."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A área lateral supera 60 cm²."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Com o funil vertical e a abertura menor tampada embaixo, são precisos menos de 10 cm³ para encher até a meia altura."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O cone original antes do corte tinha altura 10 cm."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A razão entre as áreas das bases maior e menor é 8."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Seção e capacidade de funil Um funil tronco-cônico de altura 6 cm tem raios das aberturas 2 cm e 0,5 cm. Despreze a espessura. Responda pela soma dos códigos das afirmações verdadeiras. O volume supera 30 cm³. A área lateral supera 60 cm². Com o funil vertical e a abertura menor tampada embaixo, são precisos menos de 10 cm³ para encher até a meia altura. O cone original antes do corte tinha altura 10 cm. A razão entre as áreas das bases maior e menor é 8.",
+      "answer": "05 (01 + 04).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2011-V/uemV2011p3g1Matematica.pdf",
+      "page": 10,
+      "metadata": {
+        "originalNumber": 16,
+        "originalFormat": "Somatória",
+        "sourcePage": 10,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2011-V/gabaritop3.html",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2011-V/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "04"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Seção e capacidade de funil",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. V = 2π(4 + 1 + 1/4) = 10,5π."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A geratriz é √(6² + 1,5²) e a área lateral 2,5π vezes essa medida, cerca de 48,6 cm²."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. À meia altura, o raio é 1,25. O volume é π(0,5² + 0,5·1,25 + 1,25²), cerca de 7,66 cm³."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O cone retirado tem altura 2 e o inteiro altura 8, pela inclinação de 1,5 cm em 6 cm."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O raio maior é o quádruplo e a área, 16 vezes maior."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM",
+        "sourcePage": null,
+        "sourceUrl": "https://www.vestibular.uem.br/anteriores/2011-V/gabaritop3.html"
+      }
+    },
+    {
+      "sourceKey": "uem-2011-verao-matematica--17",
+      "examSourceKey": "uem-2011-verao-matematica",
+      "number": 17,
+      "code": "17",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Duas matrizes quadradas da mesma ordem são semelhantes quando A = C⁻¹BC para alguma C inversível. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Matrizes semelhantes podem ter determinantes distintos."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A identidade só é semelhante a si mesma."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A semelhante a B implica A² semelhante a B²."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Para C de linhas (2,1),(1,1) e B diagonal com entradas 2,1, a conjugada C⁻¹BC tem linhas (3,1),(−2,0)."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A semelhante a B implica 2A semelhante a 2B."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Matrizes semelhantes Duas matrizes quadradas da mesma ordem são semelhantes quando A = C⁻¹BC para alguma C inversível. Responda pela soma dos códigos das afirmações verdadeiras. Matrizes semelhantes podem ter determinantes distintos. A identidade só é semelhante a si mesma. A semelhante a B implica A² semelhante a B². Para C de linhas (2,1),(1,1) e B diagonal com entradas 2,1, a conjugada C⁻¹BC tem linhas (3,1),(−2,0). A semelhante a B implica 2A semelhante a 2B.",
+      "answer": "30 (02 + 04 + 08 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2011-V/uemV2011p3g1Matematica.pdf",
+      "page": 11,
+      "metadata": {
+        "originalNumber": 17,
+        "originalFormat": "Somatória",
+        "sourcePage": 11,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2011-V/gabaritop3.html",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2011-V/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["02", "04", "08", "16"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "dificil",
+          "criteria": [
+            "integração de conceitos avançados",
+            "comparação ou inferência",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Matrizes semelhantes",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Os determinantes de C e sua inversa se cancelam no produto."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. C⁻¹IC = I."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Ao quadrar, os fatores centrais CC⁻¹ se anulam, dando C⁻¹B²C."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. C⁻¹ tem linhas (1,−1),(−1,2); multiplicar por BC de linhas (4,2),(1,1) dá a matriz descrita."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. 2C⁻¹BC = C⁻¹(2B)C."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM",
+        "sourcePage": null,
+        "sourceUrl": "https://www.vestibular.uem.br/anteriores/2011-V/gabaritop3.html"
+      }
+    },
+    {
+      "sourceKey": "uem-2011-verao-matematica--18",
+      "examSourceKey": "uem-2011-verao-matematica",
+      "number": 18,
+      "code": "18",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Seja f(x) = 4^(2x² − x − 1), para x real. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O mínimo ocorre em zero."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "As soluções de f(x) < 1 são −1/2 < x < 1."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "log₂f(0) = −2."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "f(x) > 8 se e somente se x < (1 − √21)/4 ou x > (1 + √21)/4."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "log₃ f(1) não existe."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Exponencial de expoente quadrático Seja f(x) = 4^(2x² − x − 1), para x real. Responda pela soma dos códigos das afirmações verdadeiras. O mínimo ocorre em zero. As soluções de f(x) < 1 são −1/2 < x < 1. log₂f(0) = −2. f(x) > 8 se e somente se x < (1 − √21)/4 ou x > (1 + √21)/4. log₃ f(1) não existe.",
+      "answer": "14 (02 + 04 + 08).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2011-V/uemV2011p3g1Matematica.pdf",
+      "page": 11,
+      "metadata": {
+        "originalNumber": 18,
+        "originalFormat": "Somatória",
+        "sourcePage": 11,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2011-V/gabaritop3.html",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2011-V/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["02", "04", "08"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "dificil",
+          "criteria": [
+            "demonstração ou generalização",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Exponencial de expoente quadrático",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A base é crescente. O expoente é mínimo em x = 1/4."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O expoente negativo entre suas raízes −1/2 e 1 dá a condição."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. f(0) = 1/4."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Deve-se ter 2x² − x − 1 > 3/2. As duas raízes dos limites são as indicadas e a região é exterior."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. f(1) = 1 e log₃1 = 0."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM",
+        "sourcePage": null,
+        "sourceUrl": "https://www.vestibular.uem.br/anteriores/2011-V/gabaritop3.html"
+      }
+    },
+    {
+      "sourceKey": "uem-2011-verao-matematica--19",
+      "examSourceKey": "uem-2011-verao-matematica",
+      "number": 19,
+      "code": "19",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Numa situação hipotética, 10.500 de 350.000 moradores estão sob suspeita de dengue e 20% da população já teve a doença. As regiões A e B têm 80.000 e 130.000 pessoas; C reúne o restante. A taxa de suspeitos em B é 10% maior que a taxa geral. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Os suspeitos de B representam aproximadamente 4% da população da cidade."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A e C juntas têm 6.210 suspeitos."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Entre os que já tiveram a doença, a probabilidade de estar sob suspeita é no máximo 15%."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se o número de habitantes subir 2% ao mês mantendo a taxa de suspeitos, em três meses haverá mais de 12.000 suspeitos."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se 15% são crianças e 15% têm mais de 50 anos, a probabilidade de um integrante desses dois grupos estar sob suspeita é 10%."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Contagens por região Numa situação hipotética, 10.500 de 350.000 moradores estão sob suspeita de dengue e 20% da população já teve a doença. As regiões A e B têm 80.000 e 130.000 pessoas; C reúne o restante. A taxa de suspeitos em B é 10% maior que a taxa geral. Responda pela soma dos códigos das afirmações verdadeiras. Os suspeitos de B representam aproximadamente 4% da população da cidade. A e C juntas têm 6.210 suspeitos. Entre os que já tiveram a doença, a probabilidade de estar sob suspeita é no máximo 15%. Se o número de habitantes subir 2% ao mês mantendo a taxa de suspeitos, em três meses haverá mais de 12.000 suspeitos. Se 15% são crianças e 15% têm mais de 50 anos, a probabilidade de um integrante desses dois grupos estar sob suspeita é 10%.",
+      "answer": "22 (02 + 04 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2011-V/uemV2011p3g1Matematica.pdf",
+      "page": 12,
+      "metadata": {
+        "originalNumber": 19,
+        "originalFormat": "Somatória",
+        "sourcePage": 12,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2011-V/gabaritop3.html",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2011-V/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["02", "04", "16"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "keyDisputed": true,
+        "originalAnswer": "22",
+        "editorialAnswer": "06",
+        "discrepancy": "A CVU marcou 02, 04 e 16 (22). Os dados etários da questão 19 estabelecem no máximo 10% nesse grupo, sem afirmar que todos os suspeitos estão nele. Sem essa hipótese adicional, só 02 e 04 se sustentam (06).",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Contagens por região",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A CVU marcou 02, 04 e 16 (22). Os dados etários da questão 19 estabelecem no máximo 10% nesse grupo, sem afirmar que todos os suspeitos estão nele. Sem essa hipótese adicional, só 02 e 04 se sustentam (06)."
+          }
+        ],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. B tem 130.000·0,033 = 4.290, cerca de 1,23% da população municipal."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Restam 10.500 − 4.290 fora de B."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O grupo que já teve dengue reúne 70.000 pessoas. Mesmo que todos os 10.500 suspeitos estivessem nele, a proporção seria 15%."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. 10.500·1,02³ ≈ 11.143."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Não foi informada a distribuição dos suspeitos por idade. 10% seria apenas um limite superior se todos os suspeitos pertencessem ao grupo de 105.000 pessoas."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM",
+        "sourcePage": null,
+        "sourceUrl": "https://www.vestibular.uem.br/anteriores/2011-V/gabaritop3.html"
+      }
+    },
+    {
+      "sourceKey": "uem-2011-verao-matematica--20",
+      "examSourceKey": "uem-2011-verao-matematica",
+      "number": 20,
+      "code": "20",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "ABC é reto em A e AC mede três vezes AB. D e E dividem AC em três segmentos AD, DE e EC iguais, e F é o ponto médio de BC. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "cos B = √10/10."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "BDC e FEC são congruentes."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "sen BDC = √2/2."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "EDF e BDF são semelhantes."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "cos EFC = √5/5."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Subtriângulos de um triângulo retângulo ABC é reto em A e AC mede três vezes AB. D e E dividem AC em três segmentos AD, DE e EC iguais, e F é o ponto médio de BC. Responda pela soma dos códigos das afirmações verdadeiras. cos B = √10/10. BDC e FEC são congruentes. sen BDC = √2/2. EDF e BDF são semelhantes. cos EFC = √5/5.",
+      "answer": "05 (01 + 04).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2011-V/uemV2011p3g1Matematica.pdf",
+      "page": 12,
+      "metadata": {
+        "originalNumber": 20,
+        "originalFormat": "Somatória",
+        "sourcePage": 12,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2011-V/gabaritop3.html",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2011-V/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "04"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Subtriângulos de um triângulo retângulo",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Escolha A = (0,0), B = (0,1) e C = (3,0). O cateto adjacente ao ângulo B mede 1 e a hipotenusa, √10."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. DC = 2 e o triângulo BDC tem maior lado √10; FEC tem lados 1, √2/2 e √10/2."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. D = (1,0), e DB forma 135° com DC; o seno é √2/2."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. EDF é isósceles retângulo com EF = DF; BDF é reto, mas seus catetos BD e DF são diferentes."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Como F = (1,5;0,5), o produto escalar de FE e FC dá cos EFC = 2/√5."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM",
+        "sourcePage": null,
+        "sourceUrl": "https://www.vestibular.uem.br/anteriores/2011-V/gabaritop3.html"
+      }
+    }
+  ]
+}

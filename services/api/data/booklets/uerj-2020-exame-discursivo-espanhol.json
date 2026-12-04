@@ -1,0 +1,847 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2020-exame-discursivo-espanhol",
+    "institutionSlug": "uerj",
+    "year": 2020,
+    "phase": "2ª fase",
+    "booklet": "Espanhol",
+    "title": "UERJ 2020 · Exame Discursivo · Espanhol",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_Lingua_Estrangeira.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Espanhol.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "questionCount": 10,
+      "originalQuestionCount": 10,
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+      "coverage": "Questões 01–10 da prova específica de Espanhol (integral).",
+      "sectionPages": [4, 10],
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2020-discursivo-espanhol-01",
+      "examSourceKey": "uerj-2020-exame-discursivo-espanhol",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que gerações da família aparecem no relato sobre a migração entre México e Estados Unidos?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Carlos Fuentes, La frontera de cristal, narrativa sobre a família Ayala. Caderno oficial, página 4.",
+          "url": "https://www.vestibular.uerj.br/2020_ED_Lingua_Estrangeira.pdf#page=4",
+          "page": 4,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 1 e trechos destacados, página 5.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/2020_ED_Lingua_Estrangeira.pdf#page=5",
+          "page": 5
+        }
+      ],
+      "searchText": "Quatro gerações dos Ayala Que gerações da família aparecem no relato sobre a migração entre México e Estados Unidos?",
+      "answer": "Benito, seu pai Salvador, seu avô Fortunato e seu bisavô, também Fortunato.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Quatro gerações dos Ayala",
+        "originalNumber": 1,
+        "edition": 2020,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "sourceSupportPages": [4],
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Quatro gerações dos Ayala",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A repetição do nome Fortunato exige distinguir avô e bisavô ao reconstruir a continuidade familiar."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-discursivo-espanhol-02",
+      "examSourceKey": "uerj-2020-exame-discursivo-espanhol",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A que lugar se refere a expressão sobre a terra de Benito? Indique duas características do lugar no texto."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Carlos Fuentes, La frontera de cristal, narrativa sobre a família Ayala. Caderno oficial, página 4.",
+          "url": "https://www.vestibular.uerj.br/2020_ED_Lingua_Estrangeira.pdf#page=4",
+          "page": 4,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 2 e trechos destacados, página 5.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/2020_ED_Lingua_Estrangeira.pdf#page=5",
+          "page": 5
+        }
+      ],
+      "searchText": "O povoado de Benito A que lugar se refere a expressão sobre a terra de Benito? Indique duas características do lugar no texto.",
+      "answer": "A Guanajuato. Entre os traços mencionados estão o frio e a escassez de recursos, além da partida de trabalhadores e da dependência do dinheiro que enviam.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "O povoado de Benito",
+        "originalNumber": 2,
+        "edition": 2020,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "sourceSupportPages": [4],
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "O povoado de Benito",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Vincule as características ao povoado antes de generalizar: a migração participa do próprio funcionamento econômico local."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-discursivo-espanhol-03",
+      "examSourceKey": "uerj-2020-exame-discursivo-espanhol",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que valor se expressa por puede que no trecho e como traduzi-lo?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Carlos Fuentes, La frontera de cristal, narrativa sobre a família Ayala. Caderno oficial, página 4.",
+          "url": "https://www.vestibular.uerj.br/2020_ED_Lingua_Estrangeira.pdf#page=4",
+          "page": 4,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 3 e trechos destacados, página 6.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/2020_ED_Lingua_Estrangeira.pdf#page=6",
+          "page": 6
+        }
+      ],
+      "searchText": "Uma fonte de renda possível Que valor se expressa por puede que no trecho e como traduzi-lo?",
+      "answer": "Probabilidade ou dúvida. O trecho equivale a “e talvez a única fonte de renda do povoado”.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 6,
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Uma fonte de renda possível",
+        "originalNumber": 3,
+        "edition": 2020,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "sourceSupportPages": [4],
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Uma fonte de renda possível",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A formulação não afirma que essa fonte seja necessariamente a única: essa diferença precisa sobreviver na tradução."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-discursivo-espanhol-04",
+      "examSourceKey": "uerj-2020-exame-discursivo-espanhol",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Como o tempo verbal do segundo parágrafo difere do dos demais e que efeito produz?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Carlos Fuentes, La frontera de cristal, narrativa sobre a família Ayala. Caderno oficial, página 4.",
+          "url": "https://www.vestibular.uerj.br/2020_ED_Lingua_Estrangeira.pdf#page=4",
+          "page": 4,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 4 e trechos destacados, página 6.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/2020_ED_Lingua_Estrangeira.pdf#page=6",
+          "page": 6
+        }
+      ],
+      "searchText": "As gerações no mesmo presente Como o tempo verbal do segundo parágrafo difere do dos demais e que efeito produz?",
+      "answer": "Predomina o presente no segundo, em contraste com o passado dos demais. A cena se torna mais próxima ou ganha o aspecto de experiência que se repete em várias gerações.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 6,
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "As gerações no mesmo presente",
+        "originalNumber": 4,
+        "edition": 2020,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "sourceSupportPages": [4],
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "As gerações no mesmo presente",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O presente narrativo desloca o leitor para o episódio que os dados cronológicos situariam no passado."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-discursivo-espanhol-05",
+      "examSourceKey": "uerj-2020-exame-discursivo-espanhol",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Recupere em ordem os antecedentes das formas destacadas nas quatro frases do relato."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Carlos Fuentes, La frontera de cristal, narrativa sobre a família Ayala. Caderno oficial, página 4.",
+          "url": "https://www.vestibular.uerj.br/2020_ED_Lingua_Estrangeira.pdf#page=4",
+          "page": 4,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 5 e trechos destacados, página 7.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/2020_ED_Lingua_Estrangeira.pdf#page=7",
+          "page": 7
+        }
+      ],
+      "searchText": "Quatro referentes Recupere em ordem os antecedentes das formas destacadas nas quatro frases do relato.",
+      "answer": "Os braços; todos; o bisavô Fortunato; o avô Fortunato.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 7,
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Quatro referentes",
+        "originalNumber": 5,
+        "edition": 2020,
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "sourceSupportPages": [4],
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Quatro referentes",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As duas últimas referências exigem acompanhar qual geração está em foco, pois avô e bisavô têm o mesmo nome."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-discursivo-espanhol-06",
+      "examSourceKey": "uerj-2020-exame-discursivo-espanhol",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual expressão em espanhol manifesta o desinteresse da personagem e que ramo de atividade aparece no episódio?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Carlos Fuentes, La frontera de cristal, narrativa sobre a família Ayala. Caderno oficial, página 4.",
+          "url": "https://www.vestibular.uerj.br/2020_ED_Lingua_Estrangeira.pdf#page=4",
+          "page": 4,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 6 e trechos destacados, página 7.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/2020_ED_Lingua_Estrangeira.pdf#page=7",
+          "page": 7
+        }
+      ],
+      "searchText": "Desinteresse e ocupação Qual expressão em espanhol manifesta o desinteresse da personagem e que ramo de atividade aparece no episódio?",
+      "answer": "“Le importó madres”; trabalho na indústria do aço ou siderurgia.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 7,
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Desinteresse e ocupação",
+        "originalNumber": 6,
+        "edition": 2020,
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "sourceSupportPages": [4],
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Desinteresse e ocupação",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A locução coloquial comunica indiferença. O contexto do emprego permite identificar o ramo industrial específico."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-discursivo-espanhol-07",
+      "examSourceKey": "uerj-2020-exame-discursivo-espanhol",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que processo de formação explica a palavra destacada, que outro termo espanhol o exemplifica e qual efeito ele tem?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Carlos Fuentes, La frontera de cristal, narrativa sobre a família Ayala. Caderno oficial, página 4.",
+          "url": "https://www.vestibular.uerj.br/2020_ED_Lingua_Estrangeira.pdf#page=4",
+          "page": 4,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 7 e trechos destacados, página 8.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/2020_ED_Lingua_Estrangeira.pdf#page=8",
+          "page": 8
+        }
+      ],
+      "searchText": "Os diminutivos e a escassez Que processo de formação explica a palavra destacada, que outro termo espanhol o exemplifica e qual efeito ele tem?",
+      "answer": "Sufixação diminutiva, também presente em “dolaritos”. A forma sugere dinheiro escasso, em pouca quantidade.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 8,
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Os diminutivos e a escassez",
+        "originalNumber": 7,
+        "edition": 2020,
+        "sourcePage": 8,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "sourceSupportPages": [4],
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Os diminutivos e a escassez",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O diminutivo não se refere ao tamanho físico da moeda. O sentido vem da situação econômica relatada."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-discursivo-espanhol-08",
+      "examSourceKey": "uerj-2020-exame-discursivo-espanhol",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que elemento não verbal caracteriza a travessia e qual expressão espanhola indica o objetivo dos migrantes?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Charge sobre migração e futebol publicada em Diario Sur, julho de 2018. Caderno oficial, página 9.",
+          "url": "https://www.vestibular.uerj.br/2020_ED_Lingua_Estrangeira.pdf#page=9",
+          "page": 9,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Um desejo no barco Que elemento não verbal caracteriza a travessia e qual expressão espanhola indica o objetivo dos migrantes?",
+      "answer": "O barco está cheio de pessoas em plena noite. A aspiração é “una vida mejor”.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 9,
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Um desejo no barco",
+        "originalNumber": 8,
+        "edition": 2020,
+        "sourcePage": 9,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "sourceSupportPages": [9],
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Um desejo no barco",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A justaposição entre a precariedade visível e o objetivo declarado esclarece por que os personagens se deslocam."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-discursivo-espanhol-09",
+      "examSourceKey": "uerj-2020-exame-discursivo-espanhol",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Como a troca de hemos pasado por han pasado modifica a fala sobre as situações vividas pelos imigrantes?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Charge sobre migração e futebol publicada em Diario Sur, julho de 2018. Caderno oficial, página 9.",
+          "url": "https://www.vestibular.uerj.br/2020_ED_Lingua_Estrangeira.pdf#page=9",
+          "page": 9,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 9 e trechos destacados, página 10.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/2020_ED_Lingua_Estrangeira.pdf#page=10",
+          "page": 10
+        }
+      ],
+      "searchText": "Incluir-se na experiência Como a troca de hemos pasado por han pasado modifica a fala sobre as situações vividas pelos imigrantes?",
+      "answer": "Com a primeira pessoa, o falante se inclui entre os migrantes; com a terceira, descreve a experiência deles como alguém de fora do grupo.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 10,
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Incluir-se na experiência",
+        "originalNumber": 9,
+        "edition": 2020,
+        "sourcePage": 10,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "sourceSupportPages": [9],
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Incluir-se na experiência",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A diferença está na posição do enunciador, embora a referência temporal permaneça no passado composto."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-discursivo-espanhol-10",
+      "examSourceKey": "uerj-2020-exame-discursivo-espanhol",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O que os ocupantes do barco e os jogadores citados têm em comum e por que a comparação produz humor?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Charge sobre migração e futebol publicada em Diario Sur, julho de 2018. Caderno oficial, página 9.",
+          "url": "https://www.vestibular.uerj.br/2020_ED_Lingua_Estrangeira.pdf#page=9",
+          "page": 9,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 10 e trechos destacados, página 10.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/2020_ED_Lingua_Estrangeira.pdf#page=10",
+          "page": 10
+        }
+      ],
+      "searchText": "O futebol e a desigualdade entre migrantes O que os ocupantes do barco e os jogadores citados têm em comum e por que a comparação produz humor?",
+      "answer": "Todos se deslocam para outro país em busca de uma vida melhor. Os jogadores têm sucesso e circulação legal, enquanto os passageiros viajam na pobreza e clandestinamente.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 10,
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "O futebol e a desigualdade entre migrantes",
+        "originalNumber": 10,
+        "edition": 2020,
+        "sourcePage": 10,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "sourceSupportPages": [9],
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "O futebol e a desigualdade entre migrantes",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "É a disparidade de tratamento e condições dentro da categoria ampla de migrante que sustenta a ironia."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    }
+  ]
+}

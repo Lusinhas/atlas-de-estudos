@@ -1,0 +1,642 @@
+{
+  "exam": {
+    "sourceKey": "prova-unicamp-2019-unicamp-he-artes-visuais",
+    "institutionSlug": "unicamp",
+    "year": 2019,
+    "phase": "Habilidades específicas",
+    "booklet": "Artes Visuais",
+    "kind": "vestibular",
+    "title": "Unicamp · 2019 · Habilidades específicas · Artes Visuais",
+    "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2019/08/CQ_Artes-Visuais-2019_final.pdf",
+    "answerUrl": null,
+    "questionCount": 9,
+    "metadata": {
+      "group": "cadernos",
+      "bookId": "2019-unicamp-he-artes-visuais",
+      "label": "Habilidades específicas · Artes Visuais",
+      "aliases": [],
+      "wholeOnly": false,
+      "officialArchive": "https://www.comvest.unicamp.br/vestibulares-anteriores/",
+      "pageCount": 10,
+      "totalOriginal": 9,
+      "coverage": "Todas as propostas deste documento específico. As opções de escolha e a numeração impressa estão indicadas em cada atividade.",
+      "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2019/",
+      "questionCount": 9
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "prova-unicamp-2019-unicamp-he-artes-visuais--1",
+      "examSourceKey": "prova-unicamp-2019-unicamp-he-artes-visuais",
+      "number": 1,
+      "code": "História · análise",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Escolha a pintura de Cézanne ou a obra Zero Cruzeiro, de Cildo Meireles, e analise a opção escolhida quanto à técnica, à forma e ao tema."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, página 4."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Uma nota que não compra nada Escolha a pintura de Cézanne ou a obra Zero Cruzeiro, de Cildo Meireles, e analise a opção escolhida quanto à técnica, à forma e ao tema.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2019/08/CQ_Artes-Visuais-2019_final.pdf",
+      "page": 4,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2019/",
+        "originalLabel": "História · análise",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "4",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Uma nota que não compra nada",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma resposta para Zero Cruzeiro começa pelo reconhecimento imediato do formato de uma cédula. A impressão e o vocabulário gráfico imitam a autoridade visual do dinheiro, mas o valor facial zero contradiz sua função de troca. As figuras de sujeitos à margem do poder ocupam o lugar normalmente reservado a personagens homenageados. O trabalho interroga ao mesmo tempo a produção de valor e a escolha de quem é representado."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2019-unicamp-he-artes-visuais--2",
+      "examSourceKey": "prova-unicamp-2019-unicamp-he-artes-visuais",
+      "number": 2,
+      "code": "História · Brasil 1",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Arte no Brasil: uma das 3 opções. Na aplicação original, respondia-se a uma de Arte no Brasil e a uma de Arte Internacional."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Compare o sistema da arte acadêmica do século XIX às transformações que ganharam força a partir do romantismo. Considere a discussão de Jorge Coli sobre originalidade."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "O sistema acadêmico e a invenção do artista moderno Compare o sistema da arte acadêmica do século XIX às transformações que ganharam força a partir do romantismo. Considere a discussão de Jorge Coli sobre originalidade.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2019/08/CQ_Artes-Visuais-2019_final.pdf",
+      "page": 5,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2019/",
+        "originalLabel": "História · Brasil 1",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "optionGroup": "Arte no Brasil",
+        "optionsInGroup": 3,
+        "answersInGroup": 1,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "O sistema acadêmico e a invenção do artista moderno",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A academia organizava uma formação escalonada, com desenho, estudo de modelos e gêneros hierarquizados. Salões, prêmios e encomendas públicas davam visibilidade à produção. A citação de um mestre podia demonstrar competência. A valorização moderna da expressão individual muda o critério de julgamento e alimenta formas de exibição fora das instituições consagradas. Esses sistemas coexistiram por décadas, de modo que aprendizado técnico e inovação não formam pares excludentes."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2019-unicamp-he-artes-visuais--3",
+      "examSourceKey": "prova-unicamp-2019-unicamp-he-artes-visuais",
+      "number": 3,
+      "code": "História · Brasil 2",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Arte no Brasil: uma das 3 opções. Na aplicação original, respondia-se a uma de Arte no Brasil e a uma de Arte Internacional."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Reconstrua o debate brasileiro entre artistas figurativos e abstratos a partir da posição de Lasar Segall apresentada no caderno. Considere o papel das instituições e de obras concretas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Abstração e figura no Brasil dos anos 1940 e 1950 Reconstrua o debate brasileiro entre artistas figurativos e abstratos a partir da posição de Lasar Segall apresentada no caderno. Considere o papel das instituições e de obras concretas.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2019/08/CQ_Artes-Visuais-2019_final.pdf",
+      "page": 5,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2019/",
+        "originalLabel": "História · Brasil 2",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "optionGroup": "Arte no Brasil",
+        "optionsInGroup": 3,
+        "answersInGroup": 1,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Abstração e figura no Brasil dos anos 1940 e 1950",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para defensores da figuração, corpos e cenas reconhecíveis podiam manter o vínculo da arte com a experiência humana e os conflitos sociais. Os concretistas contestaram a necessidade de representar objetos e fizeram de plano, ritmo e cor o próprio material da obra. A Bienal de São Paulo e os novos museus de arte moderna ampliaram a circulação dessas posições. A divergência incidia também sobre o tipo de participação exigido de quem olha."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2019-unicamp-he-artes-visuais--4",
+      "examSourceKey": "prova-unicamp-2019-unicamp-he-artes-visuais",
+      "number": 4,
+      "code": "História · Brasil 3",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Arte no Brasil: uma das 3 opções. Na aplicação original, respondia-se a uma de Arte no Brasil e a uma de Arte Internacional."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A partir da crítica de Adriano Pedrosa aos modelos europeus da disciplina, analise a questão na obra de um ou mais artistas brasileiros contemporâneos citados na prova."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Quem escreve a história da arte? A partir da crítica de Adriano Pedrosa aos modelos europeus da disciplina, analise a questão na obra de um ou mais artistas brasileiros contemporâneos citados na prova.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2019/08/CQ_Artes-Visuais-2019_final.pdf",
+      "page": 5,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2019/",
+        "originalLabel": "História · Brasil 3",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "optionGroup": "Arte no Brasil",
+        "optionsInGroup": 3,
+        "answersInGroup": 1,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Quem escreve a história da arte?",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em Assentamento, Rosana Paulino retoma a fotografia de uma mulher escravizada produzida sob um olhar classificatório. Ao ampliar, recortar e suturar a imagem, expõe tanto a violência da produção original quanto a impossibilidade de recuperar aquela história por uma simples reprodução. O arquivo que serviu para classificar pessoas torna-se objeto da crítica. Muda, portanto, quem pode olhar, nomear e interpretar."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2019-unicamp-he-artes-visuais--5",
+      "examSourceKey": "prova-unicamp-2019-unicamp-he-artes-visuais",
+      "number": 5,
+      "code": "História · Internacional 1",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Arte internacional: uma das 3 opções. Na aplicação original, respondia-se a uma de Arte no Brasil e a uma de Arte Internacional."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Explique o suprematismo e a importância de Malevich para a arte moderna."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Malevich e a pintura não objetiva Explique o suprematismo e a importância de Malevich para a arte moderna.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2019/08/CQ_Artes-Visuais-2019_final.pdf",
+      "page": 6,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2019/",
+        "originalLabel": "História · Internacional 1",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "optionGroup": "Arte internacional",
+        "optionsInGroup": 3,
+        "answersInGroup": 1,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Malevich e a pintura não objetiva",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em Quadrado negro, o contraste entre um plano escuro e o campo claro circundante sustenta a pintura sem que o quadrado precise representar um objeto. Em outras composições suprematistas, a inclinação e a distância entre formas produzem tensão e movimento. Essas experiências questionam a exigência de que o quadro seja uma janela para uma cena exterior."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2019-unicamp-he-artes-visuais--6",
+      "examSourceKey": "prova-unicamp-2019-unicamp-he-artes-visuais",
+      "number": 6,
+      "code": "História · Internacional 2",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Arte internacional: uma das 3 opções. Na aplicação original, respondia-se a uma de Arte no Brasil e a uma de Arte Internacional."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Comente o papel de Olympia, de Manet, na renovação da pintura francesa do século XIX. Relacione a recepção da obra às suas escolhas formais e temáticas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Por que Olympia causou estranhamento? Comente o papel de Olympia, de Manet, na renovação da pintura francesa do século XIX. Relacione a recepção da obra às suas escolhas formais e temáticas.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2019/08/CQ_Artes-Visuais-2019_final.pdf",
+      "page": 6,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2019/",
+        "originalLabel": "História · Internacional 2",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "optionGroup": "Arte internacional",
+        "optionsInGroup": 3,
+        "answersInGroup": 1,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Por que Olympia causou estranhamento?",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Manet retoma a pose de um nu consagrado pela tradição, mas a mulher contemporânea olha quem a observa. O buquê trazido pela criada e os objetos modernos dão à cena relações sociais concretas. Áreas de luz e sombra nitidamente separadas contrariam a modelagem suave do nu acadêmico. O confronto com o público resulta da combinação desses recursos, e não apenas do fato de a personagem estar nua."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2019-unicamp-he-artes-visuais--7",
+      "examSourceKey": "prova-unicamp-2019-unicamp-he-artes-visuais",
+      "number": 7,
+      "code": "História · Internacional 3",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Arte internacional: uma das 3 opções. Na aplicação original, respondia-se a uma de Arte no Brasil e a uma de Arte Internacional."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A partir da formulação de Harold Rosenberg, discuta a importância de Pollock para a pintura do pós-guerra."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Pollock e a ideia de ação A partir da formulação de Harold Rosenberg, discuta a importância de Pollock para a pintura do pós-guerra.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2019/08/CQ_Artes-Visuais-2019_final.pdf",
+      "page": 6,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2019/",
+        "originalLabel": "História · Internacional 3",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "optionGroup": "Arte internacional",
+        "optionsInGroup": 3,
+        "answersInGroup": 1,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Pollock e a ideia de ação",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Ao estender a tela no chão, Pollock pôde percorrê-la de vários lados e depositar tinta em trajetórias que registram velocidade, alcance e pausas do corpo. A trama resultante tende a distribuir a atenção pela superfície. O quadro pode ser lido como registro de uma ação, mas a percepção de densidade, cor e intervalo mostra que aleatoriedade e decisão não são equivalentes. Esse modo de trabalhar alimentou debates sobre o gesto e o processo também fora dos Estados Unidos."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2019-unicamp-he-artes-visuais--8",
+      "examSourceKey": "prova-unicamp-2019-unicamp-he-artes-visuais",
+      "number": 8,
+      "code": "Desenho · 1",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Use todos os materiais entregues para montar um objeto tridimensional. Experimente operações como corte, dobra, quebra ou fixação em função de uma ideia plástica."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Fazer um objeto com os materiais da prova Use todos os materiais entregues para montar um objeto tridimensional. Experimente operações como corte, dobra, quebra ou fixação em função de uma ideia plástica.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2019/08/CQ_Artes-Visuais-2019_final.pdf",
+      "page": 7,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2019/",
+        "originalLabel": "Desenho · 1",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Fazer um objeto com os materiais da prova",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Escolha uma peça para funcionar como apoio e outra para trabalhar em balanço. Concentre as peças menores na ligação entre as duas: a junção pode se tornar o foco visual, em vez de ser escondida. Gire o objeto sobre a mesa e confira se as faces e os vazios mudam o desenho da silhueta. Isso testa sua tridimensionalidade antes de iniciar a etapa seguinte."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2019-unicamp-he-artes-visuais--9",
+      "examSourceKey": "prova-unicamp-2019-unicamp-he-artes-visuais",
+      "number": 9,
+      "code": "Desenho · 2",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Observe o objeto que você acabou de montar e interprete-o em A3 usando grafites HB, 2B e 4B. Explore as distintas possibilidades do material."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Interpretar graficamente o próprio objeto Observe o objeto que você acabou de montar e interprete-o em A3 usando grafites HB, 2B e 4B. Explore as distintas possibilidades do material.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2019/08/CQ_Artes-Visuais-2019_final.pdf",
+      "page": 7,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2019/",
+        "originalLabel": "Desenho · 2",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Interpretar graficamente o próprio objeto",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Escolha um ângulo que revele ao mesmo tempo o apoio e o balanço da construção. Indique as grandes proporções com HB. Reserve o 4B para o ponto de contato, a sombra mais funda ou a textura dominante. Deixe o branco do papel construir um dos vazios. Os contrastes podem privilegiar uma ideia sua sem perder as relações espaciais vistas no objeto."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

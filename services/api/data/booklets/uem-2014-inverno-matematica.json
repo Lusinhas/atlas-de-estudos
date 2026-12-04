@@ -1,0 +1,3410 @@
+{
+  "exam": {
+    "sourceKey": "uem-2014-inverno-matematica",
+    "institutionSlug": "uem",
+    "year": 2014,
+    "phase": "Prova 3",
+    "booklet": "Inverno · Matemática · Gabarito 1",
+    "title": "UEM · Inverno 2014 · Matemática",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uem.br/anteriores/2014-I/uemI2014p3g1Matematica.pdf",
+    "answerUrl": "https://www.vestibular.uem.br/anteriores/2014-I/gabaritop3.html",
+    "questionCount": 20,
+    "metadata": {
+      "originalFormat": "Somatória",
+      "officialKeyVersion": "Gabarito 1",
+      "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2014-I/index.html",
+      "coverage": "Todas as questões do PDF específico publicado pela Comissão do Vestibular Unificado.",
+      "questionCount": 20,
+      "totalOriginal": 20
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uem-2014-inverno-matematica--1",
+      "examSourceKey": "uem-2014-inverno-matematica",
+      "number": 1,
+      "code": "01",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dados naturais a,b, escreva m=mdc(a,b) e n=mmc(a,b). Julgue as afirmações universais. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Cada divisor de a também divide m."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Todo múltiplo de a é múltiplo de n."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O mdc de am e bm é m²."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O mmc de an e bn é n²."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Qualquer múltiplo k de m que supere n é divisível por n."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Divisores e múltiplos Dados naturais a,b, escreva m=mdc(a,b) e n=mmc(a,b). Julgue as afirmações universais. Responda pela soma dos códigos das afirmações verdadeiras. Cada divisor de a também divide m. Todo múltiplo de a é múltiplo de n. O mdc de am e bm é m². O mmc de an e bn é n². Qualquer múltiplo k de m que supere n é divisível por n.",
+      "answer": "12 (04 + 08).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2014-I/uemI2014p3g1Matematica.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 1,
+        "originalFormat": "Somatória",
+        "sourcePage": 3,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2014-I/gabaritop3.html",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2014-I/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["04", "08"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Divisores e múltiplos",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Tomando a=6 e b=4, temos m=2; o divisor 3 de a não divide 2."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Com a=6 e b=4 temos n=12, mas 6 é múltiplo de a e não é múltiplo de 12."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Um fator comum que multiplica os dois argumentos multiplica o mdc pelo mesmo fator: m·mdc(a,b)=m²."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Pela propriedade de escala do mmc, o resultado é n·mmc(a,b)=n²."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Com a=6, b=4, o valor k=14 é múltiplo de 2 e supera 12, mas não é divisível por 12."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM",
+        "sourcePage": null,
+        "sourceUrl": "https://www.vestibular.uem.br/anteriores/2014-I/gabaritop3.html"
+      }
+    },
+    {
+      "sourceKey": "uem-2014-inverno-matematica--2",
+      "examSourceKey": "uem-2014-inverno-matematica",
+      "number": 2,
+      "code": "02",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Use a equivalência entre 1 litro, 1000 mL e o volume de um cubo de 10 cm de lado. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Quatro vértices não coplanares quaisquer desse cubo formam tetraedro de volume 0,333… L."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Uma piscina cilíndrica de 1000 L e profundidade de 50 cm tem base de área 2 m²."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Uma caixa retangular de 15, 20 e 30 cm tem em litros um volume quadrado perfeito."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Um milímetro cúbico equivale a 10⁻⁶ litro."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Um metro cúbico equivale a dez litros."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Volumes e conversões Use a equivalência entre 1 litro, 1000 mL e o volume de um cubo de 10 cm de lado. Responda pela soma dos códigos das afirmações verdadeiras. Quatro vértices não coplanares quaisquer desse cubo formam tetraedro de volume 0,333… L. Uma piscina cilíndrica de 1000 L e profundidade de 50 cm tem base de área 2 m². Uma caixa retangular de 15, 20 e 30 cm tem em litros um volume quadrado perfeito. Um milímetro cúbico equivale a 10⁻⁶ litro. Um metro cúbico equivale a dez litros.",
+      "answer": "14 (02 + 04 + 08).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2014-I/uemI2014p3g1Matematica.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 2,
+        "originalFormat": "Somatória",
+        "sourcePage": 3,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2014-I/gabaritop3.html",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2014-I/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["02", "04", "08"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Volumes e conversões",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Tome um vértice e seus três vizinhos. O tetraedro tem base triangular de 50 cm² e altura 10 cm, dando 500/3 cm³, ou 1/6 L."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O volume é 1 m³; dividindo por 0,50 m chega-se a 2 m²."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O produto vale 9000 cm³, ou 9 L. O número 9 é 3²."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Um litro contém 1000 cm³ e cada cm³ contém 1000 mm³. Logo são um milhão de mm³ por litro."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Um cubo de 1 m acomoda 10·10·10 cubos de 1 dm, totalizando 1000 L."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM",
+        "sourcePage": null,
+        "sourceUrl": "https://www.vestibular.uem.br/anteriores/2014-I/gabaritop3.html"
+      }
+    },
+    {
+      "sourceKey": "uem-2014-inverno-matematica--3",
+      "examSourceKey": "uem-2014-inverno-matematica",
+      "number": 3,
+      "code": "03",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Multiplique P=(x,y)ᵀ à esquerda pelas matrizes dadas por linhas: A=(0,1;1,0), B=(1,1;1,0), C=(2,0;0,1) e D=(1,0;0,0). Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "DP projeta P sobre o eixo horizontal."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "C leva pontos da reta y=x à reta y=2x."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "B leva (2,1) a (3,2)."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "AP é o reflexo de P em relação à reta y=x."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "C leva os pontos do círculo x²+y²=1 à elipse de equação x²+4y²=4."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Ações matriciais sobre o plano Multiplique P=(x,y)ᵀ à esquerda pelas matrizes dadas por linhas: A=(0,1;1,0), B=(1,1;1,0), C=(2,0;0,1) e D=(1,0;0,0). Responda pela soma dos códigos das afirmações verdadeiras. DP projeta P sobre o eixo horizontal. C leva pontos da reta y=x à reta y=2x. B leva (2,1) a (3,2). AP é o reflexo de P em relação à reta y=x. C leva os pontos do círculo x²+y²=1 à elipse de equação x²+4y²=4.",
+      "answer": "29 (01 + 04 + 08 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2014-I/uemI2014p3g1Matematica.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 3,
+        "originalFormat": "Somatória",
+        "sourcePage": 4,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2014-I/gabaritop3.html",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2014-I/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "04", "08", "16"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Ações matriciais sobre o plano",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O produto tem coordenadas (x,0), preservando a abscissa."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A imagem de (u,u) é (2u,u), que pertence a y=x/2; basta u=1 para distinguir as retas."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A primeira linha soma as coordenadas e a segunda reproduz a abscissa."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A operação produz (y,x), trocando exatamente as duas coordenadas."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Se (X,Y)=(2x,y), então X²+4Y²=4(x²+y²)=4."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM",
+        "sourcePage": null,
+        "sourceUrl": "https://www.vestibular.uem.br/anteriores/2014-I/gabaritop3.html"
+      }
+    },
+    {
+      "sourceKey": "uem-2014-inverno-matematica--4",
+      "examSourceKey": "uem-2014-inverno-matematica",
+      "number": 4,
+      "code": "04",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma caixa mede 40×48×60 cm. Há pacotes A com 27 peças de 5×8 cm por R$ 9 e pacotes B com 30 peças de 6×6 cm por R$ 10. Todas as faces externas serão cobertas. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A superfície externa mede 1,44 m²."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Cada pacote de A e cada pacote de B cobrem a mesma área antes dos cortes."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A e B têm o mesmo custo por unidade de área."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Não se pode revestir a caixa usando apenas peças A inteiras."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se a sobra de cada peça cortada for descartada, as peças B deixarão 192 cm² de descarte ao revestir a caixa."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Revestimento das faces de uma caixa Uma caixa mede 40×48×60 cm. Há pacotes A com 27 peças de 5×8 cm por R$ 9 e pacotes B com 30 peças de 6×6 cm por R$ 10. Todas as faces externas serão cobertas. Responda pela soma dos códigos das afirmações verdadeiras. A superfície externa mede 1,44 m². Cada pacote de A e cada pacote de B cobrem a mesma área antes dos cortes. A e B têm o mesmo custo por unidade de área. Não se pode revestir a caixa usando apenas peças A inteiras. Se a sobra de cada peça cortada for descartada, as peças B deixarão 192 cm² de descarte ao revestir a caixa.",
+      "answer": "19 no gabarito oficial (01 + 02 + 16). Pela área das peças e das faces, a soma calculada é 03 (01 + 02).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2014-I/uemI2014p3g1Matematica.pdf",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 4,
+        "originalFormat": "Somatória",
+        "sourcePage": 5,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2014-I/gabaritop3.html",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2014-I/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "02", "16"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "editorialSum": 3,
+        "editorialCorrectAssertionCodes": ["01", "02"],
+        "officialDiscrepancy": "O descarte de 192 cm² da proposição 16 é incompatível com peças inteiras de área 36 cm² e superfície de 14.400 cm².",
+        "originalAnswer": "19",
+        "editorialAnswer": "03",
+        "keyDisputed": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Revestimento das faces de uma caixa",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Os três pares de faces somam 2(40·48+40·60+48·60)=14 400 cm²."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Um pacote A tem 27·40=1080 cm²; B tem 30·36=1080 cm²."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Áreas iguais custam R$ 9 e R$ 10. O custo de B por cm² é maior."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Na face 40×48, use 5 ao longo de 40 e 8 ao longo de 48. Nas faces 40×60 e 48×60, oriente o lado de 8 ao longo de 40 ou 48 e o de 5 ao longo de 60."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa pelo cálculo. O gabarito oficial inclui 16, mas os dados impressos o contradizem. Cada peça fornece 36 cm²: qualquer área descartada precisa ser 36N−14 400, múltiplo de 36. Como 192 não é múltiplo de 36, esse descarte é impossível. Em fileiras alinhadas, há 36 peças cortadas e sobram 12 cm² de cada uma, totalizando 432 cm²."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM",
+        "sourcePage": null,
+        "sourceUrl": "https://www.vestibular.uem.br/anteriores/2014-I/gabaritop3.html"
+      }
+    },
+    {
+      "sourceKey": "uem-2014-inverno-matematica--5",
+      "examSourceKey": "uem-2014-inverno-matematica",
+      "number": 5,
+      "code": "05",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma bola sai do chão a 15 m/s em ângulo agudo θ com cos θ=0,8. Para t em segundos, x=15t cos θ e y=−5t²+15t sen θ representam distância e altura em metros. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O ângulo inicial é menor que 30°."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "y=(108x−5x²)/144."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A bola volta ao solo a 20 m da origem."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A altura máxima ocorre em t=0,9 s."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A bola esbarra numa barreira de 2 m situada a 12 m da origem."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Trajetória de uma bola de futebol Uma bola sai do chão a 15 m/s em ângulo agudo θ com cos θ=0,8. Para t em segundos, x=15t cos θ e y=−5t²+15t sen θ representam distância e altura em metros. Responda pela soma dos códigos das afirmações verdadeiras. O ângulo inicial é menor que 30°. y=(108x−5x²)/144. A bola volta ao solo a 20 m da origem. A altura máxima ocorre em t=0,9 s. A bola esbarra numa barreira de 2 m situada a 12 m da origem.",
+      "answer": "10 (02 + 08).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2014-I/uemI2014p3g1Matematica.pdf",
+      "page": 6,
+      "metadata": {
+        "originalNumber": 5,
+        "originalFormat": "Somatória",
+        "sourcePage": 6,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2014-I/gabaritop3.html",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2014-I/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["02", "08"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Trajetória de uma bola de futebol",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O seno é 0,6, superior ao seno de 30°, que é 0,5. O ângulo agudo é maior que 30°."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Temos x=12t e y=−5t²+9t. Substituir t=x/12 produz a expressão."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A raiz positiva de t(9−5t)=0 é 1,8 s. Nesse instante x=21,6 m."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O instante do vértice é o ponto médio das raízes 0 e 1,8."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Aos 12 m, t=1 e a altura vale −5+9=4 m, acima da barreira."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM",
+        "sourcePage": null,
+        "sourceUrl": "https://www.vestibular.uem.br/anteriores/2014-I/gabaritop3.html"
+      }
+    },
+    {
+      "sourceKey": "uem-2014-inverno-matematica--6",
+      "examSourceKey": "uem-2014-inverno-matematica",
+      "number": 6,
+      "code": "06",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Decida a validade das cinco afirmações. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "14/23>4/7."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "√2+√3=√(5+2√6)."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "1/30=0,030303…"
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "3,127 é irracional."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "1/5+1/5=2/10."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Frações e radicais Decida a validade das cinco afirmações. Responda pela soma dos códigos das afirmações verdadeiras. 14/23>4/7. √2+√3=√(5+2√6). 1/30=0,030303… 3,127 é irracional. 1/5+1/5=2/10.",
+      "answer": "03 (01 + 02).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2014-I/uemI2014p3g1Matematica.pdf",
+      "page": 6,
+      "metadata": {
+        "originalNumber": 6,
+        "originalFormat": "Somatória",
+        "sourcePage": 6,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2014-I/gabaritop3.html",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2014-I/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "02"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Frações e radicais",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Os produtos cruzados são 98 e 92; os denominadores são positivos."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O quadrado do primeiro membro vale 2+3+2√6 e os dois membros são positivos."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A dízima 0,030303… vale 3/99=1/33; 1/30 vale 0,03333…"
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A escrita decimal finita representa 3127/1000."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Ao somar frações de mesmo denominador, mantemos o denominador: o resultado é 2/5."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM",
+        "sourcePage": null,
+        "sourceUrl": "https://www.vestibular.uem.br/anteriores/2014-I/gabaritop3.html"
+      }
+    },
+    {
+      "sourceKey": "uem-2014-inverno-matematica--7",
+      "examSourceKey": "uem-2014-inverno-matematica",
+      "number": 7,
+      "code": "07",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para n inteiro positivo, defina aₙ=2n−5. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A soma dos primeiros onze termos é par."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A sequência tem termos pares."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Trata-se de progressão aritmética."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Nenhuma soma inicial de n termos vale zero."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O primeiro termo é −3."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Termos ímpares em uma PA Para n inteiro positivo, defina aₙ=2n−5. Responda pela soma dos códigos das afirmações verdadeiras. A soma dos primeiros onze termos é par. A sequência tem termos pares. Trata-se de progressão aritmética. Nenhuma soma inicial de n termos vale zero. O primeiro termo é −3.",
+      "answer": "20 (04 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2014-I/uemI2014p3g1Matematica.pdf",
+      "page": 6,
+      "metadata": {
+        "originalNumber": 7,
+        "originalFormat": "Somatória",
+        "sourcePage": 6,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2014-I/gabaritop3.html",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2014-I/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["04", "16"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Termos ímpares em uma PA",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. São onze inteiros ímpares e a soma de uma quantidade ímpar desses termos é ímpar."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O dobro de um inteiro é par; subtrair 5 sempre produz ímpar."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O incremento entre termos seguidos é 2."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Os quatro primeiros termos, −3,−1,1 e 3, somam zero."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Em n=1 obtemos 2−5=−3."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM",
+        "sourcePage": null,
+        "sourceUrl": "https://www.vestibular.uem.br/anteriores/2014-I/gabaritop3.html"
+      }
+    },
+    {
+      "sourceKey": "uem-2014-inverno-matematica--8",
+      "examSourceKey": "uem-2014-inverno-matematica",
+      "number": 8,
+      "code": "08",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para z=a+bi, escreva [z] para a matriz cujas linhas são (a,b) e (−b,a), com i²=−1. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Existe z tal que det[z]<0."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "[z₁+z₂]=[z₁]+[z₂] para quaisquer z₁,z₂."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Algum complexo não nulo tem det[z]=0."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "[z₁z₂]=[z₁][z₂]."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "[1+0i] é a identidade de ordem 2."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Complexos em matrizes Para z=a+bi, escreva [z] para a matriz cujas linhas são (a,b) e (−b,a), com i²=−1. Responda pela soma dos códigos das afirmações verdadeiras. Existe z tal que det[z]<0. [z₁+z₂]=[z₁]+[z₂] para quaisquer z₁,z₂. Algum complexo não nulo tem det[z]=0. [z₁z₂]=[z₁][z₂]. [1+0i] é a identidade de ordem 2.",
+      "answer": "26 (02 + 08 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2014-I/uemI2014p3g1Matematica.pdf",
+      "page": 7,
+      "metadata": {
+        "originalNumber": 8,
+        "originalFormat": "Somatória",
+        "sourcePage": 7,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2014-I/gabaritop3.html",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2014-I/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["02", "08", "16"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Complexos em matrizes",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O determinante é a²+b², nunca negativo."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A soma de matrizes soma separadamente as partes real e imaginária nas posições correspondentes."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Para que a²+b²=0, a e b teriam de ser ambos zero."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Se z₂=c+di, a primeira linha do produto é (ac−bd,ad+bc). A segunda repõe essa parte real na diagonal e o oposto da parte imaginária abaixo, como na matriz do complexo produto."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A diagonal fica com dois 1 e as demais entradas são zero."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM",
+        "sourcePage": null,
+        "sourceUrl": "https://www.vestibular.uem.br/anteriores/2014-I/gabaritop3.html"
+      }
+    },
+    {
+      "sourceKey": "uem-2014-inverno-matematica--9",
+      "examSourceKey": "uem-2014-inverno-matematica",
+      "number": 9,
+      "code": "09",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Oito tenistas, entre eles João e seu irmão, dividem-se em dois grupos de quatro. Todos enfrentam cada adversário do próprio grupo uma vez. Os dois vencedores de grupo jogam a final. Não importa a ordem dos nomes dentro de um grupo. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Depois de conhecidos os grupos, há 16 confrontos finais possíveis."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O torneio contém 13 partidas."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se João tem chance 1/2 de ganhar cada partida, sua chance de ser campeão invicto é 1/16."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Existem 70 maneiras de escolher um grupo."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se os irmãos precisarem estar em grupos diferentes, há exatamente 50 maneiras de escolher um grupo."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Grupos de tênis Oito tenistas, entre eles João e seu irmão, dividem-se em dois grupos de quatro. Todos enfrentam cada adversário do próprio grupo uma vez. Os dois vencedores de grupo jogam a final. Não importa a ordem dos nomes dentro de um grupo. Responda pela soma dos códigos das afirmações verdadeiras. Depois de conhecidos os grupos, há 16 confrontos finais possíveis. O torneio contém 13 partidas. Se João tem chance 1/2 de ganhar cada partida, sua chance de ser campeão invicto é 1/16. Existem 70 maneiras de escolher um grupo. Se os irmãos precisarem estar em grupos diferentes, há exatamente 50 maneiras de escolher um grupo.",
+      "answer": "15 (01 + 02 + 04 + 08).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2014-I/uemI2014p3g1Matematica.pdf",
+      "page": 7,
+      "metadata": {
+        "originalNumber": 9,
+        "originalFormat": "Somatória",
+        "sourcePage": 7,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2014-I/gabaritop3.html",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2014-I/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "02", "04", "08"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Grupos de tênis",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Há quatro possíveis finalistas de cada lado. As duplas de grupos opostos totalizam 4·4."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Cada grupo rende C(4,2)=6 partidas. Às doze iniciais soma-se uma final."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. No modelo da questão, a chance de cada vitória continua 1/2 em cada etapa. São três vitórias na chave mais uma na final, dando (1/2)⁴."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Escolher quatro nomes dentre oito, sem ordenar, dá C(8,4)=70."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Um grupo deve conter exatamente um dos dois e três dos seis demais. São 2·C(6,3)=40 escolhas."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM",
+        "sourcePage": null,
+        "sourceUrl": "https://www.vestibular.uem.br/anteriores/2014-I/gabaritop3.html"
+      }
+    },
+    {
+      "sourceKey": "uem-2014-inverno-matematica--10",
+      "examSourceKey": "uem-2014-inverno-matematica",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Examine as relações entre ângulos, lados e áreas. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Um triângulo só pode ter, no máximo, um ângulo obtuso."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Triângulos congruentes têm áreas iguais."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Todo par de triângulos semelhantes é congruente."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A área de um triângulo é menor que a de um quadrado construído sobre seu maior lado."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Ao maior ângulo de um triângulo opõe-se o maior lado."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Comparação entre triângulos Examine as relações entre ângulos, lados e áreas. Responda pela soma dos códigos das afirmações verdadeiras. Um triângulo só pode ter, no máximo, um ângulo obtuso. Triângulos congruentes têm áreas iguais. Todo par de triângulos semelhantes é congruente. A área de um triângulo é menor que a de um quadrado construído sobre seu maior lado. Ao maior ângulo de um triângulo opõe-se o maior lado.",
+      "answer": "27 (01 + 02 + 08 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2014-I/uemI2014p3g1Matematica.pdf",
+      "page": 8,
+      "metadata": {
+        "originalNumber": 10,
+        "originalFormat": "Somatória",
+        "sourcePage": 8,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2014-I/gabaritop3.html",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2014-I/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "02", "08", "16"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Comparação entre triângulos",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Dois ângulos acima de 90° já ultrapassariam 180°."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Uma isometria leva um ao outro e preserva base, altura e área."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Dois triângulos equiláteros de lados 1 e 2 são semelhantes, mas seus comprimentos diferem."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Tomando esse lado L como base, a altura não supera nenhum dos lados que chegam ao vértice oposto, em particular não supera L. A área é no máximo L²/2."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Pela lei dos cossenos, para dois lados de comprimentos diferentes a ordenação dos comprimentos concorda com a dos ângulos opostos; em caso de empate os ângulos também empatam."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM",
+        "sourcePage": null,
+        "sourceUrl": "https://www.vestibular.uem.br/anteriores/2014-I/gabaritop3.html"
+      }
+    },
+    {
+      "sourceKey": "uem-2014-inverno-matematica--11",
+      "examSourceKey": "uem-2014-inverno-matematica",
+      "number": 11,
+      "code": "11",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "P(x)=x³+bx²+cx+d tem b,c,d inteiros estritamente positivos. Considere suas três raízes, contando multiplicidade. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Nenhuma das raízes é zero."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Há pelo menos duas raízes diferentes."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A soma das três raízes é um inteiro positivo."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Cada raiz inteira é um divisor de d."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Caso as três raízes sejam inteiras, todas são negativas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Raízes de um cúbico mônico P(x)=x³+bx²+cx+d tem b,c,d inteiros estritamente positivos. Considere suas três raízes, contando multiplicidade. Responda pela soma dos códigos das afirmações verdadeiras. Nenhuma das raízes é zero. Há pelo menos duas raízes diferentes. A soma das três raízes é um inteiro positivo. Cada raiz inteira é um divisor de d. Caso as três raízes sejam inteiras, todas são negativas.",
+      "answer": "25 (01 + 08 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2014-I/uemI2014p3g1Matematica.pdf",
+      "page": 8,
+      "metadata": {
+        "originalNumber": 11,
+        "originalFormat": "Somatória",
+        "sourcePage": 8,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2014-I/gabaritop3.html",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2014-I/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "08", "16"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Raízes de um cúbico mônico",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. P(0)=d é positivo."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O polinômio (x+1)³ satisfaz as exigências e tem uma única raiz distinta."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Por Viète, a soma é −b, um inteiro negativo."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Se r é raiz inteira, d=−r(r²+br+c); o fator entre parênteses é inteiro."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Para x≥0, todos os termos são não negativos e d é positivo. Logo não há raiz nessa região."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM",
+        "sourcePage": null,
+        "sourceUrl": "https://www.vestibular.uem.br/anteriores/2014-I/gabaritop3.html"
+      }
+    },
+    {
+      "sourceKey": "uem-2014-inverno-matematica--12",
+      "examSourceKey": "uem-2014-inverno-matematica",
+      "number": 12,
+      "code": "12",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A base é um hexágono regular de lado 4 m. Seis pilares de 3 m sustentam as bordas de um telhado piramidal regular. No desenho (página 9), a inclinação de 25% é medida na aresta que liga um vértice ao ápice, sobre sua projeção até o centro. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O maior raio possível de um tapete circular contido na base é 2√3 m."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O ápice está a 4 m do chão."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A área do telhado vale 12√13 m²."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A área da base vale 48 m²."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A projeção de cada face inclinada no piso é um triângulo equilátero."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Telhado hexagonal A base é um hexágono regular de lado 4 m. Seis pilares de 3 m sustentam as bordas de um telhado piramidal regular. No desenho (página 9), a inclinação de 25% é medida na aresta que liga um vértice ao ápice, sobre sua projeção até o centro. Responda pela soma dos códigos das afirmações verdadeiras. O maior raio possível de um tapete circular contido na base é 2√3 m. O ápice está a 4 m do chão. A área do telhado vale 12√13 m². A área da base vale 48 m². A projeção de cada face inclinada no piso é um triângulo equilátero.",
+      "answer": "23 (01 + 02 + 04 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2014-I/uemI2014p3g1Matematica.pdf",
+      "page": 9,
+      "metadata": {
+        "originalNumber": 12,
+        "originalFormat": "Somatória",
+        "sourcePage": 9,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2014-I/gabaritop3.html",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2014-I/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "02", "04", "16"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Telhado hexagonal",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A distância entre lados opostos é duas vezes o apótema, que vale 4 cos 30°=2√3. O círculo inscrito atinge o limite."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A projeção da aresta inclinada mede 4 m, o raio do hexágono. O desnível é 0,25·4=1 m acima dos pilares."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A altura de cada face mede √((2√3)²+1²)=√13. São seis triângulos de área 4√13/2 cada."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Os seis triângulos equiláteros de lado 4 somam 6·4√3=24√3 m²."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A projeção tem um lado externo de 4 m e dois raios de 4 m ligando seus extremos ao centro."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM",
+        "sourcePage": null,
+        "sourceUrl": "https://www.vestibular.uem.br/anteriores/2014-I/gabaritop3.html"
+      }
+    },
+    {
+      "sourceKey": "uem-2014-inverno-matematica--13",
+      "examSourceKey": "uem-2014-inverno-matematica",
+      "number": 13,
+      "code": "13",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Julgue as afirmações de geometria espacial. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Duas retas quaisquer pertencem sempre a exatamente um plano comum."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Dois planos não paralelos admitem uma reta perpendicular aos dois."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Três pontos não alinhados determinam um único plano."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se r é normal ao plano Π, cada reta perpendicular a r é paralela a Π ou pertence a Π."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Dados uma reta r e um ponto P externo, há só um plano por P perpendicular a r."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Planos e retas no espaço Julgue as afirmações de geometria espacial. Responda pela soma dos códigos das afirmações verdadeiras. Duas retas quaisquer pertencem sempre a exatamente um plano comum. Dois planos não paralelos admitem uma reta perpendicular aos dois. Três pontos não alinhados determinam um único plano. Se r é normal ao plano Π, cada reta perpendicular a r é paralela a Π ou pertence a Π. Dados uma reta r e um ponto P externo, há só um plano por P perpendicular a r.",
+      "answer": "28 (04 + 08 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2014-I/uemI2014p3g1Matematica.pdf",
+      "page": 10,
+      "metadata": {
+        "originalNumber": 13,
+        "originalFormat": "Somatória",
+        "sourcePage": 10,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2014-I/gabaritop3.html",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2014-I/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["04", "08", "16"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Planos e retas no espaço",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Retas reversas não pertencem a plano comum."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. As normais de planos não paralelos têm direções diferentes; nenhuma reta pode ter simultaneamente ambas as direções."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Os dois vetores independentes a partir de um dos pontos geram o plano, e o ponto fixa sua posição."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Sua direção é ortogonal à normal, logo não atravessa o plano num único ponto."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O plano deve ter como normal a direção de r. A passagem por P fixa seu único deslocamento possível."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM",
+        "sourcePage": null,
+        "sourceUrl": "https://www.vestibular.uem.br/anteriores/2014-I/gabaritop3.html"
+      }
+    },
+    {
+      "sourceKey": "uem-2014-inverno-matematica--14",
+      "examSourceKey": "uem-2014-inverno-matematica",
+      "number": 14,
+      "code": "14",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Cada byte contém oito bits e, no código da questão, representa um caractere. Adote 1 kB=2¹⁰ bytes, 1 MB=2¹⁰ kB, 1 GB=2¹⁰ MB e 1 TB=2¹⁰ GB. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Um byte permite representar no máximo 256 informações diferentes."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A uma taxa de 1024 bits/s, em 10 minutos são armazenados mais de 80 MB."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O texto “Universidade Estadual de Maringá”, incluindo espaços, ocupa 2⁸ bits no código descrito."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Um terabyte equivale a 2¹⁰⁰ megabytes."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Para três bytes sorteados independentemente e de modo uniforme, a probabilidade de formar UEM é (1/2)²⁴."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Contagem de bits Cada byte contém oito bits e, no código da questão, representa um caractere. Adote 1 kB=2¹⁰ bytes, 1 MB=2¹⁰ kB, 1 GB=2¹⁰ MB e 1 TB=2¹⁰ GB. Responda pela soma dos códigos das afirmações verdadeiras. Um byte permite representar no máximo 256 informações diferentes. A uma taxa de 1024 bits/s, em 10 minutos são armazenados mais de 80 MB. O texto “Universidade Estadual de Maringá”, incluindo espaços, ocupa 2⁸ bits no código descrito. Um terabyte equivale a 2¹⁰⁰ megabytes. Para três bytes sorteados independentemente e de modo uniforme, a probabilidade de formar UEM é (1/2)²⁴.",
+      "answer": "21 (01 + 04 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2014-I/uemI2014p3g1Matematica.pdf",
+      "page": 10,
+      "metadata": {
+        "originalNumber": 14,
+        "originalFormat": "Somatória",
+        "sourcePage": 10,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2014-I/gabaritop3.html",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2014-I/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "04", "16"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Contagem de bits",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Oito posições com duas possibilidades dão 2⁸=256 padrões."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Em 600 s acumulam-se 614 400 bits, ou 76 800 bytes, equivalentes a 75 kB."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. As quatro palavras têm 12, 8, 2 e 7 caracteres. Com os três espaços são 32 bytes, isto é, 256 bits."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Há duas conversões de fator 2¹⁰, portanto 1 TB=2²⁰ MB."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A palavra fixa uma única sequência entre 256³=2²⁴ sequências equiprováveis."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM",
+        "sourcePage": null,
+        "sourceUrl": "https://www.vestibular.uem.br/anteriores/2014-I/gabaritop3.html"
+      }
+    },
+    {
+      "sourceKey": "uem-2014-inverno-matematica--15",
+      "examSourceKey": "uem-2014-inverno-matematica",
+      "number": 15,
+      "code": "15",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Use f(x)=4ˣ e g(x)=log₂x. Nas afirmações envolvendo logaritmo, considere argumentos positivos. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Aplicar f aos termos de uma PA de razão 2 produz PG de razão 8."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Aplicar g aos termos de uma PG de razão 8 produz PA de razão 3."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "g(f(1)),g(f(2)),… é PA de razão 2."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "f(g(1)),f(g(2)),… é PG de razão 4."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A soma g(1/2¹)+g(1/2²)+…+g(1/2¹⁰) vale −55."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Exponenciais transformando sequências Use f(x)=4ˣ e g(x)=log₂x. Nas afirmações envolvendo logaritmo, considere argumentos positivos. Responda pela soma dos códigos das afirmações verdadeiras. Aplicar f aos termos de uma PA de razão 2 produz PG de razão 8. Aplicar g aos termos de uma PG de razão 8 produz PA de razão 3. g(f(1)),g(f(2)),… é PA de razão 2. f(g(1)),f(g(2)),… é PG de razão 4. A soma g(1/2¹)+g(1/2²)+…+g(1/2¹⁰) vale −55.",
+      "answer": "22 (02 + 04 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2014-I/uemI2014p3g1Matematica.pdf",
+      "page": 11,
+      "metadata": {
+        "originalNumber": 15,
+        "originalFormat": "Somatória",
+        "sourcePage": 11,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2014-I/gabaritop3.html",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2014-I/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["02", "04", "16"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Exponenciais transformando sequências",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Cada avanço multiplica 4ˣ por 4²=16."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A diferença é log₂(8a)−log₂a=log₂8=3."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Seu termo de índice n vale log₂(4ⁿ)=2n."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O termo é 4 elevado a log₂n, ou seja, n². Os quadrados 1,4,9 não têm quociente constante."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Cada termo vale −k, e a soma dos inteiros de 1 a 10 é 55."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM",
+        "sourcePage": null,
+        "sourceUrl": "https://www.vestibular.uem.br/anteriores/2014-I/gabaritop3.html"
+      }
+    },
+    {
+      "sourceKey": "uem-2014-inverno-matematica--16",
+      "examSourceKey": "uem-2014-inverno-matematica",
+      "number": 16,
+      "code": "16",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Sejam f(x)=2ˣ cos x, g(x)=x²−x−1 e h(x)=x²−2ˣ em ℝ. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O mínimo de g é −5/4."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O gráfico de f nunca toca o eixo x."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Para todo a de [0,1], h(a)<0."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "f(0)=1."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "f é injetora."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Valores de três funções Sejam f(x)=2ˣ cos x, g(x)=x²−x−1 e h(x)=x²−2ˣ em ℝ. Responda pela soma dos códigos das afirmações verdadeiras. O mínimo de g é −5/4. O gráfico de f nunca toca o eixo x. Para todo a de [0,1], h(a)<0. f(0)=1. f é injetora.",
+      "answer": "13 (01 + 04 + 08).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2014-I/uemI2014p3g1Matematica.pdf",
+      "page": 11,
+      "metadata": {
+        "originalNumber": 16,
+        "originalFormat": "Somatória",
+        "sourcePage": 11,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2014-I/gabaritop3.html",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2014-I/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "04", "08"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "leitura de evidência visual",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Valores de três funções",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Temos g(x)=(x−1/2)²−5/4 e o quadrado zera em 1/2."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Por exemplo, f(π/2)=0."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Para 0≤a<1 temos a²<1≤2ᵃ. No extremo a=1, h(1)=−1."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Os dois fatores 2⁰ e cos 0 valem 1."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Os argumentos π/2 e 3π/2 dão ambos zero."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM",
+        "sourcePage": null,
+        "sourceUrl": "https://www.vestibular.uem.br/anteriores/2014-I/gabaritop3.html"
+      }
+    },
+    {
+      "sourceKey": "uem-2014-inverno-matematica--17",
+      "examSourceKey": "uem-2014-inverno-matematica",
+      "number": 17,
+      "code": "17",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quatro pontos A,B,C,D de uma circunferência de raio r, nessa ordem, formam um quadrilátero convexo. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se os quatro pontos estão numa mesma semicircunferência, não podem formar trapézio."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se ABCD for losango, será quadrado."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se ABCD for paralelogramo, será retângulo."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "ABCD é retângulo exatamente quando AC e BD são diâmetros."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se ABCD for quadrado, sua área superará 2/3 da área do círculo."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Quadrilátero inscrito Quatro pontos A,B,C,D de uma circunferência de raio r, nessa ordem, formam um quadrilátero convexo. Responda pela soma dos códigos das afirmações verdadeiras. Se os quatro pontos estão numa mesma semicircunferência, não podem formar trapézio. Se ABCD for losango, será quadrado. Se ABCD for paralelogramo, será retângulo. ABCD é retângulo exatamente quando AC e BD são diâmetros. Se ABCD for quadrado, sua área superará 2/3 da área do círculo.",
+      "answer": "14 (02 + 04 + 08).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2014-I/uemI2014p3g1Matematica.pdf",
+      "page": 12,
+      "metadata": {
+        "originalNumber": 17,
+        "originalFormat": "Somatória",
+        "sourcePage": 12,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2014-I/gabaritop3.html",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2014-I/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["02", "04", "08"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Quadrilátero inscrito",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. No semicírculo superior, tome duas cordas horizontais em alturas diferentes. Seus quatro extremos formam um trapézio isósceles."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Os ângulos opostos de um losango são iguais e, no quadrilátero inscrito, suplementares. Cada um mede 90°."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Ângulos opostos são iguais no paralelogramo e somam 180° no quadrilátero cíclico."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Um ângulo reto inscrito subtende um diâmetro. Reciprocamente, cada ângulo que enxerga um desses diâmetros mede 90°."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A diagonal mede 2r e a área vale 2r². A fração 2/π é menor que 2/3 porque π>3."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM",
+        "sourcePage": null,
+        "sourceUrl": "https://www.vestibular.uem.br/anteriores/2014-I/gabaritop3.html"
+      }
+    },
+    {
+      "sourceKey": "uem-2014-inverno-matematica--18",
+      "examSourceKey": "uem-2014-inverno-matematica",
+      "number": 18,
+      "code": "18",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em ABC, B=72° e C=36°. A bissetriz BD encontra AC em D. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "ABC é isósceles."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "ABC e ADB são semelhantes."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A razão entre as áreas de BCD e ADB coincide com a razão entre o maior e o menor lado de ADB."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "sen B=2 sen C."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A razão do maior lado pelo menor em ABC é racional."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Dois triângulos de ângulos 36° e 72° Em ABC, B=72° e C=36°. A bissetriz BD encontra AC em D. Responda pela soma dos códigos das afirmações verdadeiras. ABC é isósceles. ABC e ADB são semelhantes. A razão entre as áreas de BCD e ADB coincide com a razão entre o maior e o menor lado de ADB. sen B=2 sen C. A razão do maior lado pelo menor em ABC é racional.",
+      "answer": "07 (01 + 02 + 04).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2014-I/uemI2014p3g1Matematica.pdf",
+      "page": 12,
+      "metadata": {
+        "originalNumber": 18,
+        "originalFormat": "Somatória",
+        "sourcePage": 12,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2014-I/gabaritop3.html",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2014-I/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "02", "04"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Dois triângulos de ângulos 36° e 72°",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O terceiro ângulo mede 72°, igual a B. Logo AC=BC."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Em ADB os ângulos A e D medem 72°, e B mede 36°. O conjunto de ângulos é o do original."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Os triângulos têm a mesma altura sobre AC, logo a razão é CD/AD. Em BCD, C e B medem 36°, então CD=BD. Em ADB, BD=AB é lado maior e AD é o menor."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A fórmula do ângulo duplo dá sen 72°=2 sen 36° cos 36°, e o fator cosseno é menor que 1."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Escreva L=AC=BC e s=AB=BD=CD. Por semelhança, L/s=s/(L−s), então L/s é a raiz positiva de x²−x−1=0, irracional."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM",
+        "sourcePage": null,
+        "sourceUrl": "https://www.vestibular.uem.br/anteriores/2014-I/gabaritop3.html"
+      }
+    },
+    {
+      "sourceKey": "uem-2014-inverno-matematica--19",
+      "examSourceKey": "uem-2014-inverno-matematica",
+      "number": 19,
+      "code": "19",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma tigela hemisférica de raio 20 cm, aberta para cima, toca o chão pelo ponto mais baixo. A borda superior de um suporte cilíndrico aberto de raio 10 cm se apoia na superfície curva. Despreze as espessuras. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Encher a tigela até metade de sua capacidade produz profundidade acima de 10 cm."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A altura do suporte é menor que 5 cm."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Dentro do cilindro cabe mais de metade do volume interno da tigela."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A tigela comporta mais de 16 litros."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A planificação da superfície lateral do cilindro tem lado maior abaixo de 50 cm."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Calota de uma tigela Uma tigela hemisférica de raio 20 cm, aberta para cima, toca o chão pelo ponto mais baixo. A borda superior de um suporte cilíndrico aberto de raio 10 cm se apoia na superfície curva. Despreze as espessuras. Responda pela soma dos códigos das afirmações verdadeiras. Encher a tigela até metade de sua capacidade produz profundidade acima de 10 cm. A altura do suporte é menor que 5 cm. Dentro do cilindro cabe mais de metade do volume interno da tigela. A tigela comporta mais de 16 litros. A planificação da superfície lateral do cilindro tem lado maior abaixo de 50 cm.",
+      "answer": "11 (01 + 02 + 08).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2014-I/uemI2014p3g1Matematica.pdf",
+      "page": 13,
+      "metadata": {
+        "originalNumber": 19,
+        "originalFormat": "Somatória",
+        "sourcePage": 13,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2014-I/gabaritop3.html",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2014-I/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "02", "08"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "dificil",
+          "criteria": [
+            "composição artística com critérios",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Calota de uma tigela",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. As seções horizontais da tigela crescem de baixo para cima. A camada de 0 a 10 cm comporta menos que a de 10 a 20 cm, portanto metade do volume exige mais de 10 cm."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Na seção pelo eixo, são 10 cm na horizontal e √(20²−10²)=10√3 cm entre o centro e a borda do suporte na vertical. A altura é 20−10√3≈2,68 cm."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Só se encaixa a calota inferior de altura inferior a 5 cm, menor que a porção até 10 cm, que já é inferior à metade."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O hemisfério tem 2π·20³/3 cm³, ou 16π/3 litros, aproximadamente 16,76 L."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Uma dimensão é a circunferência de raio 10 cm, que mede 20π cm, superior a 62 cm."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM",
+        "sourcePage": null,
+        "sourceUrl": "https://www.vestibular.uem.br/anteriores/2014-I/gabaritop3.html"
+      }
+    },
+    {
+      "sourceKey": "uem-2014-inverno-matematica--20",
+      "examSourceKey": "uem-2014-inverno-matematica",
+      "number": 20,
+      "code": "20",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para velocidade v em km/h, o automóvel percorre C(v)=−0,001v²+0,25v km por litro, com 0<v≤100. Responda pela soma dos códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O gráfico de C nesse domínio é segmento de reta."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "C cresce no domínio indicado."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "C(100)=15 km/L."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Com 40 L a 80 km/h é possível percorrer 500 km sem abastecer."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Mantendo 50 km/h, o automóvel gasta 5 L a cada hora."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Rendimento de combustível Para velocidade v em km/h, o automóvel percorre C(v)=−0,001v²+0,25v km por litro, com 0<v≤100. Responda pela soma dos códigos das afirmações verdadeiras. O gráfico de C nesse domínio é segmento de reta. C cresce no domínio indicado. C(100)=15 km/L. Com 40 L a 80 km/h é possível percorrer 500 km sem abastecer. Mantendo 50 km/h, o automóvel gasta 5 L a cada hora.",
+      "answer": "30 (02 + 04 + 08 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2014-I/uemI2014p3g1Matematica.pdf",
+      "page": 13,
+      "metadata": {
+        "originalNumber": 20,
+        "originalFormat": "Somatória",
+        "sourcePage": 13,
+        "answerUrl": "https://www.vestibular.uem.br/anteriores/2014-I/gabaritop3.html",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/anteriores/2014-I/index.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["02", "04", "08", "16"],
+        "wording": "Adaptação editorial dos dados da prova, preservando os códigos e as proposições.",
+        "answerProvenance": "Justificativas do Atlas; códigos e soma conferidos com a CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "cálculo ou transformação",
+            "leitura de evidência visual",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Rendimento de combustível",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O termo de segundo grau é não nulo; trata-se de arco de parábola."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O vértice está em v=125 e a concavidade é voltada para baixo. Todo o intervalo está no ramo crescente."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Substituindo v=100, obtemos −10+25=15."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O rendimento é −6,4+20=13,6 km/L. O alcance teórico é 40·13,6=544 km."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A 50 km/h, C=−2,5+12,5=10 km/L. São 50 km por hora a 10 km/L, exigindo 5 L."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM",
+        "sourcePage": null,
+        "sourceUrl": "https://www.vestibular.uem.br/anteriores/2014-I/gabaritop3.html"
+      }
+    }
+  ]
+}

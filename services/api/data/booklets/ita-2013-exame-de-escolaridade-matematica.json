@@ -1,0 +1,3342 @@
+{
+  "exam": {
+    "sourceKey": "ita-2013-exame-de-escolaridade-matematica",
+    "institutionSlug": "ita",
+    "year": 2013,
+    "phase": "Exame de escolaridade",
+    "booklet": "Matemática",
+    "title": "ITA 2013 · Exame de escolaridade · Matemática",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2013.pdf",
+    "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2013.pdf",
+    "questionCount": 30,
+    "metadata": {
+      "questionCount": 30,
+      "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+      "coverage": "Íntegra de Matemática: 20 objetivas e 10 discursivas. A chave oficial é a coluna Matemática e contempla a parte objetiva.",
+      "totalOriginal": 30
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "ita-2013-exame-de-escolaridade-matematica--1",
+      "examSourceKey": "ita-2013-exame-de-escolaridade-matematica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em um universo U, julgue: I, A ∖ (B ∩ C) = (A ∖ B) ∪ (A ∖ C); II, (A ∩ C) ∖ B = A ∩ Bᶜ ∩ C; III, (A ∖ B) ∩ (B ∖ C) = (A ∖ B) ∖ C. Quais são sempre verdadeiras?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Identidades com diferença de conjuntos Em um universo U, julgue: I, A ∖ (B ∩ C) = (A ∖ B) ∪ (A ∖ C); II, (A ∩ C) ∖ B = A ∩ Bᶜ ∩ C; III, (A ∖ B) ∩ (B ∖ C) = (A ∖ B) ∖ C. Quais são sempre verdadeiras?",
+      "answer": "C",
+      "page": 1,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2013.pdf",
+      "metadata": {
+        "originalNumber": 1,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "C",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2013.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "25bf39e53527f327ebe3584bbe093b1affb492b415d44ef2c1559142aeb3c6be",
+            "skill": "Identidades com diferença de conjuntos"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I somente."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "II somente."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I e II."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I e III."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Todas."
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em I aplica-se De Morgan, seguido da distributividade. II é a definição de diferença. O lado esquerdo de III é sempre vazio, pois exige pertencer e não pertencer a B; o lado direito pode conter um elemento de A exterior a B e C."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Identidades com diferença de conjuntos",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2013-exame-de-escolaridade-matematica--2",
+      "examSourceKey": "ita-2013-exame-de-escolaridade-matematica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Some as raízes complexas de z⁸ − 17z⁴ + 16 = 0 que satisfazem z = |z|."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Raízes iguais aos seus módulos Some as raízes complexas de z⁸ − 17z⁴ + 16 = 0 que satisfazem z = |z|.",
+      "answer": "C",
+      "page": 1,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2013.pdf",
+      "metadata": {
+        "originalNumber": 2,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "C",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2013.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "98fcbea16569246cb5d122c399d8373b9632848e5a6853ceaac567a527a17a91",
+            "skill": "Raízes iguais aos seus módulos"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "3"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "4"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "5"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A condição seleciona os reais não negativos. A fatoração (z⁴ − 1)(z⁴ − 16) fornece as raízes admissíveis 1 e 2; sua soma é 3."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Raízes iguais aos seus módulos",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2013-exame-de-escolaridade-matematica--3",
+      "examSourceKey": "ita-2013-exame-de-escolaridade-matematica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Entre as soluções de (z − 5 + 3i)⁴ = 1, tome aquela cujo argumento em [0, 2π) é mínimo. Qual o módulo dessa solução?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Menor argumento principal Entre as soluções de (z − 5 + 3i)⁴ = 1, tome aquela cujo argumento em [0, 2π) é mínimo. Qual o módulo dessa solução?",
+      "answer": "B",
+      "page": 1,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2013.pdf",
+      "metadata": {
+        "originalNumber": 3,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "B",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2013.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "b84caeb6591878902501b219ae0dff3352a39a6ef0349533b471f0577702a626",
+            "skill": "Menor argumento principal"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "√29"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "√41"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "3√5"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "4√3"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "3√6"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Some 5 − 3i a 1, i, −1 e −i. Todos os pontos estão no quarto quadrante. O menor argumento principal corresponde ao maior quociente entre o módulo da ordenada e a abscissa. As razões são 3/6, 2/5, 3/4, 4/5. O vencedor é 5 − 4i, de módulo √41."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Menor argumento principal",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2013-exame-de-escolaridade-matematica--4",
+      "examSourceKey": "ita-2013-exame-de-escolaridade-matematica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Se t = √(x + 1), some todos os reais x para os quais 8ᵗ + 44·2ᵗ + 64 = 19·4ᵗ."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Equação em potências de dois Se t = √(x + 1), some todos os reais x para os quais 8ᵗ + 44·2ᵗ + 64 = 19·4ᵗ.",
+      "answer": "D",
+      "page": 1,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2013.pdf",
+      "metadata": {
+        "originalNumber": 4,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "D",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2013.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "992f62b5f7a247df01f730333856d03f323deae483634cf57eb090b2607aa66f",
+            "skill": "Equação em potências de dois"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "8"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "12"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "16"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "18"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "20"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Com u = 2ᵗ ≥ 1 resulta (u − 16)(u − 4)(u + 1) = 0. Assim t é 4 ou 2, correspondendo a x = 15 ou 3."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Equação em potências de dois",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2013-exame-de-escolaridade-matematica--5",
+      "examSourceKey": "ita-2013-exame-de-escolaridade-matematica",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dados a, b reais com √(a√b) = 1/2 e ln(a² + b) + ln 8 = ln 5, qual pode ser o valor de a/b?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Radicais e logaritmos simultâneos Dados a, b reais com √(a√b) = 1/2 e ln(a² + b) + ln 8 = ln 5, qual pode ser o valor de a/b?",
+      "answer": "A",
+      "page": 2,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2013.pdf",
+      "metadata": {
+        "originalNumber": 5,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "A",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2013.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "f538309f1cc2a5979ee3b3732dc0a24d126bcd883f47eb39a96f581c7c0aebf4",
+            "skill": "Radicais e logaritmos simultâneos"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "√2/2"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "√2"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "3√2"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Temos a²b = 1/16 e a² + b = 5/8, com ambos positivos. Os números a² e b são, em alguma ordem, 1/8 e 1/2. Optando por a² = 1/8 e b = 1/2 resulta a/b = √2/2, que consta nas alternativas."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Radicais e logaritmos simultâneos",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2013-exame-de-escolaridade-matematica--6",
+      "examSourceKey": "ita-2013-exame-de-escolaridade-matematica",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Se f(x) = exp(x² + ax + b), g(x) = ln(ax/(3b)) e f(−1) = f(−2) = 1, qual afirmação vale?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Zeros de uma composição Se f(x) = exp(x² + ax + b), g(x) = ln(ax/(3b)) e f(−1) = f(−2) = 1, qual afirmação vale?",
+      "answer": "E",
+      "page": 2,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2013.pdf",
+      "metadata": {
+        "originalNumber": 6,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "E",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2013.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "969fb138ef03a42cb3641a06037b6b568d4c6dba7425af3c14d04c20096874ec",
+            "skill": "Zeros de uma composição"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "(g ∘ f)(1) = ln 3."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "(g ∘ f)(0) não existe."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "g ∘ f não tem zeros."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "g ∘ f só se define no semieixo positivo."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "g ∘ f tem dois zeros reais distintos."
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O expoente é a quadrática mônica de raízes −1 e −2, então a = 3 e b = 2. Assim (g ∘ f)(x) = x² + 3x + 2 − ln 2 para todo real. O discriminante é 1 + 4 ln 2 > 0."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Zeros de uma composição",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2013-exame-de-escolaridade-matematica--7",
+      "examSourceKey": "ita-2013-exame-de-escolaridade-matematica",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Analise afirmações universais sobre f, g: ℝ → ℝ e sua soma. I, somar duas injetoras sempre resulta em injetora; II, o análogo vale para sobrejetoras; III, somar duas não injetoras sempre resulta em não injetora; IV, o análogo vale para não sobrejetoras."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Soma de funções reais Analise afirmações universais sobre f, g: ℝ → ℝ e sua soma. I, somar duas injetoras sempre resulta em injetora; II, o análogo vale para sobrejetoras; III, somar duas não injetoras sempre resulta em não injetora; IV, o análogo vale para não sobrejetoras.",
+      "answer": "A",
+      "page": 2,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2013.pdf",
+      "metadata": {
+        "originalNumber": 7,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "A",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2013.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "20cbf793d8090fdeb6b0f507a341ac20f7574bdeeca14d200731229d2f6e22e6",
+            "skill": "Soma de funções reais"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Nenhuma."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I e II."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I e III."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "III e IV."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Todas."
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "f(x) = x e g(x) = −x são bijetoras e têm soma constante, refutando I e II. Para III e IV use f(x) = max(x, 0), g(x) = min(x, 0): nenhuma é injetora nem sobrejetora, mas a soma é a identidade."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Soma de funções reais",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2013-exame-de-escolaridade-matematica--8",
+      "examSourceKey": "ita-2013-exame-de-escolaridade-matematica",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um inteiro n > 6 não é múltiplo de 6. Se o quociente inteiro de n² por 6 é ímpar, qual o resto de n por 6?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Paridade do quociente de um quadrado Um inteiro n > 6 não é múltiplo de 6. Se o quociente inteiro de n² por 6 é ímpar, qual o resto de n por 6?",
+      "answer": "C",
+      "page": 2,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2013.pdf",
+      "metadata": {
+        "originalNumber": 8,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "C",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2013.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "4c9d25c59f34ee113d678711c4d3ccc5f58626f8487219c7f1c79725bb7d92d2",
+            "skill": "Paridade do quociente de um quadrado"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "3"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "4"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "5"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Escreva n = 6k + r. A paridade do quociente é a de ⌊r²/6⌋, pois 6k² + 2kr é par. Para r = 1, 2, 3, 4, 5, esses quocientes são 0, 0, 1, 2 e 4."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Paridade do quociente de um quadrado",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2013-exame-de-escolaridade-matematica--9",
+      "examSourceKey": "ita-2013-exame-de-escolaridade-matematica",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um polinômio de grau 5 tem coeficientes a₀, …, a₅ que formam uma PG nessa ordem, começando por 1. A soma das raízes é −2. Determine a soma dos coeficientes."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Coeficientes em progressão geométrica Um polinômio de grau 5 tem coeficientes a₀, …, a₅ que formam uma PG nessa ordem, começando por 1. A soma das raízes é −2. Determine a soma dos coeficientes.",
+      "answer": "D",
+      "page": 2,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2013.pdf",
+      "metadata": {
+        "originalNumber": 9,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "D",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2013.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "ce9282e943da9028e6ff4cd5513aedaf3ec02bb915e1b257d080b71ce50112a7",
+            "skill": "Coeficientes em progressão geométrica"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "−21"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "−2/3"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "21/32"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "63/32"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "63"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Pela soma de Viète, −a₄/a₅ = −2. A razão é 1/2, e a soma de 1 até (1/2)⁵ é 63/32."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Coeficientes em progressão geométrica",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2013-exame-de-escolaridade-matematica--10",
+      "examSourceKey": "ita-2013-exame-de-escolaridade-matematica",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Se √(λ + 9) + √(2λ + 17) = 12, some as raízes de z⁴ = λ − 32 cuja parte real é positiva."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Raízes quartas no semiplano direito Se √(λ + 9) + √(2λ + 17) = 12, some as raízes de z⁴ = λ − 32 cuja parte real é positiva.",
+      "answer": "B",
+      "page": 2,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2013.pdf",
+      "metadata": {
+        "originalNumber": 10,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "B",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2013.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "e8bc5efd75fd52717b8fba51fb7890e04580e04b5e1afc097f15a4322fe857f0",
+            "skill": "Raízes quartas no semiplano direito"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "√2"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2√2"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "4√2"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "4"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "16"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A soma de radicais é estritamente crescente no domínio, e λ = 16 a faz valer 5 + 7. As raízes quartas de −16 têm módulo 2. As duas do semiplano direito têm argumentos ±π/4 e soma 4cos(π/4) = 2√2."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Raízes quartas no semiplano direito",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2013-exame-de-escolaridade-matematica--11",
+      "examSourceKey": "ita-2013-exame-de-escolaridade-matematica",
+      "number": 11,
+      "code": "11",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "P(A) = 1/2, P(B) = 1/3 e P(A ∩ B) = 1/4. Calcule, nessa ordem, P(A ∖ B), P(A ∪ B) e P(Aᶜ ∪ Bᶜ)."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Três operações com eventos P(A) = 1/2, P(B) = 1/3 e P(A ∩ B) = 1/4. Calcule, nessa ordem, P(A ∖ B), P(A ∪ B) e P(Aᶜ ∪ Bᶜ).",
+      "answer": "E",
+      "page": 3,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2013.pdf",
+      "metadata": {
+        "originalNumber": 11,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "E",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2013.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "a8d2eb8042ab4ff059e4b08e3a7599e6cb72de425c8b8cfa1fa80632e0ce9b38",
+            "skill": "Três operações com eventos"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "(1/4, 5/6, 1/4)"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "(1/6, 5/6, 1/4)"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "(1/6, 7/12, 3/4)"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "(1/3, 5/6, 1/3)"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "(1/4, 7/12, 3/4)"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para a diferença, subtraia 1/4 de 1/2. Para a união, some 1/2 + 1/3 e subtraia 1/4. Por De Morgan, a última probabilidade é 1 − 1/4."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Três operações com eventos",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2013-exame-de-escolaridade-matematica--12",
+      "examSourceKey": "ita-2013-exame-de-escolaridade-matematica",
+      "number": 12,
+      "code": "12",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere lançamentos independentes de uma moeda equilibrada. I representa duas caras em duas tentativas; II, três caras e uma coroa em quatro; III, cinco caras e três coroas em oito. Qual comparação é correta?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Comparação de contagens de caras Considere lançamentos independentes de uma moeda equilibrada. I representa duas caras em duas tentativas; II, três caras e uma coroa em quatro; III, cinco caras e três coroas em oito. Qual comparação é correta?",
+      "answer": "D",
+      "page": 3,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2013.pdf",
+      "metadata": {
+        "originalNumber": 12,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "D",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2013.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "6d30276e8eba5aa8b45ccfabbc53fd314e098be4ae008cc51928b725665d7ea4",
+            "skill": "Comparação de contagens de caras"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I é o resultado mais provável."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "II é o resultado mais provável."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "III é o resultado mais provável."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I e II têm a mesma probabilidade."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "II e III têm a mesma probabilidade."
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As probabilidades são 1/4, C(4,3)/16 = 1/4 e C(8,5)/256 = 7/32. Há empate entre as duas primeiras."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Comparação de contagens de caras",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2013-exame-de-escolaridade-matematica--13",
+      "examSourceKey": "ita-2013-exame-de-escolaridade-matematica",
+      "number": 13,
+      "code": "13",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A é uma matriz real de ordem 5 com det A = √6. Para α ≠ 0 vale det(αAᵀAAᵀ) = √6·α². Encontre α."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Escala de determinante em dimensão cinco A é uma matriz real de ordem 5 com det A = √6. Para α ≠ 0 vale det(αAᵀAAᵀ) = √6·α². Encontre α.",
+      "answer": "C",
+      "page": 3,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2013.pdf",
+      "metadata": {
+        "originalNumber": 13,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "C",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2013.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "dc27caffc48606f82feb3fc9171e9ec39c562eb121bd78eb09543d204a034a7e",
+            "skill": "Escala de determinante em dimensão cinco"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1/6"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "√6/6"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "∛36/6"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "√216"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O determinante do produto é α⁵(√6)³. Dividindo a equação por α²√6, resulta 6α³ = 1. Sua raiz cúbica positiva é ∛36/6."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Escala de determinante em dimensão cinco",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2013-exame-de-escolaridade-matematica--14",
+      "examSourceKey": "ita-2013-exame-de-escolaridade-matematica",
+      "number": 14,
+      "code": "14",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Seja n o número de soluções distintas em [0, 2π] de cos⁸x − sen⁸x + 4sen⁶x = a. Julgue: I, para a = 0 tem-se n = 0; II, para a = 1/2, n = 8; III, para a = 1, n = 7; IV, para a = 3, n = 2."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Número de soluções em um período Seja n o número de soluções distintas em [0, 2π] de cos⁸x − sen⁸x + 4sen⁶x = a. Julgue: I, para a = 0 tem-se n = 0; II, para a = 1/2, n = 8; III, para a = 1, n = 7; IV, para a = 3, n = 2.",
+      "answer": "E",
+      "page": 3,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2013.pdf",
+      "metadata": {
+        "originalNumber": 14,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "E",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2013.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "9001407c791abf5ed77b3ab2a0b401f6f990844bb6ac4dece92d81308c0ea443",
+            "skill": "Número de soluções em um período"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I somente."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "III somente."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I e III."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "II e IV."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Todas."
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Com u = sen²x, a expressão é 6u² − 4u + 1, de mínimo 1/3. Para a = 1/2, as raízes 1/6 e 1/2 correspondem a quatro ângulos cada. Para 1, as raízes 0 e 2/3 correspondem a 3 e 4 ângulos. Para 3, só u = 1 pertence a [0,1], com dois ângulos."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Número de soluções em um período",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2013-exame-de-escolaridade-matematica--15",
+      "examSourceKey": "ita-2013-exame-de-escolaridade-matematica",
+      "number": 15,
+      "code": "15",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Se cos(2x) = 1/2, qual pode ser o valor de (cot x − 1)/(cossec(x − π) − sec(π − x))?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Simplificação com secante e cossecante Se cos(2x) = 1/2, qual pode ser o valor de (cot x − 1)/(cossec(x − π) − sec(π − x))?",
+      "answer": "A",
+      "page": 3,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2013.pdf",
+      "metadata": {
+        "originalNumber": 15,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "A",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2013.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "579ab3804488b386b3f73df27677f3771c224c1d02f5f3865b2acc8c045bd84f",
+            "skill": "Simplificação com secante e cossecante"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "√3/2"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "√2"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "√3"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Com s = sen x e c = cos x, o quociente é [(c − s)/s]/[(s − c)/(sc)] = −c. Aqui c² = (1 + cos 2x)/2 = 3/4, e s e c são distintos e não nulos. Com c negativo, o resultado é √3/2."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Simplificação com secante e cossecante",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2013-exame-de-escolaridade-matematica--16",
+      "examSourceKey": "ita-2013-exame-de-escolaridade-matematica",
+      "number": 16,
+      "code": "16",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "De um ponto A exterior, uma reta tangencia uma circunferência em B. A reta de A pelo centro O corta a circunferência em C, escolhido para que β = ABC seja obtuso. Expresse o ângulo CAB em função de β."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Ângulo entre secante e tangente De um ponto A exterior, uma reta tangencia uma circunferência em B. A reta de A pelo centro O corta a circunferência em C, escolhido para que β = ABC seja obtuso. Expresse o ângulo CAB em função de β.",
+      "answer": "B",
+      "page": 4,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2013.pdf",
+      "metadata": {
+        "originalNumber": 16,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "B",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2013.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "0d69e0f116190b4a7b34376f273fe28b9a3fb73c7796b29d7205ac746ef920ef",
+            "skill": "Ângulo entre secante e tangente"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "β/2"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "3π/2 − 2β"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2β/3"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2β − π"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "β − π/2"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Se α = CAB, o triângulo AOB é retângulo em B e o ângulo AOB mede π/2 − α. O C que torna β obtuso está no extremo mais afastado de A. Logo BOC mede π/2 + α, e BCA, ângulo da base no isósceles BOC, mede π/4 − α/2. Pela soma interna de ABC, β = 3π/4 − α/2."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Ângulo entre secante e tangente",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2013-exame-de-escolaridade-matematica--17",
+      "examSourceKey": "ita-2013-exame-de-escolaridade-matematica",
+      "number": 17,
+      "code": "17",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual descrição se aplica à parábola x² + 2xy + y² − 2x + 4y + 1 = 0?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Tangente horizontal a uma cônica Qual descrição se aplica à parábola x² + 2xy + y² − 2x + 4y + 1 = 0?",
+      "answer": "B",
+      "page": 4,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2013.pdf",
+      "metadata": {
+        "originalNumber": 17,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "B",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2013.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "357fd1d5226284ae90a955c25fee00c1d9e1783d0d606930899b54e29e883cb1",
+            "skill": "Tangente horizontal a uma cônica"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Não admite tangente horizontal."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Tem exatamente uma tangente horizontal."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Tem duas tangentes horizontais."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Seu vértice tem abscissa −1."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Seu vértice tem abscissa −2/3."
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma horizontal y = k corta a curva segundo x² + (2k − 2)x + (k² + 4k + 1) = 0. Para tangência exige-se raiz dupla: o discriminante é −24k, que se anula somente para k = 0, em x = 1."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Tangente horizontal a uma cônica",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2013-exame-de-escolaridade-matematica--18",
+      "examSourceKey": "ita-2013-exame-de-escolaridade-matematica",
+      "number": 18,
+      "code": "18",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Julgue: I, retas coplanares são sempre concorrentes; II, retas sem ponto comum são sempre reversas; III, duas retas reversas determinam exatamente um par de planos paralelos, cada qual contendo uma delas; IV, os pontos médios dos lados de um quadrilátero reverso formam um paralelogramo."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Posições relativas no espaço Julgue: I, retas coplanares são sempre concorrentes; II, retas sem ponto comum são sempre reversas; III, duas retas reversas determinam exatamente um par de planos paralelos, cada qual contendo uma delas; IV, os pontos médios dos lados de um quadrilátero reverso formam um paralelogramo.",
+      "answer": "D",
+      "page": 4,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2013.pdf",
+      "metadata": {
+        "originalNumber": 18,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "D",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2013.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "2e601162c7bee364e74661c7b396aa6904d7f3c6ef45ee7f63ee88ce33bf6bc0",
+            "skill": "Posições relativas no espaço"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "III apenas."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I e III."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "II e III."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "III e IV."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I, II e IV."
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Duas paralelas distintas refutam I e II. Para III, as duas direções distintas determinam a direção dos planos; passar por cada reta fixa unicamente o respectivo plano. Para IV, os segmentos de pontos médios são, aos pares, paralelos à mesma diagonal do quadrilátero, com metade do seu comprimento."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Posições relativas no espaço",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2013-exame-de-escolaridade-matematica--19",
+      "examSourceKey": "ita-2013-exame-de-escolaridade-matematica",
+      "number": 19,
+      "code": "19",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um plano corta os três raios de um triedro de ângulos retos, formando uma face triangular de lados √10, √17 e 5 cm. Qual o volume em cm³ do tetraedro que tem essa face e a origem do triedro?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Tetraedro sobre eixos perpendiculares Um plano corta os três raios de um triedro de ângulos retos, formando uma face triangular de lados √10, √17 e 5 cm. Qual o volume em cm³ do tetraedro que tem essa face e a origem do triedro?",
+      "answer": "A",
+      "page": 4,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2013.pdf",
+      "metadata": {
+        "originalNumber": 19,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "A",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2013.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "befa3a4836e6924d02356d4d0be698319660e6015f02a6840b6a738e67e622d5",
+            "skill": "Tetraedro sobre eixos perpendiculares"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "4"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "√17"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "6"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "5√10"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Se as arestas sobre os três raios são a, b e c, as somas dos quadrados aos pares são 10, 17 e 25. Recuperam-se os quadrados individuais como 1, 9 e 16. O volume vale 1·3·4/6 = 2."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Tetraedro sobre eixos perpendiculares",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2013-exame-de-escolaridade-matematica--20",
+      "examSourceKey": "ita-2013-exame-de-escolaridade-matematica",
+      "number": 20,
+      "code": "20",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A base de um cilindro reto de altura 8 circunscreve o triângulo de vértices (2, 0), (2, 5) e (0, 1). Ache a razão volume/área total."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Volume por superfície de um cilindro A base de um cilindro reto de altura 8 circunscreve o triângulo de vértices (2, 0), (2, 5) e (0, 1). Ache a razão volume/área total.",
+      "answer": "B",
+      "page": 4,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2013.pdf",
+      "metadata": {
+        "originalNumber": 20,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "originalAnswer": "B",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2013.pdf",
+        "answerPage": 1,
+        "choicesProvenance": "Conteúdo e ordem das alternativas conferidos no caderno do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "3db4d7f8f9602806a2e70bfe6e49ae23d201153c9e3eb56f471b7b132a6293f2",
+            "skill": "Volume por superfície de um cilindro"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "100/105"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "10/11"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "100/115"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "5/6"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A área triangular é 5 (base vertical 5 e altura 2). Os lados são 5, √5 e 2√5, dando circunraio R = abc/(4Δ) = 5/2. No cilindro, V/S = Rh/[2(R + h)] = 20/21 = 100/105."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Volume por superfície de um cilindro",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2013-exame-de-escolaridade-matematica--21",
+      "examSourceKey": "ita-2013-exame-de-escolaridade-matematica",
+      "number": 21,
+      "code": "21",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para z = 1 + iy com y > 0, encontre os pares (a, y), a > 1, tais que z¹⁰ = a. Escreva as respostas em função do argumento de z."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Potência real positiva de número complexo Para z = 1 + iy com y > 0, encontre os pares (a, y), a > 1, tais que z¹⁰ = a. Escreva as respostas em função do argumento de z.",
+      "answer": "(a, y) = (sec¹⁰θ, tan θ), para θ = π/5 ou 2π/5.",
+      "page": 4,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2013.pdf",
+      "metadata": {
+        "originalNumber": 21,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "90882600ba487787ac40870e02815a10847384f2b6a9ca5d2d7305a6f40d2056",
+            "skill": "Potência real positiva de número complexo"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Como a parte real é 1, |z| = sec θ e y = tan θ, com 0 < θ < π/2. A décima potência é real positiva se 10θ é múltiplo de 2π. Há dois valores no intervalo, e em ambos |z| > 1."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Potência real positiva de número complexo",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2013-exame-de-escolaridade-matematica--22",
+      "examSourceKey": "ita-2013-exame-de-escolaridade-matematica",
+      "number": 22,
+      "code": "22",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Determine o maior domínio real de log na base x(π/4 − x) do argumento 4sen x cos x − 1."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Domínio de um logaritmo trigonométrico Determine o maior domínio real de log na base x(π/4 − x) do argumento 4sen x cos x − 1.",
+      "answer": "(π/12, π/4).",
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2013.pdf",
+      "metadata": {
+        "originalNumber": 22,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "b9a331b77d5b7021abafbe37951036afd85b56db710c755dc9eb6986bbc83982",
+            "skill": "Domínio de um logaritmo trigonométrico"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A base é positiva apenas em 0 < x < π/4 e seu máximo π²/64 é menor que 1. Para o argumento, 2sen(2x) − 1 > 0. Como 2x está entre 0 e π/2, isto equivale a x > π/12."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Domínio de um logaritmo trigonométrico",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2013-exame-de-escolaridade-matematica--23",
+      "examSourceKey": "ita-2013-exame-de-escolaridade-matematica",
+      "number": 23,
+      "code": "23",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "As raízes de P(m) = am² − 3m − 18 somam 3. Qual raiz m de P faz com que precisamente duas soluções de x³ + mx² + (m + 4)x + 5 = 0 pertençam ao intervalo (−2, 2)?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Duas raízes dentro de um intervalo As raízes de P(m) = am² − 3m − 18 somam 3. Qual raiz m de P faz com que precisamente duas soluções de x³ + mx² + (m + 4)x + 5 = 0 pertençam ao intervalo (−2, 2)?",
+      "answer": "m = 6.",
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2013.pdf",
+      "metadata": {
+        "originalNumber": 23,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "cd4a67ec86a502a2dd241068a438321c05fc0cec018aa9f5829692f00ace56ad",
+            "skill": "Duas raízes dentro de um intervalo"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A soma 3/a = 3 dá a = 1, e as raízes são 6 e −3. A cúbica fatora como (x + 1)(x² + (m − 1)x + 5). Para m = 6 somam-se a −1 as raízes (−5 ± √5)/2, das quais só a maior está no intervalo. Para m = −3 o fator quadrático não tem raiz real."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Duas raízes dentro de um intervalo",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2013-exame-de-escolaridade-matematica--24",
+      "examSourceKey": "ita-2013-exame-de-escolaridade-matematica",
+      "number": 24,
+      "code": "24",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um tetraedro regular tem cada face pintada com uma única cor. Quantas pinturas se distinguem por rotações ao usar quatro cores distintas para pintar suas quatro faces?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Pinturas de um tetraedro Um tetraedro regular tem cada face pintada com uma única cor. Quantas pinturas se distinguem por rotações ao usar quatro cores distintas para pintar suas quatro faces?",
+      "answer": "2 quando as quatro cores são usadas. Se as quatro forem apenas uma paleta, permitindo repetições e cores ausentes, são 36.",
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2013.pdf",
+      "metadata": {
+        "originalNumber": 24,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "72c10fe17ada2c04471443ee2c3745592db89c66407783b67a134327e61cba4e",
+            "skill": "Pinturas de um tetraedro"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Com quatro cores presentes, as 4! atribuições se agrupam em órbitas de tamanho 12, o número de rotações do tetraedro, dando 2. Uma vez fixada uma face, elas correspondem às duas ordens cíclicas possíveis nas outras três."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Se forem admitidas repetições, a média de pinturas fixas pelas rotações é [4⁴ + 8·4² + 3·4²]/12 = 36: há oito rotações de ordem 3 e três meias-voltas. Essa segunda contagem explicita a diferença entre usar todas as cores e apenas disponibilizá-las."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Pinturas de um tetraedro",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2013-exame-de-escolaridade-matematica--25",
+      "examSourceKey": "ita-2013-exame-de-escolaridade-matematica",
+      "number": 25,
+      "code": "25",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere as duas condições simultâneas x² − x = α e x − x³ = β, com parâmetros reais."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Para que pares de parâmetros o sistema tem soluções e elas são reais?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Para cada β encontrado, determine todas as raízes de x − x³ = β."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Compatibilidade de uma quadrática e uma cúbica Considere as duas condições simultâneas x² − x = α e x − x³ = β, com parâmetros reais. Para que pares de parâmetros o sistema tem soluções e elas são reais? Para cada β encontrado, determine todas as raízes de x − x³ = β.",
+      "answer": "a) (α, β) = (t² − t, t − t³), t real. Equivalentemente, α ≥ −1/4 e β = −α(3 ± √(1 + 4α))/2. b) Veja as raízes parametrizadas abaixo.",
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2013.pdf",
+      "metadata": {
+        "originalNumber": 25,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "6079c60a9758d6d4263b1dfaf9dc85b74f387f311f132f15163e8d292f0ccade",
+            "skill": "Compatibilidade de uma quadrática e uma cúbica"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [],
+      "aliases": [],
+      "solution": {
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Tome t como raiz comum real. A primeira equação dá t = (1 ± √(1 + 4α))/2 e exige α ≥ −1/4. A segunda pode ser escrita β = −α(t + 1). Para α ≠ 0 isso fixa t real. Se α = 0, β = 0 e as soluções comuns são 0 e 1."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Com β = t − t³, o polinômio x³ − x + β fatora como (x − t)(x² + tx + t² − 1). As raízes são t e (−t ± √(4 − 3t²))/2. No domínio real, as duas últimas só entram quando |t| ≤ 2/√3."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "title": "Compatibilidade de uma quadrática e uma cúbica",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2013-exame-de-escolaridade-matematica--26",
+      "examSourceKey": "ita-2013-exame-de-escolaridade-matematica",
+      "number": 26,
+      "code": "26",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para 0 ≤ α < π/2, analise e resolva o sistema x sen α + 3y cos α = a e x cos α + y sen α = b. Distinga solução única, infinitas soluções e inexistência."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Sistema trigonométrico de duas equações Para 0 ≤ α < π/2, analise e resolva o sistema x sen α + 3y cos α = a e x cos α + y sen α = b. Distinga solução única, infinitas soluções e inexistência.",
+      "answer": "Se α ≠ π/3, solução única. Para α = π/3 há infinitas soluções se a = √3 b, e nenhuma em caso contrário.",
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2013.pdf",
+      "metadata": {
+        "originalNumber": 26,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "f32761023f38ee41f252b048f9eb197fc76d68c77ef0860a135adeb29c8915d1",
+            "skill": "Sistema trigonométrico de duas equações"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O determinante é Δ = sen²α − 3cos²α. Se Δ ≠ 0, x = (a sen α − 3b cos α)/Δ e y = (b sen α − a cos α)/Δ."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A única singularidade no intervalo é α = π/3. A primeira linha é então √3 vezes a segunda. Se os termos independentes obedecerem à mesma proporção, todas as soluções são (2b − √3t, t), t real. Caso contrário há contradição."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Sistema trigonométrico de duas equações",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2013-exame-de-escolaridade-matematica--27",
+      "examSourceKey": "ita-2013-exame-de-escolaridade-matematica",
+      "number": 27,
+      "code": "27",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Determine todos os pares agudos (α, β) tais que (tan α + cot β)cos α sen β − 2cos²(α − β) = −1 e √3 sen(α + β) + cos(α + β) = √3."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Determinação de dois ângulos agudos Determine todos os pares agudos (α, β) tais que (tan α + cot β)cos α sen β − 2cos²(α − β) = −1 e √3 sen(α + β) + cos(α + β) = √3.",
+      "answer": "(π/12, π/12) e (π/4, π/4).",
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2013.pdf",
+      "metadata": {
+        "originalNumber": 27,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "15e98b9801de84e9a7c4cd01ba83c79ff3c4f0015df020c8ad7f8aae7a4ebd8e",
+            "skill": "Determinação de dois ângulos agudos"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O primeiro produto expande-se em cos(α − β). Com u = cos(α − β) > 0 obtemos 2u² − u − 1 = 0, exigindo u = 1 e α = β."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na outra igualdade fica 2sen(2α + π/6) = √3. Considerando o intervalo agudo, as duas soluções são 2α + π/6 = π/3 ou 2π/3."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Determinação de dois ângulos agudos",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2013-exame-de-escolaridade-matematica--28",
+      "examSourceKey": "ita-2013-exame-de-escolaridade-matematica",
+      "number": 28,
+      "code": "28",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Calcule a área no primeiro quadrante delimitada por (y − x − 2)(y + x/2 − 2) = 0 e x² − 2x + y² − 8 = 0."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Região limitada por um círculo e duas retas Calcule a área no primeiro quadrante delimitada por (y − x − 2)(y + x/2 − 2) = 0 e x² − 2x + y² − 8 = 0.",
+      "answer": "9π/4 − 3/2.",
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2013.pdf",
+      "metadata": {
+        "originalNumber": 28,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "57833417617dd6d630dd2e2e3f4e0bc9416e01fdbc1f4ef0267037fa8a2357fe",
+            "skill": "Região limitada por um círculo e duas retas"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [],
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As retas se encontram em (0, 2). Cortam o círculo de centro (1, 0) e raio 3, no primeiro quadrante, nos pontos (1, 3) e (4, 0). Esses raios formam um quarto de volta."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O triângulo formado pelas duas retas e a corda tem área 3. Some o segmento circular de área 9π/4 − 9/2 para obter a região."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Região limitada por um círculo e duas retas",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2013-exame-de-escolaridade-matematica--29",
+      "examSourceKey": "ita-2013-exame-de-escolaridade-matematica",
+      "number": 29,
+      "code": "29",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A partir de C, a altura, a bissetriz e a mediana dividem o ângulo interno de ABC em quatro ângulos iguais. Seja ℓ o lado AB."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Expresse o comprimento da mediana em função de ℓ."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule os três ângulos internos."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Três linhas especiais em um triângulo A partir de C, a altura, a bissetriz e a mediana dividem o ângulo interno de ABC em quatro ângulos iguais. Seja ℓ o lado AB. Expresse o comprimento da mediana em função de ℓ. Calcule os três ângulos internos.",
+      "answer": "a) ℓ/2. b) C = 90°; A e B medem 67,5° e 22,5°, em qualquer ordem.",
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2013.pdf",
+      "metadata": {
+        "originalNumber": 29,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "2375494d625bd6bbbf26ac10f8af003b76912046e032ac8d34abceac0bc8d162",
+            "skill": "Três linhas especiais em um triângulo"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [],
+      "aliases": [],
+      "solution": {
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Seja θ um quarto do ângulo em C. Disponha a altura vertical, situada entre CA e a bissetriz (o espelhamento troca A e B). Com altura h, as abscissas dos extremos da base relativas ao pé são −h tan θ e h tan 3θ. A abscissa do ponto médio é h tan 2θ. Logo tan 3θ − tan θ = 2tan 2θ. Com t = tan θ, as fórmulas do dobro e triplo reduzem a (t² − 2t − 1)(t² + 2t − 1) = 0. No intervalo 0 < 3θ < π/2, t = √2 − 1, isto é, θ = π/8. O triângulo é retângulo em C; a mediana à hipotenusa mede ℓ/2."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Os extremos da base fazem ângulos de 90° − θ e 90° − 3θ com os lados. Para θ = 22,5°, os valores são 67,5° e 22,5°, além do reto em C."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "title": "Três linhas especiais em um triângulo",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2013-exame-de-escolaridade-matematica--30",
+      "examSourceKey": "ita-2013-exame-de-escolaridade-matematica",
+      "number": 30,
+      "code": "30",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "As arestas AB, AD e AE de um paralelepípedo retangular formam uma PA de medidas distintas cuja soma é 12 cm. O ponto F está acima de B e a pirâmide ABCF tem volume 10 cm³."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Determine as arestas."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule volume e área total do bloco."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Bloco determinado por uma pirâmide As arestas AB, AD e AE de um paralelepípedo retangular formam uma PA de medidas distintas cuja soma é 12 cm. O ponto F está acima de B e a pirâmide ABCF tem volume 10 cm³. Determine as arestas. Calcule volume e área total do bloco.",
+      "answer": "a) 3, 4 e 5 cm; a primeira e a última podem trocar de posição. b) 60 cm³ e 94 cm².",
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2013.pdf",
+      "metadata": {
+        "originalNumber": 30,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "wording": "Formulação do Atlas a partir dos dados do problema original.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "710557e62dd07618ede7baa72abbe653a0a137c819508c1cfa3c1848b94f0a66",
+            "skill": "Bloco determinado por uma pirâmide"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "choices": [],
+      "aliases": [],
+      "solution": {
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Escreva-as 4 − d, 4 e 4 + d. A base triangular ABC é metade da base do bloco; a pirâmide ocupa um sexto do bloco. Logo 4(16 − d²) = 60 e d² = 1."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O produto 3·4·5 dá 60. As três áreas diferentes de face são 12, 15 e 20, duplicadas para totalizar 94."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "title": "Bloco determinado por uma pirâmide",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

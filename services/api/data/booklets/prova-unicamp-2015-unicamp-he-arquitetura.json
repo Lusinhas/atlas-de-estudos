@@ -1,0 +1,298 @@
+{
+  "exam": {
+    "sourceKey": "prova-unicamp-2015-unicamp-he-arquitetura",
+    "institutionSlug": "unicamp",
+    "year": 2015,
+    "phase": "Habilidades específicas",
+    "booklet": "Arquitetura",
+    "kind": "vestibular",
+    "title": "Unicamp · 2015 · Habilidades específicas · Arquitetura",
+    "sourceUrl": "https://www.comvest.unicamp.br/vest2015/F2/provas/he/arquitetura2015.pdf",
+    "answerUrl": null,
+    "questionCount": 4,
+    "metadata": {
+      "group": "cadernos",
+      "bookId": "2015-unicamp-he-arquitetura",
+      "label": "Habilidades específicas · Arquitetura",
+      "aliases": [],
+      "wholeOnly": false,
+      "officialArchive": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2015/1a-fase-2a-fase-habilidades-especificas/",
+      "pageCount": 8,
+      "totalOriginal": 4,
+      "coverage": "Todas as propostas deste documento específico. As opções de escolha e a numeração impressa estão indicadas em cada atividade.",
+      "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2015/",
+      "questionCount": 4
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "prova-unicamp-2015-unicamp-he-arquitetura--1",
+      "examSourceKey": "prova-unicamp-2015-unicamp-he-arquitetura",
+      "number": 1,
+      "code": "1.1",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Traduza as regiões e linhas da composição da figura em volumes conforme as cotas do caderno. Mostre frente, lateral direita e topo em isométrica em grafite."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, páginas 1–2."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Da composição de Mondrian aos volumes Traduza as regiões e linhas da composição da figura em volumes conforme as cotas do caderno. Mostre frente, lateral direita e topo em isométrica em grafite.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/vest2015/F2/provas/he/arquitetura2015.pdf",
+      "page": 1,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2015/",
+        "originalLabel": "1.1",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "1–2",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Da composição de Mondrian aos volumes",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As barras pretas de seção quadrada e o prisma A começam a 2 cm e terminam a 3 cm. O amarelo B sobe do chão até 4,5 cm. O azul C tem dois terços dessa altura, ou 3 cm. As áreas brancas ficam no chão. Desenhe primeiro essa malha com as bases nas posições da planta. Só então assente a face plana do semicilindro vermelho D a 3 cm, junto à face superior da estrutura. O azul e o preto chegam à mesma cota por motivos diferentes, e isso tem de aparecer no desenho."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2015-unicamp-he-arquitetura--2",
+      "examSourceKey": "prova-unicamp-2015-unicamp-he-arquitetura",
+      "number": 2,
+      "code": "1.2",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "As figuras identificam os vértices A a E de uma adaptação da escultura Apótema — Do quadrado ao cubo. Reconstrua a posição indicada pela épura e desenhe a isométrica com A voltado para o observador. Use as duas envolventes cúbicas de 4 cm."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, páginas 3–5."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "A escultura depois de uma rotação As figuras identificam os vértices A a E de uma adaptação da escultura Apótema — Do quadrado ao cubo. Reconstrua a posição indicada pela épura e desenhe a isométrica com A voltado para o observador. Use as duas envolventes cúbicas de 4 cm.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/vest2015/F2/provas/he/arquitetura2015.pdf",
+      "page": 3,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2015/",
+        "originalLabel": "1.2",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "3–5",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A escultura depois de uma rotação",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Reconstrua um vértice por vez. A vista horizontal fornece duas coordenadas, a vertical fornece a altura. A coordenada comum impede trocar dois vértices na transferência. Marque A a E antes de unir as arestas indicadas no modelo original. Oriente o conjunto inteiro até que A seja o mais próximo, sem alterar as distâncias. As duas caixas de 4 cm conferem a escala e evitam deformar a escultura ao girá-la."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2015-unicamp-he-arquitetura--3",
+      "examSourceKey": "prova-unicamp-2015-unicamp-he-arquitetura",
+      "number": 3,
+      "code": "2",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A partir da reflexão de Ermínia Maricato, represente uma única imagem de cidade brasileira que sua memória evoca. Ocupe a folha A3 inteira e use exclusivamente lápis de cor."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Uma memória da cidade brasileira A partir da reflexão de Ermínia Maricato, represente uma única imagem de cidade brasileira que sua memória evoca. Ocupe a folha A3 inteira e use exclusivamente lápis de cor.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/vest2015/F2/provas/he/arquitetura2015.pdf",
+      "page": 6,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2015/",
+        "originalLabel": "2",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Uma memória da cidade brasileira",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma parada de ônibus pode servir de ponto de observação. No mesmo campo visual aparecem edifícios altos e uma viela cujo escoamento de água forma uma poça junto à fila. Faça as sombras dos passageiros e dos edifícios obedecerem à mesma hora do dia. A continuidade do espaço permite discutir uma desigualdade da vida urbana sem dividir a folha em dois cartazes isolados."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2015-unicamp-he-arquitetura--4",
+      "examSourceKey": "prova-unicamp-2015-unicamp-he-arquitetura",
+      "number": 4,
+      "code": "3",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Posicione o recorte da casa de Seven A.M. fornecido pela banca no A3 e complete casa e cidade em grafite. Trate a relação entre presença humana e civilização sem desenhar pessoas."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, páginas 7–8."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Prolongar uma casa de Hopper Posicione o recorte da casa de Seven A.M. fornecido pela banca no A3 e complete casa e cidade em grafite. Trate a relação entre presença humana e civilização sem desenhar pessoas.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/vest2015/F2/provas/he/arquitetura2015.pdf",
+      "page": 7,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2015/",
+        "originalLabel": "3",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "7–8",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Prolongar uma casa de Hopper",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Fixe o recorte ligeiramente fora do centro. Prolongue beiral e rodapé na direção já marcada e faça a calçada avançar para o primeiro plano. Uma luz acesa, vitrines e marcas de uso numa porta podem sugerir moradores ausentes. Reserve as áreas claras do papel para a luz que já incide na fachada. As sombras novas devem concordar com o fragmento colado."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

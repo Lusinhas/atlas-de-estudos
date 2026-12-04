@@ -1,0 +1,804 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2026-exame-discursivo-fisica",
+    "institutionSlug": "uerj",
+    "year": 2026,
+    "phase": "2ª fase",
+    "booklet": "Física",
+    "title": "UERJ 2026 · Exame Discursivo · Física",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/Fisica.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Fisica.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+      "questionCount": 10,
+      "coverage": "Todas as dez questões numeradas do caderno, com redação independente, grandezas e condições físicas preservadas e resoluções do Atlas conferidas com o padrão da UERJ.",
+      "existingQuestionLinks": {
+        "previousExamSourceKey": "treino-ext--uerj-2026-2-fase",
+        "questions": [
+          "uerj-2026-discursivo-fisica-02",
+          "uerj-2026-discursivo-fisica-07",
+          "uerj-2026-discursivo-fisica-09"
+        ],
+        "preserve": "Apenas o vínculo da questão com o caderno de Física é atualizado."
+      },
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2026-discursivo-fisica-01",
+      "examSourceKey": "uerj-2026-exame-discursivo-fisica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma amostra de 500 g funde a 150 °C e entra em ebulição a 450 °C. Na curva de aquecimento, a fase inteiramente líquida vai da marca de 40.000 cal à de 160.000 cal. O patamar de vaporização se estende de 160.000 cal até 520.000 cal. Determine o calor específico na fase líquida e o calor latente de vaporização."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Calor sensível e mudança de fase Uma amostra de 500 g funde a 150 °C e entra em ebulição a 450 °C. Na curva de aquecimento, a fase inteiramente líquida vai da marca de 40.000 cal à de 160.000 cal. O patamar de vaporização se estende de 160.000 cal até 520.000 cal. Determine o calor específico na fase líquida e o calor latente de vaporização.",
+      "answer": "\\(0{,}8\\,\\mathrm{cal/(g\\,°C)}\\) e \\(720\\,\\mathrm{cal/g}\\).",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/Fisica.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "Calor sensível e mudança de fase",
+        "institution": "UERJ",
+        "edition": 2026,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+        "originalNumber": 1,
+        "sourcePage": 4,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No trecho líquido, \\(Q=160\\,000-40\\,000=120\\,000\\) cal e \\(\\Delta T=450-150=300\\,°C\\). Logo \\(c=Q/(m\\Delta T)=120\\,000/(500\\cdot300)=0{,}8\\,\\mathrm{cal/(g\\,°C)}\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Durante a vaporização, a temperatura permanece constante e a energia absorvida é \\(520\\,000-160\\,000=360\\,000\\) cal. Dividindo pela massa, obtém-se \\(L=720\\,\\mathrm{cal/g}\\)."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Calor sensível e mudança de fase",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-discursivo-fisica-02",
+      "examSourceKey": "uerj-2026-exame-discursivo-fisica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Em um trecho monitorado de uma rodovia, cuja velocidade média máxima permitida é de 90 km/h, duas cabines registram o intervalo de tempo de entrada e saída de veículos, conforme a ilustração.",
+          "role": "body"
+        },
+        {
+          "type": "figure",
+          "asset": {
+            "key": "media/717fb67a343b7f900d3a8b75.webp",
+            "alt": "Duas cabines registram a passagem de um automóvel no sentido indicado."
+          },
+          "layout": "wide"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sabe-se que um condutor percorreu a primeira metade do trecho com velocidade média de 140 km/h e a segunda metade com velocidade média de 56 km/h.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Determine, em km/h, a velocidade média desse condutor no trecho monitorado, desprezando as dimensões do carro. Indique, ainda, se ele irá ou não ser multado, justificando sua resposta.",
+          "role": "body"
+        },
+        {
+          "type": "figure",
+          "asset": {
+            "key": "media/a7cca66cde5841c805fbc8a5.webp",
+            "alt": "O carro percorre a rodovia da cabine I até a cabine II, no sentido indicado pela seta.",
+            "caption": "Trecho monitorado da rodovia · UERJ 2026"
+          },
+          "layout": "wide"
+        }
+      ],
+      "context": null,
+      "searchText": null,
+      "answer": null,
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/Fisica.pdf#page=5",
+      "page": null,
+      "metadata": {
+        "group": "treino",
+        "external": true,
+        "sourceLabel": "UERJ 2026",
+        "phaseLabel": "2ª fase · Física",
+        "method": "Os trechos têm a mesma distância, mas levam tempos diferentes. Escreva \\(v_{\\mathrm m}=\\frac{2d}{d/v_1+d/v_2}\\) e aplique o limite à média de todo o percurso.",
+        "figure": {
+          "src": "/figuras-treinos/uerj-2026-cabines.webp",
+          "alt": "O carro percorre a rodovia da cabine I até a cabine II, no sentido indicado pela seta.",
+          "caption": "Trecho monitorado da rodovia · UERJ 2026"
+        },
+        "originalSource": "https://www.vestibular.uerj.br/anexos/263/padroes/Fisica.pdf#page=1",
+        "alias": "uerj-2026-discursivo-fisica-02"
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": null,
+        "steps": [],
+        "why": "Imagine duas metades de 280 km cada. A primeira levaria 280 ÷ 140 = 2 h, e a segunda, 280 ÷ 56 = 5 h. A distância total de 560 km, dividida pelas 7 h, dá 80 km/h. Qualquer outro comprimento igual para as duas metades produz a mesma média. O motorista fica abaixo do limite de 90 km/h.",
+        "parts": [],
+        "sourceProvider": null,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Fisica.pdf#page=1",
+        "sourcePage": null,
+        "author": "Atlas",
+        "kind": "editorial"
+      },
+      "external": true
+    },
+    {
+      "sourceKey": "uerj-2026-discursivo-fisica-03",
+      "examSourceKey": "uerj-2026-exame-discursivo-fisica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um espelho esférico côncavo com raio de curvatura de 20 cm deve projetar a imagem real de uma pequena fonte sobre um anteparo a 90 cm do vértice. A que distância do vértice deve ficar a fonte?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Posição de uma fonte diante de um espelho Um espelho esférico côncavo com raio de curvatura de 20 cm deve projetar a imagem real de uma pequena fonte sobre um anteparo a 90 cm do vértice. A que distância do vértice deve ficar a fonte?",
+      "answer": "11,25 cm à frente do espelho.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/Fisica.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "Posição de uma fonte diante de um espelho",
+        "institution": "UERJ",
+        "edition": 2026,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+        "originalNumber": 3,
+        "sourcePage": 6,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No modelo de espelho esférico, \\(f=R/2=10\\) cm e a imagem real tem distância positiva de 90 cm."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A equação dos pontos conjugados fornece \\(1/p=1/10-1/90=8/90\\); portanto \\(p=90/8=11{,}25\\) cm."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Posição de uma fonte diante de um espelho",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-discursivo-fisica-04",
+      "examSourceKey": "uerj-2026-exame-discursivo-fisica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um carrinho parte do repouso em A, a 7 m de altura, e chega a B a 2 m de altura, sem dissipação de energia. Use aceleração da gravidade de 10 m/s². Com que rapidez chega a B?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Rapidez e perda de altura Um carrinho parte do repouso em A, a 7 m de altura, e chega a B a 2 m de altura, sem dissipação de energia. Use aceleração da gravidade de 10 m/s². Com que rapidez chega a B?",
+      "answer": "10 m/s.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/Fisica.pdf",
+      "page": 7,
+      "metadata": {
+        "topic": "Rapidez e perda de altura",
+        "institution": "UERJ",
+        "edition": 2026,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+        "originalNumber": 4,
+        "sourcePage": 7,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os dois níveis de altura são medidos em relação à mesma referência. A queda de energia potencial é \\(mg(7-2)\\) e corresponde ao ganho de energia cinética."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Igualando a \\(mv^2/2\\) e cancelando a massa, temos \\(v=\\sqrt{2\\cdot10\\cdot5}=10\\,\\mathrm{m/s}\\)."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Rapidez e perda de altura",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-discursivo-fisica-05",
+      "examSourceKey": "uerj-2026-exame-discursivo-fisica",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em um modelo circular, um satélite Galileo percorre uma órbita de raio 33.600 km com rapidez constante de 4 km/s. Use π = 3. Quantas horas leva uma volta completa?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Período de um satélite Em um modelo circular, um satélite Galileo percorre uma órbita de raio 33.600 km com rapidez constante de 4 km/s. Use π = 3. Quantas horas leva uma volta completa?",
+      "answer": "14 h.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/Fisica.pdf",
+      "page": 8,
+      "metadata": {
+        "topic": "Período de um satélite",
+        "institution": "UERJ",
+        "edition": 2026,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+        "originalNumber": 5,
+        "sourcePage": 8,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A distância percorrida em uma volta é \\(2\\pi r=2\\cdot3\\cdot33\\,600=201\\,600\\) km."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A 4 km por segundo, o percurso leva 50.400 s. Dividir por 3.600 s/h fornece 14 h."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Período de um satélite",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-discursivo-fisica-06",
+      "examSourceKey": "uerj-2026-exame-discursivo-fisica",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em uma prensa tradicional, uma alavanca horizontal e homogênea de 2,0 m e 30 kg gira em torno de um apoio em uma extremidade. Uma pessoa de 60 kg aplica seu peso na extremidade oposta. A 0,5 m do apoio, a tração vertical do tipiti produz sobre a barra um momento contrário aos momentos desses dois pesos. No equilíbrio, sem atrito e com g = 10 m/s², qual é o módulo dessa tração?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Momento de forças em uma prensa Em uma prensa tradicional, uma alavanca horizontal e homogênea de 2,0 m e 30 kg gira em torno de um apoio em uma extremidade. Uma pessoa de 60 kg aplica seu peso na extremidade oposta. A 0,5 m do apoio, a tração vertical do tipiti produz sobre a barra um momento contrário aos momentos desses dois pesos. No equilíbrio, sem atrito e com g = 10 m/s², qual é o módulo dessa tração?",
+      "answer": "3.000 N.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/Fisica.pdf",
+      "page": 9,
+      "metadata": {
+        "topic": "Momento de forças em uma prensa",
+        "institution": "UERJ",
+        "edition": 2026,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+        "originalNumber": 6,
+        "sourcePage": 9,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O peso da pessoa vale 600 N e atua com braço de 2 m. O da barra vale 300 N e atua em seu centro, a 1 m do apoio. Tomar momentos em torno do apoio elimina a força de reação nesse ponto."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O equilíbrio exige \\(T\\cdot0{,}5=600\\cdot2+300\\cdot1=1500\\,\\mathrm{N\\,m}\\). Portanto \\(T=3000\\,\\mathrm N\\)."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Momento de forças em uma prensa",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-discursivo-fisica-07",
+      "examSourceKey": "uerj-2026-exame-discursivo-fisica",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Considere que, na manobra feita, a atleta desliza com um skate em um bloco retangular liso de 1,8 m de altura paralelo ao solo, lançando-se horizontalmente com velocidade de 14,4 km/h após sair do bloco.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Calcule, em metros, o alcance horizontal da atleta ao atingir o solo, desprezando a resistência do ar e considerando que a aceleração da gravidade local é de 10 m/s[sup]2[/sup].",
+          "role": "body"
+        },
+        {
+          "type": "figure",
+          "asset": {
+            "key": "media/ba21952fc0384bca6dc82925.webp",
+            "alt": "A skatista realiza uma manobra sobre um obstáculo na pista.",
+            "caption": "Rayssa Leal em uma manobra de skate · UERJ 2026"
+          },
+          "layout": "wide"
+        }
+      ],
+      "context": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Rayssa Leal é campeã mundial em Roma"
+        },
+        {
+          "type": "paragraph",
+          "text": "Medalha de bronze nos Jogos Olímpicos de Paris, a brasileira foi o destaque da final do feminino de skate street. Com uma manobra insana, conquistou o título do Campeonato Mundial de Skate, em Roma, na Itália.",
+          "role": "body"
+        },
+        {
+          "type": "figure",
+          "asset": {
+            "key": "media/1c8fe0859dfd5e44428d7f30.webp",
+            "alt": "Rayssa Leal executando uma manobra de skate."
+          },
+          "layout": "wide"
+        },
+        {
+          "type": "source",
+          "text": "Adaptado de espn.com.br, 14/09/2024."
+        }
+      ],
+      "searchText": null,
+      "answer": null,
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/Fisica.pdf#page=10",
+      "page": null,
+      "metadata": {
+        "group": "treino",
+        "external": true,
+        "sourceLabel": "UERJ 2026",
+        "phaseLabel": "2ª fase · Física",
+        "method": "A partida é horizontal. No eixo vertical, descubra o tempo por \\(h=\\frac{gt^2}{2}\\). No horizontal, use \\(x=v_xt\\) com a velocidade em metros por segundo.",
+        "figure": {
+          "src": "/figuras-treinos/uerj-2026-skate.webp",
+          "alt": "A skatista realiza uma manobra sobre um obstáculo na pista.",
+          "caption": "Rayssa Leal em uma manobra de skate · UERJ 2026"
+        },
+        "originalSource": "https://www.vestibular.uerj.br/anexos/263/padroes/Fisica.pdf#page=2",
+        "alias": "uerj-2026-discursivo-fisica-07"
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": null,
+        "steps": [],
+        "why": "A altura informa o tempo no ar. Como a velocidade vertical começa em zero, 1,8 = 5t² e a queda dura 0,6 s. Na horizontal, a velocidade permanece em 14,4 ÷ 3,6 = 4 m/s. Durante os mesmos 0,6 s, a atleta percorre 4 × 0,6 = 2,4 m.",
+        "parts": [],
+        "sourceProvider": null,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Fisica.pdf#page=2",
+        "sourcePage": null,
+        "author": "Atlas",
+        "kind": "editorial"
+      },
+      "external": true
+    },
+    {
+      "sourceKey": "uerj-2026-discursivo-fisica-08",
+      "examSourceKey": "uerj-2026-exame-discursivo-fisica",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Entre placas horizontais, a superior positiva e a inferior negativa, uma gota de óleo permanece em repouso sob ação apenas da gravidade e da força elétrica. A massa da gota é \\(12{,}8\\times10^{-15}\\) kg, o campo uniforme tem módulo \\(2{,}0\\times10^5\\) N/C, a gravidade é 10 m/s² e a carga elementar vale \\(1{,}6\\times10^{-19}\\) C. Determine a direção e o sentido do campo e o número de elétrons em excesso correspondente à carga da gota."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Equilíbrio de uma gotícula carregada Entre placas horizontais, a superior positiva e a inferior negativa, uma gota de óleo permanece em repouso sob ação apenas da gravidade e da força elétrica. A massa da gota é \\(12{,}8\\times10^{-15}\\) kg, o campo uniforme tem módulo \\(2{,}0\\times10^5\\) N/C, a gravidade é 10 m/s² e a carga elementar vale \\(1{,}6\\times10^{-19}\\) C. Determine a direção e o sentido do campo e o número de elétrons em excesso correspondente à carga da gota.",
+      "answer": "Campo vertical para baixo; quatro elétrons em excesso.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/Fisica.pdf",
+      "page": 11,
+      "metadata": {
+        "topic": "Equilíbrio de uma gotícula carregada",
+        "institution": "UERJ",
+        "edition": 2026,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+        "originalNumber": 8,
+        "sourcePage": 11,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O campo aponta da placa positiva para a negativa. Para equilibrar o peso, a força elétrica precisa apontar para cima, logo a carga líquida é negativa."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em módulo, \\(|q|=mg/E=6{,}4\\times10^{-19}\\) C. Dividindo pelo módulo da carga do elétron, obtemos \\(n=4\\). Essa contagem é do excesso que produz a carga líquida."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Equilíbrio de uma gotícula carregada",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-discursivo-fisica-09",
+      "examSourceKey": "uerj-2026-exame-discursivo-fisica",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Considere os seguintes dados:",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "• tempo para um sinal de rádio emitido pela Voyager 1 chegar à Terra = 24 horas;",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "• Unidade Astronômica (UA) = 1,5 × 10[sup]8[/sup] km;",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "• velocidade da luz = 3,0 × 10[sup]5[/sup] km/s.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Indique, em UA, a distância da nave espacial em relação à Terra.",
+          "role": "body"
+        },
+        {
+          "type": "figure",
+          "asset": {
+            "key": "media/d8e7044e0bbabcb48acd5da2.webp",
+            "alt": "Ilustração da sonda Voyager 1 no espaço.",
+            "caption": "Sonda Voyager 1 · UERJ 2026"
+          },
+          "layout": "wide"
+        }
+      ],
+      "context": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "O que é a Voyager 1?"
+        },
+        {
+          "type": "paragraph",
+          "text": "A Voyager 1 da NASA foi a primeira nave espacial a cruzar a heliosfera para explorar o sistema solar. Lançada em 1977 para voar por Júpiter e Saturno, a nave cruzou o espaço interestelar em agosto de 2012 e continua coletando dados, tornando-se o objeto mais distante da Terra construído pela humanidade.",
+          "role": "body"
+        },
+        {
+          "type": "figure",
+          "asset": {
+            "key": "media/ef494a71b646b96fe5594d4c.webp",
+            "alt": "Representação da sonda Voyager 1."
+          },
+          "layout": "wide"
+        },
+        {
+          "type": "source",
+          "text": "Adaptado de science.nasa.gov."
+        }
+      ],
+      "searchText": null,
+      "answer": null,
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/Fisica.pdf#page=12",
+      "page": null,
+      "metadata": {
+        "group": "treino",
+        "external": true,
+        "sourceLabel": "UERJ 2026",
+        "phaseLabel": "2ª fase · Física",
+        "method": "A luz percorre \\(d=c\\Delta t\\). Converta as horas em segundos antes de multiplicar. Para expressar o resultado em unidades astronômicas, divida pela distância que corresponde a uma delas.",
+        "figure": {
+          "src": "/figuras-treinos/uerj-2026-voyager.webp",
+          "alt": "Ilustração da sonda Voyager 1 no espaço.",
+          "caption": "Sonda Voyager 1 · UERJ 2026"
+        },
+        "originalSource": "https://www.vestibular.uerj.br/anexos/263/padroes/Fisica.pdf#page=2",
+        "alias": "uerj-2026-discursivo-fisica-09"
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": null,
+        "steps": [],
+        "why": "Um dia tem 24 × 3 600 = 86 400 segundos. Multiplicando esse tempo pela velocidade do sinal, a distância é 25 920 000 000 km. Para expressá-la em unidades astronômicas, divida por 150 000 000. O resultado é 172,8 UA.",
+        "parts": [],
+        "sourceProvider": null,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Fisica.pdf#page=2",
+        "sourcePage": null,
+        "author": "Atlas",
+        "kind": "editorial"
+      },
+      "external": true
+    },
+    {
+      "sourceKey": "uerj-2026-discursivo-fisica-10",
+      "examSourceKey": "uerj-2026-exame-discursivo-fisica",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um pistão realiza 108 J de trabalho sobre 0,02 mol de um gás ideal monoatômico, inicialmente a 300 K. A compressão ocorre sem troca de calor. Use \\(R=8{,}0\\,\\mathrm{J/(mol\\,K)}\\). Determine a temperatura final."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Compressão adiabática e energia interna Um pistão realiza 108 J de trabalho sobre 0,02 mol de um gás ideal monoatômico, inicialmente a 300 K. A compressão ocorre sem troca de calor. Use \\(R=8{,}0\\,\\mathrm{J/(mol\\,K)}\\). Determine a temperatura final.",
+      "answer": "750 K.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/Fisica.pdf",
+      "page": 13,
+      "metadata": {
+        "topic": "Compressão adiabática e energia interna",
+        "institution": "UERJ",
+        "edition": 2026,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+        "originalNumber": 10,
+        "sourcePage": 13,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O trabalho realizado sobre o gás aumenta sua energia interna em 108 J porque não há calor trocado. Para um gás ideal monoatômico, \\(\\Delta U=(3/2)nR\\Delta T\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A capacidade \\((3/2)nR\\) vale 0,24 J/K. Assim, \\(\\Delta T=108/0{,}24=450\\) K e \\(T_f=300+450=750\\) K."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Compressão adiabática e energia interna",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

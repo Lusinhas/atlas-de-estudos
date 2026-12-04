@@ -1,0 +1,783 @@
+{
+  "exam": {
+    "sourceKey": "ufpr-2018-segunda-fase-matematica",
+    "institutionSlug": "ufpr",
+    "year": 2018,
+    "phase": "2ª fase",
+    "booklet": "Matemática",
+    "title": "UFPR 2018 · 2ª fase · Matemática",
+    "kind": "vestibular",
+    "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/015-matematica.pdf",
+    "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=333&prova=9",
+    "questionCount": 7,
+    "metadata": {
+      "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/",
+      "questionCount": 7,
+      "originalSourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/015-matematica.pdf",
+      "verifiedMirrorUrl": null,
+      "coverage": "Caderno completo de Matemática. As figuras necessárias estão descritas no enunciado.",
+      "totalOriginal": 7
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "ufpr-2018-segunda-fase-matematica--1",
+      "examSourceKey": "ufpr-2018-segunda-fase-matematica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma tripla de inteiros positivos (a, b, c), com c o maior, é pitagórica quando a² + b² = c²."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O trio (20, 21, 29) satisfaz a condição?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Demonstre que (n, n + 3, n + 5) nunca é pitagórica para n inteiro positivo."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Verificação de triplas pitagóricas Uma tripla de inteiros positivos (a, b, c), com c o maior, é pitagórica quando a² + b² = c². O trio (20, 21, 29) satisfaz a condição? Demonstre que (n, n + 3, n + 5) nunca é pitagórica para n inteiro positivo.",
+      "answer": "a) Sim. b) Nenhum inteiro n positivo atende.",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/015-matematica.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 1,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/",
+        "originalSourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/015-matematica.pdf",
+        "verifiedMirrorUrl": null,
+        "wording": "Adaptação do Atlas a partir do caderno do NC/UFPR.",
+        "answerProvenance": "Resolução autoral do Atlas, acompanhada dos critérios oficiais do NC/UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=333&prova=9",
+        "answerPage": 2,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "dificil",
+          "criteria": [
+            "demonstração ou generalização",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Verificação de triplas pitagóricas",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "400 + 441 = 841 = 29²."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A condição fica n² − 4n − 16 = 0, com raízes 2 ± 2√5, ambas irracionais."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2018-segunda-fase-matematica--2",
+      "examSourceKey": "ufpr-2018-segunda-fase-matematica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Modele um silo por um cilindro circular reto de raio 24 m e altura 22 m, coberto por um cone de mesma base e altura 8 m. Use π ≈ 3,1."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Qual é o perímetro da base cilíndrica?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Qual é o volume completo?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Perímetro e capacidade de um silo Modele um silo por um cilindro circular reto de raio 24 m e altura 22 m, coberto por um cone de mesma base e altura 8 m. Use π ≈ 3,1. Qual é o perímetro da base cilíndrica? Qual é o volume completo?",
+      "answer": "a) 148,8 m. b) 44.044,8 m³.",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/015-matematica.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 2,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/",
+        "originalSourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/015-matematica.pdf",
+        "verifiedMirrorUrl": null,
+        "wording": "Adaptação do Atlas a partir do caderno do NC/UFPR.",
+        "answerProvenance": "Resolução autoral do Atlas, acompanhada dos critérios oficiais do NC/UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=333&prova=9",
+        "answerPage": 3,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "dificil",
+          "criteria": ["modelagem com restrições", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Perímetro e capacidade de um silo",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Use 2πr = 48·3,1 = 148,8 m."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Some π·24²·22 e π·24²·8/3. Isso dá 14.208π m³, ou 44.044,8 com o valor indicado de π."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2018-segunda-fase-matematica--3",
+      "examSourceKey": "ufpr-2018-segunda-fase-matematica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma operadora oferece três preços mensais para x GB: ilimitado a R$ 100, intermediário a R$ 28 mais R$ 4,50 por GB e simples a R$ 12 por GB."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Quando o ilimitado é estritamente mais barato que o intermediário?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Defina um plano básico com cobrança fixa e preço por GB que iguale o simples em 3 GB e o intermediário em 8 GB."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Comparação entre planos de dados Uma operadora oferece três preços mensais para x GB: ilimitado a R$ 100, intermediário a R$ 28 mais R$ 4,50 por GB e simples a R$ 12 por GB. Quando o ilimitado é estritamente mais barato que o intermediário? Defina um plano básico com cobrança fixa e preço por GB que iguale o simples em 3 GB e o intermediário em 8 GB.",
+      "answer": "a) Acima de 16 GB. b) R$ 19,20 fixos mais R$ 5,60 por GB.",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/015-matematica.pdf",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 3,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/",
+        "originalSourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/015-matematica.pdf",
+        "verifiedMirrorUrl": null,
+        "wording": "Adaptação do Atlas a partir do caderno do NC/UFPR.",
+        "answerProvenance": "Resolução autoral do Atlas, acompanhada dos critérios oficiais do NC/UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=333&prova=9",
+        "answerPage": 4,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Comparação entre planos de dados",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Resolver 100 < 28 + 4,5x dá x > 16. Em 16 GB os dois preços são iguais."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A reta passa por (3, 36) e (8, 64). O preço variável é (64 − 36)/5 = 5,60 por GB. A parcela fixa é 36 − 3·5,60 = 19,20."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2018-segunda-fase-matematica--4",
+      "examSourceKey": "ufpr-2018-segunda-fase-matematica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Resolva as duas solicitações sobre logaritmos reais."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule log₁₆(1/8) com duas casas decimais."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Resolva log de 2x + 3 na base 1/2 maior ou igual a 1."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Logaritmos com bases distintas Resolva as duas solicitações sobre logaritmos reais. Calcule log₁₆(1/8) com duas casas decimais. Resolva log de 2x + 3 na base 1/2 maior ou igual a 1.",
+      "answer": "a) −0,75. b) (−3/2, −5/4].",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/015-matematica.pdf",
+      "page": 6,
+      "metadata": {
+        "originalNumber": 4,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/",
+        "originalSourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/015-matematica.pdf",
+        "verifiedMirrorUrl": null,
+        "wording": "Adaptação do Atlas a partir do caderno do NC/UFPR.",
+        "answerProvenance": "Resolução autoral do Atlas, acompanhada dos critérios oficiais do NC/UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=333&prova=9",
+        "answerPage": 6,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Logaritmos com bases distintas",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Como 16 = 2⁴ e 1/8 = 2⁻³, o expoente procurado é −3/4."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A função é decrescente. Seu argumento deve satisfazer 0 < 2x + 3 ≤ 1/2. O intervalo resultante é aberto em −3/2 e fechado em −5/4."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2018-segunda-fase-matematica--5",
+      "examSourceKey": "ufpr-2018-segunda-fase-matematica",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere C = {(−2, 2), (−1, 1), (−1, 4), (1, 1), (1, 5)} e Q = {(4, 6), (5, 0), (5, 3), (6, 5), (7, 1)}. Uma reta separa os conjuntos quando nenhum ponto de C fica à direita dela e nenhum de Q fica à esquerda. Pontos na reta são permitidos. A posição é comparada horizontalmente, à mesma ordenada."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A reta y = 2x + 1 faz a separação? Justifique."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Encontre todos os a para os quais y = ax − 3 separa os conjuntos."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Separação linear de dois conjuntos Considere C = {(−2, 2), (−1, 1), (−1, 4), (1, 1), (1, 5)} e Q = {(4, 6), (5, 0), (5, 3), (6, 5), (7, 1)}. Uma reta separa os conjuntos quando nenhum ponto de C fica à direita dela e nenhum de Q fica à esquerda. Pontos na reta são permitidos. A posição é comparada horizontalmente, à mesma ordenada. A reta y = 2x + 1 faz a separação? Justifique. Encontre todos os a para os quais y = ax − 3 separa os conjuntos.",
+      "answer": "a) Não. b) 9/4 ≤ a ≤ 4.",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/015-matematica.pdf",
+      "page": 6,
+      "metadata": {
+        "originalNumber": 5,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/",
+        "originalSourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/015-matematica.pdf",
+        "verifiedMirrorUrl": null,
+        "wording": "Adaptação do Atlas a partir do caderno do NC/UFPR.",
+        "answerProvenance": "Resolução autoral do Atlas, acompanhada dos critérios oficiais do NC/UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=333&prova=9",
+        "answerPage": 7,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Separação linear de dois conjuntos",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Em y = 1 a reta tem x = 0. O ponto (1, 1) de C está à direita, o que impede a separação."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Uma inclinação negativa põe a reta à esquerda de (1, 1), e a horizontal y = −3 não separa os conjuntos. Para a > 0, exige-se ax ≤ y + 3 em C e ax ≥ y + 3 em Q. Em C, o limite superior mais forte é a ≤ 4 por (1, 1). Em Q o maior quociente (y + 3)/x é 9/4 por (4, 6). Os extremos permitem contato."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2018-segunda-fase-matematica--6",
+      "examSourceKey": "ufpr-2018-segunda-fase-matematica",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Oito estabelecimentos cobram, em reais, 10,75; 6,00; 9,50; 11,00; 5,25; 7,00; 10,50 e 8,00 pela mesma jarra de suco."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule média e mediana."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Dois novos estabelecimentos cobram o mesmo preço. Que preço faz a média dos dez cair para R$ 8,45?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Preços de jarras de suco Oito estabelecimentos cobram, em reais, 10,75; 6,00; 9,50; 11,00; 5,25; 7,00; 10,50 e 8,00 pela mesma jarra de suco. Calcule média e mediana. Dois novos estabelecimentos cobram o mesmo preço. Que preço faz a média dos dez cair para R$ 8,45?",
+      "answer": "a) Média R$ 8,50 e mediana R$ 8,75. b) R$ 8,25 em cada estabelecimento novo.",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/015-matematica.pdf",
+      "page": 8,
+      "metadata": {
+        "originalNumber": 6,
+        "sourcePage": 8,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/",
+        "originalSourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/015-matematica.pdf",
+        "verifiedMirrorUrl": null,
+        "wording": "Adaptação do Atlas a partir do caderno do NC/UFPR.",
+        "answerProvenance": "Resolução autoral do Atlas, acompanhada dos critérios oficiais do NC/UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=333&prova=9",
+        "answerPage": 8,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Preços de jarras de suco",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A soma dos preços é 68 reais. Dividindo por oito, a média é 8,50. Em ordem crescente, o quarto e o quinto valores são 8,00 e 9,50; sua média é 8,75."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Os dez preços devem somar 84,50. Os novos somam 16,50 e, sendo iguais, cada um é 8,25."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2018-segunda-fase-matematica--7",
+      "examSourceKey": "ufpr-2018-segunda-fase-matematica",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Trabalhe com ângulos em radianos."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se 0 ≤ α ≤ π/2 e sen α = 0,6, calcule cos α e o determinante de A, cujas linhas são (cos α, 4) e (1, 3)."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Encontre todos os θ tais que det B = 1, para B com linhas (cos θ, sen θ, 0), (1, cos θ, sen θ) e (1, √2, 1)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Funções trigonométricas em determinantes Trabalhe com ângulos em radianos. Se 0 ≤ α ≤ π/2 e sen α = 0,6, calcule cos α e o determinante de A, cujas linhas são (cos α, 4) e (1, 3). Encontre todos os θ tais que det B = 1, para B com linhas (cos θ, sen θ, 0), (1, cos θ, sen θ) e (1, √2, 1).",
+      "answer": "a) cos α = 0,8 e det A = −1,6. b) θ = kπ ou θ = 2kπ ± 3π/4, com k inteiro.",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/015-matematica.pdf",
+      "page": 9,
+      "metadata": {
+        "originalNumber": 7,
+        "sourcePage": 9,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/",
+        "originalSourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/015-matematica.pdf",
+        "verifiedMirrorUrl": null,
+        "wording": "Adaptação do Atlas a partir do caderno do NC/UFPR.",
+        "answerProvenance": "Resolução autoral do Atlas, acompanhada dos critérios oficiais do NC/UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=333&prova=9",
+        "answerPage": 9,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "dificil",
+          "criteria": [
+            "integração de conceitos avançados",
+            "cálculo ou transformação",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Funções trigonométricas em determinantes",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "No primeiro quadrante, cos α = √(1 − 0,6²) = 0,8. O determinante vale 3·0,8 − 4 = −1,6."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A expansão dá cos²θ − √2 cos θ sen θ − sen θ + sen²θ. Impor 1 equivale a sen θ(1 + √2 cos θ) = 0. Assim sen θ = 0 ou cos θ = −1/√2."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,508 @@
+[
+  {
+    "key": "ufu-2023-2-primeira-fase-tipo-1--20",
+    "kind": "question",
+    "number": 20,
+    "parent": "ufu-2023-2-primeira-fase-tipo-1",
+    "url": "https://www.portalselecao.ufu.br/servicos/arquivo_administrativo/download/86877d253ef379074b8e49c9306879de",
+    "evidence": {
+      "status": "verified",
+      "number": 20,
+      "sourceKey": "ufu-2023-2-primeira-fase-tipo-1--20",
+      "documentSha256": "a72d1612feafa99b9477f008c412a88674382f693b315bee06cbe4f6c6cff600",
+      "sourceUrl": "https://www.portalselecao.ufu.br/servicos/arquivo_administrativo/download/86877d253ef379074b8e49c9306879de",
+      "pages": [10],
+      "sourceProvider": "DIRPS / Universidade Federal de Uberlândia",
+      "answerPages": [1],
+      "answerDocumentSha256": "3fa086f97df77d1e3d0725d100fb004b0cf7fac8fb35c46069a9d78e686752de",
+      "answerUrl": "https://www.portalselecao.ufu.br/servicos/arquivo_administrativo/download/3a6dbc006a825f31dc1c530797798e43",
+      "officialAnswer": "B",
+      "method": "Cotejo do exercício fornecido com o caderno tipo 1 e a coluna TIPO 01 do gabarito definitivo. Comando, lista quando presente, quatro alternativas e ordem confirmados.",
+      "choiceOrderVerified": true,
+      "supportVerified": true,
+      "figures": [],
+      "suppliedCopies": [
+        {
+          "file": "vol2_liv_fis_f3_c8_x.pdf",
+          "documentSha256": "de1fec0a988c1a1f15c29cdbb7eaa9560df1abb67463a4e3486d5e2d90dedbe2",
+          "pages": [12],
+          "exercise": 2
+        }
+      ],
+      "sourceIndexUrl": "https://www.portalselecao.ufu.br/servicos/Edital/cronograma/1351",
+      "examEdition": "Processo Seletivo UFU 2023-2 · 1ª fase · Tipo 1",
+      "difficultyBasis": "editorial"
+    },
+    "before": {
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Imagine que você irá para um quarto completamente escuro e nele serão colocados, um de cada vez, os itens listados a seguir."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "I. Uma folha de papel branco."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "II. Um anel de brilhantes."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "III. Um pedaço de material fosforescente, retirado de um ambiente iluminado."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "IV. Um pedaço de ferro incandescente."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "V. Um gato cujos olhos estarão voltados para você."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "VI. Um espelho."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Assinale a alternativa que apresenta todos os itens que você verá nesse quarto completamente escuro."
+        }
+      ],
+      "context": null,
+      "answer": "B",
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I e II"
+            }
+          ],
+          "asset": null
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "III e IV"
+            }
+          ],
+          "asset": null
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "V e VI"
+            }
+          ],
+          "asset": null
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "IV e V"
+            }
+          ],
+          "asset": null
+        }
+      ]
+    },
+    "solution": {
+      "before": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "parts": [],
+        "why": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para enxergar um objeto, é preciso que alguma luz dele chegue aos olhos. O material fosforescente (III) pode continuar emitindo luz depois de sair do ambiente iluminado. O ferro incandescente (IV) emite luz por causa da alta temperatura."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os demais itens dependem de uma fonte externa: o papel, o anel e o espelho refletem luz, e o brilho dos olhos do gato também depende de luz incidente. Os itens visíveis são III e IV, como indica B."
+          }
+        ],
+        "sourceProvider": "DIRPS / UFU · gabarito definitivo Tipo 1",
+        "sourceUrl": "https://www.portalselecao.ufu.br/servicos/arquivo_administrativo/download/3a6dbc006a825f31dc1c530797798e43",
+        "sourcePage": 1
+      },
+      "original": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "parts": [],
+        "why": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para enxergar um objeto, é preciso que alguma luz dele chegue aos olhos. O material fosforescente (III) pode continuar emitindo luz depois de sair do ambiente iluminado. O ferro incandescente (IV) emite luz por causa da alta temperatura."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os demais itens dependem de uma fonte externa: o papel, o anel e o espelho refletem luz, e o brilho dos olhos do gato também depende de luz incidente. Os itens visíveis são III e IV, como indica B."
+          }
+        ],
+        "sourceProvider": "DIRPS / UFU · gabarito definitivo Tipo 1",
+        "sourceUrl": "https://www.portalselecao.ufu.br/servicos/arquivo_administrativo/download/3a6dbc006a825f31dc1c530797798e43",
+        "sourcePage": 1
+      }
+    }
+  },
+  {
+    "key": "ufu-2023-2-primeira-fase-tipo-1--61",
+    "kind": "question",
+    "number": 61,
+    "parent": "ufu-2023-2-primeira-fase-tipo-1",
+    "url": "https://www.portalselecao.ufu.br/servicos/arquivo_administrativo/download/86877d253ef379074b8e49c9306879de",
+    "evidence": {
+      "status": "verified",
+      "number": 61,
+      "sourceKey": "ufu-2023-2-primeira-fase-tipo-1--61",
+      "documentSha256": "a72d1612feafa99b9477f008c412a88674382f693b315bee06cbe4f6c6cff600",
+      "sourceUrl": "https://www.portalselecao.ufu.br/servicos/arquivo_administrativo/download/86877d253ef379074b8e49c9306879de",
+      "pages": [28],
+      "sourceProvider": "DIRPS / Universidade Federal de Uberlândia",
+      "answerPages": [3],
+      "answerDocumentSha256": "3fa086f97df77d1e3d0725d100fb004b0cf7fac8fb35c46069a9d78e686752de",
+      "answerUrl": "https://www.portalselecao.ufu.br/servicos/arquivo_administrativo/download/3a6dbc006a825f31dc1c530797798e43",
+      "officialAnswer": "D",
+      "method": "Cotejo do exercício fornecido com o caderno tipo 1 e a coluna TIPO 01 do gabarito definitivo. Comando, lista quando presente, quatro alternativas e ordem confirmados.",
+      "choiceOrderVerified": true,
+      "supportVerified": true,
+      "figures": [],
+      "suppliedCopies": [
+        {
+          "file": "vol3_liv_lit_fu_c11_x.pdf",
+          "documentSha256": "6d72bac2d7041451342a818ac640f5a990c60aa753d03b4f1fa8d779846bdd7f",
+          "pages": [10],
+          "exercise": 3
+        }
+      ],
+      "sourceIndexUrl": "https://www.portalselecao.ufu.br/servicos/Edital/cronograma/1351",
+      "examEdition": "Processo Seletivo UFU 2023-2 · 1ª fase · Tipo 1",
+      "difficultyBasis": "editorial"
+    },
+    "before": {
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Sobre as vertentes do Modernismo português, assinale a alternativa correta."
+        }
+      ],
+      "context": null,
+      "answer": "D",
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Os autores ligados à revista Presença foram responsáveis pela realização de uma grande reflexão teórica na Literatura Portuguesa, defendendo obras universais e isentas de qualquer subjetividade."
+            }
+          ],
+          "asset": null
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O “Orfismo”, relacionado ao pensamento da revista Orpheu, obteve imediata aceitação da opinião pública portuguesa, o que levou a publicação a perdurar por dezenas de edições."
+            }
+          ],
+          "asset": null
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O Sensacionismo, considerado uma relevante vanguarda portuguesa, foi criado por José Régio e Fernando Pessoa, como uma tentativa de reproduzir a estética do Futurismo no país."
+            }
+          ],
+          "asset": null
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O Neorrealismo se caracterizou por recuperar uma escrita de cunho mais social, a partir da influência das teorias marxistas, abordando temas como luta de classes, autoritarismo e guerra."
+            }
+          ],
+          "asset": null
+        }
+      ]
+    },
+    "solution": {
+      "before": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "parts": [],
+        "why": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O Neorrealismo português concentrou-se em conflitos sociais e nas condições materiais de vida. A luta de classes e o autoritarismo aparecem entre seus temas, em diálogo com o marxismo. Essa caracterização corresponde a D."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A revista Presença valorizava a expressão individual. Orpheu teve apenas dois números publicados, e a formulação do Sensacionismo está ligada sobretudo a Fernando Pessoa e Mário de Sá-Carneiro. Esses elementos permitem distinguir as outras vertentes."
+          }
+        ],
+        "sourceProvider": "DIRPS / UFU · gabarito definitivo Tipo 1",
+        "sourceUrl": "https://www.portalselecao.ufu.br/servicos/arquivo_administrativo/download/3a6dbc006a825f31dc1c530797798e43",
+        "sourcePage": 3
+      },
+      "original": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "parts": [],
+        "why": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O Neorrealismo português concentrou-se em conflitos sociais e nas condições materiais de vida. A luta de classes e o autoritarismo aparecem entre seus temas, em diálogo com o marxismo. Essa caracterização corresponde a D."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A revista Presença valorizava a expressão individual. Orpheu teve apenas dois números publicados, e a formulação do Sensacionismo está ligada sobretudo a Fernando Pessoa e Mário de Sá-Carneiro. Esses elementos permitem distinguir as outras vertentes."
+          }
+        ],
+        "sourceProvider": "DIRPS / UFU · gabarito definitivo Tipo 1",
+        "sourceUrl": "https://www.portalselecao.ufu.br/servicos/arquivo_administrativo/download/3a6dbc006a825f31dc1c530797798e43",
+        "sourcePage": 3
+      }
+    }
+  },
+  {
+    "key": "ufu-2024-2-redacao--b",
+    "kind": "essay",
+    "number": 2024,
+    "parent": "ufu",
+    "url": "https://www.portalselecao.ufu.br/servicos/arquivo_administrativo/download/3f54346a0ad0508b8829bbecff61f297#page=27",
+    "evidence": {
+      "status": "verified",
+      "sourceUrl": "https://www.portalselecao.ufu.br/servicos/arquivo_administrativo/download/3f54346a0ad0508b8829bbecff61f297#page=27",
+      "documentSha256": "85a7285408a0628ba708e057043e46f595b0da9111ae274cadf7f012c4d91ba8",
+      "pages": [25, 27, 28],
+      "figures": [],
+      "method": "Orientações, parágrafos, comando e fontes conferidos nas páginas físicas da UFU, opção B. Trechos jornalísticos preservados na seleção da banca, com autoria creditada à Agência Brasil e escopo não comercial.",
+      "sourceIndexUrl": "https://comunica.ufu.br/noticias/2024/09/finalizadas-provas-do-vestibular-ufu-20242",
+      "sources": [
+        "https://agenciabrasil.ebc.com.br/saude/noticia/2023-03/consumo-de-ultraprocessados-aumentou-55-na-ultima-decada-no-pais",
+        "https://agenciabrasil.ebc.com.br/geral/noticia/2023-09/pandemia-eleva-consumo-de-ultraprocessados-no-brasil-revela-pesquisa"
+      ],
+      "rightsSource": "https://acessoainformacao.ebc.com.br/participacao-social/ouvidoria/relatorios/relatorios-da-ouvidoria/2023-03.pdf#page=48"
+    },
+    "before": {
+      "title": "Carta de solicitação à Anvisa sobre alimentos processados",
+      "theme": "Regulação dos alimentos processados no Brasil",
+      "context": [
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Orientação geral"
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Leia com atenção todas as instruções."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "A)",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Você encontrará duas situações para fazer sua redação. Leia as situações propostas até o fim e escolha a proposta com a qual você tenha maior afinidade."
+                }
+              ]
+            },
+            {
+              "label": "B)",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Após a escolha de um dos gêneros, assinale a opção no alto da Folha de Resposta e, ao redigir seu texto, obedeça às normas do gênero."
+                }
+              ]
+            },
+            {
+              "label": "C)",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se for o caso, dê um título para sua redação. Esse título deverá deixar claro o aspecto da situação escolhida que você pretende abordar."
+                }
+              ]
+            },
+            {
+              "label": "D)",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se a estrutura do gênero selecionado exigir assinatura, [b]escreva no lugar da assinatura: JOSÉ ou JOSEFA[/b]. Em hipótese alguma, escreva seu nome, pseudônimo, apelido, etc. na folha de prova."
+                }
+              ]
+            },
+            {
+              "label": "E)",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "[b]Não copie[/b] trechos dos textos motivadores ao fazer sua redação."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "ATENÇÃO: se você não seguir as instruções da orientação geral e as relativas ao tema que escolheu, sua redação será penalizada."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Texto 1"
+        },
+        {
+          "type": "quote",
+          "text": "Nos últimos dez anos, o consumo de alimentos ultraprocessados pelos brasileiros teve aumento médio de 5,5%. É o que aponta estudo sobre o perfil de consumidores, divulgado pela Revista de Saúde Pública da Universidade de São Paulo (USP), feito pelo Núcleo de Pesquisas Epidemiológicas em Nutrição e Saúde (Nupens/USP). O núcleo é responsável pelo Guia Alimentar para a População Brasileira."
+        },
+        {
+          "type": "quote",
+          "text": "“O aumento do consumo de alimentos ultraprocessados entre 2008 e 2017, embora não tenha sido muito grande, foi significativo. Esse aumento corrobora outras pesquisas que avaliaram compras das famílias brasileiras desde a década de 1980, mostrando que o aumento vem ocorrendo há décadas”, explicou a vice- coordenadora do Núcleo de Pesquisas Epidemiológicas em Nutrição e Saúde da Universidade de São Paulo (Nupens/USP), Maria Laura Louzada. A pesquisa avaliou os fatores sociodemográficos associados ao consumo desse tipo de alimento e a evolução temporal do consumo no Brasil entre 2008 e 2018."
+        },
+        {
+          "type": "quote",
+          "text": "Os alimentos ultraprocessados são formulações industriais prontas para consumo, feitas com inúmeros ingredientes frequentemente obtidos a partir de colheitas de alto rendimento, como açúcares e xaropes, amidos refinados, gorduras, isolados proteicos, além de restos de animais de criação intensiva. Usualmente, esses alimentos contêm pouco ou nenhum alimento inteiro em sua composição, além de serem fartos em açúcar e gorduras e carentes de fibras e micronutrientes. [...]"
+        },
+        {
+          "type": "quote",
+          "text": "“Os alimentos ultraprocessados sempre foram promovidos e divulgados incessantemente com mensagens sedutoras que podem levar as pessoas a acreditar que são superiores aos pratos tradicionais como arroz e feijão e que farão as pessoas mais felizes. O aumento do seu consumo se dá por uma conjunção de fatores, sendo eles, principalmente, redução dos preços relativos, ampliação de oferta nos mais diversos locais de compras, principalmente pela expansão das redes varejistas, deslocando a população dos locais de vendas de alimentos mais tradicionais, como sacolões e as feiras e a crescente penetração das indústrias transnacionais em áreas mais remotas do país.”"
+        },
+        {
+          "type": "quote",
+          "text": "A conclusão do estudo mostrou que o Brasil vive uma tendência de padronização nacional e elevado no consumo de ultraprocessados, com consequente aumento de riscos à saúde da população."
+        },
+        {
+          "type": "quote",
+          "text": "“Pesquisas consistentes têm evidenciado a associação entre o alto consumo desses alimentos e o risco de obesidade e de diversas doenças crônicas não transmissíveis como diabetes, hipertensão, doenças cardiovasculares e doenças gastrointestinais. Além disso, publicações recentes mostram que estão relacionados a danos ambientais sem precedentes, contribuindo com grande parte das emissões de gases de efeito estufa e causando desmatamento, degradação do solo e perda massiva de biodiversidade”, alertou Maria Laura. [...]"
+        },
+        {
+          "type": "quote",
+          "text": "Segundo Maria Laura, que se dedica a estudar os efeitos do ultraprocessamento de alimentos nas condições de vida e saúde das populações, determinadas ações poderiam colaborar para diminuir o consumo elevado desse tipo de alimento."
+        },
+        {
+          "type": "quote",
+          "text": "“Para lidar com esse cenário, são necessárias ações sistêmicas e interconectadas para que as pessoas tenham acesso a uma alimentação saudável: sobretaxação dos ultraprocessados, combinada com subsídios para alimentos in natura ou minimamente processados, restrição rigorosa da publicidade - especialmente, mas não só, para crianças - rotulagem frontal de alertas em alimentos; proibição da oferta desses alimentos em locais de interesse público como escolas e hospitais, além de campanhas educativas em massa para pleitear o apoio das pessoas para implementação das ações”, defendeu a pesquisadora."
+        },
+        {
+          "type": "source",
+          "text": "Agência Brasil. Disponível em: https://agenciabrasil.ebc.com.br/saude/noticia/2023-03/consumo-de-ultraprocessados-aumentou-55-na-ultima-decada-no-pais. Acesso em: 28 mar. 2024.",
+          "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2023-03/consumo-de-ultraprocessados-aumentou-55-na-ultima-decada-no-pais"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Texto 2"
+        },
+        {
+          "type": "quote",
+          "text": "A pandemia de covid-19 teve impacto negativo na alimentação da população brasileira, com aumento no consumo de alimentos ultraprocessados, indica estudo que envolveu pesquisadores da Universidade de São Paulo (USP) e da Universidade Federal de Minas Gerais (UFMG)."
+        },
+        {
+          "type": "quote",
+          "text": "Os dados foram coletados pelo Instituto Datafolha, numa parceria com o Instituto Brasileiro de Defesa do Consumidor, nos anos de 2019, 2020 e 2021, com amostras representativas da população adulta."
+        },
+        {
+          "type": "quote",
+          "text": "O trabalho mostra impactos diferentes de acordo com os estágios da pandemia e também mudanças alimentares resultantes da piora da condição financeira."
+        },
+        {
+          "type": "quote",
+          "text": "Nos primeiros anos do levantamento, houve aumento significativo no consumo de cereais, leite, salgadinhos de pacote ou biscoitos salgados e molhos industrializados, em contraponto à diminuição do consumo de ovos."
+        },
+        {
+          "type": "quote",
+          "text": "Na comparação entre 2019 e 2021 e entre 2020 e 2021, houve diminuição significativa no consumo de cereais, hortaliças, frutas e sucos de fruta industrializados e alta no consumo de refrigerante, biscoito doce, recheado ou bolinho de pacote, embutidos, molhos e refeições prontas."
+        },
+        {
+          "type": "quote",
+          "text": "A nutricionista Giovanna Andrade, integrante do Núcleo de Pesquisas Epidemiológicas em Nutrição e Saúde (Nupens), indica que a alimentação em casa favoreceu nos primeiros anos da pandemia. “Teve gente que começou a comer mais frutas, mais hortaliças, apesar de termos visto também um aumento um pouco de algumas categorias de alimentos ultraprocessados”, explica a pesquisadora, que aponta um movimento similar em todo o mundo."
+        },
+        {
+          "type": "quote",
+          "text": "O estudo destaca, também, que a elevação do consumo de ultraprocessados já é um fenômeno reportado no Brasil, mas a pandemia acelerou esse processo."
+        },
+        {
+          "type": "source",
+          "text": "Agência Brasil. Disponível em: https://agenciabrasil.ebc.com.br/geral/noticia/2023-09/pandemia-eleva-consumo-de-ultraprocessados-no-brasil-revela-pesquisa. Acesso em: 26 mar. 2024.",
+          "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2023-09/pandemia-eleva-consumo-de-ultraprocessados-no-brasil-revela-pesquisa"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Situação B"
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Sabendo que a alimentação mantém uma estreita relação com a qualidade de vida e que pesquisas têm mostrado a tendência da população brasileira a uma alimentação menos saudável, redija uma [b]carta de solicitação[/b] à Agência Nacional de Vigilância Sanitária (ANVISA), cobrando uma postura político-institucional quanto à regulação dos alimentos processados no Brasil."
+        }
+      ]
+    }
+  }
+]

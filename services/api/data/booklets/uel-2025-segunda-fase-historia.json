@@ -1,0 +1,357 @@
+{
+  "exam": {
+    "sourceKey": "uel-2025-segunda-fase-historia",
+    "institutionSlug": "uel",
+    "year": 2025,
+    "phase": "2ª fase",
+    "booklet": "História",
+    "title": "UEL · 2025 · 2ª fase · História",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjMxOTI5OWQ0MjIzM2Y4ODNiNDVhZjZjODY3YjIwNTQxZGY0ZDQ2M2ZlYjU5MjAwNmVkYzZhZGNhMzdkYjBmMGZlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjMxOTI5OWQ0MjIzM2Y4ODNiNDVhZjZjODY3YjIwNTQxZGY0ZDQ2M2ZlYjU5MjAwNmVkYzZhZGNhMzdkYjBmMGZlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+    "questionCount": 3,
+    "metadata": {
+      "totalOriginal": 3,
+      "questionCount": 3,
+      "includedNumbers": [1, 2, 3],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/340/Fase/2/Atividade/19952",
+      "sourceSha256": "9b5ec0639bb3b6237348b038aa9baa65bfec6246e568699e4cd90555fb3cc755",
+      "nativeCoverage": "Bloco disciplinar completo, com 3 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2025-segunda-fase-historia--1",
+      "examSourceKey": "uel-2025-segunda-fase-historia",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Examine o frontispício do Leviatã reproduzido na questão e sua relação com o contratualismo."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Que poder representa o gigante e por que seu corpo reúne numerosas figuras humanas?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Em que consiste o contrato social de Hobbes?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "A figura do soberano no Leviatã Examine o frontispício do Leviatã reproduzido na questão e sua relação com o contratualismo. Que poder representa o gigante e por que seu corpo reúne numerosas figuras humanas? Em que consiste o contrato social de Hobbes?",
+      "answer": "O gigante é o soberano ou corpo político que exerce autoridade sobre o território. Espada e báculo indicam a concentração de poder; os pequenos indivíduos representam a multidão que o constitui e autoriza. Indivíduos inseguros pela falta de um poder comum pactuam entre si e autorizam um representante a decidir e coagir em seu nome. Em troca da restrição de sua liberdade irrestrita, buscam proteção da vida e paz civil.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjMxOTI5OWQ0MjIzM2Y4ODNiNDVhZjZjODY3YjIwNTQxZGY0ZDQ2M2ZlYjU5MjAwNmVkYzZhZGNhMzdkYjBmMGZlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 1,
+      "metadata": {
+        "topic": "A figura do soberano no Leviatã",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2025,
+        "sourcePage": 1,
+        "answerSourcePage": 1,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/340/Fase/2/Atividade/19952",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjMxOTI5OWQ0MjIzM2Y4ODNiNDVhZjZjODY3YjIwNTQxZGY0ZDQ2M2ZlYjU5MjAwNmVkYzZhZGNhMzdkYjBmMGZlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=1",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A figura do soberano no Leviatã",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O gigante é o soberano ou corpo político que exerce autoridade sobre o território. Espada e báculo indicam a concentração de poder; os pequenos indivíduos representam a multidão que o constitui e autoriza."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Indivíduos inseguros pela falta de um poder comum pactuam entre si e autorizam um representante a decidir e coagir em seu nome. Em troca da restrição de sua liberdade irrestrita, buscam proteção da vida e paz civil."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjMxOTI5OWQ0MjIzM2Y4ODNiNDVhZjZjODY3YjIwNTQxZGY0ZDQ2M2ZlYjU5MjAwNmVkYzZhZGNhMzdkYjBmMGZlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=1",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uel-2025-segunda-fase-historia--2",
+      "examSourceKey": "uel-2025-segunda-fase-historia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Situe a expansão imperialista de fins do século XIX e início do XX."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O que foi a partilha da África e da Ásia? Explique efeitos que permanecem perceptíveis."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Como a América Latina se inseria na expansão capitalista do mesmo período?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Partilha e dependência no imperialismo Situe a expansão imperialista de fins do século XIX e início do XX. O que foi a partilha da África e da Ásia? Explique efeitos que permanecem perceptíveis. Como a América Latina se inseria na expansão capitalista do mesmo período?",
+      "answer": "Potências disputaram territórios, matérias-primas, trabalho e mercados por ocupação colonial e imposição de zonas de influência. A Conferência de Berlim estabeleceu regras para disputas na África, não repartiu a Ásia. Fronteiras e economias voltadas à exportação deixaram marcas, embora conflitos posteriores não sejam explicados somente por elas. Boa parte da América Latina já tinha independência formal, mas se integrava por exportação de produtos primários, crédito e capital externo, com forte influência econômica britânica e crescente influência e intervenção dos Estados Unidos. Podia haver dependência sem administração colonial direta.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjMxOTI5OWQ0MjIzM2Y4ODNiNDVhZjZjODY3YjIwNTQxZGY0ZDQ2M2ZlYjU5MjAwNmVkYzZhZGNhMzdkYjBmMGZlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 3,
+      "metadata": {
+        "topic": "Partilha e dependência no imperialismo",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2025,
+        "sourcePage": 3,
+        "answerSourcePage": 3,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/340/Fase/2/Atividade/19952",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjMxOTI5OWQ0MjIzM2Y4ODNiNDVhZjZjODY3YjIwNTQxZGY0ZDQ2M2ZlYjU5MjAwNmVkYzZhZGNhMzdkYjBmMGZlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=3",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Partilha e dependência no imperialismo",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Potências disputaram territórios, matérias-primas, trabalho e mercados por ocupação colonial e imposição de zonas de influência. A Conferência de Berlim estabeleceu regras para disputas na África, não repartiu a Ásia. Fronteiras e economias voltadas à exportação deixaram marcas, embora conflitos posteriores não sejam explicados somente por elas."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Boa parte da América Latina já tinha independência formal, mas se integrava por exportação de produtos primários, crédito e capital externo, com forte influência econômica britânica e crescente influência e intervenção dos Estados Unidos. Podia haver dependência sem administração colonial direta."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjMxOTI5OWQ0MjIzM2Y4ODNiNDVhZjZjODY3YjIwNTQxZGY0ZDQ2M2ZlYjU5MjAwNmVkYzZhZGNhMzdkYjBmMGZlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=3",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "uel-2025-segunda-fase-historia--3",
+      "examSourceKey": "uel-2025-segunda-fase-historia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Observe a Porta de Ishtar no material e considere suas relações com os povos que ocuparam a Mesopotâmia."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Localize e caracterize a Mesopotâmia, exemplificando seus povos e legados culturais."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Descreva como se organizava o sistema religioso dos neobabilônicos."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Mesopotâmia e organização religiosa da Babilônia Observe a Porta de Ishtar no material e considere suas relações com os povos que ocuparam a Mesopotâmia. Localize e caracterize a Mesopotâmia, exemplificando seus povos e legados culturais. Descreva como se organizava o sistema religioso dos neobabilônicos.",
+      "answer": "Mesopotâmia designa as terras associadas ao Tigre e ao Eufrates, sobretudo no atual Iraque e em áreas vizinhas. Canais e irrigação sustentaram cidades e agricultura. Sumérios, acádios, babilônios e assírios deixaram, entre outros legados, a escrita cuneiforme, compilações jurídicas como a de Hamurábi e construções monumentais como zigurates. Praticavam politeísmo: divindades como Marduk, associado à Babilônia, e Ishtar tinham funções e cultos próprios. Templos, sacerdotes, oferendas e festividades ligavam a cidade aos deuses e ajudavam a legitimar o poder real. Observações dos astros participavam tanto da leitura de presságios quanto da organização do calendário.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjMxOTI5OWQ0MjIzM2Y4ODNiNDVhZjZjODY3YjIwNTQxZGY0ZDQ2M2ZlYjU5MjAwNmVkYzZhZGNhMzdkYjBmMGZlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 4,
+      "metadata": {
+        "topic": "Mesopotâmia e organização religiosa da Babilônia",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2025,
+        "sourcePage": 4,
+        "answerSourcePage": 4,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/340/Fase/2/Atividade/19952",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjMxOTI5OWQ0MjIzM2Y4ODNiNDVhZjZjODY3YjIwNTQxZGY0ZDQ2M2ZlYjU5MjAwNmVkYzZhZGNhMzdkYjBmMGZlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=4",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Mesopotâmia e organização religiosa da Babilônia",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Mesopotâmia designa as terras associadas ao Tigre e ao Eufrates, sobretudo no atual Iraque e em áreas vizinhas. Canais e irrigação sustentaram cidades e agricultura. Sumérios, acádios, babilônios e assírios deixaram, entre outros legados, a escrita cuneiforme, compilações jurídicas como a de Hamurábi e construções monumentais como zigurates."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Praticavam politeísmo: divindades como Marduk, associado à Babilônia, e Ishtar tinham funções e cultos próprios. Templos, sacerdotes, oferendas e festividades ligavam a cidade aos deuses e ajudavam a legitimar o poder real. Observações dos astros participavam tanto da leitura de presságios quanto da organização do calendário."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjMxOTI5OWQ0MjIzM2Y4ODNiNDVhZjZjODY3YjIwNTQxZGY0ZDQ2M2ZlYjU5MjAwNmVkYzZhZGNhMzdkYjBmMGZlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=4",
+        "sourcePage": 4
+      }
+    }
+  ]
+}

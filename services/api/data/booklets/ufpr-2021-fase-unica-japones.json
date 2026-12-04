@@ -1,0 +1,536 @@
+{
+  "exam": {
+    "sourceKey": "ufpr-2021-fase-unica-japones",
+    "institutionSlug": "ufpr",
+    "year": 2021,
+    "phase": "Fase única",
+    "booklet": "Conhecimentos gerais · Japonês",
+    "title": "UFPR · 2021 · Conhecimentos gerais · Japonês",
+    "kind": "vestibular",
+    "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2021/provas1fase/ps2021_conhecimentos_gerais_japones.pdf",
+    "answerUrl": "https://servicos.nc.ufpr.br/documentos/PS2021/provas1fase/ps2021_conhecimentos_gerais_japones.pdf",
+    "questionCount": 4,
+    "metadata": {
+      "language": "japones",
+      "totalOriginal": 60,
+      "originalQuestionCount": 60,
+      "includedNumbers": [1, 2, 3, 4],
+      "questionCount": 4,
+      "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2021",
+      "relatedExamSourceKey": "ufpr-2021-fase-unica-ingles",
+      "alternativeTo": "ingles",
+      "sectionSize": 4,
+      "nativeCoverage": "4 posições próprias das 60 questões objetivas. O bloco comum está na prova principal. A página e a ordem seguem o PDF deste idioma."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "ufpr-2021-fase-unica-japones--1",
+      "examSourceKey": "ufpr-2021-fase-unica-japones",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "japones",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "日本とブラジルで、音を使うジェスチャーの受け取られ方が異なる例が出ています。文章の主題は何ですか。"
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "O texto-base e a marcação original estão no caderno do NC/UFPR, página 3."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "日本の歴史。"
+            }
+          ],
+          "position": 0
+        },
+        {
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "食文化。"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "二つの国の争い。"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "異文化間のコミュニケーション。"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "自動車工場。"
+            }
+          ],
+          "position": 4
+        }
+      ],
+      "answer": "D",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2021/provas1fase/ps2021_conhecimentos_gerais_japones.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 1,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2021",
+        "answerSourcePage": 3,
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/PS2021/provas1fase/ps2021_conhecimentos_gerais_japones.pdf",
+        "wording": "Adaptação autoral conferida contra o caderno de conhecimentos gerais do NC/UFPR.",
+        "language": "japones",
+        "sourceTextRequired": true,
+        "sourceTextPage": "3",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "日本とブラジルで、音を使うジェスチャーの受け取られ方が異なる例が出ています。文章の主題は何ですか。",
+      "solution": {
+        "title": "Resolução do Atlas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O trecho compara como um mesmo sinal pode ser produzido e interpretado em diferentes contextos culturais. O tema é comunicação intercultural. Os exemplos de diferenças não constituem uma narrativa de conflito entre os países."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "NC/UFPR · prova e gabarito",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2021/provas1fase/ps2021_conhecimentos_gerais_japones.pdf",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "ufpr-2021-fase-unica-japones--2",
+      "examSourceKey": "ufpr-2021-fase-unica-japones",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "japones",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "「聴覚表示」の「聴覚」はどの感覚と関係がありますか。"
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "O texto-base e a marcação original estão no caderno do NC/UFPR, página 3."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "よむこと。"
+            }
+          ],
+          "position": 0
+        },
+        {
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "きくこと。"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "さわること。"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "たべること。"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "みること。"
+            }
+          ],
+          "position": 4
+        }
+      ],
+      "answer": "B",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2021/provas1fase/ps2021_conhecimentos_gerais_japones.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 2,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2021",
+        "answerSourcePage": 3,
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/PS2021/provas1fase/ps2021_conhecimentos_gerais_japones.pdf",
+        "wording": "Adaptação autoral conferida contra o caderno de conhecimentos gerais do NC/UFPR.",
+        "language": "japones",
+        "sourceTextRequired": true,
+        "sourceTextPage": "3",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "「聴覚表示」の「聴覚」はどの感覚と関係がありますか。",
+      "solution": {
+        "title": "Resolução do Atlas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "聴覚 significa audição. Portanto o canal que o sinal aciona é o de ouvir, きくこと, e não o de tocar ou olhar. É o sentido mobilizado no receptor que a pergunta pede."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "NC/UFPR · prova e gabarito",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2021/provas1fase/ps2021_conhecimentos_gerais_japones.pdf",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "ufpr-2021-fase-unica-japones--3",
+      "examSourceKey": "ufpr-2021-fase-unica-japones",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "japones",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "健全な身体と精神についてのことわざを、本文はどのように説明していますか。"
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "O texto-base e a marcação original estão no caderno do NC/UFPR, página 3."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "健康な身体に健康な精神が宿るようにという願いが元にある。"
+            }
+          ],
+          "position": 0
+        },
+        {
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "運動しなければ心も身体も健康になれない。"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "運動しなければ読書や勉強も不要だ。"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "ユウェナリスは何より運動を愛した。"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "ユウェナリスは勉強が苦手だった。"
+            }
+          ],
+          "position": 4
+        }
+      ],
+      "answer": "A",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2021/provas1fase/ps2021_conhecimentos_gerais_japones.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 3,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2021",
+        "answerSourcePage": 3,
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/PS2021/provas1fase/ps2021_conhecimentos_gerais_japones.pdf",
+        "wording": "Adaptação autoral conferida contra o caderno de conhecimentos gerais do NC/UFPR.",
+        "language": "japones",
+        "sourceTextRequired": true,
+        "sourceTextPage": "3",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "健全な身体と精神についてのことわざを、本文はどのように説明していますか。",
+      "solution": {
+        "title": "Resolução do Atlas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O texto recupera o caráter de desejo ou oração da máxima. Ele distingue desejar que corpo e mente sejam saudáveis de garantir que uma condição produza a outra. Não há base para deduzir preferências escolares ou esportivas de Juvenal."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "NC/UFPR · prova e gabarito",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2021/provas1fase/ps2021_conhecimentos_gerais_japones.pdf",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "ufpr-2021-fase-unica-japones--4",
+      "examSourceKey": "ufpr-2021-fase-unica-japones",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "japones",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "「身体も精神も健全であるにこしたことはない」と同じ意味の文はどれですか。"
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "O texto-base e a marcação original estão no caderno do NC/UFPR, página 3."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "心身が健全になる人は多い。"
+            }
+          ],
+          "position": 0
+        },
+        {
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "心身が健全であることはとても難しい。"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "心身ともに健全であるのがいちばんよい。"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "心身が健全になる人がいるかもしれない。"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "心身が健全になったことがない。"
+            }
+          ],
+          "position": 4
+        }
+      ],
+      "answer": "C",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2021/provas1fase/ps2021_conhecimentos_gerais_japones.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 4,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2021",
+        "answerSourcePage": 3,
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/PS2021/provas1fase/ps2021_conhecimentos_gerais_japones.pdf",
+        "wording": "Adaptação autoral conferida contra o caderno de conhecimentos gerais do NC/UFPR.",
+        "language": "japones",
+        "sourceTextRequired": true,
+        "sourceTextPage": "3",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "「身体も精神も健全であるにこしたことはない」と同じ意味の文はどれですか。",
+      "solution": {
+        "title": "Resolução do Atlas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A construção にこしたことはない expressa preferência: nada é melhor do que a condição mencionada. Não informa quantas pessoas a alcançam nem diz que seja impossível."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "NC/UFPR · prova e gabarito",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2021/provas1fase/ps2021_conhecimentos_gerais_japones.pdf",
+        "sourcePage": 3
+      }
+    }
+  ]
+}

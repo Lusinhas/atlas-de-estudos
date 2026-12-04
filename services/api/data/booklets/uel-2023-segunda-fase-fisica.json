@@ -1,0 +1,466 @@
+{
+  "exam": {
+    "sourceKey": "uel-2023-segunda-fase-fisica",
+    "institutionSlug": "uel",
+    "year": 2023,
+    "phase": "2ª fase",
+    "booklet": "Física",
+    "title": "UEL · 2023 · 2ª fase · Física",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjkwNTI0OTQyZTFiYzYyNjAyNWJiNjM4YjJlZTViZDExNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjkwNTI0OTQyZTFiYzYyNjAyNWJiNjM4YjJlZTViZDExNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==",
+    "questionCount": 4,
+    "metadata": {
+      "totalOriginal": 4,
+      "questionCount": 4,
+      "includedNumbers": [1, 2, 3, 4],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/296/Fase/2/Atividade/18868",
+      "sourceSha256": "396010af60723a61cc6dddc7ab271f0a47f5c60b32fa0d23698a360d6c741c3d",
+      "nativeCoverage": "Bloco disciplinar completo, com 4 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2023-segunda-fase-fisica--1",
+      "examSourceKey": "uel-2023-segunda-fase-fisica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Pendure uma melancia de massa M e um melão de massa m = M/3 nas pontas de um fio ideal que passa por uma polia fixa ideal. Solte o conjunto sob g = 9,8 m/s²."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Determine o módulo da aceleração comum."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se M = 5,4 kg, calcule a tração do fio."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Tração em uma máquina de Atwood Pendure uma melancia de massa M e um melão de massa m = M/3 nas pontas de um fio ideal que passa por uma polia fixa ideal. Solte o conjunto sob g = 9,8 m/s². Determine o módulo da aceleração comum. Se M = 5,4 kg, calcule a tração do fio.",
+      "answer": "Os pesos diferem em (M − m)g e a inércia total é M + m. A aceleração é (M − m)g/(M + m) = g/2 = 4,9 m/s², com a melancia descendo. Na melancia, Mg − T = Ma. Assim T = 5,4 × (9,8 − 4,9) = 26,46 N.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjkwNTI0OTQyZTFiYzYyNjAyNWJiNjM4YjJlZTViZDExNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==",
+      "page": 1,
+      "metadata": {
+        "topic": "Tração em uma máquina de Atwood",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2023,
+        "sourcePage": 1,
+        "answerSourcePage": 1,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/296/Fase/2/Atividade/18868",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjkwNTI0OTQyZTFiYzYyNjAyNWJiNjM4YjJlZTViZDExNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==#page=1",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Tração em uma máquina de Atwood",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Os pesos diferem em (M − m)g e a inércia total é M + m. A aceleração é (M − m)g/(M + m) = g/2 = 4,9 m/s², com a melancia descendo."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Na melancia, Mg − T = Ma. Assim T = 5,4 × (9,8 − 4,9) = 26,46 N."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjkwNTI0OTQyZTFiYzYyNjAyNWJiNjM4YjJlZTViZDExNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==#page=1",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uel-2023-segunda-fase-fisica--2",
+      "examSourceKey": "uel-2023-segunda-fase-fisica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Misturam-se 120 mL de leite a 20 °C e 180 mL de café a 95 °C, ambos de densidade 1 g/mL. Use calores específicos de 0,9 e 1,0 cal/(g·°C), respectivamente, e recipiente idealmente isolado."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Determine a temperatura final em Celsius."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Expresse-a aproximadamente em Fahrenheit."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Equilíbrio térmico e escala Fahrenheit Misturam-se 120 mL de leite a 20 °C e 180 mL de café a 95 °C, ambos de densidade 1 g/mL. Use calores específicos de 0,9 e 1,0 cal/(g·°C), respectivamente, e recipiente idealmente isolado. Determine a temperatura final em Celsius. Expresse-a aproximadamente em Fahrenheit.",
+      "answer": "O calor perdido pelo café iguala o ganho pelo leite: 180(95 − T) = 120 × 0,9(T − 20). Daí 288T = 19.260 e T = 66,875 °C. F = 32 + 9T/5 = 32 + 120,375 = 152,375 °F, aproximadamente 152 °F.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjkwNTI0OTQyZTFiYzYyNjAyNWJiNjM4YjJlZTViZDExNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==",
+      "page": 3,
+      "metadata": {
+        "topic": "Equilíbrio térmico e escala Fahrenheit",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2023,
+        "sourcePage": 3,
+        "answerSourcePage": 3,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/296/Fase/2/Atividade/18868",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjkwNTI0OTQyZTFiYzYyNjAyNWJiNjM4YjJlZTViZDExNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==#page=3",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Equilíbrio térmico e escala Fahrenheit",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O calor perdido pelo café iguala o ganho pelo leite: 180(95 − T) = 120 × 0,9(T − 20). Daí 288T = 19.260 e T = 66,875 °C."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "F = 32 + 9T/5 = 32 + 120,375 = 152,375 °F, aproximadamente 152 °F."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjkwNTI0OTQyZTFiYzYyNjAyNWJiNjM4YjJlZTViZDExNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==#page=3",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "uel-2023-segunda-fase-fisica--3",
+      "examSourceKey": "uel-2023-segunda-fase-fisica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma criança de 40 kg parte do repouso a 15 m de altura. Passa por B a 10 m de altura e termina em C ao nível do solo. Use g = 9,8 m/s²."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Desprezando dissipação até B, determine sua rapidez nesse ponto."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se a rapidez medida em C é 12 m/s, quanta energia mecânica foi dissipada de A a C?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Energia mecânica no tobogã Uma criança de 40 kg parte do repouso a 15 m de altura. Passa por B a 10 m de altura e termina em C ao nível do solo. Use g = 9,8 m/s². Desprezando dissipação até B, determine sua rapidez nesse ponto. Se a rapidez medida em C é 12 m/s, quanta energia mecânica foi dissipada de A a C?",
+      "answer": "A perda de energia potencial na queda de 5 m é o ganho cinético: v = √(2 × 9,8 × 5) ≈ 9,9 m/s. A energia inicial é 40 × 9,8 × 15 = 5.880 J; a final, 40 × 12²/2 = 2.880 J. A redução da energia mecânica é 3.000 J, transferidos a outras formas de energia.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjkwNTI0OTQyZTFiYzYyNjAyNWJiNjM4YjJlZTViZDExNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==",
+      "page": 5,
+      "metadata": {
+        "topic": "Energia mecânica no tobogã",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2023,
+        "sourcePage": 5,
+        "answerSourcePage": 5,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/296/Fase/2/Atividade/18868",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjkwNTI0OTQyZTFiYzYyNjAyNWJiNjM4YjJlZTViZDExNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==#page=5",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Energia mecânica no tobogã",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A perda de energia potencial na queda de 5 m é o ganho cinético: v = √(2 × 9,8 × 5) ≈ 9,9 m/s."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A energia inicial é 40 × 9,8 × 15 = 5.880 J; a final, 40 × 12²/2 = 2.880 J. A redução da energia mecânica é 3.000 J, transferidos a outras formas de energia."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjkwNTI0OTQyZTFiYzYyNjAyNWJiNjM4YjJlZTViZDExNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==#page=5",
+        "sourcePage": 5
+      }
+    },
+    {
+      "sourceKey": "uel-2023-segunda-fase-fisica--4",
+      "examSourceKey": "uel-2023-segunda-fase-fisica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma fonte de 220 V alimenta R₁ = 19 Ω em série com o paralelo R₂ = 30 Ω e R₃ = 70 Ω, como no diagrama. Despreze resistências adicionais."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule a corrente total i₁."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Encontre a corrente i₂ no ramo de 30 Ω."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Correntes numa associação mista Uma fonte de 220 V alimenta R₁ = 19 Ω em série com o paralelo R₂ = 30 Ω e R₃ = 70 Ω, como no diagrama. Despreze resistências adicionais. Calcule a corrente total i₁. Encontre a corrente i₂ no ramo de 30 Ω.",
+      "answer": "O paralelo equivale a (30 × 70)/(30 + 70) = 21 Ω. Em série com 19 Ω, a resistência é 40 Ω. Logo i₁ = 220/40 = 5,5 A. O paralelo está sob 5,5 × 21 = 115,5 V. A mesma tensão em R₂ dá i₂ = 115,5/30 = 3,85 A.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjkwNTI0OTQyZTFiYzYyNjAyNWJiNjM4YjJlZTViZDExNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==",
+      "page": 7,
+      "metadata": {
+        "topic": "Correntes numa associação mista",
+        "originalNumber": 4,
+        "institution": "UEL",
+        "edition": 2023,
+        "sourcePage": 7,
+        "answerSourcePage": 7,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/296/Fase/2/Atividade/18868",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjkwNTI0OTQyZTFiYzYyNjAyNWJiNjM4YjJlZTViZDExNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==#page=7",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "cálculo ou transformação",
+            "leitura de evidência visual",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Correntes numa associação mista",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O paralelo equivale a (30 × 70)/(30 + 70) = 21 Ω. Em série com 19 Ω, a resistência é 40 Ω. Logo i₁ = 220/40 = 5,5 A."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O paralelo está sob 5,5 × 21 = 115,5 V. A mesma tensão em R₂ dá i₂ = 115,5/30 = 3,85 A."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjkwNTI0OTQyZTFiYzYyNjAyNWJiNjM4YjJlZTViZDExNjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==#page=7",
+        "sourcePage": 7
+      }
+    }
+  ]
+}

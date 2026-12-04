@@ -1,0 +1,89 @@
+.lessonRows {
+  display: grid;
+  gap: 0.65rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.lessonRow {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  column-gap: clamp(1rem, 3vw, 2rem);
+  padding: 0.9rem clamp(1rem, 2vw, 1.4rem);
+  border: 1px solid #a6bcdf;
+  border-radius: 13px;
+  box-shadow: 0 2px 0 #b6c9e6;
+  background: white;
+  color: var(--ink);
+  text-decoration: none;
+}
+.lessonRow:is(:hover, :focus-visible) {
+  border-color: #6482c1;
+  box-shadow: 0 3px 0 #9db4d9;
+  background: #f7faff;
+}
+.lessonRow:focus-visible {
+  outline: 2px solid #4366b9;
+  outline-offset: 2px;
+}
+.lessonCardMeta {
+  --meta-gap: 0.45rem;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.25rem var(--meta-gap);
+  margin: 0;
+  font: 550 0.9rem / 1.43 var(--text);
+  color: #52647d;
+}
+.lessonCardMeta > span {
+  display: inline-flex;
+  align-items: center;
+  column-gap: var(--meta-gap);
+  max-inline-size: 100%;
+}
+.lessonCardMeta > span:empty {
+  display: none;
+}
+.lessonCardMeta > span:first-child:not(.lessonLevel) {
+  color: #34548c;
+  font-weight: 660;
+}
+.lessonCardMeta > span + span:not(:empty)::before {
+  content: "·" / "";
+  flex: none;
+  color: #899ab6;
+}
+.lessonRowText {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: start;
+  gap: 0.25rem;
+  text-align: start;
+}
+.lessonRowText > :is(h3, p) {
+  margin: 0;
+  padding: 0;
+}
+.lessonRowText h3 {
+  font: 690 clamp(1.1rem, 1.4vw, 1.2rem) / 1.35 var(--text);
+  letter-spacing: -0.025em;
+}
+.lessonRowText .questionRowFacts {
+  margin-block-start: 0.2rem;
+  row-gap: 0.18rem;
+}
+.lessonRowText p {
+  font: 430 1rem / 1.48 var(--text);
+  color: var(--sub);
+}
+@media (max-width: 610px) {
+  .lessonRow {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 0.65rem;
+  }
+  .lessonRowAction {
+    justify-self: start;
+  }
+}

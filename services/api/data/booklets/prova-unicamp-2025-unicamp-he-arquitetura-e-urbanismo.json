@@ -1,0 +1,373 @@
+{
+  "exam": {
+    "sourceKey": "prova-unicamp-2025-unicamp-he-arquitetura-e-urbanismo",
+    "institutionSlug": "unicamp",
+    "year": 2025,
+    "phase": "Habilidades específicas",
+    "booklet": "Arquitetura e Urbanismo",
+    "kind": "vestibular",
+    "title": "Unicamp · 2025 · Habilidades específicas · Arquitetura e Urbanismo",
+    "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2025/06/HE_Arquitetura.pdf",
+    "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2025/06/HE_Arquitetura.pdf",
+    "questionCount": 5,
+    "metadata": {
+      "group": "cadernos",
+      "bookId": "2025-unicamp-he-arquitetura-e-urbanismo",
+      "label": "Habilidades específicas · Arquitetura e Urbanismo",
+      "aliases": [],
+      "wholeOnly": false,
+      "pageCount": 11,
+      "totalOriginal": 5,
+      "coverage": "Todas as propostas deste documento específico. As opções de escolha e a numeração impressa estão indicadas em cada atividade.",
+      "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2025/",
+      "questionCount": 5
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "prova-unicamp-2025-unicamp-he-arquitetura-e-urbanismo--1",
+      "examSourceKey": "prova-unicamp-2025-unicamp-he-arquitetura-e-urbanismo",
+      "number": 1,
+      "code": "1.1",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Faça em grafite uma isométrica da primeira peça facetada a partir da planificação. Mantenha as proporções entre faces e vértices."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, página 4."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Primeira pedra planificada Faça em grafite uma isométrica da primeira peça facetada a partir da planificação. Mantenha as proporções entre faces e vértices.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2025/06/HE_Arquitetura.pdf",
+      "page": 4,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2025/",
+        "originalLabel": "1.1",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "4",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Primeira pedra planificada",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Escolha a face maior como referência e marque em sua volta a ordem em que se articulam as faces vizinhas. Feche primeiro uma extremidade unindo os lados livres de comprimentos iguais. Depois feche a extremidade oposta. A silhueta tem pontas e faces de larguras diferentes. Um simples prisma com tampa plana perderia essa característica. A página 9 mostra a peça montada para conferência."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2025-unicamp-he-arquitetura-e-urbanismo--2",
+      "examSourceKey": "prova-unicamp-2025-unicamp-he-arquitetura-e-urbanismo",
+      "number": 2,
+      "code": "1.2",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Desenhe em perspectiva isométrica o sólido da segunda planificação, segundo as convenções de corte e dobra da prova."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, página 5."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Segunda pedra planificada Desenhe em perspectiva isométrica o sólido da segunda planificação, segundo as convenções de corte e dobra da prova.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2025/06/HE_Arquitetura.pdf",
+      "page": 5,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2025/",
+        "originalLabel": "1.2",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "5",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Segunda pedra planificada",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Identifique no molde as duas faces que se encontram em cada aresta longa. Desenhe primeiro essa faixa alongada. Feche os extremos respeitando o encadeamento de faces menores. Use tons distintos nas faces contíguas sem arredondar o contorno. Compare a largura e o comprimento do desenho com o modelo central da página 9."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2025-unicamp-he-arquitetura-e-urbanismo--3",
+      "examSourceKey": "prova-unicamp-2025-unicamp-he-arquitetura-e-urbanismo",
+      "number": 3,
+      "code": "1.3",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Transforme a terceira planificação em isométrica, em grafite. Conserve as proporções e as inclinações das facetas."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, página 5."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Terceira pedra planificada Transforme a terceira planificação em isométrica, em grafite. Conserve as proporções e as inclinações das facetas.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2025/06/HE_Arquitetura.pdf",
+      "page": 5,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2025/",
+        "originalLabel": "1.3",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "5",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Terceira pedra planificada",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Escolha um vértice onde convergem várias faces e siga os segmentos do molde em volta dele. Na vista montada, a aresta oblíqua que atravessa a silhueta separa dois planos. Um sombreado contínuo esconderia a dobra. Complete as pontas por segmentos retos e confira o encontro das facetas com a terceira peça montada da página 9."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2025-unicamp-he-arquitetura-e-urbanismo--4",
+      "examSourceKey": "prova-unicamp-2025-unicamp-he-arquitetura-e-urbanismo",
+      "number": 4,
+      "code": "2.0",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Comece pelo quadro de Koyaanisqatsi fornecido na prova, com a criança diante da usina junto à praia. Crie uma sequência em A3 de cinco a nove quadros em grafite sobre a crise climática."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, páginas 6–7."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Uma história em quadrinhos sobre a crise climática Comece pelo quadro de Koyaanisqatsi fornecido na prova, com a criança diante da usina junto à praia. Crie uma sequência em A3 de cinco a nove quadros em grafite sobre a crise climática.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2025/06/HE_Arquitetura.pdf",
+      "page": 6,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2025/",
+        "originalLabel": "2.0",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "6–7",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "dificil",
+          "criteria": ["composição artística com critérios"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Uma história em quadrinhos sobre a crise climática",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O primeiro quadro preserva a posição da criança e o horizonte do filme. Nos seguintes, a mesma personagem retorna à praia e uma marca no paredão permite comparar níveis de água em momentos diferentes. Um último quadro mostra moradores medindo a linha de costa. A repetição do marco dá continuidade temporal e evita sugerir, apenas pela proximidade da usina, uma causa que a cena não demonstra."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2025-unicamp-he-arquitetura-e-urbanismo--5",
+      "examSourceKey": "prova-unicamp-2025-unicamp-he-arquitetura-e-urbanismo",
+      "number": 5,
+      "code": "3.0",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Leia a reflexão sobre a cidade apresentada no caderno e desenhe em cores e em perspectiva um ambiente urbano que concilie sustentabilidade e igualdade."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, página 8."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Uma cidade sustentável e igualitária Leia a reflexão sobre a cidade apresentada no caderno e desenhe em cores e em perspectiva um ambiente urbano que concilie sustentabilidade e igualdade.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2025/06/HE_Arquitetura.pdf",
+      "page": 8,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2025/",
+        "originalLabel": "3.0",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "8",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Uma cidade sustentável e igualitária",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma rua junto a uma praça alagável pode reunir drenagem e acesso cotidiano. Desenhe a parte mais baixa vegetada e a faixa de circulação contínua em cota mais alta, ligando moradia, transporte e equipamento público. Bancos sombreados e uma travessia sem degrau mostram quem pode de fato usar o espaço. A perspectiva deve permitir enxergar a conexão entre esses elementos."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

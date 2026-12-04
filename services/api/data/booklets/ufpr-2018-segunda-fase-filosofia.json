@@ -1,0 +1,536 @@
+{
+  "exam": {
+    "sourceKey": "ufpr-2018-segunda-fase-filosofia",
+    "institutionSlug": "ufpr",
+    "year": 2018,
+    "phase": "2ª fase",
+    "booklet": "Filosofia",
+    "kind": "vestibular",
+    "title": "UFPR · 2018 · 2ª fase · Filosofia",
+    "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/007-filosofia.pdf",
+    "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=333&prova=5",
+    "metadata": {
+      "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/",
+      "totalOriginal": 7,
+      "originalQuestionCount": 7,
+      "pageCount": 5,
+      "sourceSha256": "191a72e556f66fbeffe8c05ee3e1783d240cf4bff7075af638256e504e7ac993",
+      "questionCount": 7,
+      "includedNumbers": [1, 2, 3, 4, 5, 6, 7]
+    },
+    "questionCount": 7
+  },
+  "questions": [
+    {
+      "sourceKey": "ufpr-2018-segunda-fase-filosofia--1",
+      "examSourceKey": "ufpr-2018-segunda-fase-filosofia",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na Apologia, que duas categorias de acusadores Sócrates distingue? Qual considera mais temível e por quê?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Filosofia · material da questão 1, página 3 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/007-filosofia.pdf#page=3",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 3
+        }
+      ],
+      "searchText": "Duas gerações de acusadores Na Apologia, que duas categorias de acusadores Sócrates distingue? Qual considera mais temível e por quê?",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/007-filosofia.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 1,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/",
+        "sourceSupportPages": [3],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=333&prova=5",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Duas gerações de acusadores",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Há os acusadores recentes, que formalizam a denúncia, e os antigos, que difundiram uma imagem depreciativa de Sócrates ao longo de anos. Estes são mais difíceis de combater: influenciaram os jurados desde cedo, muitos são anônimos e não estão diante dele para responder a perguntas."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=333&prova=5",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "ufpr-2018-segunda-fase-filosofia--2",
+      "examSourceKey": "ufpr-2018-segunda-fase-filosofia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Como Hume explica a formação da ideia de conexão necessária? O que aconteceria se os acontecimentos naturais mudassem continuamente, sem repetição?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Filosofia · material da questão 2, página 3 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/007-filosofia.pdf#page=3",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 3
+        }
+      ],
+      "searchText": "A ideia de necessidade Como Hume explica a formação da ideia de conexão necessária? O que aconteceria se os acontecimentos naturais mudassem continuamente, sem repetição?",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/007-filosofia.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 2,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/",
+        "sourceSupportPages": [3],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=333&prova=5",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A ideia de necessidade",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A experiência oferece sucessões regulares, não uma força necessária diretamente percebida entre objetos. Repetida a conjunção, o hábito leva a mente a esperar um acontecimento a partir de outro. Sem regularidade, não se formaria essa expectativa estável nem a ideia de necessidade correspondente."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=333&prova=5",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "ufpr-2018-segunda-fase-filosofia--3",
+      "examSourceKey": "ufpr-2018-segunda-fase-filosofia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Por que Sócrates diz estar defendendo os atenienses ao responder às acusações?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Filosofia · material da questão 3, página 4 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/007-filosofia.pdf#page=4",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 4
+        }
+      ],
+      "searchText": "O benefício do questionamento Por que Sócrates diz estar defendendo os atenienses ao responder às acusações?",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/007-filosofia.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 3,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/",
+        "sourceSupportPages": [4],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=333&prova=5",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "O benefício do questionamento",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Sua investigação convida os cidadãos a examinar se vivem de modo justo e se sabem aquilo que dizem saber. Condená-lo eliminaria da cidade o incômodo que a desperta para esse exame. A comparação com um animal que precisa ser provocado para despertar apresenta a filosofia como serviço à pólis."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=333&prova=5",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 4
+      }
+    },
+    {
+      "sourceKey": "ufpr-2018-segunda-fase-filosofia--4",
+      "examSourceKey": "ufpr-2018-segunda-fase-filosofia",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Defina esclarecimento em Kant e aponte a condição para alcançá-lo. O que têm em comum as ordens do oficial, do arrecadador e do sacerdote? Como Frederico II se distingue, e que uso da razão pode ser limitado?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Filosofia · material da questão 4, página 4 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/007-filosofia.pdf#page=4",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 4
+        }
+      ],
+      "searchText": "Que liberdade esclarece? Defina esclarecimento em Kant e aponte a condição para alcançá-lo. O que têm em comum as ordens do oficial, do arrecadador e do sacerdote? Como Frederico II se distingue, e que uso da razão pode ser limitado?",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/007-filosofia.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 4,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/",
+        "sourceSupportPages": [4],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=333&prova=5",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Que liberdade esclarece?",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Esclarecer-se é sair da dependência de tutores e usar o próprio entendimento. Isso requer coragem e liberdade de uso público da razão. As ordens dos três agentes desencorajam o questionamento em nome da obediência. Frederico admite que se obedeça às regras do cargo e ao mesmo tempo se publiquem argumentos críticos. O uso privado, ligado à função institucional, admite restrições; a discussão pública entre leitores precisa permanecer livre."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=333&prova=5",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 6
+      }
+    },
+    {
+      "sourceKey": "ufpr-2018-segunda-fase-filosofia--5",
+      "examSourceKey": "ufpr-2018-segunda-fase-filosofia",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Pode haver necessidade nas ações humanas, segundo a Investigação sobre o entendimento humano de Hume? Justifique."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Filosofia · material da questão 5, página 5 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/007-filosofia.pdf#page=5",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 5
+        }
+      ],
+      "searchText": "Regularidade nas ações humanas Pode haver necessidade nas ações humanas, segundo a Investigação sobre o entendimento humano de Hume? Justifique.",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/007-filosofia.pdf",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 5,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/",
+        "sourceSupportPages": [5],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=333&prova=5",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Regularidade nas ações humanas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Sim, no sentido empirista de necessidade. Observamos correlações regulares entre situações, motivos, disposições de caráter e condutas; por hábito, fazemos inferências a partir delas. Não é preciso afirmar que vemos uma força oculta nem que conhecemos todos os motivos de cada ato isolado."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=333&prova=5",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 8
+      }
+    },
+    {
+      "sourceKey": "ufpr-2018-segunda-fase-filosofia--6",
+      "examSourceKey": "ufpr-2018-segunda-fase-filosofia",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que paradoxo Kant identifica na relação entre liberdade civil e esclarecimento? Como Frederico II entra nessa argumentação?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Filosofia · material da questão 6, página 5 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/007-filosofia.pdf#page=5",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 5
+        }
+      ],
+      "searchText": "Liberdade civil e liberdade de pensar Que paradoxo Kant identifica na relação entre liberdade civil e esclarecimento? Como Frederico II entra nessa argumentação?",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/007-filosofia.pdf",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 6,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/",
+        "sourceSupportPages": [5],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=333&prova=5",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Liberdade civil e liberdade de pensar",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma comunidade com liberdade civil limitada pode permitir ampla discussão pública, enquanto um sistema com maior liberdade civil não garante automaticamente liberdade intelectual. A relação não é uma proporção simples. Kant encontra no governo de Frederico um exemplo da combinação entre obediência institucional e autorização para debater publicamente."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=333&prova=5",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 9
+      }
+    },
+    {
+      "sourceKey": "ufpr-2018-segunda-fase-filosofia--7",
+      "examSourceKey": "ufpr-2018-segunda-fase-filosofia",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Apresente três argumentos que aproximem Sócrates do ideal kantiano de esclarecimento."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Filosofia · material da questão 7, página 5 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/007-filosofia.pdf#page=5",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 5
+        }
+      ],
+      "searchText": "Sócrates e a autonomia intelectual Apresente três argumentos que aproximem Sócrates do ideal kantiano de esclarecimento.",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/007-filosofia.pdf",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 7,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/",
+        "sourceSupportPages": [5],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=333&prova=5",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Sócrates e a autonomia intelectual",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Primeiro, examina pessoalmente as crenças recebidas, em lugar de repeti-las por autoridade. Segundo, expõe suas razões em diálogo público e pede aos cidadãos que façam o mesmo. Terceiro, assume as consequências desse uso do entendimento: mesmo sob ameaça, não troca o exame crítico pela segurança da submissão."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=333&prova=5",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 11
+      }
+    }
+  ]
+}

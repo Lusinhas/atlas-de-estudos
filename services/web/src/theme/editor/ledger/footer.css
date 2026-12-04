@@ -1,0 +1,24 @@
+.deskResultFooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  container-type: inline-size;
+}
+.deskResultFooter .pager {
+  flex: none;
+  padding: 0;
+}
+@container (max-width: 28rem) {
+  .deskResultFooter .pagerPages {
+    gap: 0.25rem;
+  }
+  .deskResultFooter .pagerPages > :is([data-neighbor], span) {
+    display: none;
+  }
+}
+@container (max-width: 21rem) {
+  .deskResultFooter .pagerPages > a:not([aria-current]):not(:has(svg)) {
+    display: none;
+  }
+}

@@ -1,0 +1,352 @@
+{
+  "exam": {
+    "sourceKey": "prova-unicamp-2026-unicamp-he-artes-cenicas",
+    "institutionSlug": "unicamp",
+    "year": 2026,
+    "phase": "Habilidades específicas",
+    "booklet": "Artes Cênicas",
+    "kind": "vestibular",
+    "title": "Unicamp · 2026 · Habilidades específicas · Artes Cênicas",
+    "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2026/07/HE_Artes-Cenicas.pdf",
+    "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2026/07/HE_Artes-Cenicas.pdf",
+    "questionCount": 5,
+    "metadata": {
+      "group": "cadernos",
+      "bookId": "2026-unicamp-he-artes-cenicas",
+      "label": "Habilidades específicas · Artes Cênicas",
+      "aliases": [],
+      "wholeOnly": false,
+      "pageCount": 10,
+      "totalOriginal": 5,
+      "coverage": "Todas as propostas deste documento específico. As opções de escolha e a numeração impressa estão indicadas em cada atividade.",
+      "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2026/",
+      "questionCount": 5
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "prova-unicamp-2026-unicamp-he-artes-cenicas--1",
+      "examSourceKey": "prova-unicamp-2026-unicamp-he-artes-cenicas",
+      "number": 1,
+      "code": "Teórica · 1",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Explique como as relações entre texto e cena se modificaram durante o século XX e como essas modificações participam da dramaturgia contemporânea."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "A dramaturgia para além da peça escrita Explique como as relações entre texto e cena se modificaram durante o século XX e como essas modificações participam da dramaturgia contemporânea.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2026/07/HE_Artes-Cenicas.pdf",
+      "page": 4,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2026/",
+        "originalLabel": "Teórica · 1",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A dramaturgia para além da peça escrita",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Um texto pode orientar a montagem sem determinar previamente toda a sequência de ações. Criação coletiva, montagem de documentos, improvisação e dramaturgias do corpo deslocam para o processo de ensaio decisões antes associadas exclusivamente ao dramaturgo. O resultado continua organizado: é preciso investigar como vozes, ações, luz e espaço produzem relações no tempo."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2026-unicamp-he-artes-cenicas--2",
+      "examSourceKey": "prova-unicamp-2026-unicamp-he-artes-cenicas",
+      "number": 2,
+      "code": "Teórica · 2",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Como o trabalho do ator pode estruturar dramaturgicamente um acontecimento teatral? Considere o trecho de Eduardo Okamoto."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "A dramaturgia construída pelo ator Como o trabalho do ator pode estruturar dramaturgicamente um acontecimento teatral? Considere o trecho de Eduardo Okamoto.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2026/07/HE_Artes-Cenicas.pdf",
+      "page": 4,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2026/",
+        "originalLabel": "Teórica · 2",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A dramaturgia construída pelo ator",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Um ator pode apresentar uma ação simples, como arrumar uma cadeira, fazê-la voltar em ritmos diferentes e por fim abandoná-la quando alguém chega. As repetições criam expectativa e a interrupção produz uma virada. Sentido e tempo se constroem pelo corpo e pela relação com o espaço mesmo quando não há texto narrando o que aconteceu."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2026-unicamp-he-artes-cenicas--3",
+      "examSourceKey": "prova-unicamp-2026-unicamp-he-artes-cenicas",
+      "number": 3,
+      "code": "Teórica · 3",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Escolha uma experiência significativa sua em atuação ou recepção, presencial ou online, numa instituição, manifestação popular ou escola. Relacione-a à bibliografia indicada."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Analisar uma experiência importante em artes cênicas Escolha uma experiência significativa sua em atuação ou recepção, presencial ou online, numa instituição, manifestação popular ou escola. Relacione-a à bibliografia indicada.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2026/07/HE_Artes-Cenicas.pdf",
+      "page": 4,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2026/",
+        "originalLabel": "Teórica · 3",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Analisar uma experiência importante em artes cênicas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Defina sua posição no acontecimento e descreva um instante que outra pessoa possa imaginar. Se o intérprete aproximou a câmera de um gesto mínimo, por exemplo, indique o que isso fez ao ritmo e ao acesso do público ao corpo. Só então ligue a observação a uma ideia da bibliografia. O conceito deve explicar a experiência efetivamente relatada."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2026-unicamp-he-artes-cenicas--4",
+      "examSourceKey": "prova-unicamp-2026-unicamp-he-artes-cenicas",
+      "number": 4,
+      "code": "Sala de aula",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Participe das propostas de sala de aula que articulam criação corporal, vocal e atenção aos parceiros. Consulte a descrição dos critérios e exemplos da banca."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, páginas 3, 5."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "A voz e o corpo em processo Participe das propostas de sala de aula que articulam criação corporal, vocal e atenção aos parceiros. Consulte a descrição dos critérios e exemplos da banca.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2026/07/HE_Artes-Cenicas.pdf",
+      "page": 3,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2026/",
+        "originalLabel": "Sala de aula",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "3, 5",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A voz e o corpo em processo",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em um exercício preparatório, responda vocalmente à duração do movimento de um parceiro, não apenas a seu ponto de chegada. Troque as funções e verifique se ambos mantêm um tempo comum. A resposta mais informativa mostra atenção, variação e possibilidade de recomeçar com outra escolha quando a orientação muda."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2026-unicamp-he-artes-cenicas--5",
+      "examSourceKey": "prova-unicamp-2026-unicamp-he-artes-cenicas",
+      "number": 5,
+      "code": "Palco",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Apresente a cena escolhida de acordo com os critérios de compreensão textual, utilização do espaço, composição da personagem e criatividade."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, páginas 3, 5."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Compor e sustentar uma personagem em cena Apresente a cena escolhida de acordo com os critérios de compreensão textual, utilização do espaço, composição da personagem e criatividade.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2026/07/HE_Artes-Cenicas.pdf",
+      "page": 3,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2026/",
+        "originalLabel": "Palco",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "3, 5",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["composição artística com critérios"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Compor e sustentar uma personagem em cena",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Escolha uma contradição presente no texto: por exemplo, alguém que deseja sair mas insiste em prolongar a conversa. Desenhe a tensão com a direção dos pés e a continuidade da voz. Se um objeto entrar na cena, dê-lhe uma função ligada à decisão da personagem. A coerência entre essas escolhas torna a composição verificável diante da banca."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

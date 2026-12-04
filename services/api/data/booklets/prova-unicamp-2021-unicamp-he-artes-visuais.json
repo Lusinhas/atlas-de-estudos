@@ -1,0 +1,648 @@
+{
+  "exam": {
+    "sourceKey": "prova-unicamp-2021-unicamp-he-artes-visuais",
+    "institutionSlug": "unicamp",
+    "year": 2021,
+    "phase": "Habilidades específicas",
+    "booklet": "Artes Visuais",
+    "kind": "vestibular",
+    "title": "Unicamp · 2021 · Habilidades específicas · Artes Visuais",
+    "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2021/09/2021_Prova_Comentada_HE_Artes_Visuais.pdf",
+    "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2021/09/2021_Prova_Comentada_HE_Artes_Visuais.pdf",
+    "questionCount": 9,
+    "metadata": {
+      "group": "cadernos",
+      "bookId": "2021-unicamp-he-artes-visuais",
+      "label": "Habilidades específicas · Artes Visuais",
+      "aliases": [],
+      "wholeOnly": false,
+      "pageCount": 9,
+      "totalOriginal": 9,
+      "coverage": "Todas as propostas deste documento específico. As opções de escolha e a numeração impressa estão indicadas em cada atividade.",
+      "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2021/",
+      "questionCount": 9
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "prova-unicamp-2021-unicamp-he-artes-visuais--1",
+      "examSourceKey": "prova-unicamp-2021-unicamp-he-artes-visuais",
+      "number": 1,
+      "code": "História · análise",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Escolha Pobre pescador, de Gauguin, ou O dentro é o fora, de Lygia Clark. Analise aspectos técnicos, formais e temáticos da obra escolhida."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, páginas 3–4."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Onde termina o interior da obra? Escolha Pobre pescador, de Gauguin, ou O dentro é o fora, de Lygia Clark. Analise aspectos técnicos, formais e temáticos da obra escolhida.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2021/09/2021_Prova_Comentada_HE_Artes_Visuais.pdf",
+      "page": 3,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2021/",
+        "originalLabel": "História · análise",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "3–4",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Onde termina o interior da obra?",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em O dentro é o fora, a chapa de aço se dobra e se curva no espaço. Uma borda que, de um lado, parece delimitar o interior, passa a pertencer ao exterior quando o observador se desloca. Os vazios participam da forma tanto quanto o metal. O título pode ser demonstrado pela continuidade da matéria, sem precisar transformar a escultura numa ilustração de um objeto."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2021-unicamp-he-artes-visuais--2",
+      "examSourceKey": "prova-unicamp-2021-unicamp-he-artes-visuais",
+      "number": 2,
+      "code": "História · Brasil 1",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Arte no Brasil: uma das 3 opções. Na aplicação original, respondia-se a uma de Arte no Brasil e a uma de Arte Internacional."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Avalie a importância de Almeida Júnior para a produção artística brasileira na segunda metade do século XIX."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Almeida Júnior na pintura do século XIX Avalie a importância de Almeida Júnior para a produção artística brasileira na segunda metade do século XIX.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2021/09/2021_Prova_Comentada_HE_Artes_Visuais.pdf",
+      "page": 4,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2021/",
+        "originalLabel": "História · Brasil 1",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "optionGroup": "Arte no Brasil",
+        "optionsInGroup": 3,
+        "answersInGroup": 1,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Almeida Júnior na pintura do século XIX",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em Caipira picando fumo, um gesto de trabalho bastante preciso organiza a pose e orienta o olhar do espectador. A luz que incide na parede e o modelado da figura revelam domínio dos recursos da pintura acadêmica. Ao colocar o trabalhador rural e sua experiência material no centro do quadro, o artista altera quais sujeitos podem ocupar esse espaço de visibilidade."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2021-unicamp-he-artes-visuais--3",
+      "examSourceKey": "prova-unicamp-2021-unicamp-he-artes-visuais",
+      "number": 3,
+      "code": "História · Brasil 2",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Arte no Brasil: uma das 3 opções. Na aplicação original, respondia-se a uma de Arte no Brasil e a uma de Arte Internacional."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Comente o juízo de Mário de Andrade sobre Portinari. Identifique aspectos da obra do pintor e as tensões envolvidas na construção de uma arte nacional."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Portinari e as contradições de uma arte nacional Comente o juízo de Mário de Andrade sobre Portinari. Identifique aspectos da obra do pintor e as tensões envolvidas na construção de uma arte nacional.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2021/09/2021_Prova_Comentada_HE_Artes_Visuais.pdf",
+      "page": 4,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2021/",
+        "originalLabel": "História · Brasil 2",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "optionGroup": "Arte no Brasil",
+        "optionsInGroup": 3,
+        "answersInGroup": 1,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Portinari e as contradições de uma arte nacional",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em Café, o ritmo dos corpos e dos sacos dá monumentalidade a trabalhadores que compõem uma atividade econômica concreta. A simplificação das formas vem de um repertório moderno transnacional, ao mesmo tempo que o tema é apresentado como brasileiro. A tensão surge quando a experiência desigual e socialmente situada desses trabalhadores é chamada a representar uma unidade nacional."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2021-unicamp-he-artes-visuais--4",
+      "examSourceKey": "prova-unicamp-2021-unicamp-he-artes-visuais",
+      "number": 4,
+      "code": "História · Brasil 3",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Arte no Brasil: uma das 3 opções. Na aplicação original, respondia-se a uma de Arte no Brasil e a uma de Arte Internacional."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Explique o impacto de Lygia Clark e Hélio Oiticica sobre a relação entre espaço, obra e público no Brasil dos anos 1960."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Quando a obra depende da pessoa que a ativa Explique o impacto de Lygia Clark e Hélio Oiticica sobre a relação entre espaço, obra e público no Brasil dos anos 1960.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2021/09/2021_Prova_Comentada_HE_Artes_Visuais.pdf",
+      "page": 5,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2021/",
+        "originalLabel": "História · Brasil 3",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "optionGroup": "Arte no Brasil",
+        "optionsInGroup": 3,
+        "answersInGroup": 1,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Quando a obra depende da pessoa que a ativa",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma pessoa articula as placas de um Bicho de Clark e produz uma configuração possível dentro dos limites das dobradiças. Num Parangolé de Oiticica, vestir e movimentar o corpo desdobra as camadas de cor. Em ambos, a experiência se estende no tempo e não pode ser reduzida a contemplar um quadro de frente. O suporte e a forma de participação diferem: manipular e vestir não são ações intercambiáveis."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2021-unicamp-he-artes-visuais--5",
+      "examSourceKey": "prova-unicamp-2021-unicamp-he-artes-visuais",
+      "number": 5,
+      "code": "História · Internacional 1",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Arte internacional: uma das 3 opções. Na aplicação original, respondia-se a uma de Arte no Brasil e a uma de Arte Internacional."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Analise as aproximações e os afastamentos de Van Gogh em relação aos pintores impressionistas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Van Gogh depois do encontro com o impressionismo Analise as aproximações e os afastamentos de Van Gogh em relação aos pintores impressionistas.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2021/09/2021_Prova_Comentada_HE_Artes_Visuais.pdf",
+      "page": 5,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2021/",
+        "originalLabel": "História · Internacional 1",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "optionGroup": "Arte internacional",
+        "optionsInGroup": 3,
+        "answersInGroup": 1,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Van Gogh depois do encontro com o impressionismo",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em Paris, Van Gogh clareou a paleta e experimentou toques descontínuos e contrastes complementares. Nos trabalhos de Arles e Saint-Rémy, o contorno, a espessura da pincelada e a direção das linhas passam a construir uma intensidade expressiva que pode ultrapassar a aparência observada. Céu, campo ou interior se tornam campos de força, embora a observação do motivo continue importante."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2021-unicamp-he-artes-visuais--6",
+      "examSourceKey": "prova-unicamp-2021-unicamp-he-artes-visuais",
+      "number": 6,
+      "code": "História · Internacional 2",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Arte internacional: uma das 3 opções. Na aplicação original, respondia-se a uma de Arte no Brasil e a uma de Arte Internacional."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Explique como o dadaísmo se opôs à tradição e em que sua atitude se distingue de outras vanguardas do período."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "A recusa dadaísta Explique como o dadaísmo se opôs à tradição e em que sua atitude se distingue de outras vanguardas do período.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2021/09/2021_Prova_Comentada_HE_Artes_Visuais.pdf",
+      "page": 5,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2021/",
+        "originalLabel": "História · Internacional 2",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "optionGroup": "Arte internacional",
+        "optionsInGroup": 3,
+        "answersInGroup": 1,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A recusa dadaísta",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Um ready-made desloca um objeto já produzido para uma situação em que a escolha e a apresentação se tornam problemáticas. Fotomontagens dadaístas recombinam fragmentos de imprensa, apropriando-se de materiais e vozes heterogêneos. Em lugar de enunciar um único sistema formal novo, essas práticas atingem os próprios critérios de beleza, autoria e continuidade racional que autorizavam a instituição artística."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2021-unicamp-he-artes-visuais--7",
+      "examSourceKey": "prova-unicamp-2021-unicamp-he-artes-visuais",
+      "number": 7,
+      "code": "História · Internacional 3",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Arte internacional: uma das 3 opções. Na aplicação original, respondia-se a uma de Arte no Brasil e a uma de Arte Internacional."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Discuta a produção de Bruce Nauman e seu impacto sobre a arte a partir do uso de diferentes linguagens."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Bruce Nauman e a ampliação dos meios Discuta a produção de Bruce Nauman e seu impacto sobre a arte a partir do uso de diferentes linguagens.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2021/09/2021_Prova_Comentada_HE_Artes_Visuais.pdf",
+      "page": 5,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2021/",
+        "originalLabel": "História · Internacional 3",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "optionGroup": "Arte internacional",
+        "optionsInGroup": 3,
+        "answersInGroup": 1,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["composição artística com critérios"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Bruce Nauman e a ampliação dos meios",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em vídeos de ações repetidas no ateliê, como caminhar ao longo do contorno de um quadrado, um exercício aparentemente banal vira problema de duração, enquadramento e disciplina corporal. Em corredores e instalações, o visitante passa a sentir no próprio corpo a restrição do espaço. O vínculo entre trabalhos tão distintos está na investigação de condições de percepção e comportamento."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2021-unicamp-he-artes-visuais--8",
+      "examSourceKey": "prova-unicamp-2021-unicamp-he-artes-visuais",
+      "number": 8,
+      "code": "Expressão · 1",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Imagine um convite da curadoria da 34ª Bienal de São Paulo. Crie um lambe-lambe bidimensional que dialogue com o tema Faz escuro, mas eu canto."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Um lambe-lambe para a Bienal Imagine um convite da curadoria da 34ª Bienal de São Paulo. Crie um lambe-lambe bidimensional que dialogue com o tema Faz escuro, mas eu canto.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2021/09/2021_Prova_Comentada_HE_Artes_Visuais.pdf",
+      "page": 6,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2021/",
+        "originalLabel": "Expressão · 1",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Um lambe-lambe para a Bienal",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Recorte uma área negra que cubra quase toda a folha. Deixe sair de suas bordas uma sucessão de pequenos sinais de cor que, vistos de longe, forme o ritmo de uma frase cantada. O contraste deve funcionar à distância, como num cartaz de rua. Em vez de desenhar literalmente um cantor, a repetição pode fazer o olhar experimentar a insistência do canto."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2021-unicamp-he-artes-visuais--9",
+      "examSourceKey": "prova-unicamp-2021-unicamp-he-artes-visuais",
+      "number": 9,
+      "code": "Expressão · 2",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Intervenha na imagem gráfica fornecida pela prova. Explore fragmentos de letra, forma e espaço vazio como na comunicação visual de Vitor Santos para a Bienal. O resultado deve permanecer bidimensional."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, páginas 6–7."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Completar o que a letra deixa em aberto Intervenha na imagem gráfica fornecida pela prova. Explore fragmentos de letra, forma e espaço vazio como na comunicação visual de Vitor Santos para a Bienal. O resultado deve permanecer bidimensional.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2021/09/2021_Prova_Comentada_HE_Artes_Visuais.pdf",
+      "page": 6,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2021/",
+        "originalLabel": "Expressão · 2",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "6–7",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Completar o que a letra deixa em aberto",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Gire a folha até que uma curva incompleta de letra pareça também a borda de um rosto. Prolongue essa curva por outra cor e deixe parte da figura voltar a ser letra. Um mesmo contorno produzirá então duas leituras conforme o olhar se aproxima ou se afasta. Recortes podem mudar as relações internas da imagem sem levantar volumes da superfície."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

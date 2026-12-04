@@ -1,0 +1,384 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2011-exame-discursivo-portugues-instrumental",
+    "institutionSlug": "uerj",
+    "year": 2011,
+    "phase": "2ª fase",
+    "booklet": "Língua Portuguesa Instrumental com Redação",
+    "title": "UERJ 2011 · Língua Portuguesa Instrumental com Redação",
+    "kind": "vestibular",
+    "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_LPI.pdf",
+    "answerUrl": null,
+    "questionCount": 5,
+    "metadata": {
+      "questionCount": 5,
+      "originalQuestionCount": 5,
+      "pageCount": 8,
+      "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2011/exame_discursivo/ed_provas_e_padroes_de_respostas.php",
+      "coverage": "As cinco questões discursivas. A proposta de redação do mesmo caderno está na Oficina de redação.",
+      "totalOriginal": 5
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2011-exame-discursivo-portugues-instrumental-01",
+      "examSourceKey": "uerj-2011-exame-discursivo-portugues-instrumental",
+      "number": 1,
+      "code": "01",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Como o verso final de O sobrevivente contradiz o início do poema e ajuda a interpretar o título de Drummond?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "provider": "UERJ",
+          "text": "Língua Portuguesa Instrumental com Redação · texto ou figura de apoio, página 2.",
+          "url": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_LPI.pdf#page=2",
+          "page": 2
+        }
+      ],
+      "searchText": "O paradoxo de um poema que existe Como o verso final de O sobrevivente contradiz o início do poema e ajuda a interpretar o título de Drummond?",
+      "answer": null,
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 2,
+      "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_LPI.pdf",
+      "metadata": {
+        "originalNumber": 1,
+        "sourcePage": 2,
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": [2],
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2011/exame_discursivo/ed_provas_e_padroes_de_respostas.php",
+        "wording": "Questão adaptada pelo Atlas; o texto ou desenho indicado integra a prova original.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "O paradoxo de um poema que existe",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O fecho, “Desconfio que escrevi um poema”, faz o leitor voltar à afirmação inicial de que escrever poesia seria impossível. O próprio texto que acaba de ler demonstra o contrário. O poeta e sua possibilidade de fazer poesia sobrevivem às condições adversas descritas."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2011-exame-discursivo-portugues-instrumental-02",
+      "examSourceKey": "uerj-2011-exame-discursivo-portugues-instrumental",
+      "number": 2,
+      "code": "02",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Localize no poema de Drummond o verso que aproxima dois termos aparentemente incompatíveis. Explique como podem fazer sentido juntos."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "provider": "UERJ",
+          "text": "Língua Portuguesa Instrumental com Redação · texto ou figura de apoio, página 2.",
+          "url": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_LPI.pdf#page=2",
+          "page": 2
+        }
+      ],
+      "searchText": "Muita gente em um mundo inabitável Localize no poema de Drummond o verso que aproxima dois termos aparentemente incompatíveis. Explique como podem fazer sentido juntos.",
+      "answer": null,
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 3,
+      "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_LPI.pdf",
+      "metadata": {
+        "originalNumber": 2,
+        "sourcePage": 3,
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": [2],
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2011/exame_discursivo/ed_provas_e_padroes_de_respostas.php",
+        "wording": "Questão adaptada pelo Atlas; o texto ou desenho indicado integra a prova original.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Muita gente em um mundo inabitável",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "“Inabitável, o mundo é cada vez mais habitado.” O primeiro termo avalia as condições de vida; o segundo se refere à quantidade de pessoas. A população pode crescer mesmo enquanto a violência torna pior a convivência."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2011-exame-discursivo-portugues-instrumental-03",
+      "examSourceKey": "uerj-2011-exame-discursivo-portugues-instrumental",
+      "number": 3,
+      "code": "03",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que relação o “então” estabelece na pergunta de Mafalda sobre a escolha da brincadeira? Refaça a pergunta usando outro conectivo dessa relação."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "provider": "UERJ",
+          "text": "Língua Portuguesa Instrumental com Redação · texto ou figura de apoio, página 3.",
+          "url": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_LPI.pdf#page=3",
+          "page": 3
+        }
+      ],
+      "searchText": "A conclusão de Mafalda Que relação o “então” estabelece na pergunta de Mafalda sobre a escolha da brincadeira? Refaça a pergunta usando outro conectivo dessa relação.",
+      "answer": null,
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 4,
+      "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_LPI.pdf",
+      "metadata": {
+        "originalNumber": 3,
+        "sourcePage": 4,
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": [3],
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2011/exame_discursivo/ed_provas_e_padroes_de_respostas.php",
+        "wording": "Questão adaptada pelo Atlas; o texto ou desenho indicado integra a prova original.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "A conclusão de Mafalda",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Cada amigo anuncia um compromisso que limita seu tempo. Da soma dessas informações, Mafalda tira uma conclusão: “Logo, só temos tempo para brincar de guerra nuclear, não é?” O conectivo apresenta a consequência inferida das falas anteriores."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2011-exame-discursivo-portugues-instrumental-04",
+      "examSourceKey": "uerj-2011-exame-discursivo-portugues-instrumental",
+      "number": 4,
+      "code": "04",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Escolha um problema comum à tira de Mafalda e à resenha de Fahrenheit 451. Como os personagens do romance respondem a esse problema?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "provider": "UERJ",
+          "text": "Língua Portuguesa Instrumental com Redação · texto ou figura de apoio, páginas 3 e 4 e 5.",
+          "url": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_LPI.pdf#page=3",
+          "page": 3
+        }
+      ],
+      "searchText": "O que os homens-livros preservam? Escolha um problema comum à tira de Mafalda e à resenha de Fahrenheit 451. Como os personagens do romance respondem a esse problema?",
+      "answer": null,
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 5,
+      "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_LPI.pdf",
+      "metadata": {
+        "originalNumber": 4,
+        "sourcePage": 5,
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": [3, 4, 5],
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2011/exame_discursivo/ed_provas_e_padroes_de_respostas.php",
+        "wording": "Questão adaptada pelo Atlas; o texto ou desenho indicado integra a prova original.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "O que os homens-livros preservam?",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A ameaça da guerra atravessa a tira e o futuro imaginado por Bradbury. Os homens-livros guardam as obras na memória e pretendem devolvê-las aos sobreviventes. A aposta é que o conhecimento da experiência humana ajude as pessoas a se reconhecer e a romper com a repetição da guerra."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2011-exame-discursivo-portugues-instrumental-05",
+      "examSourceKey": "uerj-2011-exame-discursivo-portugues-instrumental",
+      "number": 5,
+      "code": "05",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na resenha de Cláudio Cano, identifique duas transformações sociais associadas à redução da leitura. Explique a relação entre elas e o desaparecimento dos livros."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "provider": "UERJ",
+          "text": "Língua Portuguesa Instrumental com Redação · texto ou figura de apoio, página 4.",
+          "url": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_LPI.pdf#page=4",
+          "page": 4
+        }
+      ],
+      "searchText": "O que muda quando os livros desaparecem? Na resenha de Cláudio Cano, identifique duas transformações sociais associadas à redução da leitura. Explique a relação entre elas e o desaparecimento dos livros.",
+      "answer": null,
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 6,
+      "sourceUrl": "https://estaticog1.globo.com/2010/12/05/UERJ/2011_ED_LPI.pdf",
+      "metadata": {
+        "originalNumber": 5,
+        "sourcePage": 6,
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": [4],
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2011/exame_discursivo/ed_provas_e_padroes_de_respostas.php",
+        "wording": "Questão adaptada pelo Atlas; o texto ou desenho indicado integra a prova original.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "O que muda quando os livros desaparecem?",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A universidade deixa de formar professores e o termo “intelectual” passa a insultar. A sucessão de versões cada vez mais breves dos livros reduz o espaço da reflexão. O ensino perde importância e a atividade intelectual passa de valor a motivo de desprezo."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    }
+  ]
+}

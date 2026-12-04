@@ -1,0 +1,384 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2010-turismo-historia",
+    "institutionSlug": "uerj",
+    "year": 2010,
+    "phase": "Exame discursivo",
+    "booklet": "Vestibular de Turismo · História",
+    "title": "UERJ 2010 · Vestibular de Turismo · História",
+    "kind": "vestibular",
+    "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/26261/uerj-2010-uerj-vestibular-historia-discursiva-prova.pdf",
+    "answerUrl": null,
+    "questionCount": 5,
+    "metadata": {
+      "totalOriginal": 5,
+      "originalQuestionCount": 5,
+      "questionCount": 5,
+      "pageCount": 8,
+      "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/turismo/",
+      "coverage": "Cinco questões do caderno de História na prova de Turismo."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2010-turismo-historia-01",
+      "examSourceKey": "uerj-2010-turismo-historia",
+      "number": 1,
+      "code": "01",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que interesse mercantil europeu era atendido pelo tráfico de africanos escravizados? Indique dois fatores que contribuíram para a redução desse tráfico em direção ao Brasil a partir do século XIX."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "UERJ · Vestibular de Turismo · História · material de apoio, página 2 do PDF.",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/26261/uerj-2010-uerj-vestibular-historia-discursiva-prova.pdf#page=2",
+          "page": 2,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "O tráfico atlântico e a economia colonial Que interesse mercantil europeu era atendido pelo tráfico de africanos escravizados? Indique dois fatores que contribuíram para a redução desse tráfico em direção ao Brasil a partir do século XIX.",
+      "answer": null,
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 2,
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/26261/uerj-2010-uerj-vestibular-historia-discursiva-prova.pdf",
+      "metadata": {
+        "originalNumber": 1,
+        "sourcePage": 2,
+        "printedPage": 2,
+        "sourceSupportPages": [2],
+        "sourceMaterialRequired": true,
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/turismo/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "leitura de evidência visual"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "O tráfico atlântico e a economia colonial",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O comércio de pessoas gerava lucro e abastecia de trabalho escravizado a produção colonial voltada à exportação. Para explicar a queda nas chegadas, distinga a pressão britânica contra o tráfico, inclusive com repressão no Atlântico, da proibição brasileira efetivada pela Lei Eusébio de Queirós em 1850. A tabela permite ver que o volume não se reduziu a zero em 1831."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2010-turismo-historia-02",
+      "examSourceKey": "uerj-2010-turismo-historia",
+      "number": 2,
+      "code": "02",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Com apoio no texto e na imagem de Tempos modernos, indique uma consequência da Revolução Industrial que fortaleceu o capitalismo. Apresente duas mudanças no trabalho ou na vida social."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "UERJ · Vestibular de Turismo · História · material de apoio, página 3 do PDF.",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/26261/uerj-2010-uerj-vestibular-historia-discursiva-prova.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "A fábrica transforma o trabalho Com apoio no texto e na imagem de Tempos modernos, indique uma consequência da Revolução Industrial que fortaleceu o capitalismo. Apresente duas mudanças no trabalho ou na vida social.",
+      "answer": null,
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 3,
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/26261/uerj-2010-uerj-vestibular-historia-discursiva-prova.pdf",
+      "metadata": {
+        "originalNumber": 2,
+        "sourcePage": 3,
+        "printedPage": 3,
+        "sourceSupportPages": [3],
+        "sourceMaterialRequired": true,
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/turismo/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "A fábrica transforma o trabalho",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A mecanização elevou a produção por trabalhador e permitiu acumular capital em escala mais ampla. No trabalho, cresceu a dependência do salário e do horário imposto pela fábrica. Na vida urbana, a concentração de fábricas atraiu trabalhadores e ampliou as cidades industriais."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2010-turismo-historia-03",
+      "examSourceKey": "uerj-2010-turismo-historia",
+      "number": 3,
+      "code": "03",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Indique dois interesses europeus no controle de territórios africanos no século XIX. Escolha uma região e identifique duas potências que disputaram influência ali."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "UERJ · Vestibular de Turismo · História · material de apoio, página 4 do PDF.",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/26261/uerj-2010-uerj-vestibular-historia-discursiva-prova.pdf#page=4",
+          "page": 4,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "A disputa imperialista pela África Indique dois interesses europeus no controle de territórios africanos no século XIX. Escolha uma região e identifique duas potências que disputaram influência ali.",
+      "answer": null,
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 4,
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/26261/uerj-2010-uerj-vestibular-historia-discursiva-prova.pdf",
+      "metadata": {
+        "originalNumber": 3,
+        "sourcePage": 4,
+        "printedPage": 4,
+        "sourceSupportPages": [4],
+        "sourceMaterialRequired": true,
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/turismo/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "A disputa imperialista pela África",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Dominar territórios facilitava obter matérias-primas e reservar mercados para a produção industrial. Na região do alto Nilo, a expansão britânica desde o Egito e o avanço francês a partir do oeste produziram projetos territoriais concorrentes. A crise de Fachoda exemplifica a disputa entre França e Reino Unido."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2010-turismo-historia-04",
+      "examSourceKey": "uerj-2010-turismo-historia",
+      "number": 4,
+      "code": "04",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Indique duas mudanças territoriais posteriores à Primeira Guerra associadas ao princípio das nacionalidades. Que proposta da revolução de 1917 colocava outra forma de solidariedade em primeiro plano?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "UERJ · Vestibular de Turismo · História · material de apoio, página 5 do PDF.",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/26261/uerj-2010-uerj-vestibular-historia-discursiva-prova.pdf#page=5",
+          "page": 5,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "As fronteiras europeias depois de 1918 Indique duas mudanças territoriais posteriores à Primeira Guerra associadas ao princípio das nacionalidades. Que proposta da revolução de 1917 colocava outra forma de solidariedade em primeiro plano?",
+      "answer": null,
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 5,
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/26261/uerj-2010-uerj-vestibular-historia-discursiva-prova.pdf",
+      "metadata": {
+        "originalNumber": 4,
+        "sourcePage": 5,
+        "printedPage": 5,
+        "sourceSupportPages": [5],
+        "sourceMaterialRequired": true,
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/turismo/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "As fronteiras europeias depois de 1918",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A reconstituição da Polônia e a criação da Tchecoslováquia se apoiaram em reivindicações nacionais após a desagregação de impérios. As fronteiras resultantes continuaram a reunir populações distintas. Já o internacionalismo proletário defendia a solidariedade dos trabalhadores de diferentes países com base na classe social."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2010-turismo-historia-05",
+      "examSourceKey": "uerj-2010-turismo-historia",
+      "number": 5,
+      "code": "05",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No contexto da notícia reproduzida na prova, explique a principal crítica à interpretação da Lei da Anistia. O que os dirigentes do regime pretendiam ao qualificar a abertura política como lenta, gradual e segura?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "UERJ · Vestibular de Turismo · História · material de apoio, página 6 do PDF.",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/26261/uerj-2010-uerj-vestibular-historia-discursiva-prova.pdf#page=6",
+          "page": 6,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "A controvérsia sobre a anistia No contexto da notícia reproduzida na prova, explique a principal crítica à interpretação da Lei da Anistia. O que os dirigentes do regime pretendiam ao qualificar a abertura política como lenta, gradual e segura?",
+      "answer": null,
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 6,
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/26261/uerj-2010-uerj-vestibular-historia-discursiva-prova.pdf",
+      "metadata": {
+        "originalNumber": 5,
+        "sourcePage": 6,
+        "printedPage": 6,
+        "sourceSupportPages": [6],
+        "sourceMaterialRequired": true,
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/turismo/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "A controvérsia sobre a anistia",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os críticos denunciavam a impunidade de agentes do Estado responsáveis por graves violações de direitos humanos. A expressão da abertura indicava que o governo pretendia controlar o ritmo, a sequência e os limites da transição. O objetivo era evitar que a democratização resultasse numa ruptura dirigida pela oposição."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    }
+  ]
+}

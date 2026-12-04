@@ -1,0 +1,742 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2020-exame-discursivo-fisica",
+    "institutionSlug": "uerj",
+    "year": 2020,
+    "phase": "2ª fase",
+    "booklet": "Física",
+    "title": "UERJ 2020 · Exame Discursivo · Física",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_Fisica.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Fisica.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+      "questionCount": 10,
+      "coverage": "Todas as dez questões numeradas do caderno, com redação independente, grandezas e condições físicas preservadas e resoluções do Atlas conferidas com o padrão da UERJ.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2020-discursivo-fisica-01",
+      "examSourceKey": "uerj-2020-exame-discursivo-fisica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um velocípede percorre 20 m na horizontal. No diagrama da página 4, cada divisão vale 2 N e a força constante tem projeção horizontal de quatro divisões no sentido do deslocamento. Determine o trabalho dessa força."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Componente que realiza trabalho Um velocípede percorre 20 m na horizontal. No diagrama da página 4, cada divisão vale 2 N e a força constante tem projeção horizontal de quatro divisões no sentido do deslocamento. Determine o trabalho dessa força.",
+      "answer": "160 J.",
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_Fisica.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "Componente que realiza trabalho",
+        "institution": "UERJ",
+        "edition": 2020,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "originalNumber": 1,
+        "sourcePage": 4,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["leitura de evidência visual"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A componente paralela ao deslocamento vale 4 × 2 = 8 N. A componente vertical não contribui para o trabalho."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Multiplicando 8 N por 20 m, obtemos 160 J."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Componente que realiza trabalho",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-discursivo-fisica-02",
+      "examSourceKey": "uerj-2020-exame-discursivo-fisica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um trajeto de 1,00 km foi dividido em duas partes. Um carro percorreu os primeiros 0,81 km a 90 km/h. A que velocidade média deve completar os 0,19 km restantes para que a média global seja exatamente 80 km/h, o limite considerado na questão?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Velocidades médias por trecho Um trajeto de 1,00 km foi dividido em duas partes. Um carro percorreu os primeiros 0,81 km a 90 km/h. A que velocidade média deve completar os 0,19 km restantes para que a média global seja exatamente 80 km/h, o limite considerado na questão?",
+      "answer": "Aproximadamente 54,3 km/h.",
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_Fisica.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Velocidades médias por trecho",
+        "institution": "UERJ",
+        "edition": 2020,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "originalNumber": 2,
+        "sourcePage": 5,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para média global de 80 km/h, o tempo total deve ser 1/80 h. O primeiro trecho tomou 0,81/90 = 0,009 h."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Restam 0,0035 h. Dividindo 0,19 km por esse tempo obtemos 54,29 km/h. Um segundo trecho mais lento diminui a média total."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Velocidades médias por trecho",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-discursivo-fisica-03",
+      "examSourceKey": "uerj-2020-exame-discursivo-fisica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um automóvel de 2000 kg contorna um trecho de raio 1200 m a uma rapidez constante de 64,8 km/h. Qual o módulo da resultante centrípeta?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Curva na estrada Um automóvel de 2000 kg contorna um trecho de raio 1200 m a uma rapidez constante de 64,8 km/h. Qual o módulo da resultante centrípeta?",
+      "answer": "540 N.",
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_Fisica.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "Curva na estrada",
+        "institution": "UERJ",
+        "edition": 2020,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "originalNumber": 3,
+        "sourcePage": 6,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A velocidade vale 18 m/s; a aceleração radial é 18²/1200 = 0,27 m/s²."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A força dirigida ao centro tem módulo 2000 × 0,27 = 540 N."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Curva na estrada",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-discursivo-fisica-04",
+      "examSourceKey": "uerj-2020-exame-discursivo-fisica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que tipo de espelho esférico pode ampliar o campo de visão de um retrovisor? Indique três características da imagem de um objeto real."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Campo visual do retrovisor Que tipo de espelho esférico pode ampliar o campo de visão de um retrovisor? Indique três características da imagem de um objeto real.",
+      "answer": "Espelho convexo. A imagem é virtual, direita e reduzida.",
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_Fisica.pdf",
+      "page": 7,
+      "metadata": {
+        "topic": "Campo visual do retrovisor",
+        "institution": "UERJ",
+        "edition": 2020,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "originalNumber": 4,
+        "sourcePage": 7,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A superfície convexa espalha os raios refletidos. Seus prolongamentos parecem vir de um ponto atrás da superfície, produzindo imagem virtual."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para um objeto real, a imagem fica entre o vértice e o foco virtual. Mantém a orientação e tem dimensões menores, permitindo incluir mais objetos no campo observado."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Campo visual do retrovisor",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-discursivo-fisica-05",
+      "examSourceKey": "uerj-2020-exame-discursivo-fisica",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma fonte entrega 15 cal/s durante 140 s a 30 g de um sólido em seu ponto de fusão. Ele funde inteiramente, sem perdas e sem variar de temperatura. Qual o calor latente específico de fusão?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Calor latente medido Uma fonte entrega 15 cal/s durante 140 s a 30 g de um sólido em seu ponto de fusão. Ele funde inteiramente, sem perdas e sem variar de temperatura. Qual o calor latente específico de fusão?",
+      "answer": "70 cal/g.",
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_Fisica.pdf",
+      "page": 8,
+      "metadata": {
+        "topic": "Calor latente medido",
+        "institution": "UERJ",
+        "edition": 2020,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "originalNumber": 5,
+        "sourcePage": 8,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Toda a energia fornecida, 15 × 140 = 2100 cal, participa da mudança de fase."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Por grama de material, a energia é 2100/30 = 70 cal/g."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Calor latente medido",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-discursivo-fisica-06",
+      "examSourceKey": "uerj-2020-exame-discursivo-fisica",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma caixa parte do repouso e desce uma rampa reta sem resistência. Em 0,30 s chega a 1,2 m/s. Determine o seno do ângulo entre a rampa e a horizontal, usando g = 10 m/s²."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Inclinação a partir da aceleração Uma caixa parte do repouso e desce uma rampa reta sem resistência. Em 0,30 s chega a 1,2 m/s. Determine o seno do ângulo entre a rampa e a horizontal, usando g = 10 m/s².",
+      "answer": "0,40.",
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_Fisica.pdf",
+      "page": 9,
+      "metadata": {
+        "topic": "Inclinação a partir da aceleração",
+        "institution": "UERJ",
+        "edition": 2020,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "originalNumber": 6,
+        "sourcePage": 9,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A aceleração tangencial constante vale 1,2/0,30 = 4,0 m/s²."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na ausência de atrito, essa aceleração é g sen θ. Logo sen θ = 4,0/10 = 0,40."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Inclinação a partir da aceleração",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-discursivo-fisica-07",
+      "examSourceKey": "uerj-2020-exame-discursivo-fisica",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma esfera homogênea tem 1,2 kg e ocupa 0,001 m³. Calcule sua densidade e determine, com justificativa, se flutuará em um líquido de densidade 1,8 g/cm³."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Densidade e flutuação Uma esfera homogênea tem 1,2 kg e ocupa 0,001 m³. Calcule sua densidade e determine, com justificativa, se flutuará em um líquido de densidade 1,8 g/cm³.",
+      "answer": "1200 kg/m³. A esfera flutua.",
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_Fisica.pdf",
+      "page": 10,
+      "metadata": {
+        "topic": "Densidade e flutuação",
+        "institution": "UERJ",
+        "edition": 2020,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "originalNumber": 7,
+        "sourcePage": 10,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A densidade da esfera é 1,2/0,001 = 1200 kg/m³. A do líquido vale 1800 kg/m³."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Completamente submersa, a esfera deslocaria uma massa de líquido maior que a sua. O equilíbrio na superfície exige imersão apenas parcial."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Densidade e flutuação",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-discursivo-fisica-08",
+      "examSourceKey": "uerj-2020-exame-discursivo-fisica",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma gotícula de 3,2 × 10⁻⁹ g recebe aceleração de 10⁴ m/s² em campo elétrico uniforme de 8 × 10⁵ N/C. Despreze peso e arrasto. A quantas cargas elementares corresponde o módulo da carga líquida da gota? Use e = 1,6 × 10⁻¹⁹ C."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Carga de uma gota de tinta Uma gotícula de 3,2 × 10⁻⁹ g recebe aceleração de 10⁴ m/s² em campo elétrico uniforme de 8 × 10⁵ N/C. Despreze peso e arrasto. A quantas cargas elementares corresponde o módulo da carga líquida da gota? Use e = 1,6 × 10⁻¹⁹ C.",
+      "answer": "2,5 × 10⁵ cargas elementares.",
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_Fisica.pdf",
+      "page": 11,
+      "metadata": {
+        "topic": "Carga de uma gota de tinta",
+        "institution": "UERJ",
+        "edition": 2020,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "originalNumber": 8,
+        "sourcePage": 11,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Convertendo a massa para 3,2 × 10⁻¹² kg, temos força de 3,2 × 10⁻⁸ N. A carga líquida em módulo é F/E = 4 × 10⁻¹⁴ C."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Dividir essa carga por e fornece 250 000. O resultado expressa o desequilíbrio de cargas, e não o total de elétrons da matéria."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Carga de uma gota de tinta",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-discursivo-fisica-09",
+      "examSourceKey": "uerj-2020-exame-discursivo-fisica",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "L₁ é especificada para 120 V e 120 W, e L₂ para 240 V e 144 W. Modele as resistências como constantes. Ambas são ligadas em paralelo a 120 V. Determine a resistência equivalente e a potência de L₂."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Lâmpadas em paralelo L₁ é especificada para 120 V e 120 W, e L₂ para 240 V e 144 W. Modele as resistências como constantes. Ambas são ligadas em paralelo a 120 V. Determine a resistência equivalente e a potência de L₂.",
+      "answer": "Aproximadamente 92,3 Ω e 36 W.",
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_Fisica.pdf",
+      "page": 12,
+      "metadata": {
+        "topic": "Lâmpadas em paralelo",
+        "institution": "UERJ",
+        "edition": 2020,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "originalNumber": 9,
+        "sourcePage": 12,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["modelagem com restrições"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Pelas especificações, R₁ = 120²/120 = 120 Ω e R₂ = 240²/144 = 400 Ω. Em paralelo, a resistência vale 120 × 400/(120 + 400) Ω."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Cada lâmpada recebe 120 V. Em L₂, a potência é 120²/400 = 36 W."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Lâmpadas em paralelo",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-discursivo-fisica-10",
+      "examSourceKey": "uerj-2020-exame-discursivo-fisica",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Num lago a 4000 m de altitude, a pressão do ar diminui 0,1 atm por 1000 m acima do nível do mar, onde vale 1 atm. Determine a pressão total a 200 m de profundidade. Use ρ = 1000 kg/m³, g = 10 m/s² e 1 atm ≈ 10⁵ Pa."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Pressão em lago de altitude Num lago a 4000 m de altitude, a pressão do ar diminui 0,1 atm por 1000 m acima do nível do mar, onde vale 1 atm. Determine a pressão total a 200 m de profundidade. Use ρ = 1000 kg/m³, g = 10 m/s² e 1 atm ≈ 10⁵ Pa.",
+      "answer": "20,6 atm.",
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_Fisica.pdf",
+      "page": 13,
+      "metadata": {
+        "topic": "Pressão em lago de altitude",
+        "institution": "UERJ",
+        "edition": 2020,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "originalNumber": 10,
+        "sourcePage": 13,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na superfície do lago a pressão vale 1 − 4 × 0,1 = 0,6 atm."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A coluna de água acrescenta 1000 × 10 × 200 Pa, equivalentes a 20 atm. A soma dá 20,6 atm."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Pressão em lago de altitude",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

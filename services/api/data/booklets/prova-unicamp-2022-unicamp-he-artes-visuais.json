@@ -1,0 +1,655 @@
+{
+  "exam": {
+    "sourceKey": "prova-unicamp-2022-unicamp-he-artes-visuais",
+    "institutionSlug": "unicamp",
+    "year": 2022,
+    "phase": "Habilidades específicas",
+    "booklet": "Artes Visuais",
+    "kind": "vestibular",
+    "title": "Unicamp · 2022 · Habilidades específicas · Artes Visuais",
+    "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2022/09/Artes-Visuais-05-07.pdf",
+    "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2022/09/Artes-Visuais-05-07.pdf",
+    "questionCount": 9,
+    "metadata": {
+      "group": "cadernos",
+      "bookId": "2022-unicamp-he-artes-visuais",
+      "label": "Habilidades específicas · Artes Visuais",
+      "aliases": [],
+      "wholeOnly": false,
+      "pageCount": 12,
+      "totalOriginal": 9,
+      "coverage": "Todas as propostas deste documento específico. As opções de escolha e a numeração impressa estão indicadas em cada atividade.",
+      "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2022/",
+      "questionCount": 9
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "prova-unicamp-2022-unicamp-he-artes-visuais--1",
+      "examSourceKey": "prova-unicamp-2022-unicamp-he-artes-visuais",
+      "number": 1,
+      "code": "História · comparação",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Compare A negra, de Tarsila do Amaral (1923), e Amnésia, de Flávio Cerqueira (2015). Relacione técnica, representação e contexto histórico."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, páginas 2–3."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Representação e apagamento em duas obras Compare A negra, de Tarsila do Amaral (1923), e Amnésia, de Flávio Cerqueira (2015). Relacione técnica, representação e contexto histórico.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2022/09/Artes-Visuais-05-07.pdf",
+      "page": 2,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2022/",
+        "originalLabel": "História · comparação",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "2–3",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Representação e apagamento em duas obras",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na tela de Tarsila, o corpo ocupa quase todo o campo e a simplificação de formas organiza a relação com o fundo geométrico. Na escultura de Cerqueira, um menino de bronze despeja sobre si tinta látex branca: a cor aparece como ação material de encobrir. Colocar as obras lado a lado permite perguntar quem constrói a imagem de uma pessoa negra e como a associação entre visibilidade e embranquecimento muda entre os dois contextos."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2022-unicamp-he-artes-visuais--2",
+      "examSourceKey": "prova-unicamp-2022-unicamp-he-artes-visuais",
+      "number": 2,
+      "code": "História · Brasil 1",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Arte no Brasil: uma das 3 opções. Na aplicação original, respondia-se a uma de Arte no Brasil e a uma de Arte Internacional."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Analise o monumento a Borba Gato, de Júlio Guerra, situando sua linguagem no Brasil moderno e discutindo a mudança de sentido de uma homenagem pública."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Um monumento em disputa Analise o monumento a Borba Gato, de Júlio Guerra, situando sua linguagem no Brasil moderno e discutindo a mudança de sentido de uma homenagem pública.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2022/09/Artes-Visuais-05-07.pdf",
+      "page": 4,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2022/",
+        "originalLabel": "História · Brasil 1",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "optionGroup": "Arte no Brasil",
+        "optionsInGroup": 3,
+        "answersInGroup": 1,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Um monumento em disputa",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A escala vertical e o revestimento de pedras coloridas fazem a figura destacar-se na paisagem de Santo Amaro. A presença do bandeirante no espaço público transforma uma interpretação do passado em homenagem cotidiana. Protestos posteriores reabriram a pergunta sobre quem tem direito a essa homenagem, especialmente diante da violência colonial contra populações indígenas. Uma mudança na leitura histórica transforma também a experiência do monumento."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2022-unicamp-he-artes-visuais--3",
+      "examSourceKey": "prova-unicamp-2022-unicamp-he-artes-visuais",
+      "number": 3,
+      "code": "História · Brasil 2",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Arte no Brasil: uma das 3 opções. Na aplicação original, respondia-se a uma de Arte no Brasil e a uma de Arte Internacional."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A partir da discussão de Guy Brett, explique como Lygia Pape amplia o neoconcretismo e analise um de seus trabalhos."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Lygia Pape e os limites da obra A partir da discussão de Guy Brett, explique como Lygia Pape amplia o neoconcretismo e analise um de seus trabalhos.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2022/09/Artes-Visuais-05-07.pdf",
+      "page": 4,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2022/",
+        "originalLabel": "História · Brasil 2",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "optionGroup": "Arte no Brasil",
+        "optionsInGroup": 3,
+        "answersInGroup": 1,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Lygia Pape e os limites da obra",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em Divisor, muitos participantes introduzem a cabeça em aberturas de um mesmo tecido. Quem altera sua direção interfere nos movimentos dos vizinhos. A forma é simultaneamente geométrica e dependente de negociação entre corpos reais. A experiência social e temporal da caminhada passa a constituir a obra, que uma fotografia só pode registrar parcialmente."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2022-unicamp-he-artes-visuais--4",
+      "examSourceKey": "prova-unicamp-2022-unicamp-he-artes-visuais",
+      "number": 4,
+      "code": "História · Brasil 3",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Arte no Brasil: uma das 3 opções. Na aplicação original, respondia-se a uma de Arte no Brasil e a uma de Arte Internacional."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Discuta o uso de fotografias e arquivos por Rosângela Rennó, analisando uma obra em que a artista trabalha com imagens preexistentes."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "O que uma fotografia de arquivo conserva? Discuta o uso de fotografias e arquivos por Rosângela Rennó, analisando uma obra em que a artista trabalha com imagens preexistentes.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2022/09/Artes-Visuais-05-07.pdf",
+      "page": 4,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2022/",
+        "originalLabel": "História · Brasil 3",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "optionGroup": "Arte no Brasil",
+        "optionsInGroup": 3,
+        "answersInGroup": 1,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["leitura de evidência visual"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "O que uma fotografia de arquivo conserva?",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em Imemorial, Rennó recupera retratos de arquivos ligados à construção de Brasília. As imagens que haviam servido à identificação administrativa passam a confrontar o visitante com trabalhadores pouco presentes na narrativa celebratória da nova capital. A intervenção consiste na seleção, transformação e disposição do arquivo. Seu sentido não depende de a artista ter feito originalmente os retratos."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2022-unicamp-he-artes-visuais--5",
+      "examSourceKey": "prova-unicamp-2022-unicamp-he-artes-visuais",
+      "number": 5,
+      "code": "História · Internacional 1",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Arte internacional: uma das 3 opções. Na aplicação original, respondia-se a uma de Arte no Brasil e a uma de Arte Internacional."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Analise como artistas europeus do início do século XX se apropriaram de máscaras africanas e como esse processo afetou a interpretação dos objetos. Considere a crítica de Sally Price."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Máscaras africanas e vanguardas europeias Analise como artistas europeus do início do século XX se apropriaram de máscaras africanas e como esse processo afetou a interpretação dos objetos. Considere a crítica de Sally Price.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2022/09/Artes-Visuais-05-07.pdf",
+      "page": 4,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2022/",
+        "originalLabel": "História · Internacional 1",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "optionGroup": "Arte internacional",
+        "optionsInGroup": 3,
+        "answersInGroup": 1,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Máscaras africanas e vanguardas europeias",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A reorganização de rostos em planos e signos em obras de Picasso é um exemplo de como artistas europeus recorreram a soluções formais vistas em objetos africanos. Nos museus e discursos europeus, porém, máscaras de tradições distintas eram frequentemente reunidas sob a categoria genérica de primitivo, afastadas de seus usos e autores. Reconhecer a transformação da pintura europeia exige também discutir a assimetria desse circuito colonial."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2022-unicamp-he-artes-visuais--6",
+      "examSourceKey": "prova-unicamp-2022-unicamp-he-artes-visuais",
+      "number": 6,
+      "code": "História · Internacional 2",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Arte internacional: uma das 3 opções. Na aplicação original, respondia-se a uma de Arte no Brasil e a uma de Arte Internacional."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Relacione a crítica de Linda Nochlin às instituições artísticas à trajetória de Frida Kahlo. Discuta o lugar de sua obra na arte moderna."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Frida Kahlo e as condições de reconhecimento Relacione a crítica de Linda Nochlin às instituições artísticas à trajetória de Frida Kahlo. Discuta o lugar de sua obra na arte moderna.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2022/09/Artes-Visuais-05-07.pdf",
+      "page": 4,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2022/",
+        "originalLabel": "História · Internacional 2",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "optionGroup": "Arte internacional",
+        "optionsInGroup": 3,
+        "answersInGroup": 1,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Frida Kahlo e as condições de reconhecimento",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A pergunta de Nochlin desloca a discussão do talento inato para condições de formação, exposição e reconhecimento. Os autorretratos de Kahlo elaboram dor, identidade e convenções de gênero com escolhas pictóricas deliberadas. Sua inserção em redes artísticas mexicanas e internacionais também faz parte dessa história. Reduzi-la ao acidente ou ao casamento com Rivera repetiria exatamente o estreitamento que a questão convida a examinar."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2022-unicamp-he-artes-visuais--7",
+      "examSourceKey": "prova-unicamp-2022-unicamp-he-artes-visuais",
+      "number": 7,
+      "code": "História · Internacional 3",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Arte internacional: uma das 3 opções. Na aplicação original, respondia-se a uma de Arte no Brasil e a uma de Arte Internacional."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Escolha uma obra de Christo e Jeanne-Claude e explique sua contribuição para a escultura e a arte pública."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Quando o tecido altera um monumento Escolha uma obra de Christo e Jeanne-Claude e explique sua contribuição para a escultura e a arte pública.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2022/09/Artes-Visuais-05-07.pdf",
+      "page": 5,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2022/",
+        "originalLabel": "História · Internacional 3",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "optionGroup": "Arte internacional",
+        "optionsInGroup": 3,
+        "answersInGroup": 1,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Quando o tecido altera um monumento",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No Reichstag embrulhado, a cobertura de tecido modifica temporariamente silhueta, luz e textura de um edifício reconhecido. Ao esconder detalhes, torna perceptível a massa do conjunto. O público pode circundá-lo e observar as mudanças com o vento. Edifício, duração, negociações para uso do espaço e circulação de pessoas passam a fazer parte da obra."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2022-unicamp-he-artes-visuais--8",
+      "examSourceKey": "prova-unicamp-2022-unicamp-he-artes-visuais",
+      "number": 8,
+      "code": "Expressão · 1",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Observe o cacto proposto e faça em A4 uma interpretação gráfica pessoal com grafite. Considere a representação da flora brasileira em Manacá, de Tarsila do Amaral."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, página 6."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Um cacto observado e inventado Observe o cacto proposto e faça em A4 uma interpretação gráfica pessoal com grafite. Considere a representação da flora brasileira em Manacá, de Tarsila do Amaral.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2022/09/Artes-Visuais-05-07.pdf",
+      "page": 6,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2022/",
+        "originalLabel": "Expressão · 1",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "6",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Um cacto observado e inventado",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Escolha um ângulo baixo, em que um segmento do cacto encubra parcialmente o seguinte. Na metade iluminada, marque as nervuras por intervalos claros. Na sombreada, transforme-as numa sequência de faixas. A estrutura ainda vem da planta observada, mas o ritmo e o recorte passam a ser decisões do desenho."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2022-unicamp-he-artes-visuais--9",
+      "examSourceKey": "prova-unicamp-2022-unicamp-he-artes-visuais",
+      "number": 9,
+      "code": "Expressão · 2",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Projete uma obra que trate da vegetação brasileira em linguagem à sua escolha. Apresente em A3 título, descrição, local, dimensões e materiais, combinando desenho e colagem."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, páginas 6–7."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Projeto de arte para a flora brasileira Projete uma obra que trate da vegetação brasileira em linguagem à sua escolha. Apresente em A3 título, descrição, local, dimensões e materiais, combinando desenho e colagem.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2022/09/Artes-Visuais-05-07.pdf",
+      "page": 6,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2022/",
+        "originalLabel": "Expressão · 2",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "6–7",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Projeto de arte para a flora brasileira",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em uma proposta intitulada Herbário de sombras, folhas de árvores locais seriam observadas e suas silhuetas traduzidas em faixas translúcidas de papel. Distribuídas ao longo de um corredor de 6 m, as faixas projetariam sombras entrecruzadas à luz da tarde. Na prancha A3, uma planta indica janela e circulação, uma colagem em escala mostra a sobreposição e uma legenda identifica os papéis. Essas informações permitem entender tanto a experiência do visitante quanto a montagem."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

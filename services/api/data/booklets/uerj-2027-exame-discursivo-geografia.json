@@ -1,0 +1,783 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2027-exame-discursivo-geografia",
+    "institutionSlug": "uerj",
+    "year": 2027,
+    "phase": "2ª fase",
+    "booklet": "Geografia",
+    "kind": "vestibular",
+    "title": "UERJ 2027 · Exame Discursivo · Geografia",
+    "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/Provas/Geografia.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Geografia.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "questionCount": 10,
+      "originalQuestionCount": 10,
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=17379",
+      "coverage": "Caderno integral de Geografia, questões 01 a 10.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2027-discursivo-geografia-01",
+      "examSourceKey": "uerj-2027-exame-discursivo-geografia",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Cite dois exemplos de disputas entre os dois países, nas últimas duas décadas, no campo político ou econômico."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Notícia sobre a relação entre os dirigentes dos Estados Unidos e da China no caderno de Geografia. Consulte o material na página 3 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/273/Provas/Geografia.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Disputas entre Estados Unidos e China Cite dois exemplos de disputas entre os dois países, nas últimas duas décadas, no campo político ou econômico.",
+      "answer": "Tarifas e restrições comerciais sobre produtos trocados entre os países; e competição por tecnologia e controle das cadeias avançadas de semicondutores.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/Provas/Geografia.pdf",
+      "page": 3,
+      "metadata": {
+        "topic": "Disputas entre Estados Unidos e China",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=17379",
+        "sourcePage": 3,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Geografia.pdf",
+        "originalNumber": 1,
+        "institution": "UERJ",
+        "edition": 2027,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Disputas entre Estados Unidos e China",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A resposta deve indicar objetos concretos de disputa. No primeiro, está em jogo o acesso aos mercados; no segundo, a produção e o fornecimento de tecnologia estratégica."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Geografia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2027-discursivo-geografia-02",
+      "examSourceKey": "uerj-2027-exame-discursivo-geografia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Identifique uma causa do aumento do fluxo turístico para o Rio e dois possíveis efeitos socioespaciais positivos."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Notícia com dados da Embratur sobre turistas no Rio nos primeiros quatro meses de 2026. Consulte o material na página 4 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/273/Provas/Geografia.pdf#page=4",
+          "page": 4,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Turismo no Rio de Janeiro Identifique uma causa do aumento do fluxo turístico para o Rio e dois possíveis efeitos socioespaciais positivos.",
+      "answer": "Mais conexões aéreas internacionais podem ampliar o acesso ao destino. Entre os efeitos positivos estão a geração de empregos em serviços e investimentos em infraestrutura e espaços de lazer que também podem beneficiar moradores.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/Provas/Geografia.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "Turismo no Rio de Janeiro",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=17379",
+        "sourcePage": 4,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Geografia.pdf",
+        "originalNumber": 2,
+        "institution": "UERJ",
+        "edition": 2027,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Turismo no Rio de Janeiro",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Separe o fator que torna a viagem possível dos desdobramentos na cidade de chegada. Benefícios dependem de como renda e infraestrutura são distribuídas no espaço urbano."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Geografia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2027-discursivo-geografia-03",
+      "examSourceKey": "uerj-2027-exame-discursivo-geografia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Apresente duas consequências do acesso deficiente ao saneamento e explique cada uma."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Reportagem sobre desigualdade no saneamento do Rio de Janeiro, maio de 2026. Consulte o material na página 5 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/273/Provas/Geografia.pdf#page=5",
+          "page": 5,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "O custo social da falta de saneamento Apresente duas consequências do acesso deficiente ao saneamento e explique cada uma.",
+      "answer": "Esgoto sem coleta ou tratamento pode contaminar rios e mananciais. A exposição da população a água contaminada aumenta o risco de adoecimento, afetando saúde e frequência à escola ou ao trabalho.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/Provas/Geografia.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "O custo social da falta de saneamento",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=17379",
+        "sourcePage": 5,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Geografia.pdf",
+        "originalNumber": 3,
+        "institution": "UERJ",
+        "edition": 2027,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "O custo social da falta de saneamento",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Vincule a deficiência do serviço ao caminho do dano: primeiro há lançamento ou contato sem tratamento, depois consequências ambientais e sociais. Não basta listar redes que estão faltando."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Geografia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2027-discursivo-geografia-04",
+      "examSourceKey": "uerj-2027-exame-discursivo-geografia",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Por que a cabotagem tem participação limitada no transporte nacional de cargas? Apresente também um argumento para ampliar seu uso."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Reportagem sobre obstáculos à cabotagem no Brasil, julho de 2026. Consulte o material na página 6 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/273/Provas/Geografia.pdf#page=6",
+          "page": 6,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Cabotagem e matriz de transporte Por que a cabotagem tem participação limitada no transporte nacional de cargas? Apresente também um argumento para ampliar seu uso.",
+      "answer": "O predomínio histórico do transporte rodoviário e gargalos portuários reduzem sua participação. O extenso litoral e a capacidade de transportar grandes volumes por viagem favorecem sua expansão entre portos brasileiros.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/Provas/Geografia.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "Cabotagem e matriz de transporte",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=17379",
+        "sourcePage": 6,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Geografia.pdf",
+        "originalNumber": 4,
+        "institution": "UERJ",
+        "edition": 2027,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Cabotagem e matriz de transporte",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A cabotagem conecta portos do próprio país. Eficiência no trecho marítimo precisa vir acompanhada de operação portuária e ligação terrestre que mantenham o custo total competitivo."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Geografia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2027-discursivo-geografia-05",
+      "examSourceKey": "uerj-2027-exame-discursivo-geografia",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dê dois fatores econômicos que ajudam a explicar a transferência de fábricas para o interior brasileiro nas últimas décadas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Reportagem sobre indústrias que deixam capitais e o exemplo de uma engenheira de produção. Consulte o material na página 7 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/273/Provas/Geografia.pdf#page=7",
+          "page": 7,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Localização das indústrias e interiorização Dê dois fatores econômicos que ajudam a explicar a transferência de fábricas para o interior brasileiro nas últimas décadas.",
+      "answer": "Menores custos com terrenos e instalações fora das áreas metropolitanas mais valorizadas e incentivos fiscais oferecidos por municípios ou estados para atrair empresas.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/Provas/Geografia.pdf",
+      "page": 7,
+      "metadata": {
+        "topic": "Localização das indústrias e interiorização",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=17379",
+        "sourcePage": 7,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Geografia.pdf",
+        "originalNumber": 5,
+        "institution": "UERJ",
+        "edition": 2027,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Localização das indústrias e interiorização",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Compare custos relativos entre locais. A transferência é mais viável quando a nova localização ainda oferece logística e mão de obra suficientes para compensar o afastamento do centro tradicional."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Geografia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2027-discursivo-geografia-06",
+      "examSourceKey": "uerj-2027-exame-discursivo-geografia",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Como se chama a forma sinuosa vista no curso do rio na fotografia? Explique como se constitui esse tipo de canal."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Sebastião Salgado, fotografia aérea do rio Juruá, Amazonas. Consulte o material na página 8 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/273/Provas/Geografia.pdf#page=8",
+          "page": 8,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "As curvas do rio Juruá Como se chama a forma sinuosa vista no curso do rio na fotografia? Explique como se constitui esse tipo de canal.",
+      "answer": "São meandros. Numa planície de baixa declividade, a corrente tende a erodir a margem externa das curvas e a depositar sedimentos na margem interna, fazendo o canal migrar lateralmente.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/Provas/Geografia.pdf",
+      "page": 8,
+      "metadata": {
+        "topic": "As curvas do rio Juruá",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=17379",
+        "sourcePage": 8,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Geografia.pdf",
+        "originalNumber": 6,
+        "institution": "UERJ",
+        "edition": 2027,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["leitura de evidência visual"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "As curvas do rio Juruá",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A curva não fica fixa: a diferença de velocidade entre as margens favorece erosão e deposição em lados opostos. Repetido no tempo, o processo acentua a sinuosidade."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 3,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Geografia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2027-discursivo-geografia-07",
+      "examSourceKey": "uerj-2027-exame-discursivo-geografia",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Indique duas causas para o ritmo de crescimento natural mostrado para a África."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Gráfico de taxas de crescimento natural por continente, reproduzido na prova. Consulte o material na página 9 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/273/Provas/Geografia.pdf#page=9",
+          "page": 9,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Crescimento natural em populações africanas Indique duas causas para o ritmo de crescimento natural mostrado para a África.",
+      "answer": "Em várias populações ainda há taxas de natalidade elevadas, inclusive pelo peso das faixas jovens na estrutura etária. Ao mesmo tempo, reduções da mortalidade, particularmente infantil, ampliaram a diferença entre nascimentos e óbitos.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/Provas/Geografia.pdf",
+      "page": 9,
+      "metadata": {
+        "topic": "Crescimento natural em populações africanas",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=17379",
+        "sourcePage": 9,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Geografia.pdf",
+        "originalNumber": 7,
+        "institution": "UERJ",
+        "edition": 2027,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Crescimento natural em populações africanas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O enunciado trata de saldo natural: migrações não entram no cálculo. As médias continentais reúnem trajetórias nacionais distintas, por isso não é preciso presumir que todos os países estão na mesma etapa da transição."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 3,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Geografia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2027-discursivo-geografia-08",
+      "examSourceKey": "uerj-2027-exame-discursivo-geografia",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Descreva um fator socioespacial que impulsione a ocupação de áreas de risco. Explique de que maneira essa ocupação mostra a produção de desigualdades urbanas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto sobre a ampliação das áreas urbanas em regiões de risco no Brasil. Consulte o material na página 10 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/273/Provas/Geografia.pdf#page=10",
+          "page": 10,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Risco urbano e acesso à moradia Descreva um fator socioespacial que impulsione a ocupação de áreas de risco. Explique de que maneira essa ocupação mostra a produção de desigualdades urbanas.",
+      "answer": "Aluguéis e terrenos caros nas áreas dotadas de infraestrutura empurram parte da população de baixa renda para encostas ou várzeas mais acessíveis. A segregação no acesso à moradia faz os riscos ambientais e a oferta de proteção incidirem desigualmente.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/Provas/Geografia.pdf",
+      "page": 10,
+      "metadata": {
+        "topic": "Risco urbano e acesso à moradia",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=17379",
+        "sourcePage": 10,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Geografia.pdf",
+        "originalNumber": 8,
+        "institution": "UERJ",
+        "edition": 2027,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Risco urbano e acesso à moradia",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O fator físico explica por que o lugar pode inundar ou sofrer deslizamentos; o mercado de solo e as políticas de habitação ajudam a explicar quem acaba exposto ao perigo."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 3,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Geografia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2027-discursivo-geografia-09",
+      "examSourceKey": "uerj-2027-exame-discursivo-geografia",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em que estação se concentram mais incêndios florestais no estado? Identifique a região A e duas condições que contribuem para a intensidade do fenômeno ali."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Mapa das áreas de risco de incêndio no estado do Rio de Janeiro, com região identificada pela letra A. Consulte o material na página 11 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/273/Provas/Geografia.pdf#page=11",
+          "page": 11,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Incêndios no território fluminense Em que estação se concentram mais incêndios florestais no estado? Identifique a região A e duas condições que contribuem para a intensidade do fenômeno ali.",
+      "answer": "No inverno, durante o período mais seco. A representa o Norte Fluminense. A estiagem e a presença de grandes áreas de gramíneas ressecadas em pastagens favorecem a propagação do fogo.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/Provas/Geografia.pdf",
+      "page": 11,
+      "metadata": {
+        "topic": "Incêndios no território fluminense",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=17379",
+        "sourcePage": 11,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Geografia.pdf",
+        "originalNumber": 9,
+        "institution": "UERJ",
+        "edition": 2027,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Incêndios no território fluminense",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A sazonalidade altera a umidade da vegetação. A transformação da cobertura vegetal e a continuidade de material seco ajudam a explicar diferenças de risco dentro do próprio estado."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 3,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Geografia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2027-discursivo-geografia-10",
+      "examSourceKey": "uerj-2027-exame-discursivo-geografia",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em qual ponto se encontra o topo do Matterhorn e qual é sua altitude aproximada pelas curvas? Em qual dos dois países está o trajeto menos íngreme de subida e como a carta mostra isso?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Carta topográfica do Matterhorn e da fronteira suíço-italiana, com pontos A a D. Consulte o material na página 12 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/273/Provas/Geografia.pdf#page=12",
+          "page": 12,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Curvas de nível no Matterhorn Em qual ponto se encontra o topo do Matterhorn e qual é sua altitude aproximada pelas curvas? Em qual dos dois países está o trajeto menos íngreme de subida e como a carta mostra isso?",
+      "answer": "O topo está em B, aproximadamente entre 4.000 e 4.500 m. O trajeto menos íngreme representado fica na Suíça, onde as curvas têm maior espaçamento.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/Provas/Geografia.pdf",
+      "page": 12,
+      "metadata": {
+        "topic": "Curvas de nível no Matterhorn",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=17379",
+        "sourcePage": 12,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Geografia.pdf",
+        "originalNumber": 10,
+        "institution": "UERJ",
+        "edition": 2027,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Curvas de nível no Matterhorn",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Curvas fechadas de cotas crescentes indicam o topo. Para a mesma diferença de altitude, um intervalo horizontal maior entre curvas significa menor inclinação média."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 3,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/273/padrao/Geografia.pdf"
+      }
+    }
+  ]
+}

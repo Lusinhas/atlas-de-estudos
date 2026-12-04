@@ -1,0 +1,451 @@
+{
+  "exam": {
+    "sourceKey": "prova-unesp-2016-he-arte-teatro-ia-sp-grupo-2",
+    "institutionSlug": "unesp",
+    "year": 2016,
+    "phase": "Habilidades específicas",
+    "booklet": "Arte-Teatro · IA/São Paulo · Grupo 2",
+    "kind": "vestibular",
+    "title": "Unesp · 2016 · Habilidades específicas · Arte-Teatro · IA/São Paulo · Grupo 2",
+    "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/vestibular/arte-teatro-2016.pdf",
+    "answerUrl": null,
+    "questionCount": 5,
+    "metadata": {
+      "group": "cadernos",
+      "bookId": "unesp-2016-he-arte-teatro-ia-sp-grupo-2",
+      "label": "Habilidades específicas · Arte-Teatro · IA/São Paulo · Grupo 2",
+      "wholeOnly": false,
+      "totalOriginal": 6,
+      "questionCount": 5,
+      "applicationDate": "2015-12-08",
+      "course": "Licenciatura em Arte-Teatro",
+      "campus": "Instituto de Artes, São Paulo",
+      "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+      "sourceIndexUrl": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+      "officialDocument": "Caderno 006 · Grupo 2",
+      "sourceSha256": "ac590aa6ffe0fcea01ea2c9d7b4cdf5495865eba3bcae6bec157cc10bc1b8e6c",
+      "pageCount": 23,
+      "coverage": "A digitalização do grupo não contém a página impressa 6, onde se esperaria a questão 03. As demais cinco páginas de perguntas estão identificadas por número.",
+      "answerProvenance": "Resoluções e exemplos de trabalho elaborados pelo Atlas, sem simular espelho de correção da banca.",
+      "nativeCoverage": "A digitalização do grupo não contém a página impressa 6, onde se esperaria a questão 03. As demais cinco páginas de perguntas estão identificadas por número.",
+      "includedNumbers": [1, 2, 4, 5, 6]
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "prova-unesp-2016-he-arte-teatro-ia-sp-grupo-2--1",
+      "examSourceKey": "prova-unesp-2016-he-arte-teatro-ia-sp-grupo-2",
+      "number": 1,
+      "code": "01",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Comente a problemática apresentada em A aurora da minha vida."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Naum Alves de Souza, A aurora da minha vida. Consulte a página 10 do PDF para o material e a formulação da banca. As questões sobre o conjunto de uma obra pressupõem a sua leitura."
+        }
+      ],
+      "choices": [],
+      "answer": "A peça pergunta que marcas a experiência escolar deixa em quem passou por uma educação que classificava e disciplinava os alunos.",
+      "page": 10,
+      "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/vestibular/arte-teatro-2016.pdf",
+      "metadata": {
+        "institution": "Unesp",
+        "examBoard": "Vunesp",
+        "applicationDate": "2015-12-08",
+        "edition": 2016,
+        "campus": "Instituto de Artes, São Paulo",
+        "originalNumber": "01",
+        "sourcePage": 10,
+        "printedPage": 3,
+        "topic": "O problema da escola lembrada",
+        "openResponse": true,
+        "sourceMaterialRequired": true,
+        "wording": "Comando original descrito em redação editorial. Numeração e materiais da prova preservados.",
+        "answerProvenance": "Proposta autoral de resposta a questão aberta.",
+        "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "O problema da escola lembrada Comente a problemática apresentada em A aurora da minha vida.",
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A peça pergunta que marcas a experiência escolar deixa em quem passou por uma educação que classificava e disciplinava os alunos."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A escola aparece por meio de episódios e de figuras reconhecíveis. Espera-se a mesma resposta de crianças que vivem situações diferentes; os colegas também reproduzem entre si as classificações da instituição. O contraste entre o tom cômico das lembranças e a exposição dos alunos permite discutir o custo humano dessa aparente normalidade."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "O problema da escola lembrada",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unesp-2016-he-arte-teatro-ia-sp-grupo-2--2",
+      "examSourceKey": "prova-unesp-2016-he-arte-teatro-ia-sp-grupo-2",
+      "number": 2,
+      "code": "02",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A relação entre os protagonistas de A exceção e a regra constitui uma crítica social? Fundamente a resposta."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Bertolt Brecht, A exceção e a regra. Consulte a página 11 do PDF para o material e a formulação da banca. As questões sobre o conjunto de uma obra pressupõem a sua leitura."
+        }
+      ],
+      "choices": [],
+      "answer": "Sim. O comerciante pode comandar o percurso e o trabalho do carregador, e sua própria interpretação dos acontecimentos desfruta de proteção no tribunal.",
+      "page": 11,
+      "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/vestibular/arte-teatro-2016.pdf",
+      "metadata": {
+        "institution": "Unesp",
+        "examBoard": "Vunesp",
+        "applicationDate": "2015-12-08",
+        "edition": 2016,
+        "campus": "Instituto de Artes, São Paulo",
+        "originalNumber": "02",
+        "sourcePage": 11,
+        "printedPage": 4,
+        "topic": "A relação entre os protagonistas",
+        "openResponse": true,
+        "sourceMaterialRequired": true,
+        "wording": "Comando original descrito em redação editorial. Numeração e materiais da prova preservados.",
+        "answerProvenance": "Proposta autoral de resposta a questão aberta.",
+        "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "A relação entre os protagonistas A relação entre os protagonistas de A exceção e a regra constitui uma crítica social? Fundamente a resposta.",
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Sim. O comerciante pode comandar o percurso e o trabalho do carregador, e sua própria interpretação dos acontecimentos desfruta de proteção no tribunal."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O gesto de oferecer água é julgado a partir do que o patrão acreditava que um trabalhador explorado faria. A violência deixa de aparecer como um desvio puramente pessoal. A justificativa aceita pelos juízes prolonga na justiça a mesma desigualdade que os dois já viviam na viagem."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "A relação entre os protagonistas",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unesp-2016-he-arte-teatro-ia-sp-grupo-2--4",
+      "examSourceKey": "prova-unesp-2016-he-arte-teatro-ia-sp-grupo-2",
+      "number": 4,
+      "code": "04",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Indique e explique dois objetivos para uma pedagogia do teatro baseada no aprendizado do gestus social, na perspectiva de Koudela."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Ingrid Koudela, Brecht: um jogo de aprendizagem. Consulte a página 13 do PDF para o material e a formulação da banca. As questões sobre o conjunto de uma obra pressupõem a sua leitura."
+        }
+      ],
+      "choices": [],
+      "answer": "Dois objetivos são aprender a ler relações de poder em ações observáveis e aprender a selecionar ações cênicas capazes de comunicar essas relações.",
+      "page": 13,
+      "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/vestibular/arte-teatro-2016.pdf",
+      "metadata": {
+        "institution": "Unesp",
+        "examBoard": "Vunesp",
+        "applicationDate": "2015-12-08",
+        "edition": 2016,
+        "campus": "Instituto de Artes, São Paulo",
+        "originalNumber": "04",
+        "sourcePage": 13,
+        "printedPage": 7,
+        "topic": "Dois objetivos do gestus social",
+        "openResponse": true,
+        "sourceMaterialRequired": true,
+        "wording": "Comando original descrito em redação editorial. Numeração e materiais da prova preservados.",
+        "answerProvenance": "Proposta autoral de resposta a questão aberta.",
+        "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["composição artística com critérios"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Dois objetivos do gestus social Indique e explique dois objetivos para uma pedagogia do teatro baseada no aprendizado do gestus social, na perspectiva de Koudela.",
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Dois objetivos são aprender a ler relações de poder em ações observáveis e aprender a selecionar ações cênicas capazes de comunicar essas relações."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No primeiro, a turma descreve quem espera pela permissão de quem e como essa espera é organizada. No segundo, altera distância, pausa ou direção do olhar para mudar a relação percebida. A primeira tarefa investiga o comportamento social; a segunda transforma essa observação em escolha de atuação."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Dois objetivos do gestus social",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unesp-2016-he-arte-teatro-ia-sp-grupo-2--5",
+      "examSourceKey": "prova-unesp-2016-he-arte-teatro-ia-sp-grupo-2",
+      "number": 5,
+      "code": "05",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Explique a distinção que Koudela atribui a Brecht entre as finalidades da peça didática praticada por amadores e as do espetáculo profissional."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Ingrid Koudela, Brecht: um jogo de aprendizagem. Consulte a página 14 do PDF para o material e a formulação da banca. As questões sobre o conjunto de uma obra pressupõem a sua leitura."
+        }
+      ],
+      "choices": [],
+      "answer": "A principal finalidade da peça didática é o aprendizado dos próprios participantes; a qualidade da experiência não se mede pelo acabamento de uma apresentação profissional.",
+      "page": 14,
+      "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/vestibular/arte-teatro-2016.pdf",
+      "metadata": {
+        "institution": "Unesp",
+        "examBoard": "Vunesp",
+        "applicationDate": "2015-12-08",
+        "edition": 2016,
+        "campus": "Instituto de Artes, São Paulo",
+        "originalNumber": "05",
+        "sourcePage": 14,
+        "printedPage": 8,
+        "topic": "Jogar uma peça sem imitar o teatro profissional",
+        "openResponse": true,
+        "sourceMaterialRequired": true,
+        "wording": "Comando original descrito em redação editorial. Numeração e materiais da prova preservados.",
+        "answerProvenance": "Proposta autoral de resposta a questão aberta.",
+        "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Jogar uma peça sem imitar o teatro profissional Explique a distinção que Koudela atribui a Brecht entre as finalidades da peça didática praticada por amadores e as do espetáculo profissional.",
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A principal finalidade da peça didática é o aprendizado dos próprios participantes; a qualidade da experiência não se mede pelo acabamento de uma apresentação profissional."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Interromper a cena, substituir um jogador ou repetir um gesto pode atrapalhar uma apresentação convencional e, no entanto, aprofundar o trabalho didático. O critério é o que se descobre ao agir e comparar versões. Isso exige rigor na observação e na atuação, sem transformar aplauso ou virtuosismo em finalidade."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Jogar uma peça sem imitar o teatro profissional",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unesp-2016-he-arte-teatro-ia-sp-grupo-2--6",
+      "examSourceKey": "prova-unesp-2016-he-arte-teatro-ia-sp-grupo-2",
+      "number": 6,
+      "code": "06",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em Pedagogia da autonomia, o professor se dispõe a acolher dúvidas e a investigar com os alunos. Como exercer isso na aula de teatro? Dê um exemplo."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Paulo Freire, Pedagogia da autonomia. Consulte a página 15 do PDF para o material e a formulação da banca. As questões sobre o conjunto de uma obra pressupõem a sua leitura."
+        }
+      ],
+      "choices": [],
+      "answer": "O professor pode formular um problema cênico e apoiar a investigação dos alunos, em vez de antecipar a única forma de resolvê-lo.",
+      "page": 15,
+      "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/vestibular/arte-teatro-2016.pdf",
+      "metadata": {
+        "institution": "Unesp",
+        "examBoard": "Vunesp",
+        "applicationDate": "2015-12-08",
+        "edition": 2016,
+        "campus": "Instituto de Artes, São Paulo",
+        "originalNumber": "06",
+        "sourcePage": 15,
+        "printedPage": 9,
+        "topic": "Curiosidade e docência",
+        "openResponse": true,
+        "sourceMaterialRequired": true,
+        "wording": "Comando original descrito em redação editorial. Numeração e materiais da prova preservados.",
+        "answerProvenance": "Proposta autoral de resposta a questão aberta.",
+        "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Curiosidade e docência Em Pedagogia da autonomia, o professor se dispõe a acolher dúvidas e a investigar com os alunos. Como exercer isso na aula de teatro? Dê um exemplo.",
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O professor pode formular um problema cênico e apoiar a investigação dos alunos, em vez de antecipar a única forma de resolvê-lo."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para tornar visível uma espera, dois grupos experimentam silêncio ou conversa incessante. O professor acolhe as perguntas e solicita aos espectadores que apontem quais gestos lhes fizeram perceber a passagem do tempo. Os alunos escolhem o que retomar a partir dessas observações e podem contestar a interpretação inicial do docente."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Curiosidade e docência",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

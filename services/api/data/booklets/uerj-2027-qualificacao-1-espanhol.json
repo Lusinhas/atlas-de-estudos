@@ -1,0 +1,692 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2027-qualificacao-1-espanhol",
+    "institutionSlug": "uerj",
+    "year": 2027,
+    "phase": "1ª fase",
+    "booklet": "1º Exame de Qualificação · Espanhol",
+    "title": "UERJ · 2027 · 1º Exame de Qualificação · Espanhol",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uerj.br/anexos/271/ExamedeQualificacao_2027.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/anexos/271/Gabarito_VESTIBULAR_Anulada.pdf",
+    "questionCount": 5,
+    "metadata": {
+      "questionCount": 5,
+      "totalOriginal": 60,
+      "originalQuestionCount": 60,
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16862",
+      "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/57.pdf",
+      "qualificationExam": 1,
+      "language": "espanhol",
+      "languageRange": [23, 27],
+      "includedNumbers": [23, 24, 25, 26, 27],
+      "sectionSize": 5,
+      "nativeCoverage": "Questões presentes: 23, 24, 25, 26, 27.",
+      "relatedExamSourceKey": "uerj-2027-qualificacao-1-ingles",
+      "alternativeTo": "ingles",
+      "missingNumbers": [40]
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2027-qualificacao-1-espanhol-23",
+      "examSourceKey": "uerj-2027-qualificacao-1-espanhol",
+      "number": 23,
+      "code": "23",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "objetiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Según el texto sobre fotografía, ¿qué idea muestra mejor que la imagen está construida desde una mirada particular?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto de apoio. Caderno da UERJ, página 14.",
+          "url": "https://www.vestibular.uerj.br/anexos/271/ExamedeQualificacao_2027.pdf#page=14",
+          "page": 14,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Material da questão 23. Caderno da UERJ, página 15.",
+          "url": "https://www.vestibular.uerj.br/anexos/271/ExamedeQualificacao_2027.pdf#page=15",
+          "page": 15,
+          "provider": "UERJ"
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "La narración necesita un contexto."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Hay numerosos testigos y productores de imágenes."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "La luz alcanza a víctimas y agresores."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Toda imagen selecciona y organiza una parte del mundo."
+            }
+          ]
+        }
+      ],
+      "answer": "D",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/271/ExamedeQualificacao_2027.pdf",
+      "page": 15,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Según el texto sobre fotografía, ¿qué idea muestra mejor que la imagen está construida desde una mirada particular?",
+      "metadata": {
+        "topic": "es",
+        "originalNumber": 23,
+        "institution": "UERJ",
+        "edition": 2027,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16862",
+        "sourcePage": 15,
+        "sourceSupportPages": [14, 15],
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/271/Gabarito_VESTIBULAR_Anulada.pdf",
+        "answerSourcePage": 1,
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/57.pdf",
+        "wording": "Comando adaptado conforme a numeração e as alternativas da prova.",
+        "answerProvenance": "Gabarito da UERJ confrontado com a prova e sua edição comentada.",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "medio",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/57.pdf",
+          "sourcePage": 28,
+          "percentCorrect": 31.98,
+          "sourceSha256": "d26d40a9a6b6e0fda96442319583897510d83ee0c42b8148146afea028319c52"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O recorte do que entra na fotografia expressa decisões de quem a produz. A incidência da luz, por si só, não explicaria essa seleção."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/271/Gabarito_VESTIBULAR_Anulada.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2027-qualificacao-1-espanhol-24",
+      "examSourceKey": "uerj-2027-qualificacao-1-espanhol",
+      "number": 24,
+      "code": "24",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "objetiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Al presentar la fotografía como una ventana, ¿qué operación realiza la figura retórica?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto de apoio. Caderno da UERJ, página 14.",
+          "url": "https://www.vestibular.uerj.br/anexos/271/ExamedeQualificacao_2027.pdf#page=14",
+          "page": 14,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Material da questão 24. Caderno da UERJ, página 15.",
+          "url": "https://www.vestibular.uerj.br/anexos/271/ExamedeQualificacao_2027.pdf#page=15",
+          "page": 15,
+          "provider": "UERJ"
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Una comparación implícita."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Una definición imprecisa."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Una afirmación antagónica."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Una contradicción de significados."
+            }
+          ]
+        }
+      ],
+      "answer": "A",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/271/ExamedeQualificacao_2027.pdf",
+      "page": 15,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Al presentar la fotografía como una ventana, ¿qué operación realiza la figura retórica?",
+      "metadata": {
+        "topic": "es",
+        "originalNumber": 24,
+        "institution": "UERJ",
+        "edition": 2027,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16862",
+        "sourcePage": 15,
+        "sourceSupportPages": [14, 15],
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/271/Gabarito_VESTIBULAR_Anulada.pdf",
+        "answerSourcePage": 1,
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/57.pdf",
+        "wording": "Comando adaptado conforme a numeração e as alternativas da prova.",
+        "answerProvenance": "Gabarito da UERJ confrontado com a prova e sua edição comentada.",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "medio",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/57.pdf",
+          "sourcePage": 28,
+          "percentCorrect": 69.93,
+          "sourceSha256": "d26d40a9a6b6e0fda96442319583897510d83ee0c42b8148146afea028319c52"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "La ventana oferece um ponto de vista parcial do exterior. A metáfora transfere essa ideia para a fotografia sem comparação explícita."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/271/Gabarito_VESTIBULAR_Anulada.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2027-qualificacao-1-espanhol-25",
+      "examSourceKey": "uerj-2027-qualificacao-1-espanhol",
+      "number": 25,
+      "code": "25",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "objetiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "¿Qué conector introduce una oposición semejante a sin embargo, en el contexto de la reflexión sobre imágenes?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto de apoio. Caderno da UERJ, página 14.",
+          "url": "https://www.vestibular.uerj.br/anexos/271/ExamedeQualificacao_2027.pdf#page=14",
+          "page": 14,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Material da questão 25. Caderno da UERJ, página 15.",
+          "url": "https://www.vestibular.uerj.br/anexos/271/ExamedeQualificacao_2027.pdf#page=15",
+          "page": 15,
+          "provider": "UERJ"
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "No obstante."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Por supuesto."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "De este modo."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "En consecuencia."
+            }
+          ]
+        }
+      ],
+      "answer": "A",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/271/ExamedeQualificacao_2027.pdf",
+      "page": 15,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "¿Qué conector introduce una oposición semejante a sin embargo, en el contexto de la reflexión sobre imágenes?",
+      "metadata": {
+        "topic": "es",
+        "originalNumber": 25,
+        "institution": "UERJ",
+        "edition": 2027,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16862",
+        "sourcePage": 15,
+        "sourceSupportPages": [14, 15],
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/271/Gabarito_VESTIBULAR_Anulada.pdf",
+        "answerSourcePage": 1,
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/57.pdf",
+        "wording": "Comando adaptado conforme a numeração e as alternativas da prova.",
+        "answerProvenance": "Gabarito da UERJ confrontado com a prova e sua edição comentada.",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "medio",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/57.pdf",
+          "sourcePage": 29,
+          "percentCorrect": 50.88,
+          "sourceSha256": "d26d40a9a6b6e0fda96442319583897510d83ee0c42b8148146afea028319c52"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No obstante preserva o contraste ou a ressalva. As outras opções introduzem confirmação, explicação de modo ou consequência."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/271/Gabarito_VESTIBULAR_Anulada.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2027-qualificacao-1-espanhol-26",
+      "examSourceKey": "uerj-2027-qualificacao-1-espanhol",
+      "number": 26,
+      "code": "26",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "objetiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Un mismo término adquiere lecturas diferentes en dos pasajes sobre la mirada fotográfica. ¿Cómo se llama esta propiedad?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto de apoio. Caderno da UERJ, página 14.",
+          "url": "https://www.vestibular.uerj.br/anexos/271/ExamedeQualificacao_2027.pdf#page=14",
+          "page": 14,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Material da questão 26. Caderno da UERJ, página 15.",
+          "url": "https://www.vestibular.uerj.br/anexos/271/ExamedeQualificacao_2027.pdf#page=15",
+          "page": 15,
+          "provider": "UERJ"
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Sinonimia."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Polisemia."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Antonimia."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Paronimia."
+            }
+          ]
+        }
+      ],
+      "answer": "B",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/271/ExamedeQualificacao_2027.pdf",
+      "page": 15,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Un mismo término adquiere lecturas diferentes en dos pasajes sobre la mirada fotográfica. ¿Cómo se llama esta propiedad?",
+      "metadata": {
+        "topic": "es",
+        "originalNumber": 26,
+        "institution": "UERJ",
+        "edition": 2027,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16862",
+        "sourcePage": 15,
+        "sourceSupportPages": [14, 15],
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/271/Gabarito_VESTIBULAR_Anulada.pdf",
+        "answerSourcePage": 1,
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/57.pdf",
+        "wording": "Comando adaptado conforme a numeração e as alternativas da prova.",
+        "answerProvenance": "Gabarito da UERJ confrontado com a prova e sua edição comentada.",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "medio",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/57.pdf",
+          "sourcePage": 29,
+          "percentCorrect": 53.79,
+          "sourceSha256": "d26d40a9a6b6e0fda96442319583897510d83ee0c42b8148146afea028319c52"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Há diferentes sentidos relacionados a uma mesma forma verbal ou nominal, o que caracteriza polissemia."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/271/Gabarito_VESTIBULAR_Anulada.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2027-qualificacao-1-espanhol-27",
+      "examSourceKey": "uerj-2027-qualificacao-1-espanhol",
+      "number": 27,
+      "code": "27",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "objetiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "En la conclusión, ¿qué efecto produce la formulación se puede decir?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto de apoio. Caderno da UERJ, página 14.",
+          "url": "https://www.vestibular.uerj.br/anexos/271/ExamedeQualificacao_2027.pdf#page=14",
+          "page": 14,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Material da questão 27. Caderno da UERJ, página 15.",
+          "url": "https://www.vestibular.uerj.br/anexos/271/ExamedeQualificacao_2027.pdf#page=15",
+          "page": 15,
+          "provider": "UERJ"
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Insiste en una certeza."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Da una orden."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Modera la fuerza de la afirmación."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Niega una proposición."
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/271/ExamedeQualificacao_2027.pdf",
+      "page": 15,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "En la conclusión, ¿qué efecto produce la formulación se puede decir?",
+      "metadata": {
+        "topic": "es",
+        "originalNumber": 27,
+        "institution": "UERJ",
+        "edition": 2027,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16862",
+        "sourcePage": 15,
+        "sourceSupportPages": [14, 15],
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/271/Gabarito_VESTIBULAR_Anulada.pdf",
+        "answerSourcePage": 1,
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/57.pdf",
+        "wording": "Comando adaptado conforme a numeração e as alternativas da prova.",
+        "answerProvenance": "Gabarito da UERJ confrontado com a prova e sua edição comentada.",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "medio",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/57.pdf",
+          "sourcePage": 30,
+          "percentCorrect": 46.21,
+          "sourceSha256": "d26d40a9a6b6e0fda96442319583897510d83ee0c42b8148146afea028319c52"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A construção apresenta uma interpretação como possível e evita enunciá-la de maneira categórica."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/271/Gabarito_VESTIBULAR_Anulada.pdf",
+        "sourcePage": 1
+      }
+    }
+  ]
+}

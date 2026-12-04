@@ -1,0 +1,713 @@
+{
+  "exam": {
+    "sourceKey": "uem-2025-verao-lingua-espanhol",
+    "institutionSlug": "uem",
+    "year": 2025,
+    "phase": "Prova única",
+    "booklet": "Verão · Língua estrangeira · Espanhol",
+    "title": "UEM · Verão 2025 · Língua estrangeira · Espanhol",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uem.br/provas/ve25/P1.pdf",
+    "answerUrl": "https://www.vestibular.uem.br/provas/ve25/gabdef.pdf",
+    "questionCount": 4,
+    "metadata": {
+      "totalOriginal": 50,
+      "includedNumbers": [11, 12, 13, 14],
+      "questionCount": 4,
+      "nativeCoverage": "Opção alternativa de língua estrangeira do mesmo caderno, números 11–14. São 4 questões próprias. As demais questões comuns são compartilhadas com a versão de referência.",
+      "originalFormat": "Somatória",
+      "officialKeyVersion": "Gabarito definitivo da CVU",
+      "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+      "sourceSha256": "ba5916c369a6d6ac5dafa5bb5f27f79518997b01ab0a01ea0cf70741d050aa26",
+      "coverage": "Opção alternativa de língua estrangeira do mesmo caderno, números 11–14. São 4 questões próprias. As demais questões comuns são compartilhadas com a versão de referência.",
+      "relatedExamSourceKey": "uem-2025-verao-matematica",
+      "language": "espanhol",
+      "alternativeTo": "ingles",
+      "sectionSize": 4
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uem-2025-verao-lingua-espanhol--11",
+      "examSourceKey": "uem-2025-verao-lingua-espanhol",
+      "number": 11,
+      "code": "11",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Lee el reportaje de las páginas 9–10. Responde según lo que atribuye el texto a las fuentes; sus datos no son una prescripción médica individual. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "En los hogares circulan creencias que atribuyen a la miel capacidad para curar numerosas dolencias."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "La primera representación artística de la miel procedería de artistas célebres del siglo pasado."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Según la comparación del artículo, el límite diario de azúcares para adultos equivale como máximo a doce cucharaditas rasas."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "La muerte de las abejas no se atribuye a una sola causa y el cambio climático figura entre las hipótesis."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "El texto establece que el 99% de la miel es azúcar y que ese azúcar causa por sí mismo obesidad e infarto."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Interpretación de un reportaje sobre la miel Lee el reportaje de las páginas 9–10. Responde según lo que atribuye el texto a las fuentes; sus datos no son una prescripción médica individual. En los hogares circulan creencias que atribuyen a la miel capacidad para curar numerosas dolencias. La primera representación artística de la miel procedería de artistas célebres del siglo pasado. Según la comparación del artículo, el límite diario de azúcares para adultos equivale como máximo a doce cucharaditas rasas. La muerte de las abejas no se atribuye a una sola causa y el cambio climático figura entre las hipótesis. El texto establece que el 99% de la miel es azúcar y que ese azúcar causa por sí mismo obesidad e infarto.",
+      "answer": "13 (01 + 04 + 08).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve25/P1.pdf",
+      "page": 10,
+      "metadata": {
+        "originalNumber": 11,
+        "originalFormat": "Somatória",
+        "sourcePage": 10,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve25/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["01", "04", "08"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "language": "espanhol",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Interpretación de un reportaje sobre la miel",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O texto apresenta essa crença para em seguida confrontá-la com os limites das evidências."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O artigo evoca registros muito mais antigos da relação humana com o mel."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O número corresponde, no texto, a uma comparação para o conjunto de açúcares livres, do qual o mel faz parte. Não constitui uma cota adicional específica de mel."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A exposição enumera fatores ambientais distintos; a causalidade não é apresentada como única."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O artigo não sustenta essa composição de 99% nem uma atribuição causal individual tão direta."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2025-verao-lingua-espanhol--12",
+      "examSourceKey": "uem-2025-verao-lingua-espanhol",
+      "number": 12,
+      "code": "12",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Compara, en el reportaje de las páginas 9–10, las creencias tradicionales y la evaluación que ofrecen las fuentes citadas. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "La miel aportaría vitaminas y minerales en cantidades suficientes para producir los beneficios de salud que suelen anunciarse."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Está comprobado en el artículo que la miel alivia especialmente la tos durante el sueño."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Pronto no podremos consumir miel porque las abejas mueren al hacer frío."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Es aconsejable, según el artículo, consumirla con moderación."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Las fuentes prefieren los dátiles como alternativa para endulzar, destacando su fibra."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Propriedades atribuídas ao mel Compara, en el reportaje de las páginas 9–10, las creencias tradicionales y la evaluación que ofrecen las fuentes citadas. La miel aportaría vitaminas y minerales en cantidades suficientes para producir los beneficios de salud que suelen anunciarse. Está comprobado en el artículo que la miel alivia especialmente la tos durante el sueño. Pronto no podremos consumir miel porque las abejas mueren al hacer frío. Es aconsejable, según el artículo, consumirla con moderación. Las fuentes prefieren los dátiles como alternativa para endulzar, destacando su fibra.",
+      "answer": "24 (08 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve25/P1.pdf",
+      "page": 10,
+      "metadata": {
+        "originalNumber": 12,
+        "originalFormat": "Somatória",
+        "sourcePage": 10,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve25/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["08", "16"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "language": "espanhol",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Propriedades atribuídas ao mel",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O texto relativiza a importância nutricional dessas pequenas quantidades."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. As fontes discutidas no artigo não dão essa eficácia noturna como conclusão estabelecida."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A possibilidade de queda de produção não é atribuída exclusivamente ao frio, nem apresentada como certeza de desaparecimento imediato do alimento."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Ela contribui açúcares para a dieta. A origem natural não anula a recomendação de moderação apresentada."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A comparação nutricional apresentada no texto aponta a presença de fibra nas tâmaras, apesar de elas também serem doces."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2025-verao-lingua-espanhol--13",
+      "examSourceKey": "uem-2025-verao-lingua-espanhol",
+      "number": 13,
+      "code": "13",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Examina en las páginas 9–10 los elementos lingüísticos señalados. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Expertos, en el contexto de la línea 50, es sustantivo masculino plural."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Miel y sangre serían heterotónicas con respecto a sus equivalentes portugueses."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se murieron, línea 23, está en la persona correspondiente a vos."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "El pronombre átono lo en la línea 10 retoma producto en la línea 8."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Cualquier es la forma apocopada de cualquiera ante un nombre singular femenino o masculino."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Vocabulário e pronomes do texto espanhol Examina en las páginas 9–10 los elementos lingüísticos señalados. Expertos, en el contexto de la línea 50, es sustantivo masculino plural. Miel y sangre serían heterotónicas con respecto a sus equivalentes portugueses. Se murieron, línea 23, está en la persona correspondiente a vos. El pronombre átono lo en la línea 10 retoma producto en la línea 8. Cualquier es la forma apocopada de cualquiera ante un nombre singular femenino o masculino.",
+      "answer": "25 (01 + 08 + 16).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve25/P1.pdf",
+      "page": 10,
+      "metadata": {
+        "originalNumber": 13,
+        "originalFormat": "Somatória",
+        "sourcePage": 10,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve25/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["01", "08", "16"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "language": "espanhol",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Vocabulário e pronomes do texto espanhol",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O termo nomeia os especialistas e recebe determinante plural."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A diferença relevante aqui é de gênero gramatical: la miel e la sangre são femininos, ao contrário de mel e sangue em português. Isso não demonstra diferença de sílaba tônica."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A terminação −ieron marca terceira pessoa do plural, referida às abelhas."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. É um pronome de objeto direto masculino singular que evita repetir o substantivo."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A forma curta precede tanto un sustantivo masculino quanto uno femenino, sem variação de gênero."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uem-2025-verao-lingua-espanhol--14",
+      "examSourceKey": "uem-2025-verao-lingua-espanhol",
+      "number": 14,
+      "code": "14",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Retoma las formas destacadas del reportaje de las páginas 9–10. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Muriendo sería un participio que expresa futuro en la construcción se están muriendo."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se ha encontrado, aseguraba y descartó ilustran, en ese orden, el perfecto compuesto, el imperfecto y el indefinido del indicativo."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Difícil y néctar llevan tilde por ser palabras graves acabadas en consonante distinta de n o s."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Fuera, en la línea 43, es tercera persona singular del imperfecto de subjuntivo."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Sigue, en la línea 11, sería un imperativo negativo de un verbo regular."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Tempos e acentos do espanhol Retoma las formas destacadas del reportaje de las páginas 9–10. Muriendo sería un participio que expresa futuro en la construcción se están muriendo. Se ha encontrado, aseguraba y descartó ilustran, en ese orden, el perfecto compuesto, el imperfecto y el indefinido del indicativo. Difícil y néctar llevan tilde por ser palabras graves acabadas en consonante distinta de n o s. Fuera, en la línea 43, es tercera persona singular del imperfecto de subjuntivo. Sigue, en la línea 11, sería un imperativo negativo de un verbo regular.",
+      "answer": "14 (02 + 04 + 08).",
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve25/P1.pdf",
+      "page": 10,
+      "metadata": {
+        "originalNumber": 14,
+        "originalFormat": "Somatória",
+        "sourcePage": 10,
+        "answerUrl": "https://www.vestibular.uem.br/provas/ve25/gabdef.pdf",
+        "sourceIndexUrl": "https://www.vestibular.uem.br/provas-gabaritos.html",
+        "officialKeyVersion": "Gabarito definitivo da CVU",
+        "correctAssertionCodes": ["02", "04", "08"],
+        "wording": "Formulação editorial das proposições originais. Códigos e dados preservados.",
+        "answerProvenance": "Resolução autoral do Atlas; soma confrontada com o gabarito definitivo da CVU.",
+        "language": "espanhol",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Tempos e acentos do espanhol",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. É gerúndio em construção com estar no presente; indica processo em curso."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A primeira forma combina haber e particípio; a segunda traz o final −aba; a terceira expressa uma ação passada perfectiva por uma forma simples."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A sílaba tônica é a penúltima e as palavras terminam, respectivamente, em l e r."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Na oração indicada, a forma não expressa o advérbio espacial fuera, mas flexão de ser."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. No contexto trata-se do presente de indicativo de seguir, verbo com alternância vocálica; não há uma ordem negativa."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

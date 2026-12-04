@@ -1,0 +1,539 @@
+{
+  "exam": {
+    "sourceKey": "ufpr-2020-segunda-fase-filosofia",
+    "institutionSlug": "ufpr",
+    "year": 2020,
+    "phase": "2ª fase",
+    "booklet": "Filosofia",
+    "kind": "vestibular",
+    "title": "UFPR · 2020 · 2ª fase · Filosofia",
+    "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/filosofia.pdf",
+    "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=394&prova=5",
+    "metadata": {
+      "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/index.html",
+      "totalOriginal": 7,
+      "originalQuestionCount": 7,
+      "pageCount": 5,
+      "sourceSha256": "da29c9646fdba5d8e075d53d255feb8d307cd1663451d079f7a8d507100a1792",
+      "questionCount": 7,
+      "includedNumbers": [1, 2, 3, 4, 5, 6, 7]
+    },
+    "questionCount": 7
+  },
+  "questions": [
+    {
+      "sourceKey": "ufpr-2020-segunda-fase-filosofia--1",
+      "examSourceKey": "ufpr-2020-segunda-fase-filosofia",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Segundo o Leviatã, que razão leva cada pessoa a procurar a paz e que obstáculo impede que a obtenha apenas por sua própria vontade?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Filosofia · material da questão 1, página 3 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/filosofia.pdf#page=3",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 3
+        }
+      ],
+      "searchText": "A busca da paz em Hobbes Segundo o Leviatã, que razão leva cada pessoa a procurar a paz e que obstáculo impede que a obtenha apenas por sua própria vontade?",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/filosofia.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 1,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/index.html",
+        "sourceSupportPages": [3],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=394&prova=5",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A busca da paz em Hobbes",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Preservar a vida é do interesse de cada indivíduo. A razão mostra que a paz oferece mais segurança do que a ameaça permanente de conflito. Mas, sem poder comum, ninguém tem garantia de que os demais também renunciarão a usar a força. O receio de ficar à mercê de outros sustenta a desconfiança e dificulta o acordo."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=394&prova=5",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "ufpr-2020-segunda-fase-filosofia--2",
+      "examSourceKey": "ufpr-2020-segunda-fase-filosofia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Indique duas diferenças que Hobbes estabelece entre as pessoas reunidas numa multidão e o Estado constituído por um pacto."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Filosofia · material da questão 2, página 3 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/filosofia.pdf#page=3",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 3
+        }
+      ],
+      "searchText": "Da multidão ao corpo político Indique duas diferenças que Hobbes estabelece entre as pessoas reunidas numa multidão e o Estado constituído por um pacto.",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/filosofia.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 2,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/index.html",
+        "sourceSupportPages": [3],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=394&prova=5",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Da multidão ao corpo político",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na multidão, cada um conserva seu julgamento e persegue seus objetivos separadamente. No Estado, os indivíduos autorizam um representante a falar e decidir em seu nome, produzindo uma vontade política comum. Além disso, a multidão não oferece uma garantia duradoura de proteção; o soberano dispõe de poder comum suficiente para tornar os acordos efetivos."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=394&prova=5",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 4
+      }
+    },
+    {
+      "sourceKey": "ufpr-2020-segunda-fase-filosofia--3",
+      "examSourceKey": "ufpr-2020-segunda-fase-filosofia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em Os corpos dóceis, por que a sujeição disciplinar do corpo não se confunde com a relação entre senhor e escravo?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Filosofia · material da questão 3, página 4 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/filosofia.pdf#page=4",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 4
+        }
+      ],
+      "searchText": "A disciplina e o corpo em Foucault Em Os corpos dóceis, por que a sujeição disciplinar do corpo não se confunde com a relação entre senhor e escravo?",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/filosofia.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 3,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/index.html",
+        "sourceSupportPages": [4],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=394&prova=5",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A disciplina e o corpo em Foucault",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O escravismo se baseia na apropriação da pessoa como propriedade. A disciplina pode atuar sobre quem é juridicamente livre: distribui as atividades, examina desempenhos e treina gestos até produzir condutas previsíveis e úteis. A diferença está no mecanismo pelo qual o corpo é submetido."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=394&prova=5",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 4
+      }
+    },
+    {
+      "sourceKey": "ufpr-2020-segunda-fase-filosofia--4",
+      "examSourceKey": "ufpr-2020-segunda-fase-filosofia",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Como Foucault caracteriza a organização dos espaços em que opera a disciplina?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Filosofia · material da questão 4, página 4 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/filosofia.pdf#page=4",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 4
+        }
+      ],
+      "searchText": "Espaços disciplinares Como Foucault caracteriza a organização dos espaços em que opera a disciplina?",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/filosofia.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 4,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/index.html",
+        "sourceSupportPages": [4],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=394&prova=5",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "composição artística com critérios",
+            "comparação ou inferência"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Espaços disciplinares",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Pense na distribuição de pessoas em lugares delimitados, com tarefas e posições determinadas. A separação e a ordenação em fileiras, postos ou classes permitem localizar cada indivíduo, observá-lo e comparar desempenhos. Essa disposição torna o espaço um instrumento de controle e de produção de comportamentos."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=394&prova=5",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 6
+      }
+    },
+    {
+      "sourceKey": "ufpr-2020-segunda-fase-filosofia--5",
+      "examSourceKey": "ufpr-2020-segunda-fase-filosofia",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Foucault contrapõe o interesse dos juristas franceses pelo pacto ao trabalho dos técnicos da disciplina. Qual é a referência à concepção contratualista de Hobbes?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Filosofia · material da questão 5, página 4 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/filosofia.pdf#page=4",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 4
+        }
+      ],
+      "searchText": "Dois modos de pensar a organização do poder Foucault contrapõe o interesse dos juristas franceses pelo pacto ao trabalho dos técnicos da disciplina. Qual é a referência à concepção contratualista de Hobbes?",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/filosofia.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 5,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/index.html",
+        "sourceSupportPages": [4],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=394&prova=5",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Dois modos de pensar a organização do poder",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O pacto é um modelo jurídico para explicar como uma pluralidade de indivíduos constitui um corpo político legítimo. Em Hobbes, cada participante autoriza um representante, instituindo um poder comum. Foucault distingue esse problema da fundação jurídica do Estado dos procedimentos cotidianos que organizam e submetem os corpos."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=394&prova=5",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 7
+      }
+    },
+    {
+      "sourceKey": "ufpr-2020-segunda-fase-filosofia--6",
+      "examSourceKey": "ufpr-2020-segunda-fase-filosofia",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Como Descartes usa a experiência de sonhar para pôr em dúvida aquilo que os sentidos apresentam?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Filosofia · material da questão 6, página 5 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/filosofia.pdf#page=5",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 5
+        }
+      ],
+      "searchText": "O argumento do sonho Como Descartes usa a experiência de sonhar para pôr em dúvida aquilo que os sentidos apresentam?",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/filosofia.pdf",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 6,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/index.html",
+        "sourceSupportPages": [5],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=394&prova=5",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "O argumento do sonho",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Durante um sonho, uma cena inexistente pode parecer tão presente quanto o quarto em que julgamos estar acordados. Se a impressão sensível isolada não fornece um critério absolutamente seguro para distinguir essas situações, ela não basta para fundamentar uma certeza indubitável sobre o mundo externo."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=394&prova=5",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 7
+      }
+    },
+    {
+      "sourceKey": "ufpr-2020-segunda-fase-filosofia--7",
+      "examSourceKey": "ufpr-2020-segunda-fase-filosofia",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Por que, nas Meditações, a dúvida sobre todas as coisas não permite a Descartes negar que existe enquanto pensa?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Filosofia · material da questão 7, página 5 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/filosofia.pdf#page=5",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 5
+        }
+      ],
+      "searchText": "O sujeito da dúvida Por que, nas Meditações, a dúvida sobre todas as coisas não permite a Descartes negar que existe enquanto pensa?",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/filosofia.pdf",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 7,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/index.html",
+        "sourceSupportPages": [5],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=394&prova=5",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "O sujeito da dúvida",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Negar, duvidar e mesmo ser enganado são atos de pensamento. Tentar negar a própria existência já exige que alguém esteja pensando essa negação. A certeza vale enquanto o pensamento ocorre, sem exigir ainda uma prova da existência do corpo ou do mundo exterior."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=394&prova=5",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 9
+      }
+    }
+  ]
+}

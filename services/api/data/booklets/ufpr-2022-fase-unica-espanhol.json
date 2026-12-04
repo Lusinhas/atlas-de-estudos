@@ -1,0 +1,537 @@
+{
+  "exam": {
+    "sourceKey": "ufpr-2022-fase-unica-espanhol",
+    "institutionSlug": "ufpr",
+    "year": 2022,
+    "phase": "Fase única",
+    "booklet": "Conhecimentos gerais · Espanhol",
+    "title": "UFPR · 2022 · Conhecimentos gerais · Espanhol",
+    "kind": "vestibular",
+    "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+    "answerUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+    "questionCount": 4,
+    "metadata": {
+      "language": "espanhol",
+      "totalOriginal": 60,
+      "originalQuestionCount": 60,
+      "includedNumbers": [1, 2, 3, 4],
+      "questionCount": 4,
+      "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2022",
+      "relatedExamSourceKey": "ufpr-2022-fase-unica-ingles",
+      "alternativeTo": "ingles",
+      "sectionSize": 4,
+      "nativeCoverage": "4 posições próprias das 60 questões objetivas."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "ufpr-2022-fase-unica-espanhol--1",
+      "examSourceKey": "ufpr-2022-fase-unica-espanhol",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Completa los huecos del artículo sobre educación en España. El primer verbo presenta una acción pasada y concluida. El segundo aparece en la comparación hipotética del original. Consulta la página 4."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "O texto-base e a marcação original estão no caderno do NC/UFPR, página 4."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "abandonaban / habían hecho"
+            }
+          ],
+          "position": 0
+        },
+        {
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "abandonaron / hubieran hecho"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "abandonan / han hecho"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "han tenido que abandonar / habrán hecho"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "van a abandonar / hayan hecho"
+            }
+          ],
+          "position": 4
+        }
+      ],
+      "answer": "B",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 1,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2022",
+        "answerSourcePage": 4,
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+        "wording": "Adaptação autoral conferida contra o caderno de conhecimentos gerais do NC/UFPR.",
+        "language": "espanhol",
+        "sourceTextRequired": true,
+        "sourceTextPage": "4",
+        "officialCorrection": "O PDF assinala que a resposta foi alterada; a letra B é a definitiva.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Completa los huecos del artículo sobre educación en España. El primer verbo presenta una acción pasada y concluida. El segundo aparece en la comparación hipotética del original. Consulta la página 4.",
+      "solution": {
+        "title": "Resolução do Atlas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Abandonaron marca a ação acabada no passado. Na segunda lacuna, o contexto contrafactual pede o mais-que-perfeito do subjuntivo: hubieran hecho. A combinação B conserva as duas relações temporais. A chave definitiva registra alteração neste item."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "NC/UFPR · prova e gabarito",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+        "sourcePage": 4
+      }
+    },
+    {
+      "sourceKey": "ufpr-2022-fase-unica-espanhol--2",
+      "examSourceKey": "ufpr-2022-fase-unica-espanhol",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "¿Qué lleva al autor a sostener que hay que replantear la educación española?"
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "O texto-base e a marcação original estão no caderno do NC/UFPR, página 4."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "La popularidad de las corridas de toros y de las discotecas."
+            }
+          ],
+          "position": 0
+        },
+        {
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "La falta de organización de cada centro como única causa."
+            }
+          ],
+          "position": 1
+        },
+        {
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "La incompetencia que el autor atribuye a los dirigentes."
+            }
+          ],
+          "position": 2
+        },
+        {
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Un curso escolar que empieza en septiembre."
+            }
+          ],
+          "position": 3
+        },
+        {
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "El escaso compromiso de los estudiantes con el modelo actual."
+            }
+          ],
+          "position": 4
+        }
+      ],
+      "answer": "C",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 2,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2022",
+        "answerSourcePage": 4,
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+        "wording": "Adaptação autoral conferida contra o caderno de conhecimentos gerais do NC/UFPR.",
+        "language": "espanhol",
+        "sourceTextRequired": true,
+        "sourceTextPage": "4",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "¿Qué lleva al autor a sostener que hay que replantear la educación española?",
+      "solution": {
+        "title": "Resolução do Atlas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O artigo recorre a comparações e a episódios da retomada para criticar a condução política da educação. Touradas, discotecas ou resistência estudantil aparecem no argumento, mas não substituem a causa que o autor aponta para a necessidade de rever o sistema."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "NC/UFPR · prova e gabarito",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+        "sourcePage": 4
+      }
+    },
+    {
+      "sourceKey": "ufpr-2022-fase-unica-espanhol--3",
+      "examSourceKey": "ufpr-2022-fase-unica-espanhol",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Según el artículo, ¿cuáles deficiencias se señalan? (1) Recursos limitados. (2) Programas de estudio desactualizados. (3) Falta de escuela pública para todos. (4) Escasos incentivos al profesorado."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "O texto-base e a marcação original estão no caderno do NC/UFPR, página 4."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Solo 1."
+            }
+          ],
+          "position": 0
+        },
+        {
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Solo 2 y 3."
+            }
+          ],
+          "position": 1
+        },
+        {
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Solo 3 y 4."
+            }
+          ],
+          "position": 2
+        },
+        {
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Solo 1, 2 y 4."
+            }
+          ],
+          "position": 3
+        },
+        {
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Todas."
+            }
+          ],
+          "position": 4
+        }
+      ],
+      "answer": "D",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 3,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2022",
+        "answerSourcePage": 4,
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+        "wording": "Adaptação autoral conferida contra o caderno de conhecimentos gerais do NC/UFPR.",
+        "language": "espanhol",
+        "sourceTextRequired": true,
+        "sourceTextPage": "4",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Según el artículo, ¿cuáles deficiencias se señalan? (1) Recursos limitados. (2) Programas de estudio desactualizados. (3) Falta de escuela pública para todos. (4) Escasos incentivos al profesorado.",
+      "solution": {
+        "title": "Resolução do Atlas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O texto critica meios insuficientes, currículos e estímulos aos professores. Dizer que o sistema não oferece escola pública a todos seria uma afirmação diferente e mais abrangente, que não aparece no argumento. Restam 1, 2 e 4."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "NC/UFPR · prova e gabarito",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+        "sourcePage": 4
+      }
+    },
+    {
+      "sourceKey": "ufpr-2022-fase-unica-espanhol--4",
+      "examSourceKey": "ufpr-2022-fase-unica-espanhol",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "¿Qué anticipa el articulista sobre la vuelta a clase en España?"
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "O texto-base e a marcação original estão no caderno do NC/UFPR, página 4."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Un calendario escalonado en cada comunidad."
+            }
+          ],
+          "position": 0
+        },
+        {
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Resistencia por parte de los estudiantes."
+            }
+          ],
+          "position": 1
+        },
+        {
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Atención garantizada a cada dificultad individual."
+            }
+          ],
+          "position": 2
+        },
+        {
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "La incorporación de docentes ya contratados."
+            }
+          ],
+          "position": 3
+        },
+        {
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Un cumplimiento riguroso y seguro de todas las medidas sanitarias."
+            }
+          ],
+          "position": 4
+        }
+      ],
+      "answer": "B",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 4,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2022",
+        "answerSourcePage": 4,
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+        "wording": "Adaptação autoral conferida contra o caderno de conhecimentos gerais do NC/UFPR.",
+        "language": "espanhol",
+        "sourceTextRequired": true,
+        "sourceTextPage": "4",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "¿Qué anticipa el articulista sobre la vuelta a clase en España?",
+      "solution": {
+        "title": "Resolução do Atlas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A resposta precisa reproduzir a previsão do articulista, e não escolher a política escolar que pareça desejável. No texto, a resistência de estudantes é antecipada. Atendimento individual, contratação e cumprimento rigoroso não são anunciados como garantias."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "NC/UFPR · prova e gabarito",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+        "sourcePage": 4
+      }
+    }
+  ]
+}

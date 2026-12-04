@@ -1,0 +1,783 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2026-exame-discursivo-historia",
+    "institutionSlug": "uerj",
+    "year": 2026,
+    "phase": "2ª fase",
+    "booklet": "História",
+    "kind": "vestibular",
+    "title": "UERJ 2026 · Exame Discursivo · História",
+    "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/Historia.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Historia.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "questionCount": 10,
+      "originalQuestionCount": 10,
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+      "coverage": "Caderno integral de História, questões 01 a 10.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2026-discursivo-historia-01",
+      "examSourceKey": "uerj-2026-exame-discursivo-historia",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Cite duas práticas mercantilistas dos Estados europeus na época moderna e explique uma finalidade política para sua adoção."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Quentin Metsys, O cambista e sua esposa, 1514, Museu do Louvre. Consulte o material na página 3 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/263/provas/Historia.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Comércio e fortalecimento do Estado Cite duas práticas mercantilistas dos Estados europeus na época moderna e explique uma finalidade política para sua adoção.",
+      "answer": "Entre as práticas estavam o protecionismo alfandegário e a concessão de monopólios comerciais. O controle de receitas ajudava a financiar a Coroa e sua expansão territorial.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/Historia.pdf",
+      "page": 3,
+      "metadata": {
+        "topic": "Comércio e fortalecimento do Estado",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+        "sourcePage": 3,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Historia.pdf",
+        "originalNumber": 1,
+        "institution": "UERJ",
+        "edition": 2026,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Comércio e fortalecimento do Estado",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A monarquia podia reservar atividades rentáveis a comerciantes autorizados e tributar os fluxos que controlava. A riqueza assim obtida fortalecia sua capacidade de administrar e defender territórios."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Historia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-discursivo-historia-02",
+      "examSourceKey": "uerj-2026-exame-discursivo-historia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Indique dois princípios do humanismo renascentista. Como a reflexão de Hamlet sobre a caveira comenta a hierarquia de sua sociedade?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Cena de Hamlet, de William Shakespeare, e material iconográfico reproduzidos no caderno. Consulte o material na página 4 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/263/provas/Historia.pdf#page=4",
+          "page": 4,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "O humanismo e a morte em Hamlet Indique dois princípios do humanismo renascentista. Como a reflexão de Hamlet sobre a caveira comenta a hierarquia de sua sociedade?",
+      "answer": "A valorização da experiência humana e do uso da razão são dois princípios. A morte reduz pessoas de posições distintas à mesma condição corporal, esvaziando a pretensão de poder permanente do advogado mencionado.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/Historia.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "O humanismo e a morte em Hamlet",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+        "sourcePage": 4,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Historia.pdf",
+        "originalNumber": 2,
+        "institution": "UERJ",
+        "edition": 2026,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "O humanismo e a morte em Hamlet",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O personagem compara as prerrogativas sociais que se podem exercer em vida com a incapacidade do morto de reivindicá-las. A ironia emerge dessa mudança de perspectiva."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Historia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-discursivo-historia-03",
+      "examSourceKey": "uerj-2026-exame-discursivo-historia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quais foram dois interesses da Coroa portuguesa ao intervir nas terras e na vida dos povos indígenas? Indique uma forma de resistência."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Carta Régia de 13 de maio de 1808 sobre a guerra contra povos indígenas em Minas Gerais. Consulte o material na página 5 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/263/provas/Historia.pdf#page=5",
+          "page": 5,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Coroa e povos originários Quais foram dois interesses da Coroa portuguesa ao intervir nas terras e na vida dos povos indígenas? Indique uma forma de resistência.",
+      "answer": "Expandir o controle territorial e explorar a mão de obra indígena. O deslocamento para escapar de aldeamentos e capturas é um exemplo de resistência.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/Historia.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Coroa e povos originários",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+        "sourcePage": 5,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Historia.pdf",
+        "originalNumber": 3,
+        "institution": "UERJ",
+        "edition": 2026,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Coroa e povos originários",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Não confunda a linguagem pela qual a Coroa justificava sua política com os interesses envolvidos. Receber terras sob controle régio e obter trabalhadores eram resultados que ameaçavam a autonomia dos povos atingidos."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Historia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-discursivo-historia-04",
+      "examSourceKey": "uerj-2026-exame-discursivo-historia",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que movimento externo à colônia inspirou a articulação investigada em Minas? Cite duas propostas associadas aos inconfidentes."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Portaria de 12 de junho de 1789, arquivo da Assembleia Legislativa de Minas Gerais. Consulte o material na página 6 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/263/provas/Historia.pdf#page=6",
+          "page": 6,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "A investigação em Minas em 1789 Que movimento externo à colônia inspirou a articulação investigada em Minas? Cite duas propostas associadas aos inconfidentes.",
+      "answer": "A independência das Treze Colônias norte-americanas foi uma referência. Romper o domínio português em Minas e instituir uma república figuravam entre as propostas.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/Historia.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "A investigação em Minas em 1789",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+        "sourcePage": 6,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Historia.pdf",
+        "originalNumber": 4,
+        "institution": "UERJ",
+        "edition": 2026,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A investigação em Minas em 1789",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O exemplo externo mostrava a possibilidade de ruptura entre colônia e metrópole. As duas propostas respondem a perguntas distintas: de qual autoridade se separar e que forma de governo estabelecer."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Historia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-discursivo-historia-05",
+      "examSourceKey": "uerj-2026-exame-discursivo-historia",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Aponte uma motivação para a supressão do tráfico transatlântico de escravizados para o Brasil na década de 1850. Identifique duas formas de violência expressas pelos materiais."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Fragmento de O navio negreiro, de Castro Alves, e imagem do tráfico no caderno. Consulte o material na página 7 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/263/provas/Historia.pdf#page=7",
+          "page": 7,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Tráfico de africanos escravizados Aponte uma motivação para a supressão do tráfico transatlântico de escravizados para o Brasil na década de 1850. Identifique duas formas de violência expressas pelos materiais.",
+      "answer": "A pressão britânica foi um fator no processo que levou à Lei Eusébio de Queirós. Os materiais retratam, entre outras violências, o confinamento em condições desumanas e os castigos corporais.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/Historia.pdf",
+      "page": 7,
+      "metadata": {
+        "topic": "Tráfico de africanos escravizados",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+        "sourcePage": 7,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Historia.pdf",
+        "originalNumber": 5,
+        "institution": "UERJ",
+        "edition": 2026,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Tráfico de africanos escravizados",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Diferencie a interrupção legal da importação de pessoas escravizadas da abolição da própria escravidão, ocorrida décadas depois. A imagem e o poema registram a brutalidade do transporte e da coerção a bordo."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Historia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-discursivo-historia-06",
+      "examSourceKey": "uerj-2026-exame-discursivo-historia",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Sem repetir as medidas do texto de apoio, indique uma ação de aproximação e outra de afastamento entre os dois países. Cite também uma intervenção dos EUA na política interna brasileira."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Reportagem sobre a relação diplomática entre Brasil e EUA, O Globo, agosto de 2025. Consulte o material na página 8 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/263/provas/Historia.pdf#page=8",
+          "page": 8,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Aproximações e atritos entre Brasil e Estados Unidos Sem repetir as medidas do texto de apoio, indique uma ação de aproximação e outra de afastamento entre os dois países. Cite também uma intervenção dos EUA na política interna brasileira.",
+      "answer": "A integração militar brasileira aos Aliados na Segunda Guerra foi uma aproximação. A política externa independente do início dos anos 1960 reduziu o alinhamento automático. O apoio dos EUA aos golpistas em 1964 exemplifica intervenção.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/Historia.pdf",
+      "page": 8,
+      "metadata": {
+        "topic": "Aproximações e atritos entre Brasil e Estados Unidos",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+        "sourcePage": 8,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Historia.pdf",
+        "originalNumber": 6,
+        "institution": "UERJ",
+        "edition": 2026,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Aproximações e atritos entre Brasil e Estados Unidos",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Escolha três fenômenos historicamente distinguíveis. Aliança em guerra, busca de autonomia diplomática e participação de uma potência estrangeira numa crise política interna não são o mesmo tipo de relação."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Historia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-discursivo-historia-07",
+      "examSourceKey": "uerj-2026-exame-discursivo-historia",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quais dois motivos levaram o governo a reprimir os seguidores de Antônio Conselheiro? Que contradição da República aparece na comparação entre a foto de rendição e o anúncio?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Fotografia de Flávio de Barros, 1897, e anúncio da Gazeta de Notícias sobre a exibição das imagens, 1898. Consulte o material na página 9 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/263/provas/Historia.pdf#page=9",
+          "page": 9,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "A República e os prisioneiros de Canudos Quais dois motivos levaram o governo a reprimir os seguidores de Antônio Conselheiro? Que contradição da República aparece na comparação entre a foto de rendição e o anúncio?",
+      "answer": "O arraial era visto como desafio à autoridade estatal e apresentado como ameaça monarquista. Enquanto prometia ordem e cidadania, o regime submetia civis rendidos, inclusive crianças, à violência e os exibia como inimigos fanáticos.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/Historia.pdf",
+      "page": 9,
+      "metadata": {
+        "topic": "A República e os prisioneiros de Canudos",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+        "sourcePage": 9,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Historia.pdf",
+        "originalNumber": 7,
+        "institution": "UERJ",
+        "edition": 2026,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A República e os prisioneiros de Canudos",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Observe a diferença entre quem aparece na fotografia e o rótulo atribuído pelo anúncio. Esse contraste evidencia a exclusão política de populações sertanejas e a construção pública da vitória militar."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Historia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-discursivo-historia-08",
+      "examSourceKey": "uerj-2026-exame-discursivo-historia",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Como o racismo foi empregado para justificar o imperialismo europeu? Cite duas causas da descolonização afro-asiática nas décadas de 1950 e 1960."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto sobre Frantz Fanon e suas obras Pele negra, máscaras brancas e Os condenados da Terra. Consulte o material na página 10 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/263/provas/Historia.pdf#page=10",
+          "page": 10,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Imperialismo, racismo e descolonização Como o racismo foi empregado para justificar o imperialismo europeu? Cite duas causas da descolonização afro-asiática nas décadas de 1950 e 1960.",
+      "answer": "Hierarquias raciais fictícias foram apresentadas como prova da inferioridade dos povos colonizados e como justificativa para a dominação. O enfraquecimento europeu após a Segunda Guerra e a ação organizada de movimentos anticoloniais favoreceram as independências.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/Historia.pdf",
+      "page": 10,
+      "metadata": {
+        "topic": "Imperialismo, racismo e descolonização",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+        "sourcePage": 10,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Historia.pdf",
+        "originalNumber": 8,
+        "institution": "UERJ",
+        "edition": 2026,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Imperialismo, racismo e descolonização",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A ideologia racial convertia uma relação histórica de poder em falsa diferença de capacidade entre povos. A descolonização, por sua vez, dependeu tanto de condições internacionais quanto da agência política dos colonizados."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 3,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Historia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-discursivo-historia-09",
+      "examSourceKey": "uerj-2026-exame-discursivo-historia",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que justificativa os governos militares empregavam para as perseguições políticas no contexto da carta? O que a retificação da certidão representa para os direitos humanos?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Carta de Zuzu Angel e notícia sobre a retificação de sua certidão de óbito em 2025. Consulte o material na página 11 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/263/provas/Historia.pdf#page=11",
+          "page": 11,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Zuzu Angel, memória e responsabilidade do Estado Que justificativa os governos militares empregavam para as perseguições políticas no contexto da carta? O que a retificação da certidão representa para os direitos humanos?",
+      "answer": "Alegavam defender a segurança nacional contra uma suposta ameaça subversiva ou comunista. A correção reconhece a responsabilidade estatal pela morte e contribui para o direito à verdade, à memória e à reparação.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/Historia.pdf",
+      "page": 11,
+      "metadata": {
+        "topic": "Zuzu Angel, memória e responsabilidade do Estado",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+        "sourcePage": 11,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Historia.pdf",
+        "originalNumber": 9,
+        "institution": "UERJ",
+        "edition": 2026,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Zuzu Angel, memória e responsabilidade do Estado",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os documentos têm funções diferentes. A carta denuncia a perseguição enquanto ocorre; a mudança posterior no registro público corrige oficialmente uma narrativa que a encobria."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 3,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Historia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-discursivo-historia-10",
+      "examSourceKey": "uerj-2026-exame-discursivo-historia",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dê um marco da redemocratização entre 1985 e 1989 que sustentasse a esperança em governos civis. Identifique uma transformação no mundo do trabalho ligada ao individualismo citado no texto."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto sobre as versões de Vale Tudo de 1988 e 2025 e a exaltação do individualismo. Consulte o material na página 12 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/263/provas/Historia.pdf#page=12",
+          "page": 12,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Redemocratização e trabalho Dê um marco da redemocratização entre 1985 e 1989 que sustentasse a esperança em governos civis. Identifique uma transformação no mundo do trabalho ligada ao individualismo citado no texto.",
+      "answer": "A Constituição de 1988 ampliou a proteção institucional de direitos. Em outro contexto, a plataformização do trabalho ajuda a difundir a imagem de cada trabalhador como empreendedor responsável sozinho pelo próprio êxito.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/Historia.pdf",
+      "page": 12,
+      "metadata": {
+        "topic": "Redemocratização e trabalho",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+        "sourcePage": 12,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Historia.pdf",
+        "originalNumber": 10,
+        "institution": "UERJ",
+        "edition": 2026,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Redemocratização e trabalho",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A primeira parte pede uma conquista coletiva datada do retorno ao regime civil. A segunda exige ligar a mudança na organização do trabalho a um discurso: riscos antes assumidos por empresas podem ser transferidos ao indivíduo e apresentados como autonomia."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 3,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Historia.pdf"
+      }
+    }
+  ]
+}

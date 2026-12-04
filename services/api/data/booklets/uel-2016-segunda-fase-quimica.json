@@ -1,0 +1,467 @@
+{
+  "exam": {
+    "sourceKey": "uel-2016-segunda-fase-quimica",
+    "institutionSlug": "uel",
+    "year": 2016,
+    "phase": "2ª fase",
+    "booklet": "Química",
+    "title": "UEL · 2016 · 2ª fase · Química",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjk1ZjcwN2NhODM5NjE5NTZjZGVmYzU0MzdiNmY3YjcwNTQ0NGNiZTc1YjBmYWRlYmQ5ZmM3ZjcxMzk3ZGQ0YzQzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjk1ZjcwN2NhODM5NjE5NTZjZGVmYzU0MzdiNmY3YjcwNTQ0NGNiZTc1YjBmYWRlYmQ5ZmM3ZjcxMzk3ZGQ0YzQzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==",
+    "questionCount": 4,
+    "metadata": {
+      "totalOriginal": 4,
+      "questionCount": 4,
+      "includedNumbers": [1, 2, 3, 4],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/190/Fase/2/Atividade/5255",
+      "sourceSha256": "34f5d123b5ec6da6dc865a3f24813306ae13787d3c8d43896c96090a45586c27",
+      "nativeCoverage": "Bloco disciplinar completo, com 4 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2016-segunda-fase-quimica--1",
+      "examSourceKey": "uel-2016-segunda-fase-quimica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere o modelo escolar das tendências do grupo 1 e o quadro de indicadores na página 1."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Ordene Li, Na, K, Rb, Cs e Fr por reatividade decrescente segundo a tendência indicada e justifique."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Identifique o indicador capaz de revelar a passagem de água neutra a um meio alcalino e justifique pela faixa de viragem."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Periodicidade dos metais alcalinos e pH Considere o modelo escolar das tendências do grupo 1 e o quadro de indicadores na página 1. Ordene Li, Na, K, Rb, Cs e Fr por reatividade decrescente segundo a tendência indicada e justifique. Identifique o indicador capaz de revelar a passagem de água neutra a um meio alcalino e justifique pela faixa de viragem.",
+      "answer": "A extrapolação de tendência usada no exercício dá Fr, Cs, Rb, K, Na, Li. Ao descer no grupo, o elétron ns¹ está em camada mais externa e mais blindada, o que em geral facilita perdê-lo. A posição de Fr é a previsão escolar, não medida experimental de sua reação em água. A fenolftaleína é incolor no pH inicial e adquire coloração rosa no intervalo básico indicado. Indicadores cuja faixa já foi inteiramente ultrapassada no pH neutro não evidenciam a elevação proposta.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjk1ZjcwN2NhODM5NjE5NTZjZGVmYzU0MzdiNmY3YjcwNTQ0NGNiZTc1YjBmYWRlYmQ5ZmM3ZjcxMzk3ZGQ0YzQzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==",
+      "page": 1,
+      "metadata": {
+        "topic": "Periodicidade dos metais alcalinos e pH",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2016,
+        "sourcePage": 1,
+        "answerSourcePage": 1,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/190/Fase/2/Atividade/5255",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjk1ZjcwN2NhODM5NjE5NTZjZGVmYzU0MzdiNmY3YjcwNTQ0NGNiZTc1YjBmYWRlYmQ5ZmM3ZjcxMzk3ZGQ0YzQzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==#page=1",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "comparação ou inferência",
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Periodicidade dos metais alcalinos e pH",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A extrapolação de tendência usada no exercício dá Fr, Cs, Rb, K, Na, Li. Ao descer no grupo, o elétron ns¹ está em camada mais externa e mais blindada, o que em geral facilita perdê-lo. A posição de Fr é a previsão escolar, não medida experimental de sua reação em água."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A fenolftaleína é incolor no pH inicial e adquire coloração rosa no intervalo básico indicado. Indicadores cuja faixa já foi inteiramente ultrapassada no pH neutro não evidenciam a elevação proposta."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjk1ZjcwN2NhODM5NjE5NTZjZGVmYzU0MzdiNmY3YjcwNTQ0NGNiZTc1YjBmYWRlYmQ5ZmM3ZjcxMzk3ZGQ0YzQzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==#page=1",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uel-2016-segunda-fase-quimica--2",
+      "examSourceKey": "uel-2016-segunda-fase-quimica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere a relação formal entre p-aminofenol e paracetamol (C₈H₉NO₂). Use H = 1, C = 12, N = 14 e O = 16 em g/mol."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Escreva a equação global em estruturas condensadas envolvendo p-aminofenol e anidrido acético."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A decomposição de 1% em massa de 1 kg de paracetamol dá um mol de p-aminofenol por mol de fármaco transformado. Qual massa desse composto se forma?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Paracetamol e quantidade de produto de decomposição Considere a relação formal entre p-aminofenol e paracetamol (C₈H₉NO₂). Use H = 1, C = 12, N = 14 e O = 16 em g/mol. Escreva a equação global em estruturas condensadas envolvendo p-aminofenol e anidrido acético. A decomposição de 1% em massa de 1 kg de paracetamol dá um mol de p-aminofenol por mol de fármaco transformado. Qual massa desse composto se forma?",
+      "answer": "p-HO–C₆H₄–NH₂ + (CH₃CO)₂O → p-HO–C₆H₄–NHCOCH₃ + CH₃COOH. O grupo amino passa a amida e a hidroxila fenólica permanece. Decompõem-se 10 g do fármaco. A quantidade de produto é 10/151 mol; multiplicar por 109 g/mol fornece aproximadamente 7,22 g de p-aminofenol.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjk1ZjcwN2NhODM5NjE5NTZjZGVmYzU0MzdiNmY3YjcwNTQ0NGNiZTc1YjBmYWRlYmQ5ZmM3ZjcxMzk3ZGQ0YzQzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==",
+      "page": 2,
+      "metadata": {
+        "topic": "Paracetamol e quantidade de produto de decomposição",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2016,
+        "sourcePage": 2,
+        "answerSourcePage": 2,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/190/Fase/2/Atividade/5255",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjk1ZjcwN2NhODM5NjE5NTZjZGVmYzU0MzdiNmY3YjcwNTQ0NGNiZTc1YjBmYWRlYmQ5ZmM3ZjcxMzk3ZGQ0YzQzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==#page=2",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Paracetamol e quantidade de produto de decomposição",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "p-HO–C₆H₄–NH₂ + (CH₃CO)₂O → p-HO–C₆H₄–NHCOCH₃ + CH₃COOH. O grupo amino passa a amida e a hidroxila fenólica permanece."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Decompõem-se 10 g do fármaco. A quantidade de produto é 10/151 mol; multiplicar por 109 g/mol fornece aproximadamente 7,22 g de p-aminofenol."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjk1ZjcwN2NhODM5NjE5NTZjZGVmYzU0MzdiNmY3YjcwNTQ0NGNiZTc1YjBmYWRlYmQ5ZmM3ZjcxMzk3ZGQ0YzQzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==#page=2",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "uel-2016-segunda-fase-quimica--3",
+      "examSourceKey": "uel-2016-segunda-fase-quimica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere I: 2-metil-hexano; II: heptano; III: 3,3-dimetilpentano; IV: hexano; V: 2-metilpentano."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Ordene os compostos por ponto de ebulição crescente."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Indique a quantidade de isômeros constitucionais de C₆H₁₄ e represente sua conectividade."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Ramificação e isomeria de alcanos Considere I: 2-metil-hexano; II: heptano; III: 3,3-dimetilpentano; IV: hexano; V: 2-metilpentano. Ordene os compostos por ponto de ebulição crescente. Indique a quantidade de isômeros constitucionais de C₆H₁₄ e represente sua conectividade.",
+      "answer": "V < IV < III < I < II. Os seis carbonos de V e IV correspondem às menores massas; entre isômeros comparáveis, maior ramificação costuma diminuir a área de contato e o ponto de ebulição. São cinco: CH₃(CH₂)₄CH₃; CH₃CH(CH₃)CH₂CH₂CH₃; CH₃CH₂CH(CH₃)CH₂CH₃; CH₃C(CH₃)₂CH₂CH₃; CH₃CH(CH₃)CH(CH₃)CH₃. Correspondem a hexano, 2- e 3-metilpentano e 2,2- e 2,3-dimetilbutano.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjk1ZjcwN2NhODM5NjE5NTZjZGVmYzU0MzdiNmY3YjcwNTQ0NGNiZTc1YjBmYWRlYmQ5ZmM3ZjcxMzk3ZGQ0YzQzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==",
+      "page": 4,
+      "metadata": {
+        "topic": "Ramificação e isomeria de alcanos",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2016,
+        "sourcePage": 4,
+        "answerSourcePage": 4,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/190/Fase/2/Atividade/5255",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjk1ZjcwN2NhODM5NjE5NTZjZGVmYzU0MzdiNmY3YjcwNTQ0NGNiZTc1YjBmYWRlYmQ5ZmM3ZjcxMzk3ZGQ0YzQzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==#page=4",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Ramificação e isomeria de alcanos",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "V < IV < III < I < II. Os seis carbonos de V e IV correspondem às menores massas; entre isômeros comparáveis, maior ramificação costuma diminuir a área de contato e o ponto de ebulição."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "São cinco: CH₃(CH₂)₄CH₃; CH₃CH(CH₃)CH₂CH₂CH₃; CH₃CH₂CH(CH₃)CH₂CH₃; CH₃C(CH₃)₂CH₂CH₃; CH₃CH(CH₃)CH(CH₃)CH₃. Correspondem a hexano, 2- e 3-metilpentano e 2,2- e 2,3-dimetilbutano."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjk1ZjcwN2NhODM5NjE5NTZjZGVmYzU0MzdiNmY3YjcwNTQ0NGNiZTc1YjBmYWRlYmQ5ZmM3ZjcxMzk3ZGQ0YzQzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==#page=4",
+        "sourcePage": 4
+      }
+    },
+    {
+      "sourceKey": "uel-2016-segunda-fase-quimica--4",
+      "examSourceKey": "uel-2016-segunda-fase-quimica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma bebida contém 2,00 g de CO₂. Use massa molar 44 g/mol e R = 0,082 L·atm/(mol·K)."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Que volume ocuparia esse CO₂ ideal a 25 °C e 1 atm?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Mistura-se esse gás com 1,44 g de O₂ a 298 K e pressão total de 1 atm. Qual a pressão parcial de CO₂?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Gás dissolvido e pressão parcial Uma bebida contém 2,00 g de CO₂. Use massa molar 44 g/mol e R = 0,082 L·atm/(mol·K). Que volume ocuparia esse CO₂ ideal a 25 °C e 1 atm? Mistura-se esse gás com 1,44 g de O₂ a 298 K e pressão total de 1 atm. Qual a pressão parcial de CO₂?",
+      "answer": "n = 2/44 ≈ 0,0455 mol. Em 298 K, V = nRT/P ≈ 1,11 L. Há 1,44/32 = 0,0450 mol de oxigênio, praticamente a mesma quantidade que a de CO₂. A fração molar deste é aproximadamente 0,50; pela lei de Dalton, sua pressão parcial é cerca de 0,50 atm.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjk1ZjcwN2NhODM5NjE5NTZjZGVmYzU0MzdiNmY3YjcwNTQ0NGNiZTc1YjBmYWRlYmQ5ZmM3ZjcxMzk3ZGQ0YzQzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==",
+      "page": 5,
+      "metadata": {
+        "topic": "Gás dissolvido e pressão parcial",
+        "originalNumber": 4,
+        "institution": "UEL",
+        "edition": 2016,
+        "sourcePage": 5,
+        "answerSourcePage": 5,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/190/Fase/2/Atividade/5255",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjk1ZjcwN2NhODM5NjE5NTZjZGVmYzU0MzdiNmY3YjcwNTQ0NGNiZTc1YjBmYWRlYmQ5ZmM3ZjcxMzk3ZGQ0YzQzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==#page=5",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Gás dissolvido e pressão parcial",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "n = 2/44 ≈ 0,0455 mol. Em 298 K, V = nRT/P ≈ 1,11 L."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Há 1,44/32 = 0,0450 mol de oxigênio, praticamente a mesma quantidade que a de CO₂. A fração molar deste é aproximadamente 0,50; pela lei de Dalton, sua pressão parcial é cerca de 0,50 atm."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjk1ZjcwN2NhODM5NjE5NTZjZGVmYzU0MzdiNmY3YjcwNTQ0NGNiZTc1YjBmYWRlYmQ5ZmM3ZjcxMzk3ZGQ0YzQzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==#page=5",
+        "sourcePage": 5
+      }
+    }
+  ]
+}

@@ -1,0 +1,840 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2015-exame-discursivo-espanhol",
+    "institutionSlug": "uerj",
+    "year": 2015,
+    "phase": "2ª fase",
+    "booklet": "Espanhol",
+    "title": "UERJ 2015 · Exame Discursivo · Espanhol",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Espanhol.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "questionCount": 10,
+      "originalQuestionCount": 10,
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+      "coverage": "Questões 01–10 da prova específica de Espanhol (integral).",
+      "sectionPages": [2, 8],
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2015-discursivo-espanhol-01",
+      "examSourceKey": "uerj-2015-exame-discursivo-espanhol",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quem é comparado na frase de abertura, em que se parecem e por que aparecem aspas?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Biografia de Teresa de la Parra, Biografías y Vidas. Caderno oficial, página 2.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf#page=2",
+          "page": 2,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Duas mulheres da velha Caracas Quem é comparado na frase de abertura, em que se parecem e por que aparecem aspas?",
+      "answer": "A mãe e a avó de Teresa: ambas guardavam hábitos e mentalidade da antiga sociedade colonial de Caracas. As aspas assinalam uma citação da própria escritora.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 2,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Duas mulheres da velha Caracas",
+        "originalNumber": 1,
+        "edition": 2015,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [2],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Duas mulheres da velha Caracas",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "É preciso distinguir a voz da biografia da lembrança familiar inserida nela."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-discursivo-espanhol-02",
+      "examSourceKey": "uerj-2015-exame-discursivo-espanhol",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual dado a escritora fornece sobre o próprio nascimento, por que contradiz as informações biográficas e que palavra espanhola destacada tem o sentido pedido?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Biografia de Teresa de la Parra, Biografías y Vidas. Caderno oficial, página 2.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf#page=2",
+          "page": 2,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 2 e trechos destacados, página 3.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf#page=3",
+          "page": 3
+        }
+      ],
+      "searchText": "Dois lugares de nascimento Qual dado a escritora fornece sobre o próprio nascimento, por que contradiz as informações biográficas e que palavra espanhola destacada tem o sentido pedido?",
+      "answer": "Ela se dizia nascida na Venezuela, enquanto a biografia registra a França. O termo indicado é “apenas”.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 3,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Dois lugares de nascimento",
+        "originalNumber": 2,
+        "edition": 2015,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [2],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Dois lugares de nascimento",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A questão contrasta a apresentação que a escritora constrói de si com um dado documental externo."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-discursivo-espanhol-03",
+      "examSourceKey": "uerj-2015-exame-discursivo-espanhol",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dê um componente venezuelano incorporado à escrita de Teresa e explique como duas qualidades de seu estilo podem conviver."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Biografia de Teresa de la Parra, Biografías y Vidas. Caderno oficial, página 2.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf#page=2",
+          "page": 2,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 3 e trechos destacados, página 3.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf#page=3",
+          "page": 3
+        }
+      ],
+      "searchText": "A linguagem da escritora Dê um componente venezuelano incorporado à escrita de Teresa e explique como duas qualidades de seu estilo podem conviver.",
+      "answer": "Ela recupera vozes e modos de falar venezuelanos ou o universo da aristocracia crioula. A prosa reúne simplicidade e brilho narrativo.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 3,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "A linguagem da escritora",
+        "originalNumber": 3,
+        "edition": 2015,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [2],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "A linguagem da escritora",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A matéria cultural local e a elaboração literária não são opostas: um texto de aparência simples pode ser trabalhado com grande expressividade."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-discursivo-espanhol-04",
+      "examSourceKey": "uerj-2015-exame-discursivo-espanhol",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Cite quatro situações vividas por Teresa no período descrito pelo terceiro parágrafo."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Biografia de Teresa de la Parra, Biografías y Vidas. Caderno oficial, página 2.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf#page=2",
+          "page": 2,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 4 e trechos destacados, página 4.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf#page=4",
+          "page": 4
+        }
+      ],
+      "searchText": "Uma trajetória entre literatura e doença Cite quatro situações vividas por Teresa no período descrito pelo terceiro parágrafo.",
+      "answer": "Frequentou recepções diplomáticas, encontrou escritores hispano-americanos, assumiu sua vocação literária e percorreu hospitais por causa da tuberculose.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 4,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Uma trajetória entre literatura e doença",
+        "originalNumber": 4,
+        "edition": 2015,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [2],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Uma trajetória entre literatura e doença",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Distribua os exemplos entre a vida social e intelectual e as dificuldades que marcaram seus últimos anos."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-discursivo-espanhol-05",
+      "examSourceKey": "uerj-2015-exame-discursivo-espanhol",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Por que a narradora se aproxima e como Mamá Blanca é caracterizada no episódio? Transcreva os três termos em espanhol."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Teresa de la Parra, episódio de Mamá Blanca no segundo texto. Caderno oficial, páginas 4 e 5.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf#page=4",
+          "page": 4,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "A reação ao encontro Por que a narradora se aproxima e como Mamá Blanca é caracterizada no episódio? Transcreva os três termos em espanhol.",
+      "answer": "A curiosidade move a menina. Os qualificativos são “sorprendida”, “sonriente” e “cariñosa”.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "A reação ao encontro",
+        "originalNumber": 5,
+        "edition": 2015,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [4, 5],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "A reação ao encontro",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os três adjetivos registram a transformação da surpresa em acolhimento."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-discursivo-espanhol-06",
+      "examSourceKey": "uerj-2015-exame-discursivo-espanhol",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que termo marca a interrogação indireta e que três formas espanholas mostram o tratamento dado à menina?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Teresa de la Parra, episódio de Mamá Blanca no segundo texto. Caderno oficial, páginas 4 e 5.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf#page=4",
+          "page": 4,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 6 e trechos destacados, página 6.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf#page=6",
+          "page": 6
+        }
+      ],
+      "searchText": "Uma pergunta indireta Que termo marca a interrogação indireta e que três formas espanholas mostram o tratamento dado à menina?",
+      "answer": "“Cómo”; entre as formas de tratamento estão “te”, “vayas” e “llamas”.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 6,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Uma pergunta indireta",
+        "originalNumber": 6,
+        "edition": 2015,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [4, 5],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Uma pergunta indireta",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O acento diferencia o interrogativo. O pronome e os verbos na segunda pessoa situam a garota como interlocutora."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-discursivo-espanhol-07",
+      "examSourceKey": "uerj-2015-exame-discursivo-espanhol",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em que a ação da menina difere de seu comportamento habitual e como ela explica a diferença?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Teresa de la Parra, episódio de Mamá Blanca no segundo texto. Caderno oficial, páginas 4 e 5.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf#page=4",
+          "page": 4,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 7 e trechos destacados, página 6.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf#page=6",
+          "page": 6
+        }
+      ],
+      "searchText": "O convite aceito Em que a ação da menina difere de seu comportamento habitual e como ela explica a diferença?",
+      "answer": "Em vez de fugir, apresenta-se e aceita entrar. A casa lhe inspirou confiança e a jovialidade de Mamá Blanca a tranquilizou.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 6,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "O convite aceito",
+        "originalNumber": 7,
+        "edition": 2015,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [4, 5],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "dificil",
+          "criteria": ["composição artística com critérios"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "O convite aceito",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A causa está na impressão que o lugar e a anfitriã produzem, antes de existir uma amizade consolidada."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-discursivo-espanhol-08",
+      "examSourceKey": "uerj-2015-exame-discursivo-espanhol",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que duas ações ocupam parte do encontro e que expressão temporal em espanhol informa a duração?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Teresa de la Parra, episódio de Mamá Blanca no segundo texto. Caderno oficial, páginas 4 e 5.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf#page=4",
+          "page": 4,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 8 e trechos destacados, página 7.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf#page=7",
+          "page": 7
+        }
+      ],
+      "searchText": "O tempo da visita Que duas ações ocupam parte do encontro e que expressão temporal em espanhol informa a duração?",
+      "answer": "Elas beliscam algo para comer e conversam. A expressão é “un buen rato”.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 7,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "O tempo da visita",
+        "originalNumber": 8,
+        "edition": 2015,
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [4, 5],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "O tempo da visita",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A associação entre alimento, conversa e tempo passado juntas ajuda a caracterizar a intimidade da visita."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-discursivo-espanhol-09",
+      "examSourceKey": "uerj-2015-exame-discursivo-espanhol",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Por que alguns estranham a relação e que duas características ajudam a compreendê-la?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Teresa de la Parra, episódio de Mamá Blanca no segundo texto. Caderno oficial, páginas 4 e 5.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf#page=4",
+          "page": 4,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 9 e trechos destacados, página 7.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf#page=7",
+          "page": 7
+        }
+      ],
+      "searchText": "Uma amizade improvável Por que alguns estranham a relação e que duas características ajudam a compreendê-la?",
+      "answer": "Há grande diferença de idade. A generosidade e a jovialidade da mulher mais velha favorecem a afeição da menina.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 7,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Uma amizade improvável",
+        "originalNumber": 9,
+        "edition": 2015,
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [4, 5],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Uma amizade improvável",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A diferença etária explica a surpresa dos observadores, mas não impede que as duas encontrem companhia e aprendizado."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-discursivo-espanhol-10",
+      "examSourceKey": "uerj-2015-exame-discursivo-espanhol",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Compare o valor das duas construções destacadas e traduza os trechos."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Teresa de la Parra, episódio de Mamá Blanca no segundo texto. Caderno oficial, páginas 4 e 5.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf#page=4",
+          "page": 4,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 10 e trechos destacados, página 8.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf#page=8",
+          "page": 8
+        }
+      ],
+      "searchText": "Duas construções com sino Compare o valor das duas construções destacadas e traduza os trechos.",
+      "answer": "No solo… sino que soma e intensifica: não exagero ao dizer que não só lhe queria bem, mas a amava. Em no… sino há oposição: a vida é esplêndida não pelo que dá, mas pelo que promete.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 8,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Duas construções com sino",
+        "originalNumber": 10,
+        "edition": 2015,
+        "sourcePage": 8,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [4, 5],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Duas construções com sino",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O primeiro período acrescenta um grau de afeto. O segundo substitui uma explicação recusada por outra."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Espanhol.pdf",
+        "sourcePage": 2
+      }
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "exam": {
+    "sourceKey": "prova-unicamp-2011-unicamp-he-artes-cenicas",
+    "institutionSlug": "unicamp",
+    "year": 2011,
+    "phase": "Habilidades específicas",
+    "booklet": "Artes Cênicas",
+    "kind": "vestibular",
+    "title": "Unicamp · 2011 · Habilidades específicas · Artes Cênicas",
+    "sourceUrl": "https://www.comvest.unicamp.br/vest2011/F2/provas/he/cenicas2011.pdf",
+    "answerUrl": null,
+    "questionCount": 3,
+    "metadata": {
+      "group": "cadernos",
+      "bookId": "2011-unicamp-he-artes-cenicas",
+      "label": "Habilidades específicas · Artes Cênicas",
+      "aliases": [],
+      "wholeOnly": false,
+      "officialArchive": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2011/provas-e-habilidades-especificas-2011/",
+      "pageCount": 2,
+      "totalOriginal": 3,
+      "coverage": "Todas as propostas deste documento específico. As opções de escolha e a numeração impressa estão indicadas em cada atividade.",
+      "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2011/",
+      "questionCount": 3
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "prova-unicamp-2011-unicamp-he-artes-cenicas--1",
+      "examSourceKey": "prova-unicamp-2011-unicamp-he-artes-cenicas",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Compare uma encenação organizada segundo o modelo dramático convencional e uma que possa ser chamada de pós-dramática. Relacione sua resposta com o texto da prova."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, páginas 1–2."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "O drama e a organização pós-dramática da cena Compare uma encenação organizada segundo o modelo dramático convencional e uma que possa ser chamada de pós-dramática. Relacione sua resposta com o texto da prova.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/vest2011/F2/provas/he/cenicas2011.pdf",
+      "page": 2,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2011/",
+        "originalLabel": "1",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "1–2",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "dificil",
+          "criteria": [
+            "composição artística com critérios",
+            "comparação ou inferência"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "O drama e a organização pós-dramática da cena",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Num drama centrado em conflito, a entrada de uma personagem altera a situação das demais e encaminha uma ação posterior. Numa montagem pós-dramática, luz, som, duração, corpo e texto podem produzir relações sem se subordinar a essa cadeia. O critério não é haver ou não fala: importa saber se a representação de uma ação ficcional organiza todos os elementos."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2011-unicamp-he-artes-cenicas--2",
+      "examSourceKey": "prova-unicamp-2011-unicamp-he-artes-cenicas",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Escolha dois entre performance, ator-criador, dança-teatro, processo colaborativo, fragmentação e hibridismo. Discuta como funcionam no teatro contemporâneo."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Dois conceitos para analisar o teatro contemporâneo Escolha dois entre performance, ator-criador, dança-teatro, processo colaborativo, fragmentação e hibridismo. Discuta como funcionam no teatro contemporâneo.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/vest2011/F2/provas/he/cenicas2011.pdf",
+      "page": 2,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2011/",
+        "originalLabel": "2",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "comparação ou inferência",
+            "leitura de evidência visual",
+            "conceito ou informação explícita"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Dois conceitos para analisar o teatro contemporâneo",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Escolhendo ator-criador e fragmentação, pode-se imaginar um intérprete que leva ao ensaio um depoimento e desenvolve com os parceiros uma partitura de ações. A montagem corta entre essa partitura e documentos de outras épocas. O primeiro conceito descreve a participação na criação do material. O segundo explica por que o público precisa construir relações entre cenas descontínuas."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2011-unicamp-he-artes-cenicas--3",
+      "examSourceKey": "prova-unicamp-2011-unicamp-he-artes-cenicas",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Analise um espetáculo efetivamente visto por você. Identifique aspectos de tradição e inovação e explique o impacto da encenação."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Uma experiência de espectador Analise um espetáculo efetivamente visto por você. Identifique aspectos de tradição e inovação e explique o impacto da encenação.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/vest2011/F2/provas/he/cenicas2011.pdf",
+      "page": 2,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2011/",
+        "originalLabel": "3",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "dificil",
+          "criteria": [
+            "composição artística com critérios",
+            "comparação ou inferência",
+            "conceito ou informação explícita"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Uma experiência de espectador",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Escolha uma passagem que você consiga reconstituir: onde estava sentado, o que o ator fazia e em que momento algo mudou. Se um diálogo realista foi interrompido por uma canção dirigida ao público, descreva o contraste e o que ele fez você reconsiderar. Use o acontecimento que presenciou. O exemplo de contraste serve apenas para mostrar a forma de argumentar."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

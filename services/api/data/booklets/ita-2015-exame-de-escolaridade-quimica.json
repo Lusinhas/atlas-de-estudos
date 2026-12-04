@@ -1,0 +1,3175 @@
+{
+  "exam": {
+    "sourceKey": "ita-2015-exame-de-escolaridade-quimica",
+    "institutionSlug": "ita",
+    "year": 2015,
+    "phase": "Exame de escolaridade",
+    "booklet": "Química",
+    "title": "ITA 2015 · Exame de escolaridade · Química",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.ita.br/provas/quimica_2015.pdf",
+    "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2015.pdf",
+    "questionCount": 29,
+    "metadata": {
+      "originalQuestionCount": 30,
+      "includedNumbers": [
+        1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 22, 23,
+        24, 25, 26, 27, 28, 29, 30
+      ],
+      "pendingNumbers": [21],
+      "coverage": "29 de 30 questões do caderno de Química individualizadas.",
+      "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+      "sourceSha256": "03a1ee7c429a88b5ff2fb8993abbe076caa7bbe945880eb4440b8e99aa76bdab",
+      "partialNumbers": [28],
+      "totalOriginal": 30
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-quimica--1",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-quimica",
+      "number": 1,
+      "code": "1",
+      "kind": "objetiva",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual par é o mais indicado entre as alternativas para dosar titulante e receber a solução durante uma titulação?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Bureta e erlenmeyer"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Proveta e erlenmeyer"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Pipeta volumétrica e erlenmeyer"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Proveta e béquer"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Pipeta volumétrica e béquer"
+            }
+          ]
+        }
+      ],
+      "answer": "A",
+      "hasSolution": true,
+      "page": 1,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/quimica_2015.pdf",
+      "metadata": {
+        "originalNumber": 1,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2015.pdf",
+        "originalAnswer": "A",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "f68053ba8d2bea90e325ab8365aa29426bf074cad5eb26f7e77779746c7e4992",
+            "skill": "Vidrarias de titulação"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Vidrarias de titulação Qual par é o mais indicado entre as alternativas para dosar titulante e receber a solução durante uma titulação?",
+      "aliases": [],
+      "solution": {
+        "title": "Vidrarias de titulação",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A bureta permite medir, pela diferença entre leituras, o volume variável entregue até o ponto final. O erlenmeyer recebe a solução e facilita agitar sem perdas. O erlenmeyer não mede com exatidão a alíquota inicial."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-quimica--2",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-quimica",
+      "number": 2,
+      "code": "2",
+      "kind": "objetiva",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Cinco amostras iguais de metal incandescem a temperaturas diferentes. Que cor, dentre as indicadas, corresponde à amostra mais quente?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Vermelha"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Laranja"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Amarela"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Verde"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Branca"
+            }
+          ]
+        }
+      ],
+      "answer": "E",
+      "hasSolution": true,
+      "page": 1,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/quimica_2015.pdf",
+      "metadata": {
+        "originalNumber": 2,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2015.pdf",
+        "originalAnswer": "E",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "e085e2409fbdc4c657177988bf83668f949dfd4faa0cceb0d2e518bbbac15c07",
+            "skill": "Cor de incandescência"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Cor de incandescência Cinco amostras iguais de metal incandescem a temperaturas diferentes. Que cor, dentre as indicadas, corresponde à amostra mais quente?",
+      "aliases": [],
+      "solution": {
+        "title": "Cor de incandescência",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Ao aumentar a temperatura, cresce a emissão em comprimentos de onda menores e uma faixa mais ampla do visível contribui para a cor percebida. Entre os estados de incandescência descritos, o branco corresponde ao mais quente."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-quimica--3",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-quimica",
+      "number": 3,
+      "code": "3",
+      "kind": "objetiva",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que combinação de propriedades do plutônio-238 explica seu uso como fonte durável de calor em geradores termoelétricos de sondas espaciais?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Meia-vida longa e emissão beta"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Meia-vida longa e emissão gama"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Meia-vida longa e emissão alfa"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Meia-vida longa e emissão delta"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Meia-vida curta e emissão alfa"
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "hasSolution": true,
+      "page": 1,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/quimica_2015.pdf",
+      "metadata": {
+        "originalNumber": 3,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2015.pdf",
+        "originalAnswer": "C",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "422e41b5404bc3faa4125d75a2c33ced8e19d79eed8c46d67adbd7b8b7f1e073",
+            "skill": "Calor do decaimento em sondas"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Calor do decaimento em sondas Que combinação de propriedades do plutônio-238 explica seu uso como fonte durável de calor em geradores termoelétricos de sondas espaciais?",
+      "aliases": [],
+      "solution": {
+        "title": "Calor do decaimento em sondas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O decaimento predominante é alfa. A energia depositada no material aparece como calor e pode alimentar um gerador termoelétrico. A meia-vida de cerca de 88 anos permite operação durante missões longas."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-quimica--4",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-quimica",
+      "number": 4,
+      "code": "4",
+      "kind": "objetiva",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dado pKb = 4,74 para a amônia aquosa, que pH se espera para NH₄Cl 0,10 mol/L a 25 °C?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1,00"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "3,74"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "4,74"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "5,13"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "8,87"
+            }
+          ]
+        }
+      ],
+      "answer": "D",
+      "hasSolution": true,
+      "page": 2,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/quimica_2015.pdf",
+      "metadata": {
+        "originalNumber": 4,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2015.pdf",
+        "originalAnswer": "D",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "055d5343b8d67b2e0a0c365cbdc1e1ccc82aa585694b1eaba5a5a8715b4e5f98",
+            "skill": "Hidrólise do cloreto de amônio"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Hidrólise do cloreto de amônio Dado pKb = 4,74 para a amônia aquosa, que pH se espera para NH₄Cl 0,10 mol/L a 25 °C?",
+      "aliases": [],
+      "solution": {
+        "title": "Hidrólise do cloreto de amônio",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O íon NH₄⁺ é ácido fraco, com pKa = 14 − 4,74 = 9,26. Pela aproximação [H⁺] ≈ √(KaC), pH ≈ (pKa − log C)/2 = 5,13."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-quimica--5",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-quimica",
+      "number": 5,
+      "code": "5",
+      "kind": "objetiva",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para X → produtos, julgue as relações de linearidade do caderno: I. [X] × t linear indica ordem zero; II. 1/[X] × t linear indica segunda ordem; III. v proporcional a [X] indica primeira ordem; IV. v proporcional a [X]² indica segunda ordem. Quais são corretas?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I e II"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I, III e IV"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "III"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I, II, III e IV"
+            }
+          ]
+        }
+      ],
+      "answer": "E",
+      "hasSolution": true,
+      "page": 2,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/quimica_2015.pdf",
+      "metadata": {
+        "originalNumber": 5,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2015.pdf",
+        "originalAnswer": "E",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "f01a755d1c43cf71e25b3884169918fcc49232408f828fc1f8c8973e021b9c0b",
+            "skill": "Identificação da ordem por gráficos"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Identificação da ordem por gráficos Para X → produtos, julgue as relações de linearidade do caderno: I. [X] × t linear indica ordem zero; II. 1/[X] × t linear indica segunda ordem; III. v proporcional a [X] indica primeira ordem; IV. v proporcional a [X]² indica segunda ordem. Quais são corretas?",
+      "aliases": [],
+      "solution": {
+        "title": "Identificação da ordem por gráficos",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em ordem zero, [X] = [X]₀ − kt; em segunda ordem, 1/[X] = 1/[X]₀ + kt. As duas últimas proposições leem diretamente as leis diferenciais v = k[X] e v = k[X]²."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-quimica--6",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-quimica",
+      "number": 6,
+      "code": "6",
+      "kind": "objetiva",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A figura compara temperaturas de fusão. I. poliéster alifático mostrado > poliéster aromático; II. polietileno > poli(óxido de etileno); III. polímero com anéis aromáticos na cadeia > polietileno; IV. poliamida com mais grupos CH₂ entre amidas > poliamida de espaçamento menor. Quais comparações a banca rejeita?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O diagrama original integra a questão."
+        },
+        {
+          "type": "source",
+          "provider": "ITA",
+          "text": "Enunciado e figuras no caderno, página 2.",
+          "url": "https://www.vestibular.ita.br/provas/quimica_2015.pdf#page=2"
+        }
+      ],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I e IV"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "II e III"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "III e IV"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "IV"
+            }
+          ]
+        }
+      ],
+      "answer": "B",
+      "hasSolution": true,
+      "page": 2,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/quimica_2015.pdf",
+      "metadata": {
+        "originalNumber": 6,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2015.pdf",
+        "originalAnswer": "B",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "sourceMaterialRequired": true,
+        "sourcePages": [2],
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "71c9a0dc9100abbba99d347b36a338de1baf37864ef37f5be99546676b430c1f",
+            "skill": "Fusão de polímeros"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Fusão de polímeros A figura compara temperaturas de fusão. I. poliéster alifático mostrado > poliéster aromático; II. polietileno > poli(óxido de etileno); III. polímero com anéis aromáticos na cadeia > polietileno; IV. poliamida com mais grupos CH₂ entre amidas > poliamida de espaçamento menor. Quais comparações a banca rejeita?",
+      "aliases": [],
+      "solution": {
+        "title": "Fusão de polímeros",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O anel aromático enrijece a cadeia e, na comparação dos poliésteres, favorece fusão mais alta: I inverte a ordem. Reduzir a frequência dos grupos amida diminui a densidade de ligações de hidrogênio entre cadeias, contrariando IV. Empacotamento e regularidade também influenciam as temperaturas reais."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-quimica--7",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-quimica",
+      "number": 7,
+      "code": "7",
+      "kind": "objetiva",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em sistema fechado, a T e P fixas, X e Y inicialmente puros quanto à presença de produtos reagem até atingir equilíbrio com W e Z. Que perfil da página 3 descreve G ao longo do tempo?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O diagrama original integra a questão."
+        },
+        {
+          "type": "source",
+          "provider": "ITA",
+          "text": "Enunciado e figuras no caderno, página 3.",
+          "url": "https://www.vestibular.ita.br/provas/quimica_2015.pdf#page=3"
+        }
+      ],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Reta ascendente"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Subida suave até patamar"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Reta descendente sem patamar"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Subida linear seguida de patamar"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Queda até um patamar mínimo"
+            }
+          ]
+        }
+      ],
+      "answer": "E",
+      "hasSolution": true,
+      "page": 3,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/quimica_2015.pdf",
+      "metadata": {
+        "originalNumber": 7,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2015.pdf",
+        "originalAnswer": "E",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "sourceMaterialRequired": true,
+        "sourcePages": [3],
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "8ff44ac14d89439b36b5d255b335d00d6fbb3517cd89f08507e001b454fc699a",
+            "skill": "Energia de Gibbs até o equilíbrio"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Energia de Gibbs até o equilíbrio Em sistema fechado, a T e P fixas, X e Y inicialmente puros quanto à presença de produtos reagem até atingir equilíbrio com W e Z. Que perfil da página 3 descreve G ao longo do tempo?",
+      "aliases": [],
+      "solution": {
+        "title": "Energia de Gibbs até o equilíbrio",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na evolução espontânea a T e P constantes, a energia livre de Gibbs do sistema diminui. Quando a composição de equilíbrio é atingida, deixa de variar macroscopicamente; isso seleciona a curva E."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-quimica--8",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-quimica",
+      "number": 8,
+      "code": "8",
+      "kind": "objetiva",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No modelo da prova para cloro em meio básico diluído a temperatura ambiente, quais são as duas espécies de cloro formadas pela mudança simultânea para NOX menor e maior?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Cl⁻ e ClO₃⁻"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "ClO⁻ e Cl⁻"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "ClO₃⁻, ClO₄⁻ e Cl⁻"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "ClO₃⁻ e ClO⁻"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "ClO₄⁻ e ClO₃⁻"
+            }
+          ]
+        }
+      ],
+      "answer": "B",
+      "hasSolution": true,
+      "page": 3,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/quimica_2015.pdf",
+      "metadata": {
+        "originalNumber": 8,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2015.pdf",
+        "originalAnswer": "B",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "c97cf57e50edd0671e414e5e3c58269a030db3d6e596cd381e9ae1057a1681d2",
+            "skill": "Desproporcionamento do cloro"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Desproporcionamento do cloro No modelo da prova para cloro em meio básico diluído a temperatura ambiente, quais são as duas espécies de cloro formadas pela mudança simultânea para NOX menor e maior?",
+      "aliases": [],
+      "solution": {
+        "title": "Desproporcionamento do cloro",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O cloro inicialmente tem NOX zero. Parte passa a −1 no cloreto e parte a +1 no hipoclorito. O balanço mostra oxidação e redução do mesmo elemento."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-quimica--9",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-quimica",
+      "number": 9,
+      "code": "9",
+      "kind": "objetiva",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em soluções 0,10 mol/L, o grau de ionização do ácido acético é cem vezes menor que o do HCl, tratado como totalmente ionizado. Qual o pH do ácido acético?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "0"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "3"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "4"
+            }
+          ]
+        }
+      ],
+      "answer": "D",
+      "hasSolution": true,
+      "page": 4,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/quimica_2015.pdf",
+      "metadata": {
+        "originalNumber": 9,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2015.pdf",
+        "originalAnswer": "D",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "852a2e37bf3eca12517285e03716002a5c60df8eefa2a454ea1332b4777b07bc",
+            "skill": "Grau de ionização e pH"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Grau de ionização e pH Em soluções 0,10 mol/L, o grau de ionização do ácido acético é cem vezes menor que o do HCl, tratado como totalmente ionizado. Qual o pH do ácido acético?",
+      "aliases": [],
+      "solution": {
+        "title": "Grau de ionização e pH",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A fração dissociada é 0,01. Para ácido monoprótico, [H⁺] ≈ 0,10 × 0,01 = 10⁻³ mol/L, o que corresponde a pH 3."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-quimica--10",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-quimica",
+      "number": 10,
+      "code": "10",
+      "kind": "objetiva",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma fonte de 30 V fornece 0,900 A por 30 s para vaporizar 2,0 g de MX₄ a 80 °C. A massa molar é 200 g/mol. Sem perdas, qual é a entalpia molar de vaporização em kJ/mol?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "4,1"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "8,1"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "81"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "405"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "810"
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "hasSolution": true,
+      "page": 4,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/quimica_2015.pdf",
+      "metadata": {
+        "originalNumber": 10,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2015.pdf",
+        "originalAnswer": "C",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "1975b4392fc4aaa1bf46798eeda98407072ca035e4de3c13d62429e4d65004a1",
+            "skill": "Energia elétrica na vaporização"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Energia elétrica na vaporização Uma fonte de 30 V fornece 0,900 A por 30 s para vaporizar 2,0 g de MX₄ a 80 °C. A massa molar é 200 g/mol. Sem perdas, qual é a entalpia molar de vaporização em kJ/mol?",
+      "aliases": [],
+      "solution": {
+        "title": "Energia elétrica na vaporização",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A energia recebida é UIt = 30 × 0,900 × 30 = 810 J. A amostra tem 0,010 mol. Por mol são 81.000 J, ou 81 kJ."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-quimica--11",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-quimica",
+      "number": 11,
+      "code": "11",
+      "kind": "objetiva",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Como se classificam CrO, Cr₂O₃ e CrO₃, nessa ordem, segundo seu comportamento ácido-base?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Ácido, anfótero, básico"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Ácido, básico, anfótero"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Anfótero, ácido, básico"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Básico, ácido, anfótero"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Básico, anfótero, ácido"
+            }
+          ]
+        }
+      ],
+      "answer": "E",
+      "hasSolution": true,
+      "page": 4,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/quimica_2015.pdf",
+      "metadata": {
+        "originalNumber": 11,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2015.pdf",
+        "originalAnswer": "E",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "9ae61103df638c17274f424b9dbdf5f709feae2a1ec3b002f6c48a2ffe7258b0",
+            "skill": "Caráter dos óxidos de cromo"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Caráter dos óxidos de cromo Como se classificam CrO, Cr₂O₃ e CrO₃, nessa ordem, segundo seu comportamento ácido-base?",
+      "aliases": [],
+      "solution": {
+        "title": "Caráter dos óxidos de cromo",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O estado de oxidação do cromo cresce de +2 para +3 e +6. O caráter do óxido passa de predominantemente básico para anfótero e depois ácido."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-quimica--12",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-quimica",
+      "number": 12,
+      "code": "12",
+      "kind": "objetiva",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "K₁ descreve N₂ + O₂ ⇌ 2 NO; K₂ descreve 2 NO + O₂ ⇌ 2 NO₂. Para NO₂ ⇌ ½ N₂ + O₂, determine K₃."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1/(K₁K₂)"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1/(2K₁K₂)"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1/(4K₁K₂)"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "√[1/(K₁K₂)]"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "[1/(K₁K₂)]²"
+            }
+          ]
+        }
+      ],
+      "answer": "D",
+      "hasSolution": true,
+      "page": 4,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/quimica_2015.pdf",
+      "metadata": {
+        "originalNumber": 12,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2015.pdf",
+        "originalAnswer": "D",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "ec7cc7e85ce28b16d44c2cf9b3d546719765520d65ec7a01ac4b958dfeedb562",
+            "skill": "Combinação de três equilíbrios"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Combinação de três equilíbrios K₁ descreve N₂ + O₂ ⇌ 2 NO; K₂ descreve 2 NO + O₂ ⇌ 2 NO₂. Para NO₂ ⇌ ½ N₂ + O₂, determine K₃.",
+      "aliases": [],
+      "solution": {
+        "title": "Combinação de três equilíbrios",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A soma das duas primeiras equações tem constante K₁K₂. Inverta a equação, tomando o recíproco, e divida todos os coeficientes por dois, tomando a raiz quadrada."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-quimica--13",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-quimica",
+      "number": 13,
+      "code": "13",
+      "kind": "objetiva",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para Zn + 2 H⁺ → Zn²⁺ + H₂, E° = 0,76 V e E = 0,64 V a 25 °C. [Zn²⁺] = 1,0 mol/L e pH₂ = 1 bar. Qual é a concentração de H⁺ em mol/L?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "10⁻¹²"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "4,2 × 10⁻⁴"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "10⁻⁴"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "10⁻²"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2,0 × 10⁻²"
+            }
+          ]
+        }
+      ],
+      "answer": "D",
+      "hasSolution": true,
+      "page": 4,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/quimica_2015.pdf",
+      "metadata": {
+        "originalNumber": 13,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2015.pdf",
+        "originalAnswer": "D",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "cda1dd9463f4bf9aabe73a3f8cf4cf79c3245d05f39d6f6353b8b41f4a37d847",
+            "skill": "Concentração de prótons na pilha"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Concentração de prótons na pilha Para Zn + 2 H⁺ → Zn²⁺ + H₂, E° = 0,76 V e E = 0,64 V a 25 °C. [Zn²⁺] = 1,0 mol/L e pH₂ = 1 bar. Qual é a concentração de H⁺ em mol/L?",
+      "aliases": [],
+      "solution": {
+        "title": "Concentração de prótons na pilha",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Com Q = 1/[H⁺]², a equação de Nernst fica E = E° + 0,0592 log[H⁺]. A diferença −0,12 V dá log[H⁺] ≈ −2,0."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-quimica--14",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-quimica",
+      "number": 14,
+      "code": "14",
+      "kind": "objetiva",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Misturam-se 15 cm³ de metanol puro (ρ = 0,791 g/cm³) e 250 cm³ de água (ρ = 1,000 g/cm³). Os volumes parciais molares na mistura são 38,4 e 17,8 cm³/mol, respectivamente. Qual é o volume final aproximado em cm³?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "250"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "255"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "262"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "270"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "280"
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "hasSolution": true,
+      "page": 4,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/quimica_2015.pdf",
+      "metadata": {
+        "originalNumber": 14,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2015.pdf",
+        "originalAnswer": "C",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "cb207cc1612874bb70b9dc7c1ffb5d95a9c0a7aff7339dd418ccc64a9c2315ad",
+            "skill": "Volume parcial molar"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Volume parcial molar Misturam-se 15 cm³ de metanol puro (ρ = 0,791 g/cm³) e 250 cm³ de água (ρ = 1,000 g/cm³). Os volumes parciais molares na mistura são 38,4 e 17,8 cm³/mol, respectivamente. Qual é o volume final aproximado em cm³?",
+      "aliases": [],
+      "solution": {
+        "title": "Volume parcial molar",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "São cerca de 0,370 mol de metanol e 13,9 mol de água. O volume da mistura é a soma nᵢV̄ᵢ: aproximadamente 14,2 + 247,2 = 261,4 cm³, valor mais próximo de 262."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-quimica--15",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-quimica",
+      "number": 15,
+      "code": "15",
+      "kind": "objetiva",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No limite de 0 K, julgue I. somente a maioria dos osciladores está no estado fundamental; II. todos estão nele; III. cessa o movimento vibracional; IV. permanece a vibração de ponto zero; V. cessar inteiramente esse movimento seria incompatível com o princípio de incerteza. Quais são corretas?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I e III"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "II e III"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I, IV e V"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "II, IV e V"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "II, III e V"
+            }
+          ]
+        }
+      ],
+      "answer": "D",
+      "hasSolution": true,
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/quimica_2015.pdf",
+      "metadata": {
+        "originalNumber": 15,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2015.pdf",
+        "originalAnswer": "D",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "da5649149a45678f1af3354e0865f619bf0cb82b42c203954cda97e6a269c407",
+            "skill": "Estado vibracional fundamental"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Estado vibracional fundamental No limite de 0 K, julgue I. somente a maioria dos osciladores está no estado fundamental; II. todos estão nele; III. cessa o movimento vibracional; IV. permanece a vibração de ponto zero; V. cessar inteiramente esse movimento seria incompatível com o princípio de incerteza. Quais são corretas?",
+      "aliases": [],
+      "solution": {
+        "title": "Estado vibracional fundamental",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O conjunto ideal ocupa o estado fundamental. O oscilador ainda tem energia de ponto zero e dispersões de posição e momento. Identificar estado fundamental com repouso absoluto ignoraria essas flutuações quânticas."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-quimica--16",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-quimica",
+      "number": 16,
+      "code": "16",
+      "kind": "objetiva",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um recipiente fechado contém dois béqueres, cada um com 100 mL de solução de NaCl. A concentração inicial é 0,3 mol/L em X e 0,1 mol/L em Y. Pelo modelo de soluções diluídas, que volume resta em Y após as pressões de vapor se igualarem?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "25 mL"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "50 mL"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "100 mL"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "150 mL"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "200 mL"
+            }
+          ]
+        }
+      ],
+      "answer": "B",
+      "hasSolution": true,
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/quimica_2015.pdf",
+      "metadata": {
+        "originalNumber": 16,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2015.pdf",
+        "originalAnswer": "B",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "07e566e244a51cd2ad8d2c6a431fd64930ffd20c32fc02a58e97b6f784e72c80",
+            "skill": "Troca de água entre soluções"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Troca de água entre soluções Um recipiente fechado contém dois béqueres, cada um com 100 mL de solução de NaCl. A concentração inicial é 0,3 mol/L em X e 0,1 mol/L em Y. Pelo modelo de soluções diluídas, que volume resta em Y após as pressões de vapor se igualarem?",
+      "aliases": [],
+      "solution": {
+        "title": "Troca de água entre soluções",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A água passa pelo vapor da solução diluída para a mais concentrada. No equilíbrio as concentrações se igualam. Os números de mols de sal permanecem na razão 3:1, portanto os volumes finais também. Dos 200 mL totais, 50 mL ficam em Y."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-quimica--17",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-quimica",
+      "number": 17,
+      "code": "17",
+      "kind": "objetiva",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para quantidades molares iguais das substâncias puras, considere: I. água tem capacidade calorífica menor que H₂O₂; II. Br₂, menor que CCl₄; III. metanol, menor que Hg. Qual conjunto está correto?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I e II"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "II"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "II e III"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "III"
+            }
+          ]
+        }
+      ],
+      "answer": "B",
+      "hasSolution": true,
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/quimica_2015.pdf",
+      "metadata": {
+        "originalNumber": 17,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2015.pdf",
+        "originalAnswer": "B",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "579260435aa1493618c90f9f8480844be815bc9913cfad39634c15413aaff634",
+            "skill": "Comparação de capacidades caloríficas"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Comparação de capacidades caloríficas Para quantidades molares iguais das substâncias puras, considere: I. água tem capacidade calorífica menor que H₂O₂; II. Br₂, menor que CCl₄; III. metanol, menor que Hg. Qual conjunto está correto?",
+      "aliases": [],
+      "solution": {
+        "title": "Comparação de capacidades caloríficas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em base molar, à temperatura ambiente, H₂O tem cerca de 75 J/(mol·K) e o peróxido tem valor maior; Br₂ tem valor inferior ao do CCl₄. Metanol possui mais modos internos e capacidade molar maior que a do mercúrio líquido. A base molar deve ser especificada porque a capacidade de uma amostra depende da quantidade."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-quimica--18",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-quimica",
+      "number": 18,
+      "code": "18",
+      "kind": "objetiva",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No aduto formado entre NH₃ e BF₃, qual papel desempenha BF₃?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Ácido de Brønsted"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Ácido de Lewis"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Base de Brønsted"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Base de Lewis"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Ácido e base simultaneamente"
+            }
+          ]
+        }
+      ],
+      "answer": "B",
+      "hasSolution": true,
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/quimica_2015.pdf",
+      "metadata": {
+        "originalNumber": 18,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2015.pdf",
+        "originalAnswer": "B",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "02d89feff1a37c8980ba334b14040ec6f551fdd39f701b01632a19312ea00986",
+            "skill": "Par de elétrons e trifluoreto de boro"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Par de elétrons e trifluoreto de boro No aduto formado entre NH₃ e BF₃, qual papel desempenha BF₃?",
+      "aliases": [],
+      "solution": {
+        "title": "Par de elétrons e trifluoreto de boro",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O boro aceita o par eletrônico do nitrogênio para completar sua camada de valência no aduto. Aceitar um par eletrônico caracteriza um ácido de Lewis."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-quimica--19",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-quimica",
+      "number": 19,
+      "code": "19",
+      "kind": "objetiva",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na curva de densidade versus temperatura a 1 bar, a substância aumenta abruptamente de densidade ao ser aquecida atravessando Tx. Qual transição pode produzir esse comportamento?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O diagrama original integra a questão."
+        },
+        {
+          "type": "source",
+          "provider": "ITA",
+          "text": "Enunciado e figuras no caderno, página 6.",
+          "url": "https://www.vestibular.ita.br/provas/quimica_2015.pdf#page=6"
+        }
+      ],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Ebulição da água"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Ebulição do benzeno"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Fusão do gelo"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Fusão do benzeno"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Fusão do gelo seco"
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "hasSolution": true,
+      "page": 6,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/quimica_2015.pdf",
+      "metadata": {
+        "originalNumber": 19,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2015.pdf",
+        "originalAnswer": "C",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "sourceMaterialRequired": true,
+        "sourcePages": [6],
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "29abb46ae893c346b68df9890bbdc3f63000339ee73cf972d90c13e01595776c",
+            "skill": "Salto de densidade e mudança de fase"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Salto de densidade e mudança de fase Na curva de densidade versus temperatura a 1 bar, a substância aumenta abruptamente de densidade ao ser aquecida atravessando Tx. Qual transição pode produzir esse comportamento?",
+      "aliases": [],
+      "solution": {
+        "title": "Salto de densidade e mudança de fase",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O gelo comum tem estrutura aberta e menor densidade que a água líquida. Ao fundir, as moléculas se rearranjam em uma fase mais densa. A ebulição, por sua vez, reduziria intensamente a densidade."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-quimica--20",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-quimica",
+      "number": 20,
+      "code": "20",
+      "kind": "objetiva",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual dupla está diretamente associada ao desenvolvimento do conceito de pressão atmosférica entre as alternativas?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Kekulé e Dalton"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Faraday e Haber"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Galileu e Torricelli"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Berzelius e Büchner"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Bunsen e Le Chatelier"
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "hasSolution": true,
+      "page": 6,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/quimica_2015.pdf",
+      "metadata": {
+        "originalNumber": 20,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2015.pdf",
+        "originalAnswer": "C",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "d5d259977178e2711a54b1c975fbcfc2cfd53b0c7303f7ebab61886b5c338fb2",
+            "skill": "História da pressão atmosférica"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "História da pressão atmosférica Qual dupla está diretamente associada ao desenvolvimento do conceito de pressão atmosférica entre as alternativas?",
+      "aliases": [],
+      "solution": {
+        "title": "História da pressão atmosférica",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O problema da altura máxima de elevação da água em bombas foi estudado por Galileu. Torricelli relacionou a sustentação de uma coluna líquida à pressão exercida pela atmosfera."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-quimica--22",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-quimica",
+      "number": 22,
+      "code": "22",
+      "kind": "discursiva",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O sal 1:1 MX eleva a condutividade específica da água em 2,0 × 10⁻⁷ S/cm na saturação. As condutividades iônicas molares somam 60 + 40 S·cm²/mol. Determine a solubilidade em mol/dm³."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [],
+      "answer": null,
+      "hasSolution": true,
+      "page": 6,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/quimica_2015.pdf",
+      "metadata": {
+        "originalNumber": 22,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "originalAnswer": null,
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Resolução discursiva autoral do Atlas de Estudos.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "75c1130b5594d767c1809e4168c45485c6db6c9e3bde1f8f72103ac60be1861f",
+            "skill": "Solubilidade medida pela condutividade"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Solubilidade medida pela condutividade O sal 1:1 MX eleva a condutividade específica da água em 2,0 × 10⁻⁷ S/cm na saturação. As condutividades iônicas molares somam 60 + 40 S·cm²/mol. Determine a solubilidade em mol/dm³.",
+      "aliases": [],
+      "solution": {
+        "title": "Solubilidade medida pela condutividade",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Desconte a contribuição da própria água, ficando com o incremento informado. κ = (λ₊ + λ₋)c, com c em mol/cm³. Assim c = 2,0 × 10⁻⁹ mol/cm³; multiplicando por 1000, a solubilidade é 2,0 × 10⁻⁶ mol/dm³."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-quimica--23",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-quimica",
+      "number": 23,
+      "code": "23",
+      "kind": "discursiva",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para A + B ⇌ 2 C, admita etapas elementares com kI = 3kD/2 e Ea,I = Ea,D/2. Descreva o gráfico da reação direta, encontre K e identifique o sentido endotérmico."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [],
+      "answer": null,
+      "hasSolution": true,
+      "page": 6,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/quimica_2015.pdf",
+      "metadata": {
+        "originalNumber": 23,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "originalAnswer": null,
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Resolução discursiva autoral do Atlas de Estudos.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "6fbab999dfdff3284ae018f5ac7bf5f60ae363653e019cbda8889093f294eeec",
+            "skill": "Perfil energético de uma reação reversível"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Perfil energético de uma reação reversível Para A + B ⇌ 2 C, admita etapas elementares com kI = 3kD/2 e Ea,I = Ea,D/2. Descreva o gráfico da reação direta, encontre K e identifique o sentido endotérmico.",
+      "aliases": [],
+      "solution": {
+        "title": "Perfil energético de uma reação reversível",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Trace o pico do estado de transição a Ea,D acima dos reagentes. Os produtos ficam abaixo do pico por Ea,D/2, logo acima dos reagentes também por Ea,D/2. A reação direta é endotérmica. Na igualdade das taxas kD[A][B] = kI[C]², resulta Kc = kD/kI = 2/3."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-quimica--24",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-quimica",
+      "number": 24,
+      "code": "24",
+      "kind": "discursiva",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma amostra de ferro foi dissolvida totalmente como Fe²⁺ em 25,0 mL ácidos e titulada com 20 mL de KMnO₄ 0,01 mol/L. Escreva o balanço iônico, explique se é preciso indicador, descreva a viragem e calcule a massa de ferro."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [],
+      "answer": null,
+      "hasSolution": true,
+      "page": 6,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/quimica_2015.pdf",
+      "metadata": {
+        "originalNumber": 24,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "originalAnswer": null,
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Resolução discursiva autoral do Atlas de Estudos.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "60e0fd43d8f96ee3988a5a2268db26885be522bcda34803e009f66239b5cc68d",
+            "skill": "Titulação de ferro por permanganato"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Titulação de ferro por permanganato Uma amostra de ferro foi dissolvida totalmente como Fe²⁺ em 25,0 mL ácidos e titulada com 20 mL de KMnO₄ 0,01 mol/L. Escreva o balanço iônico, explique se é preciso indicador, descreva a viragem e calcule a massa de ferro.",
+      "aliases": [],
+      "solution": {
+        "title": "Titulação de ferro por permanganato",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "MnO₄⁻ + 8 H⁺ + 5 Fe²⁺ → Mn²⁺ + 4 H₂O + 5 Fe³⁺. O próprio permanganato violeta atua como indicador: antes da equivalência é consumido; o pequeno excesso que persiste confere coloração rosada."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os 2,0 × 10⁻⁴ mol de permanganato correspondem a 1,0 × 10⁻³ mol de ferro. A massa é cerca de 0,056 g."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-quimica--25",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-quimica",
+      "number": 25,
+      "code": "25",
+      "kind": "discursiva",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Ácido benzoico e ciclohexanol estão em diclorometano. Após contato com solução aquosa de NaOH e separação das fases, quais são as fases e seus principais componentes? Justifique a distribuição."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [],
+      "answer": null,
+      "hasSolution": true,
+      "page": 7,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/quimica_2015.pdf",
+      "metadata": {
+        "originalNumber": 25,
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "originalAnswer": null,
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Resolução discursiva autoral do Atlas de Estudos.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "14a8c0eccab25d8ec5e4baa09f32d22d9c95030122e3d727744ca104e0e30f45",
+            "skill": "Separação ácido-base em sistema bifásico"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Separação ácido-base em sistema bifásico Ácido benzoico e ciclohexanol estão em diclorometano. Após contato com solução aquosa de NaOH e separação das fases, quais são as fases e seus principais componentes? Justifique a distribuição.",
+      "aliases": [],
+      "solution": {
+        "title": "Separação ácido-base em sistema bifásico",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Formam-se fase aquosa e fase orgânica rica em diclorometano. A base converte o ácido em benzoato: C₆H₅COOH + OH⁻ → C₆H₅COO⁻ + H₂O. O sal de sódio fica principalmente na água, junto de eventual excesso de base. O ciclohexanol, que permanece predominantemente neutro, fica sobretudo na fase orgânica, a mais densa."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-quimica--26",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-quimica",
+      "number": 26,
+      "code": "26",
+      "kind": "discursiva",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma célula combina os pares PtO₂/Pt, E° = 1,00 V, e bromato/bromo, E° = 1,48 V. Encontre a fem, identifique os balanços de elétrons nos dois eletrodos e escreva a reação total."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [],
+      "answer": null,
+      "hasSolution": true,
+      "page": 7,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/quimica_2015.pdf",
+      "metadata": {
+        "originalNumber": 26,
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "originalAnswer": null,
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Resolução discursiva autoral do Atlas de Estudos.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "e50d580222aeae35e7dc29605beed321b42321add09e53f3d0f33750deb7c67d",
+            "skill": "Potenciais e semirreações em solução ácida"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Potenciais e semirreações em solução ácida Uma célula combina os pares PtO₂/Pt, E° = 1,00 V, e bromato/bromo, E° = 1,48 V. Encontre a fem, identifique os balanços de elétrons nos dois eletrodos e escreva a reação total.",
+      "aliases": [],
+      "solution": {
+        "title": "Potenciais e semirreações em solução ácida",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O par de maior potencial sofre redução e o de menor potencial atua em oxidação. E°cel = 1,48 − 1,00 = 0,48 V. Ânodo: Pt + 2 H₂O → PtO₂ + 4 H⁺ + 4 e⁻. Cátodo: 2 BrO₃⁻ + 12 H⁺ + 10 e⁻ → Br₂ + 6 H₂O."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Ajustando para vinte elétrons, a soma é 5 Pt + 4 BrO₃⁻ + 4 H⁺ → 5 PtO₂ + 2 Br₂ + 2 H₂O."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-quimica--27",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-quimica",
+      "number": 27,
+      "code": "27",
+      "kind": "discursiva",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Deduza o módulo do momento angular na órbita n do modelo de Bohr e compare a previsão para o estado fundamental com a descrição quântica atual."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [],
+      "answer": null,
+      "hasSolution": true,
+      "page": 7,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/quimica_2015.pdf",
+      "metadata": {
+        "originalNumber": 27,
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "originalAnswer": null,
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Resolução discursiva autoral do Atlas de Estudos.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "6e5db5dfa64d00e3ef3e4db17a79caaf645c64e485eb7071f5f93abfc9823676",
+            "skill": "Órbita de Bohr e estado 1s"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Órbita de Bohr e estado 1s Deduza o módulo do momento angular na órbita n do modelo de Bohr e compare a previsão para o estado fundamental com a descrição quântica atual.",
+      "aliases": [],
+      "solution": {
+        "title": "Órbita de Bohr e estado 1s",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A condição de onda estacionária 2πr = nλ, combinada a λ = h/(mv), dá L = mvr = nh/(2π). Em n = 1 o modelo prevê L = ℏ. No estado 1s, porém, o número quântico orbital é ℓ = 0 e o momento angular orbital vale zero. Bohr acerta o espectro do hidrogênio, mas não esse valor orbital fundamental."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-quimica--28",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-quimica",
+      "number": 28,
+      "code": "28",
+      "kind": "discursiva",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na parte (a) do esquema, o metilbenzeno passa por substituição eletrofílica no anel. Quais posições relativas ao metil são favorecidas e por quê?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [],
+      "answer": null,
+      "hasSolution": true,
+      "page": 7,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/quimica_2015.pdf",
+      "metadata": {
+        "originalNumber": 28,
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "originalAnswer": null,
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Resolução discursiva autoral do Atlas de Estudos.",
+        "solutionCompleteness": "partial",
+        "missingSubitems": ["b"],
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "c54f5815f06be55db6766119d828ead01f43fdbb3541c1df75f441e5547b4055",
+            "skill": "Orientação no anel do metilbenzeno"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Orientação no anel do metilbenzeno Na parte (a) do esquema, o metilbenzeno passa por substituição eletrofílica no anel. Quais posições relativas ao metil são favorecidas e por quê?",
+      "aliases": [],
+      "solution": {
+        "title": "Orientação no anel do metilbenzeno",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O grupo metil estabiliza por hiperconjugação os intermediários de ataque a orto e para. A mistura principal contém 2-clorotolueno e 4-clorotolueno; a proporção depende das condições e do impedimento estérico. A rota de funcionalização da cadeia lateral pedida em (b) não integra a resolução."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-quimica--29",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-quimica",
+      "number": 29,
+      "code": "29",
+      "kind": "discursiva",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Escreva o equilíbrio ceto-enólico da acetofenona e o da acetona. Qual enol recebe uma estabilização adicional e por quê?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [],
+      "answer": null,
+      "hasSolution": true,
+      "page": 7,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/quimica_2015.pdf",
+      "metadata": {
+        "originalNumber": 29,
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "originalAnswer": null,
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Resolução discursiva autoral do Atlas de Estudos.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "87b56170f199753d9f795443d93c64aca9be9fc3085c241260e01c31f7023145",
+            "skill": "Tautomeria ceto-enólica"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Tautomeria ceto-enólica Escreva o equilíbrio ceto-enólico da acetofenona e o da acetona. Qual enol recebe uma estabilização adicional e por quê?",
+      "aliases": [],
+      "solution": {
+        "title": "Tautomeria ceto-enólica",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Acetofenona: C₆H₅COCH₃ ⇌ C₆H₅C(OH)=CH₂. Acetona: CH₃COCH₃ ⇌ CH₂=C(OH)CH₃. No primeiro enol a ligação dupla é conjugada com o anel aromático, o que favorece maior teor relativo de enol na comparação proposta."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2015-exame-de-escolaridade-quimica--30",
+      "examSourceKey": "ita-2015-exame-de-escolaridade-quimica",
+      "number": 30,
+      "code": "30",
+      "kind": "discursiva",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Represente naftaleno, fenantreno, antraceno e peróxido de benzoíla. Descreva como montar cada fórmula estrutural."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [],
+      "answer": null,
+      "hasSolution": true,
+      "page": 7,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/quimica_2015.pdf",
+      "metadata": {
+        "originalNumber": 30,
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "originalAnswer": null,
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Resolução discursiva autoral do Atlas de Estudos.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "aafbf6639647f83a3371672af0cf4e91aa81f484cf50ba03bafb06f2080ce670",
+            "skill": "Estruturas aromáticas"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Estruturas aromáticas Represente naftaleno, fenantreno, antraceno e peróxido de benzoíla. Descreva como montar cada fórmula estrutural.",
+      "aliases": [],
+      "solution": {
+        "title": "Estruturas aromáticas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O naftaleno contém dois anéis benzênicos fundidos que compartilham uma aresta. Fenantreno e antraceno têm três anéis fundidos: em arranjo angular no fenantreno e em sequência reta no antraceno. No peróxido de benzoíla, dois grupos benzoíla estão ligados pelo motivo peróxido: C₆H₅–C(=O)–O–O–C(=O)–C₆H₅."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "exam": {
+    "sourceKey": "uem-2016-verao-prova-3-historia",
+    "institutionSlug": "uem",
+    "year": 2016,
+    "phase": "Prova 3",
+    "booklet": "Prova 3 - História · Gabarito 1",
+    "title": "Vestibular de Verão 2016 · Prova 3 - História · Gabarito 1",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uem.br/provas/ve16/P3G1-HIS.pdf",
+    "answerUrl": "https://www.vestibular.uem.br/provas/ve16/GabDef3.pdf",
+    "questionCount": 1,
+    "metadata": {
+      "totalOriginal": 20,
+      "originalQuestionCount": 20,
+      "originalFormat": "Somatória",
+      "officialKeyVersion": "Gabarito Prova 3",
+      "sourceIndexUrl": "https://cvu.uem.br/provas-gabaritos.html",
+      "sourceSha256": "2ad9c2753a87847e21e6f0418354f6b363105e6360b92635c0629acaa95be7ef",
+      "includedNumbers": [
+        16
+      ]
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uem-2016-verao-prova-3-historia--16",
+      "examSourceKey": "uem-2016-verao-prova-3-historia",
+      "number": 16,
+      "code": "16",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "page": 6,
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve16/P3G1-HIS.pdf",
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Durante a baixa Idade Média ocorreram várias transformações que impactaram a sociedade feudal. Sobre este período, assinale a(s) alternativa(s) correta(s). Ocorreu um gradativo aumento demográfico que exigiu a expansão das áreas cultivadas, a ampliação da produção e o desenvolvimento mais intenso do comércio. Houve a expansão germânica para o leste, conhecida como Drangnasch osten, em que os cavaleiros alemães, sob o pretexto da propagação do cristianismo, marcharam para o Oriente, subjugando a região dos países bálticos. Os navegadores portugueses e holandeses realizaram seguidas expedições ao Brasil para a busca de ouro e de pau-brasil. A revolução científica, liderada por Kleper, Copérnico e Newton fortaleceu o poder dos senhores feudais e da Igreja Católica. A força animal passou a ser explorada com mais eficácia por nobres e servos com a difusão do uso da charrua, das ferraduras e de acessórios como o peitoral para cavalos e a canga para os bois.",
+      "metadata": {
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "parts": [],
+        "why": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A expansão demográfica, do cultivo e das trocas integrou transformações medievais (01). A expansão germânica em direção ao leste europeu é o movimento referido em 02. Charrua, ferraduras e equipamentos de tração tornaram mais eficaz o uso de animais nas atividades agrícolas (16)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As expedições portuguesas e holandesas ao Brasil mencionadas em 04 pertencem a outro contexto, posterior. O 08 desloca para a Baixa Idade Média a revolução científica associada a autores como Copérnico, Kepler e Newton e associa-lhe um efeito político indevido."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A soma das proposições indicadas na grade definitiva é 01 + 02 + 16 = 19."
+          }
+        ],
+        "sourceProvider": "CVU/UEM · Gabarito Prova 3",
+        "sourceUrl": "https://www.vestibular.uem.br/provas/ve16/GabDef3.pdf",
+        "sourcePage": 4
+      },
+      "context": null,
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "question",
+          "text": "Durante a baixa Idade Média ocorreram várias transformações que impactaram a sociedade feudal. Sobre este período, assinale a(s) alternativa(s) correta(s)."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Ocorreu um gradativo aumento demográfico que exigiu a expansão das áreas cultivadas, a ampliação da produção e o desenvolvimento mais intenso do comércio."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Houve a expansão germânica para o leste, conhecida como Drangnasch osten, em que os cavaleiros alemães, sob o pretexto da propagação do cristianismo, marcharam para o Oriente, subjugando a região dos países bálticos."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Os navegadores portugueses e holandeses realizaram seguidas expedições ao Brasil para a busca de ouro e de pau-brasil."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A revolução científica, liderada por Kleper, Copérnico e Newton fortaleceu o poder dos senhores feudais e da Igreja Católica."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A força animal passou a ser explorada com mais eficácia por nobres e servos com a difusão do uso da charrua, das ferraduras e de acessórios como o peitoral para cavalos e a canga para os bois."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [],
+      "answer": "19 (01 + 02 + 16)."
+    }
+  ]
+}

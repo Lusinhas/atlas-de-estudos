@@ -1,0 +1,155 @@
+{
+  "exam": {
+    "sourceKey": "fuvest-2013-fau-bidimensional",
+    "institutionSlug": "fuvest",
+    "year": 2013,
+    "phase": "Habilidades específicas",
+    "booklet": "FAU · Bidimensional",
+    "title": "Fuvest · 2013 · FAU · Bidimensional",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.fau.usp.br/wp-content/uploads/2021/02/Bidimensional_2013.pdf",
+    "answerUrl": null,
+    "questionCount": 2,
+    "metadata": {
+      "sourceIndexUrl": "https://www.fau.usp.br/ensino/graduacao/apoio-ao-aluno/secretaria-cg/",
+      "wholeOnly": false,
+      "totalOriginal": 2,
+      "coverage": "Todas as propostas deste documento específico. As opções de escolha e a numeração impressa estão indicadas em cada atividade.",
+      "pageCount": 3,
+      "questionCount": 2
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "fuvest-2013-fau-bidimensional--1",
+      "examSourceKey": "fuvest-2013-fau-bidimensional",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Desenhe em A3 a sensação que tem no lugar em que está prestando a prova. Escolha a técnica necessária para comunicá-la e respeite os limites físicos do suporte."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Estar no espaço da prova Desenhe em A3 a sensação que tem no lugar em que está prestando a prova. Escolha a técnica necessária para comunicá-la e respeite os limites físicos do suporte.",
+      "answer": null,
+      "sourceUrl": "https://www.fau.usp.br/wp-content/uploads/2021/02/Bidimensional_2013.pdf",
+      "page": 2,
+      "metadata": {
+        "sourceIndexUrl": "https://www.fau.usp.br/ensino/graduacao/apoio-ao-aluno/secretaria-cg/",
+        "originalLabel": "1",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Estar no espaço da prova",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Se a experiência for de concentração entre muitas mesas, escolha a mesa próxima como plano amplo e faça os intervalos entre as demais parecerem progressivamente menores. Um único detalhe nítido diante de um campo mais difuso pode tornar visível a atenção seletiva. Quem percebe o lugar de outro modo pode alterar enquadramento, ritmo e contraste em função dessa percepção."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "fuvest-2013-fau-bidimensional--2",
+      "examSourceKey": "fuvest-2013-fau-bidimensional",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Faça uma colagem sobre arritmia com os papéis lilases, incorporando os elementos roxos já impressos na base branca. Observe os limites da folha e as orientações do caderno."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, páginas 2–3."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Arritmia em duas cores Faça uma colagem sobre arritmia com os papéis lilases, incorporando os elementos roxos já impressos na base branca. Observe os limites da folha e as orientações do caderno.",
+      "answer": null,
+      "sourceUrl": "https://www.fau.usp.br/wp-content/uploads/2021/02/Bidimensional_2013.pdf",
+      "page": 2,
+      "metadata": {
+        "sourceIndexUrl": "https://www.fau.usp.br/ensino/graduacao/apoio-ao-aluno/secretaria-cg/",
+        "originalLabel": "2",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "2–3",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Arritmia em duas cores",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Estabeleça um pulso pela repetição de peças à mesma distância. Em torno de um elemento impresso, encurte dois intervalos seguidos e depois deixe um vazio maior. Retome a regularidade adiante. Sem a primeira sequência, a quebra pareceria acidental. Teste a composição a alguma distância para confirmar que se percebe a mudança de ritmo."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

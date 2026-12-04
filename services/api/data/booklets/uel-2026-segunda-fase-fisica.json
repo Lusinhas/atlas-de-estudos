@@ -1,0 +1,315 @@
+{
+  "exam": {
+    "sourceKey": "uel-2026-segunda-fase-fisica",
+    "institutionSlug": "uel",
+    "year": 2026,
+    "phase": "2ª fase",
+    "booklet": "Física",
+    "title": "UEL · 2026 · 2ª fase · Física",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjcxM2U3ODA1ZGRlZTRiNDRjNTZiZTY3MzExMmRkZmU2NjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjcxM2U3ODA1ZGRlZTRiNDRjNTZiZTY3MzExMmRkZmU2NjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==",
+    "questionCount": 3,
+    "metadata": {
+      "totalOriginal": 3,
+      "questionCount": 3,
+      "includedNumbers": [1, 2, 3],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/370/Fase/2/Atividade/21032",
+      "sourceSha256": "b135c7c6027fe9bcb3eac5f86ccf312df7a22a19b7ffd40f7202f0c8ea559163",
+      "nativeCoverage": "Bloco disciplinar completo, com 3 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2026-segunda-fase-fisica--1",
+      "examSourceKey": "uel-2026-segunda-fase-fisica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma bateria de 24 V liga C₁ = 8,0 pF em série com o paralelo formado por C₂ = 6,0 pF e C₃ = 10,0 pF. Os capacitores atingem o regime carregado."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Determine a carga de C₁."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Qual é a tensão nos terminais de C₃?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Capacitores e distribuição de tensões Uma bateria de 24 V liga C₁ = 8,0 pF em série com o paralelo formado por C₂ = 6,0 pF e C₃ = 10,0 pF. Os capacitores atingem o regime carregado. Determine a carga de C₁. Qual é a tensão nos terminais de C₃?",
+      "answer": "O paralelo equivale a 16 pF. Em série com 8 pF, Cₑq = 8 × 16/(8 + 16) = 16/3 pF. A carga de cada elemento da associação em série é (16/3) × 24 = 128 pC. O conjunto paralelo recebe os mesmos 128 pC no total; sua tensão é 128/16 = 8,0 V. Os dois capacitores em paralelo têm essa mesma tensão.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjcxM2U3ODA1ZGRlZTRiNDRjNTZiZTY3MzExMmRkZmU2NjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==",
+      "page": 1,
+      "metadata": {
+        "topic": "Capacitores e distribuição de tensões",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2026,
+        "sourcePage": 1,
+        "answerSourcePage": 1,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/370/Fase/2/Atividade/21032",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjcxM2U3ODA1ZGRlZTRiNDRjNTZiZTY3MzExMmRkZmU2NjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==#page=1",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Capacitores e distribuição de tensões",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O paralelo equivale a 16 pF. Em série com 8 pF, Cₑq = 8 × 16/(8 + 16) = 16/3 pF. A carga de cada elemento da associação em série é (16/3) × 24 = 128 pC."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O conjunto paralelo recebe os mesmos 128 pC no total; sua tensão é 128/16 = 8,0 V. Os dois capacitores em paralelo têm essa mesma tensão."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjcxM2U3ODA1ZGRlZTRiNDRjNTZiZTY3MzExMmRkZmU2NjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==#page=1",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uel-2026-segunda-fase-fisica--2",
+      "examSourceKey": "uel-2026-segunda-fase-fisica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere a reta do gráfico de velocidade em função do tempo do caderno, com velocidade inicial v₀ e aceleração constante a."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Obtenha a velocidade em função do tempo."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Deduzindo o deslocamento da área no gráfico, obtenha a posição em função do tempo."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Funções do movimento pelo gráfico v–t Considere a reta do gráfico de velocidade em função do tempo do caderno, com velocidade inicial v₀ e aceleração constante a. Obtenha a velocidade em função do tempo. Deduzindo o deslocamento da área no gráfico, obtenha a posição em função do tempo.",
+      "answer": "A inclinação constante satisfaz (v − v₀)/t = a. Logo v(t) = v₀ + at. A área algébrica sob a reta é a do retângulo v₀t mais a do triângulo de base t e altura at. Assim Δx = v₀t + at²/2 e x(t) = x₀ + v₀t + at²/2.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjcxM2U3ODA1ZGRlZTRiNDRjNTZiZTY3MzExMmRkZmU2NjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==",
+      "page": 3,
+      "metadata": {
+        "topic": "Funções do movimento pelo gráfico v–t",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2026,
+        "sourcePage": 3,
+        "answerSourcePage": 3,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/370/Fase/2/Atividade/21032",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjcxM2U3ODA1ZGRlZTRiNDRjNTZiZTY3MzExMmRkZmU2NjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==#page=3",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "cálculo ou transformação",
+            "leitura de evidência visual",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Funções do movimento pelo gráfico v–t",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A inclinação constante satisfaz (v − v₀)/t = a. Logo v(t) = v₀ + at."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A área algébrica sob a reta é a do retângulo v₀t mais a do triângulo de base t e altura at. Assim Δx = v₀t + at²/2 e x(t) = x₀ + v₀t + at²/2."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjcxM2U3ODA1ZGRlZTRiNDRjNTZiZTY3MzExMmRkZmU2NjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==#page=3",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "uel-2026-segunda-fase-fisica--3",
+      "examSourceKey": "uel-2026-segunda-fase-fisica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um motor de potência 10 hp eleva 30.000 L de água por 20 m em duas horas. Com 1 hp = 0,75 kW, ρ = 1 kg/L e g = 10 m/s², calcule o rendimento correspondente."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Rendimento de uma bomba de água Um motor de potência 10 hp eleva 30.000 L de água por 20 m em duas horas. Com 1 hp = 0,75 kW, ρ = 1 kg/L e g = 10 m/s², calcule o rendimento correspondente.",
+      "answer": "O trabalho útil é 30.000 × 10 × 20 = 6,0 × 10⁶ J. Em 7.200 s, a potência útil é 833,3 W. A potência fornecida é 10 × 0,75 = 7,50 kW = 7.500 W. O rendimento é 833,3/7.500 ≈ 0,111, ou 11,1%. O espelho chega a 833 W, mas aplica a conversão entre kW e hp em sentido inverso e apresenta 6,225%.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjcxM2U3ODA1ZGRlZTRiNDRjNTZiZTY3MzExMmRkZmU2NjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==",
+      "page": 4,
+      "metadata": {
+        "topic": "Rendimento de uma bomba de água",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2026,
+        "sourcePage": 4,
+        "answerSourcePage": 4,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/370/Fase/2/Atividade/21032",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjcxM2U3ODA1ZGRlZTRiNDRjNTZiZTY3MzExMmRkZmU2NjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==#page=4",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Rendimento de uma bomba de água",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O trabalho útil é 30.000 × 10 × 20 = 6,0 × 10⁶ J. Em 7.200 s, a potência útil é 833,3 W. A potência fornecida é 10 × 0,75 = 7,50 kW = 7.500 W. O rendimento é 833,3/7.500 ≈ 0,111, ou 11,1%. O espelho chega a 833 W, mas aplica a conversão entre kW e hp em sentido inverso e apresenta 6,225%."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjcxM2U3ODA1ZGRlZTRiNDRjNTZiZTY3MzExMmRkZmU2NjZjNzkwZTZmZTQ1OWQ2OTJiYWUwNGVkMGQyNzVlMGE4ZTczNjUzYjc4OTk5OTMxZTQ5NTc2ZDI5MzAyYzcwMw==#page=4",
+        "sourcePage": 4
+      }
+    }
+  ]
+}

@@ -1,0 +1,383 @@
+{
+  "exam": {
+    "sourceKey": "uel-2015-segunda-fase-arte",
+    "institutionSlug": "uel",
+    "year": 2015,
+    "phase": "2ª fase",
+    "booklet": "Artes",
+    "title": "UEL · 2015 · 2ª fase · Artes",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmRiNWQ5MTc3ODg5YjUxZTYwN2NiY2E3ZTM2NzM2ZDEzNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmRiNWQ5MTc3ODg5YjUxZTYwN2NiY2E3ZTM2NzM2ZDEzNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==",
+    "questionCount": 4,
+    "metadata": {
+      "totalOriginal": 4,
+      "questionCount": 4,
+      "includedNumbers": [1, 2, 3, 4],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/176/Fase/2/Atividade/17507",
+      "sourceSha256": "0a5c3cf2657af26c3fd8d64d3968dea1a8c361e8f534d1d00b4c409fc7e6d3ba",
+      "nativeCoverage": "Bloco disciplinar completo, com 4 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2015-segunda-fase-arte--1",
+      "examSourceKey": "uel-2015-segunda-fase-arte",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere a encenação de Vestido de noiva, de Nelson Rodrigues, mostrada no caderno."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Caracterize o gênero trágico na dramaturgia."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Descreva três inovações dessa peça na história do teatro brasileiro."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Tragédia e modernização cênica Considere a encenação de Vestido de noiva, de Nelson Rodrigues, mostrada no caderno. Caracterize o gênero trágico na dramaturgia. Descreva três inovações dessa peça na história do teatro brasileiro.",
+      "answer": "A tragédia acompanha ações de consequências graves, nas quais conflitos de valores, desejos ou deveres expõem os limites da ação humana. Seu desfecho pode tornar irreparável aquilo que os personagens procuram resolver. A peça entrelaça realidade, memória e alucinação; rompe a ordem cronológica no acompanhamento da protagonista; e faz de iluminação, cenografia e mudanças de plano partes ativas da narrativa. O palco materializa uma experiência subjetiva que o diálogo realista sozinho não daria a ver.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmRiNWQ5MTc3ODg5YjUxZTYwN2NiY2E3ZTM2NzM2ZDEzNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==",
+      "page": 1,
+      "metadata": {
+        "topic": "Tragédia e modernização cênica",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2015,
+        "sourcePage": 1,
+        "answerSourcePage": 2,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/176/Fase/2/Atividade/17507",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmRiNWQ5MTc3ODg5YjUxZTYwN2NiY2E3ZTM2NzM2ZDEzNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==#page=2",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "dificil",
+          "criteria": [
+            "composição artística com critérios",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Tragédia e modernização cênica",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A tragédia acompanha ações de consequências graves, nas quais conflitos de valores, desejos ou deveres expõem os limites da ação humana. Seu desfecho pode tornar irreparável aquilo que os personagens procuram resolver."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A peça entrelaça realidade, memória e alucinação; rompe a ordem cronológica no acompanhamento da protagonista; e faz de iluminação, cenografia e mudanças de plano partes ativas da narrativa. O palco materializa uma experiência subjetiva que o diálogo realista sozinho não daria a ver."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmRiNWQ5MTc3ODg5YjUxZTYwN2NiY2E3ZTM2NzM2ZDEzNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==#page=2",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "uel-2015-segunda-fase-arte--2",
+      "examSourceKey": "uel-2015-segunda-fase-arte",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A gravação de Chega de saudade por Elizeth Cardoso com João Gilberto é um marco inicial da bossa nova. Identifique cinco novidades de composição, interpretação e assunto associadas a essa estética."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Chega de saudade e bossa nova A gravação de Chega de saudade por Elizeth Cardoso com João Gilberto é um marco inicial da bossa nova. Identifique cinco novidades de composição, interpretação e assunto associadas a essa estética.",
+      "answer": "Podem-se distinguir harmonia com acordes dissonantes; batida de violão que sintetiza e reorganiza a pulsação do samba; canto íntimo com menor projeção e vibrato; fraseado próximo da fala, dialogando com deslocamentos rítmicos; e temas de amor e cotidiano urbano tratados em linguagem coloquial. Em conjunto eles contrastam com a interpretação mais declamatória então difundida.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmRiNWQ5MTc3ODg5YjUxZTYwN2NiY2E3ZTM2NzM2ZDEzNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==",
+      "page": 3,
+      "metadata": {
+        "topic": "Chega de saudade e bossa nova",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2015,
+        "sourcePage": 3,
+        "answerSourcePage": 4,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/176/Fase/2/Atividade/17507",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmRiNWQ5MTc3ODg5YjUxZTYwN2NiY2E3ZTM2NzM2ZDEzNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==#page=4",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Chega de saudade e bossa nova",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Podem-se distinguir harmonia com acordes dissonantes; batida de violão que sintetiza e reorganiza a pulsação do samba; canto íntimo com menor projeção e vibrato; fraseado próximo da fala, dialogando com deslocamentos rítmicos; e temas de amor e cotidiano urbano tratados em linguagem coloquial. Em conjunto eles contrastam com a interpretação mais declamatória então difundida."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmRiNWQ5MTc3ODg5YjUxZTYwN2NiY2E3ZTM2NzM2ZDEzNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==#page=4",
+        "sourcePage": 4
+      }
+    },
+    {
+      "sourceKey": "uel-2015-segunda-fase-arte--3",
+      "examSourceKey": "uel-2015-segunda-fase-arte",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Examine as obras reproduzidas no caderno e o emprego da embalagem comercial pelos dois artistas."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Relacione a produção de Warhol ao significado figurativo e simbólico da Coca-Cola."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Explique o teor político do projeto de Cildo Meireles para os circuitos ideológicos."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Coca-Cola em Warhol e Cildo Meireles Examine as obras reproduzidas no caderno e o emprego da embalagem comercial pelos dois artistas. Relacione a produção de Warhol ao significado figurativo e simbólico da Coca-Cola. Explique o teor político do projeto de Cildo Meireles para os circuitos ideológicos.",
+      "answer": "A repetição serial de um produto reconhecível aproxima o quadro da vitrine e da publicidade. Cor, reprodução e multiplicidade fazem da garrafa tanto um objeto representado quanto um símbolo do consumo de massa. Meireles inseriu mensagens em garrafas retornáveis e as devolveu à circulação. O público podia encontrá-las fora do museu, no próprio sistema comercial. A intervenção se apropria de uma rede de distribuição para fazer circular sentidos que escapam à publicidade oficial.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmRiNWQ5MTc3ODg5YjUxZTYwN2NiY2E3ZTM2NzM2ZDEzNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==",
+      "page": 5,
+      "metadata": {
+        "topic": "Coca-Cola em Warhol e Cildo Meireles",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2015,
+        "sourcePage": 5,
+        "answerSourcePage": 6,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/176/Fase/2/Atividade/17507",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmRiNWQ5MTc3ODg5YjUxZTYwN2NiY2E3ZTM2NzM2ZDEzNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==#page=6",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "comparação ou inferência",
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Coca-Cola em Warhol e Cildo Meireles",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A repetição serial de um produto reconhecível aproxima o quadro da vitrine e da publicidade. Cor, reprodução e multiplicidade fazem da garrafa tanto um objeto representado quanto um símbolo do consumo de massa."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Meireles inseriu mensagens em garrafas retornáveis e as devolveu à circulação. O público podia encontrá-las fora do museu, no próprio sistema comercial. A intervenção se apropria de uma rede de distribuição para fazer circular sentidos que escapam à publicidade oficial."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmRiNWQ5MTc3ODg5YjUxZTYwN2NiY2E3ZTM2NzM2ZDEzNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==#page=6",
+        "sourcePage": 6
+      }
+    },
+    {
+      "sourceKey": "uel-2015-segunda-fase-arte--4",
+      "examSourceKey": "uel-2015-segunda-fase-arte",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Com base na comparação proposta por Andrei Isnardis, apresente seis semelhanças possíveis entre grafismos rupestres e grafites ou pichações urbanas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Marcas gráficas no espaço coletivo Com base na comparação proposta por Andrei Isnardis, apresente seis semelhanças possíveis entre grafismos rupestres e grafites ou pichações urbanas.",
+      "answer": "Ambos usam superfícies situadas no ambiente; dão forma a experiências e ideias; comunicam a outros por signos; podem marcar a presença de um grupo; deixam vestígios históricos para observadores posteriores; e permitem sobreposição ou diálogo entre marcas de momentos distintos. Essas aproximações não pressupõem que um sinal rupestre tivesse o mesmo significado de uma inscrição urbana atual.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmRiNWQ5MTc3ODg5YjUxZTYwN2NiY2E3ZTM2NzM2ZDEzNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==",
+      "page": 7,
+      "metadata": {
+        "topic": "Marcas gráficas no espaço coletivo",
+        "originalNumber": 4,
+        "institution": "UEL",
+        "edition": 2015,
+        "sourcePage": 7,
+        "answerSourcePage": 8,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/176/Fase/2/Atividade/17507",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmRiNWQ5MTc3ODg5YjUxZTYwN2NiY2E3ZTM2NzM2ZDEzNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==#page=8",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Marcas gráficas no espaço coletivo",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Ambos usam superfícies situadas no ambiente; dão forma a experiências e ideias; comunicam a outros por signos; podem marcar a presença de um grupo; deixam vestígios históricos para observadores posteriores; e permitem sobreposição ou diálogo entre marcas de momentos distintos. Essas aproximações não pressupõem que um sinal rupestre tivesse o mesmo significado de uma inscrição urbana atual."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmRiNWQ5MTc3ODg5YjUxZTYwN2NiY2E3ZTM2NzM2ZDEzNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==#page=8",
+        "sourcePage": 8
+      }
+    }
+  ]
+}

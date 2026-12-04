@@ -1,0 +1,298 @@
+{
+  "exam": {
+    "sourceKey": "prova-unicamp-2016-unicamp-he-arquitetura",
+    "institutionSlug": "unicamp",
+    "year": 2016,
+    "phase": "Habilidades específicas",
+    "booklet": "Arquitetura",
+    "kind": "vestibular",
+    "title": "Unicamp · 2016 · Habilidades específicas · Arquitetura",
+    "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2017/02/arquitetura2016.pdf",
+    "answerUrl": null,
+    "questionCount": 4,
+    "metadata": {
+      "group": "cadernos",
+      "bookId": "2016-unicamp-he-arquitetura",
+      "label": "Habilidades específicas · Arquitetura",
+      "aliases": [],
+      "wholeOnly": false,
+      "officialArchive": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2016/1a-fase-2a-fase-habilidades-especificas/",
+      "pageCount": 5,
+      "totalOriginal": 4,
+      "coverage": "Todas as propostas deste documento específico. As opções de escolha e a numeração impressa estão indicadas em cada atividade.",
+      "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2016/",
+      "questionCount": 4
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "prova-unicamp-2016-unicamp-he-arquitetura--1",
+      "examSourceKey": "prova-unicamp-2016-unicamp-he-arquitetura",
+      "number": 1,
+      "code": "1.1",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Nas três montagens da prova, elimine mentalmente os cubos brancos. Desenhe as três peças escuras isoladas. Conserve a orientação das faces e observe os objetos de cima."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, páginas 1–2."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Extrair uma peça escura de cada montagem Nas três montagens da prova, elimine mentalmente os cubos brancos. Desenhe as três peças escuras isoladas. Conserve a orientação das faces e observe os objetos de cima.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2017/02/arquitetura2016.pdf",
+      "page": 1,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2016/",
+        "originalLabel": "1.1",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "1–2",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Extrair uma peça escura de cada montagem",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Trate cada cubo branco como um volume opaco que se retira da montagem, um de cada vez. A superfície antes encostada nele torna-se visível. As superfícies já expostas da peça escura continuam na posição original. Use a aresta do cubo como medida para reconstituir os degraus. Compare a silhueta de cada resposta com a montagem recolocando mentalmente os cubos brancos."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2016-unicamp-he-arquitetura--2",
+      "examSourceKey": "prova-unicamp-2016-unicamp-he-arquitetura",
+      "number": 2,
+      "code": "1.2",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Os cubos da figura recebem um revestimento que esconde suas juntas. Desenhe de cima, de frente, pelos dois lados e por trás a construção revestida."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, página 3."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Cinco vistas depois do reboco Os cubos da figura recebem um revestimento que esconde suas juntas. Desenhe de cima, de frente, pelos dois lados e por trás a construção revestida.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2017/02/arquitetura2016.pdf",
+      "page": 3,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2016/",
+        "originalLabel": "1.2",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "3",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Cinco vistas depois do reboco",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Comece pela planta e marque a altura de cada posição ocupada. Duas faces coplanares vizinhas se tornam uma só superfície com o reboco. Uma mudança de altura ou de direção continua criando uma aresta. Para cada elevação, projete as alturas na direção indicada e suprima as linhas encobertas pelos blocos mais próximos. A vista de trás inverte o sentido horizontal em relação à da frente."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2016-unicamp-he-arquitetura--3",
+      "examSourceKey": "prova-unicamp-2016-unicamp-he-arquitetura",
+      "number": 3,
+      "code": "2",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Escolha o automóvel como vilão da cidade (A), a vida noturna urbana (B) ou a descoberta de um lugar especial (C). Faça em grafite uma sequência de 4 a 9 quadros em A3 que mostre a paisagem se transformando ao longo de um percurso. Assinale o tema no canto inferior direito."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Uma narrativa pela cidade Escolha o automóvel como vilão da cidade (A), a vida noturna urbana (B) ou a descoberta de um lugar especial (C). Faça em grafite uma sequência de 4 a 9 quadros em A3 que mostre a paisagem se transformando ao longo de um percurso. Assinale o tema no canto inferior direito.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2017/02/arquitetura2016.pdf",
+      "page": 4,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2016/",
+        "originalLabel": "2",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Uma narrativa pela cidade",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma solução para A usa cinco quadros. Uma criança vê uma praça do outro lado da rua. Ao aproximar-se, primeiro vê um carro, depois uma fila que encobre a praça. No quarto quadro só aparecem para-choques à altura dos olhos. No último, a criança alcança a faixa e a praça reaparece entre os carros. A repetição do balanço da praça permite ao leitor perceber o que a barreira interrompeu."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2016-unicamp-he-arquitetura--4",
+      "examSourceKey": "prova-unicamp-2016-unicamp-he-arquitetura",
+      "number": 4,
+      "code": "3",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Inspire-se no contraste entre a Pirra imaginada e a cidade visitada em As cidades invisíveis. Produza em cores um cartaz que convide pessoas a morar ali."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, páginas 4–5."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Um anúncio para Pirra Inspire-se no contraste entre a Pirra imaginada e a cidade visitada em As cidades invisíveis. Produza em cores um cartaz que convide pessoas a morar ali.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2017/02/arquitetura2016.pdf",
+      "page": 4,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2016/",
+        "originalLabel": "3",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "4–5",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Um anúncio para Pirra",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Use como motivo central um dos cata-ventos de bomba hidráulica da cidade visitada. Faça suas pás se prolongarem nas linhas retas das ruas e deixe que conduzam o olhar até as casas baixas e os depósitos de madeira. Uma faixa amarela de poeira sugere o vento e liga o título à paisagem. Assim a identidade de Pirra permanece legível mesmo vista à distância."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

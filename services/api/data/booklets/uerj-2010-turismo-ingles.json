@@ -1,0 +1,384 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2010-turismo-ingles",
+    "institutionSlug": "uerj",
+    "year": 2010,
+    "phase": "Exame discursivo",
+    "booklet": "Vestibular de Turismo · Inglês",
+    "title": "UERJ 2010 · Vestibular de Turismo · Inglês",
+    "kind": "vestibular",
+    "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/26260/uerj-2010-uerj-vestibular-ingles-discursiva-prova.pdf",
+    "answerUrl": null,
+    "questionCount": 5,
+    "metadata": {
+      "totalOriginal": 5,
+      "originalQuestionCount": 5,
+      "questionCount": 5,
+      "pageCount": 9,
+      "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/turismo/",
+      "coverage": "Cinco questões do caderno de Inglês na prova de Turismo."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2010-turismo-ingles-01",
+      "examSourceKey": "uerj-2010-turismo-ingles",
+      "number": 1,
+      "code": "01",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Enumere quatro problemas ambientais da visitação citados no texto de David Tenenbaum. Que duas finalidades da viagem aparecem na definição de ecoturismo?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "UERJ · Vestibular de Turismo · Inglês · material de apoio, página 2 do PDF.",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/26260/uerj-2010-uerj-vestibular-ingles-discursiva-prova.pdf#page=2",
+          "page": 2,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Os custos de visitar e as finalidades do ecoturismo Enumere quatro problemas ambientais da visitação citados no texto de David Tenenbaum. Que duas finalidades da viagem aparecem na definição de ecoturismo?",
+      "answer": null,
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 3,
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/26260/uerj-2010-uerj-vestibular-ingles-discursiva-prova.pdf",
+      "metadata": {
+        "originalNumber": 1,
+        "sourcePage": 3,
+        "printedPage": 10,
+        "sourceSupportPages": [2],
+        "sourceMaterialRequired": true,
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/turismo/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Os custos de visitar e as finalidades do ecoturismo",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O autor cita ruído, poluição do ar, poluição da água e degradação de habitats. Na definição, a viagem permite conhecer a cultura local e compreender a história natural do ambiente visitado. A atividade deve fazê-lo conservando o ecossistema e trazendo oportunidades aos moradores."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2010-turismo-ingles-02",
+      "examSourceKey": "uerj-2010-turismo-ingles",
+      "number": 2,
+      "code": "02",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que dois verbos em inglês opõem o uso anterior dos recursos ao comportamento de conservação? Cite duas vantagens do emprego de materiais ou alimentos locais."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "UERJ · Vestibular de Turismo · Inglês · material de apoio, página 2 do PDF.",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/26260/uerj-2010-uerj-vestibular-ingles-discursiva-prova.pdf#page=2",
+          "page": 2,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Mudanças na economia local Que dois verbos em inglês opõem o uso anterior dos recursos ao comportamento de conservação? Cite duas vantagens do emprego de materiais ou alimentos locais.",
+      "answer": null,
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 4,
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/26260/uerj-2010-uerj-vestibular-ingles-discursiva-prova.pdf",
+      "metadata": {
+        "originalNumber": 2,
+        "sourcePage": 4,
+        "printedPage": 11,
+        "sourceSupportPages": [2],
+        "sourceMaterialRequired": true,
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/turismo/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "dificil",
+          "criteria": ["composição artística com critérios"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Mudanças na economia local",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "“Exhaust” indica esgotar o recurso; “conserve” aponta para conservá-lo. Usar bens produzidos perto reduz a distância de transporte, economizando energia e diminuindo a poluição. Também direciona parte da renda do turismo aos produtores da própria comunidade."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2010-turismo-ingles-03",
+      "examSourceKey": "uerj-2010-turismo-ingles",
+      "number": 3,
+      "code": "03",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que palavras em inglês mostram a incerteza das respostas do autor às duas perguntas finais? O que ele recomenda aos viajantes?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "UERJ · Vestibular de Turismo · Inglês · material de apoio, página 2 do PDF.",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/26260/uerj-2010-uerj-vestibular-ingles-discursiva-prova.pdf#page=2",
+          "page": 2,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "A cautela do autor ao fazer previsões Que palavras em inglês mostram a incerteza das respostas do autor às duas perguntas finais? O que ele recomenda aos viajantes?",
+      "answer": null,
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 5,
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/26260/uerj-2010-uerj-vestibular-ingles-discursiva-prova.pdf",
+      "metadata": {
+        "originalNumber": 3,
+        "sourcePage": 5,
+        "printedPage": 12,
+        "sourceSupportPages": [2],
+        "sourceMaterialRequired": true,
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/turismo/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "A cautela do autor ao fazer previsões",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "“Probably” reduz a certeza da primeira resposta. “Unlikely” indica que o segundo resultado tem pouca probabilidade. A recomendação final de caminhar com leveza significa limitar o impacto da visita e rever hábitos que degradam os lugares visitados."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2010-turismo-ingles-04",
+      "examSourceKey": "uerj-2010-turismo-ingles",
+      "number": 4,
+      "code": "04",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No cartaz em inglês, qual elemento representa a expressão “all the world”? Que outros elementos ligam a ilustração ao lema da campanha?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "UERJ · Vestibular de Turismo · Inglês · texto e cartaz, página 6 do PDF.",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/26260/uerj-2010-uerj-vestibular-ingles-discursiva-prova.pdf#page=6",
+          "page": 6,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Uma mensagem dirigida ao mundo No cartaz em inglês, qual elemento representa a expressão “all the world”? Que outros elementos ligam a ilustração ao lema da campanha?",
+      "answer": null,
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 7,
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/26260/uerj-2010-uerj-vestibular-ingles-discursiva-prova.pdf",
+      "metadata": {
+        "originalNumber": 4,
+        "sourcePage": 7,
+        "printedPage": 14,
+        "sourceSupportPages": [6],
+        "sourceMaterialRequired": true,
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/turismo/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["leitura de evidência visual"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Uma mensagem dirigida ao mundo",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O mapa-múndi remete à abrangência da mensagem. A forma de moeda e o dourado evocam riqueza econômica. Em conjunto com as palavras sobre indivíduos e comunidades, o cartaz amplia o lema para outras formas de benefício."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2010-turismo-ingles-05",
+      "examSourceKey": "uerj-2010-turismo-ingles",
+      "number": 5,
+      "code": "05",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual é o propósito geral desta campanha e a que público se dirige? Indique dois dos objetivos específicos relacionados no texto em inglês."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "UERJ · Vestibular de Turismo · Inglês · texto e cartaz, página 6 do PDF.",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/26260/uerj-2010-uerj-vestibular-ingles-discursiva-prova.pdf#page=6",
+          "page": 6,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Os objetivos de uma campanha institucional Qual é o propósito geral desta campanha e a que público se dirige? Indique dois dos objetivos específicos relacionados no texto em inglês.",
+      "answer": null,
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 8,
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/26260/uerj-2010-uerj-vestibular-ingles-discursiva-prova.pdf",
+      "metadata": {
+        "originalNumber": 5,
+        "sourcePage": 8,
+        "printedPage": 15,
+        "sourceSupportPages": [6],
+        "sourceMaterialRequired": true,
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/turismo/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Os objetivos de uma campanha institucional",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A campanha busca conscientizar o público em geral sobre os benefícios culturais, sociais e econômicos do turismo. Entre seus objetivos específicos estão divulgar o turismo como direito e incentivar a cooperação entre destinos, empresas do setor e meios de comunicação."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    }
+  ]
+}

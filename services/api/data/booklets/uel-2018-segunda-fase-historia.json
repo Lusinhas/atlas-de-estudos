@@ -1,0 +1,379 @@
+{
+  "exam": {
+    "sourceKey": "uel-2018-segunda-fase-historia",
+    "institutionSlug": "uel",
+    "year": 2018,
+    "phase": "2ª fase",
+    "booklet": "História",
+    "title": "UEL · 2018 · 2ª fase · História",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjJiZTcwNmFmMmRkNTgwY2Q1OTk5NTc5ZGFmM2UwYmMwNWZkMGY3MDg2NDk1YjQ2ZjJmMDlmM2FlNTYyOGZiMzFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjJiZTcwNmFmMmRkNTgwY2Q1OTk5NTc5ZGFmM2UwYmMwNWZkMGY3MDg2NDk1YjQ2ZjJmMDlmM2FlNTYyOGZiMzFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+    "questionCount": 4,
+    "metadata": {
+      "totalOriginal": 4,
+      "questionCount": 4,
+      "includedNumbers": [1, 2, 3, 4],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/218/Fase/2/Atividade/5801",
+      "sourceSha256": "c36f3a7d2362ab61380c70f67949d44695c4a8a0ec88196e4e49a956275f8589",
+      "nativeCoverage": "Bloco disciplinar completo, com 4 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2018-segunda-fase-historia--1",
+      "examSourceKey": "uel-2018-segunda-fase-historia",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Relacione a entrada de povos chamados bárbaros à desagregação do Império Romano do Ocidente, considerando fatores políticos, econômicos e sociais."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Migrações e desagregação do Ocidente romano Relacione a entrada de povos chamados bárbaros à desagregação do Império Romano do Ocidente, considerando fatores políticos, econômicos e sociais.",
+      "answer": "Migrações e confrontos do século V agravaram dificuldades anteriores. Politicamente, disputas sucessórias e perda de controle provincial fragilizaram o governo. Fiscalmente, defender fronteiras extensas custava caro e a retração de receitas limitava o exército. Socialmente, a ruralização e a dependência de poderes locais alteravam os vínculos dos habitantes com o Estado. A chegada de povos externos não explica sozinha o processo.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjJiZTcwNmFmMmRkNTgwY2Q1OTk5NTc5ZGFmM2UwYmMwNWZkMGY3MDg2NDk1YjQ2ZjJmMDlmM2FlNTYyOGZiMzFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 1,
+      "metadata": {
+        "topic": "Migrações e desagregação do Ocidente romano",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2018,
+        "sourcePage": 1,
+        "answerSourcePage": 1,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/218/Fase/2/Atividade/5801",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjJiZTcwNmFmMmRkNTgwY2Q1OTk5NTc5ZGFmM2UwYmMwNWZkMGY3MDg2NDk1YjQ2ZjJmMDlmM2FlNTYyOGZiMzFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=1",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Migrações e desagregação do Ocidente romano",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Migrações e confrontos do século V agravaram dificuldades anteriores. Politicamente, disputas sucessórias e perda de controle provincial fragilizaram o governo. Fiscalmente, defender fronteiras extensas custava caro e a retração de receitas limitava o exército. Socialmente, a ruralização e a dependência de poderes locais alteravam os vínculos dos habitantes com o Estado. A chegada de povos externos não explica sozinha o processo."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjJiZTcwNmFmMmRkNTgwY2Q1OTk5NTc5ZGFmM2UwYmMwNWZkMGY3MDg2NDk1YjQ2ZjJmMDlmM2FlNTYyOGZiMzFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=1",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uel-2018-segunda-fase-historia--2",
+      "examSourceKey": "uel-2018-segunda-fase-historia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Explique como a Igreja Católica participou da organização e da manutenção da sociedade feudal da Europa medieval."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "A Igreja e a ordem feudal Explique como a Igreja Católica participou da organização e da manutenção da sociedade feudal da Europa medieval.",
+      "answer": "A Igreja era proprietária de terras, recebia rendas, formava letrados e participava de redes políticas. Sua visão de mundo apresentava a sociedade cristã como um conjunto de funções complementares — orar, combater e trabalhar — que podia legitimar a hierarquia entre grupos. Paróquias, mosteiros, calendário e ritos tornavam essa organização presente na vida cotidiana.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjJiZTcwNmFmMmRkNTgwY2Q1OTk5NTc5ZGFmM2UwYmMwNWZkMGY3MDg2NDk1YjQ2ZjJmMDlmM2FlNTYyOGZiMzFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 2,
+      "metadata": {
+        "topic": "A Igreja e a ordem feudal",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2018,
+        "sourcePage": 2,
+        "answerSourcePage": 2,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/218/Fase/2/Atividade/5801",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjJiZTcwNmFmMmRkNTgwY2Q1OTk5NTc5ZGFmM2UwYmMwNWZkMGY3MDg2NDk1YjQ2ZjJmMDlmM2FlNTYyOGZiMzFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=2",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A Igreja e a ordem feudal",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A Igreja era proprietária de terras, recebia rendas, formava letrados e participava de redes políticas. Sua visão de mundo apresentava a sociedade cristã como um conjunto de funções complementares — orar, combater e trabalhar — que podia legitimar a hierarquia entre grupos. Paróquias, mosteiros, calendário e ritos tornavam essa organização presente na vida cotidiana."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjJiZTcwNmFmMmRkNTgwY2Q1OTk5NTc5ZGFmM2UwYmMwNWZkMGY3MDg2NDk1YjQ2ZjJmMDlmM2FlNTYyOGZiMzFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=2",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "uel-2018-segunda-fase-historia--3",
+      "examSourceKey": "uel-2018-segunda-fase-historia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O caderno aborda a greve dos jovens jornaleiros que vendiam periódicos de Pulitzer e Hearst."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O que representava uma greve para os empresários do século XIX?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Explique a evolução do trabalho infantil entre a Revolução Industrial e a contemporaneidade."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "A greve dos vendedores de jornais O caderno aborda a greve dos jovens jornaleiros que vendiam periódicos de Pulitzer e Hearst. O que representava uma greve para os empresários do século XIX? Explique a evolução do trabalho infantil entre a Revolução Industrial e a contemporaneidade.",
+      "answer": "A paralisação reduzia vendas e lucros e mostrava que os trabalhadores podiam coordenar demandas e disputar o modo de fixar as condições de trabalho. Era um problema político e econômico para os proprietários. A indústria ampliou o uso de crianças como mão de obra barata em jornadas extensas, embora o trabalho infantil a precedesse. Mobilização social, expansão da escola e legislação limitadora transformaram essa relação. Proibições formais não eliminaram a exploração onde persistem pobreza e baixa proteção laboral.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjJiZTcwNmFmMmRkNTgwY2Q1OTk5NTc5ZGFmM2UwYmMwNWZkMGY3MDg2NDk1YjQ2ZjJmMDlmM2FlNTYyOGZiMzFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 3,
+      "metadata": {
+        "topic": "A greve dos vendedores de jornais",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2018,
+        "sourcePage": 3,
+        "answerSourcePage": 3,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/218/Fase/2/Atividade/5801",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjJiZTcwNmFmMmRkNTgwY2Q1OTk5NTc5ZGFmM2UwYmMwNWZkMGY3MDg2NDk1YjQ2ZjJmMDlmM2FlNTYyOGZiMzFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=3",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A greve dos vendedores de jornais",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A paralisação reduzia vendas e lucros e mostrava que os trabalhadores podiam coordenar demandas e disputar o modo de fixar as condições de trabalho. Era um problema político e econômico para os proprietários."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A indústria ampliou o uso de crianças como mão de obra barata em jornadas extensas, embora o trabalho infantil a precedesse. Mobilização social, expansão da escola e legislação limitadora transformaram essa relação. Proibições formais não eliminaram a exploração onde persistem pobreza e baixa proteção laboral."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjJiZTcwNmFmMmRkNTgwY2Q1OTk5NTc5ZGFmM2UwYmMwNWZkMGY3MDg2NDk1YjQ2ZjJmMDlmM2FlNTYyOGZiMzFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=3",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "uel-2018-segunda-fase-historia--4",
+      "examSourceKey": "uel-2018-segunda-fase-historia",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Compare política externa e projeto nacional na era Vargas."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Explique a posição do Brasil frente aos governos alemão e norte-americano durante a Segunda Guerra Mundial."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Que ideia de identidade nacional o governo promoveu?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Vargas, guerra e identidade nacional Compare política externa e projeto nacional na era Vargas. Explique a posição do Brasil frente aos governos alemão e norte-americano durante a Segunda Guerra Mundial. Que ideia de identidade nacional o governo promoveu?",
+      "answer": "Vargas inicialmente negociou com Alemanha e Estados Unidos, buscando vantagens comerciais e industriais. A aproximação com Washington se consolidou, o Brasil declarou guerra ao Eixo em 1942 e participou com os Aliados. O governo apresentou o país como nação unificada em torno do trabalhador e do Estado, selecionando símbolos, festas, música e língua comum. A valorização de uma identidade mestiça coexistiu com controle da propaganda, repressão de divergências e políticas de nacionalização de imigrantes.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjJiZTcwNmFmMmRkNTgwY2Q1OTk5NTc5ZGFmM2UwYmMwNWZkMGY3MDg2NDk1YjQ2ZjJmMDlmM2FlNTYyOGZiMzFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 4,
+      "metadata": {
+        "topic": "Vargas, guerra e identidade nacional",
+        "originalNumber": 4,
+        "institution": "UEL",
+        "edition": 2018,
+        "sourcePage": 4,
+        "answerSourcePage": 4,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/218/Fase/2/Atividade/5801",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjJiZTcwNmFmMmRkNTgwY2Q1OTk5NTc5ZGFmM2UwYmMwNWZkMGY3MDg2NDk1YjQ2ZjJmMDlmM2FlNTYyOGZiMzFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=4",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Vargas, guerra e identidade nacional",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Vargas inicialmente negociou com Alemanha e Estados Unidos, buscando vantagens comerciais e industriais. A aproximação com Washington se consolidou, o Brasil declarou guerra ao Eixo em 1942 e participou com os Aliados."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O governo apresentou o país como nação unificada em torno do trabalhador e do Estado, selecionando símbolos, festas, música e língua comum. A valorização de uma identidade mestiça coexistiu com controle da propaganda, repressão de divergências e políticas de nacionalização de imigrantes."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjJiZTcwNmFmMmRkNTgwY2Q1OTk5NTc5ZGFmM2UwYmMwNWZkMGY3MDg2NDk1YjQ2ZjJmMDlmM2FlNTYyOGZiMzFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=4",
+        "sourcePage": 4
+      }
+    }
+  ]
+}

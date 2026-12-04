@@ -1,0 +1,536 @@
+{
+  "exam": {
+    "sourceKey": "ufpr-2022-fase-unica-frances",
+    "institutionSlug": "ufpr",
+    "year": 2022,
+    "phase": "Fase única",
+    "booklet": "Conhecimentos gerais · Francês",
+    "title": "UFPR · 2022 · Conhecimentos gerais · Francês",
+    "kind": "vestibular",
+    "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+    "answerUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+    "questionCount": 4,
+    "metadata": {
+      "language": "frances",
+      "totalOriginal": 60,
+      "originalQuestionCount": 60,
+      "includedNumbers": [1, 2, 3, 4],
+      "questionCount": 4,
+      "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2022",
+      "relatedExamSourceKey": "ufpr-2022-fase-unica-ingles",
+      "alternativeTo": "ingles",
+      "sectionSize": 4,
+      "nativeCoverage": "4 posições próprias das 60 questões objetivas."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "ufpr-2022-fase-unica-frances--1",
+      "examSourceKey": "ufpr-2022-fase-unica-frances",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Le passage de la page 5 présente Belle merveille et en caractérise l’écriture. De quel genre de texte s’agit-il?"
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "O texto-base e a marcação original estão no caderno do NC/UFPR, página 5."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Un reportage sur Haïti."
+            }
+          ],
+          "position": 0
+        },
+        {
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Un compte rendu de lecture."
+            }
+          ],
+          "position": 1
+        },
+        {
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Un entretien avec l’écrivain."
+            }
+          ],
+          "position": 2
+        },
+        {
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Le témoignage direct d’un survivant."
+            }
+          ],
+          "position": 3
+        },
+        {
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Un extrait d’un recueil de poèmes."
+            }
+          ],
+          "position": 4
+        }
+      ],
+      "answer": "B",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 1,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2022",
+        "answerSourcePage": 5,
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+        "wording": "Adaptação autoral conferida contra o caderno de conhecimentos gerais do NC/UFPR.",
+        "language": "frances",
+        "sourceTextRequired": true,
+        "sourceTextPage": "5",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Le passage de la page 5 présente Belle merveille et en caractérise l’écriture. De quel genre de texte s’agit-il?",
+      "solution": {
+        "title": "Resolução do Atlas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O texto apresenta tema, forma e vozes do livro. Portanto é uma resenha, ou compte rendu. O fato de a obra abordar um acontecimento real não transforma o texto que a avalia numa reportagem ou numa entrevista."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "NC/UFPR · prova e gabarito",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+        "sourcePage": 5
+      }
+    },
+    {
+      "sourceKey": "ufpr-2022-fase-unica-frances--2",
+      "examSourceKey": "ufpr-2022-fase-unica-frances",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dans la phrase qui évoque le quotidien et le mental de chacun, l’expression « il en est de même » reprend la situation du pays après le séisme. Quelle interprétation convient?"
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "O texto-base e a marcação original estão no caderno do NC/UFPR, página 5."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "La vie et l’état d’esprit des habitants ont eux aussi été bouleversés."
+            }
+          ],
+          "position": 0
+        },
+        {
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Les journées des habitants sont toutes identiques."
+            }
+          ],
+          "position": 1
+        },
+        {
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "La mentalité collective est restée intacte."
+            }
+          ],
+          "position": 2
+        },
+        {
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Le pays a changé, mais pas la vie quotidienne."
+            }
+          ],
+          "position": 3
+        },
+        {
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "L’expression signifie seulement que chacun réagit différemment."
+            }
+          ],
+          "position": 4
+        }
+      ],
+      "answer": "A",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 2,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2022",
+        "answerSourcePage": 5,
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+        "wording": "Adaptação autoral conferida contra o caderno de conhecimentos gerais do NC/UFPR.",
+        "language": "frances",
+        "sourceTextRequired": true,
+        "sourceTextPage": "5",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Dans la phrase qui évoque le quotidien et le mental de chacun, l’expression « il en est de même » reprend la situation du pays après le séisme. Quelle interprétation convient?",
+      "solution": {
+        "title": "Resolução do Atlas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A construção retoma algo dito antes e estende seu efeito a outro domínio. A devastação que atingiu o país alcança também a rotina e a vida psíquica das pessoas. Même exprime o paralelismo, não a repetição de dias idênticos."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "NC/UFPR · prova e gabarito",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+        "sourcePage": 5
+      }
+    },
+    {
+      "sourceKey": "ufpr-2022-fase-unica-frances--3",
+      "examSourceKey": "ufpr-2022-fase-unica-frances",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "À propos de Belle merveille, examinez ces propositions: (1) c’est un documentaire sans fiction; (2) l’accent porte sur la période antérieure au séisme de 2010; (3) plusieurs personnages racontent leur point de vue; (4) un style singulier met en récit des drames vécus en Haïti. Lesquelles sont justes?"
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "O texto-base e a marcação original estão no caderno do NC/UFPR, página 5."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Seulement 3."
+            }
+          ],
+          "position": 0
+        },
+        {
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1 et 2."
+            }
+          ],
+          "position": 1
+        },
+        {
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "3 et 4."
+            }
+          ],
+          "position": 2
+        },
+        {
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1, 2 et 4."
+            }
+          ],
+          "position": 3
+        },
+        {
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Toutes."
+            }
+          ],
+          "position": 4
+        }
+      ],
+      "answer": "C",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 3,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2022",
+        "answerSourcePage": 5,
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+        "wording": "Adaptação autoral conferida contra o caderno de conhecimentos gerais do NC/UFPR.",
+        "language": "frances",
+        "sourceTextRequired": true,
+        "sourceTextPage": "5",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "À propos de Belle merveille, examinez ces propositions: (1) c’est un documentaire sans fiction; (2) l’accent porte sur la période antérieure au séisme de 2010; (3) plusieurs personnages racontent leur point de vue; (4) un style singulier met en récit des drames vécus en Haïti. Lesquelles sont justes?",
+      "solution": {
+        "title": "Resolução do Atlas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O acontecimento histórico fornece matéria para um romance. A resenha destaca a pluralidade de vozes e a escrita que dá forma aos dramas da sociedade haitiana. Ela não define o livro como documentário nem o reduz ao que ocorreu antes do terremoto."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "NC/UFPR · prova e gabarito",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+        "sourcePage": 5
+      }
+    },
+    {
+      "sourceKey": "ufpr-2022-fase-unica-frances--4",
+      "examSourceKey": "ufpr-2022-fase-unica-frances",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dans la phrase où chacun prend la parole à la première personne pour exprimer sa vérité, ses amours et ses colères, quels termes explicitent le sujet et le sens de « clamer » et de « rages »?"
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "O texto-base e a marcação original estão no caderno do NC/UFPR, página 5."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Les habitants / se plaindre / peurs."
+            }
+          ],
+          "position": 0
+        },
+        {
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Bernard et Amore / raconter / ravissements."
+            }
+          ],
+          "position": 1
+        },
+        {
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Les témoins / tromper / douleurs."
+            }
+          ],
+          "position": 2
+        },
+        {
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Les personnages / manifester / fureurs."
+            }
+          ],
+          "position": 3
+        },
+        {
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Les auteurs / taire / impétuosités."
+            }
+          ],
+          "position": 4
+        }
+      ],
+      "answer": "D",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 4,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2022",
+        "answerSourcePage": 5,
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+        "wording": "Adaptação autoral conferida contra o caderno de conhecimentos gerais do NC/UFPR.",
+        "language": "frances",
+        "sourceTextRequired": true,
+        "sourceTextPage": "5",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Dans la phrase où chacun prend la parole à la première personne pour exprimer sa vérité, ses amours et ses colères, quels termes explicitent le sujet et le sens de « clamer » et de « rages »?",
+      "solution": {
+        "title": "Resolução do Atlas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O sujeito remete aos diferentes personagens que assumem a voz do eu. Clamer não é calar: é manifestar enfaticamente. Rages designa acessos de ira ou fúria. Só D acerta as três relações ao mesmo tempo."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "NC/UFPR · prova e gabarito",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+        "sourcePage": 5
+      }
+    }
+  ]
+}

@@ -1,0 +1,425 @@
+{
+  "exam": {
+    "sourceKey": "uel-2014-segunda-fase-historia",
+    "institutionSlug": "uel",
+    "year": 2014,
+    "phase": "2ª fase",
+    "booklet": "História",
+    "title": "UEL · 2014 · 2ª fase · História",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjgzMTIzMmNmOGY2Yzc3MmY3ZGY5MTgyYWZlNDk5Njc1NmY5MjY4ZTMzZGE3NjAyNDdlYmU5NGM2MGE2YmY4MWFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjgzMTIzMmNmOGY2Yzc3MmY3ZGY5MTgyYWZlNDk5Njc1NmY5MjY4ZTMzZGE3NjAyNDdlYmU5NGM2MGE2YmY4MWFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+    "questionCount": 4,
+    "metadata": {
+      "totalOriginal": 4,
+      "questionCount": 4,
+      "includedNumbers": [1, 2, 3, 4],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/146/Fase/2/Atividade/8096",
+      "sourceSha256": "d5f63ced9ee66376a965cad6c24e65ed7e9f736b34fe260a91c0ecf8b597e7ef",
+      "nativeCoverage": "Bloco disciplinar completo, com 4 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2014-segunda-fase-historia--1",
+      "examSourceKey": "uel-2014-segunda-fase-historia",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Leia a posição de Ribeyrolles sobre a imigração chinesa no Brasil oitocentista."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Explique a posição do autor e os pressupostos que a sustentam."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Dê outro exemplo, na história brasileira, de exclusão de um grupo por raciocínio semelhante."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Hierarquias raciais nos projetos de imigração Leia a posição de Ribeyrolles sobre a imigração chinesa no Brasil oitocentista. Explique a posição do autor e os pressupostos que a sustentam. Dê outro exemplo, na história brasileira, de exclusão de um grupo por raciocínio semelhante.",
+      "answer": "Ele opõe os chineses aos europeus e atribui superioridade física, moral e cultural a estes. Ao temer a miscigenação, trata diferenças sociais como hierarquias raciais naturais e tenta orientar a composição da população brasileira por esse critério. As políticas de branqueamento favoreceram a imigração europeia e desvalorizaram a população negra, inclusive no mercado de trabalho após a abolição. Também nesse caso uma hierarquia inventada justificou a distribuição desigual de oportunidades.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjgzMTIzMmNmOGY2Yzc3MmY3ZGY5MTgyYWZlNDk5Njc1NmY5MjY4ZTMzZGE3NjAyNDdlYmU5NGM2MGE2YmY4MWFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 1,
+      "metadata": {
+        "topic": "Hierarquias raciais nos projetos de imigração",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2014,
+        "sourcePage": 1,
+        "answerSourcePage": 2,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/146/Fase/2/Atividade/8096",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjgzMTIzMmNmOGY2Yzc3MmY3ZGY5MTgyYWZlNDk5Njc1NmY5MjY4ZTMzZGE3NjAyNDdlYmU5NGM2MGE2YmY4MWFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=2",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Hierarquias raciais nos projetos de imigração",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Ele opõe os chineses aos europeus e atribui superioridade física, moral e cultural a estes. Ao temer a miscigenação, trata diferenças sociais como hierarquias raciais naturais e tenta orientar a composição da população brasileira por esse critério."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "As políticas de branqueamento favoreceram a imigração europeia e desvalorizaram a população negra, inclusive no mercado de trabalho após a abolição. Também nesse caso uma hierarquia inventada justificou a distribuição desigual de oportunidades."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjgzMTIzMmNmOGY2Yzc3MmY3ZGY5MTgyYWZlNDk5Njc1NmY5MjY4ZTMzZGE3NjAyNDdlYmU5NGM2MGE2YmY4MWFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=2",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "uel-2014-segunda-fase-historia--2",
+      "examSourceKey": "uel-2014-segunda-fase-historia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Observe a gravura de 1791 relativa ao papa na questão 2. Explique o contexto revolucionário e identifique o posicionamento do autor perante a Igreja Católica."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Revolução Francesa e caricatura anticlerical Observe a gravura de 1791 relativa ao papa na questão 2. Explique o contexto revolucionário e identifique o posicionamento do autor perante a Igreja Católica.",
+      "answer": "A crise fiscal e os privilégios do clero e da nobreza alimentaram a contestação do Antigo Regime em meio a dificuldades de abastecimento e à circulação de ideias iluministas. A reorganização da Igreja pela Revolução e a oposição papal aprofundaram o conflito. A representação satírica dessacraliza a autoridade do papa e expressa uma perspectiva anticlerical, não um relato neutro sobre todos os católicos franceses.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjgzMTIzMmNmOGY2Yzc3MmY3ZGY5MTgyYWZlNDk5Njc1NmY5MjY4ZTMzZGE3NjAyNDdlYmU5NGM2MGE2YmY4MWFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 3,
+      "metadata": {
+        "topic": "Revolução Francesa e caricatura anticlerical",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2014,
+        "sourcePage": 3,
+        "answerSourcePage": 4,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/146/Fase/2/Atividade/8096",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjgzMTIzMmNmOGY2Yzc3MmY3ZGY5MTgyYWZlNDk5Njc1NmY5MjY4ZTMzZGE3NjAyNDdlYmU5NGM2MGE2YmY4MWFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=4",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Revolução Francesa e caricatura anticlerical",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A crise fiscal e os privilégios do clero e da nobreza alimentaram a contestação do Antigo Regime em meio a dificuldades de abastecimento e à circulação de ideias iluministas. A reorganização da Igreja pela Revolução e a oposição papal aprofundaram o conflito. A representação satírica dessacraliza a autoridade do papa e expressa uma perspectiva anticlerical, não um relato neutro sobre todos os católicos franceses."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjgzMTIzMmNmOGY2Yzc3MmY3ZGY5MTgyYWZlNDk5Njc1NmY5MjY4ZTMzZGE3NjAyNDdlYmU5NGM2MGE2YmY4MWFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=4",
+        "sourcePage": 4
+      }
+    },
+    {
+      "sourceKey": "uel-2014-segunda-fase-historia--3",
+      "examSourceKey": "uel-2014-segunda-fase-historia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Examine o registro fotográfico de mobilização estudantil nos anos 1960 que acompanha a questão."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Escolha um elemento da foto e explique seu significado político."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Discuta um exemplo brasileiro de contestação estudantil."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Movimentos estudantis e liberdade de expressão Examine o registro fotográfico de mobilização estudantil nos anos 1960 que acompanha a questão. Escolha um elemento da foto e explique seu significado político. Discuta um exemplo brasileiro de contestação estudantil.",
+      "answer": "O cartaz que reivindica liberdade de expressão insere a vida universitária na disputa por direitos civis. A passeata mostra a passagem de uma opinião individual à ação pública organizada. Em 1968, a morte do estudante Edson Luís em uma ação policial no Rio de Janeiro estimulou manifestações contra a ditadura. Na Passeata dos Cem Mil, estudantes se uniram a artistas, familiares e outros grupos para denunciar repressão e defender liberdades.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjgzMTIzMmNmOGY2Yzc3MmY3ZGY5MTgyYWZlNDk5Njc1NmY5MjY4ZTMzZGE3NjAyNDdlYmU5NGM2MGE2YmY4MWFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 5,
+      "metadata": {
+        "topic": "Movimentos estudantis e liberdade de expressão",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2014,
+        "sourcePage": 5,
+        "answerSourcePage": 6,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/146/Fase/2/Atividade/8096",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjgzMTIzMmNmOGY2Yzc3MmY3ZGY5MTgyYWZlNDk5Njc1NmY5MjY4ZTMzZGE3NjAyNDdlYmU5NGM2MGE2YmY4MWFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=6",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Movimentos estudantis e liberdade de expressão",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O cartaz que reivindica liberdade de expressão insere a vida universitária na disputa por direitos civis. A passeata mostra a passagem de uma opinião individual à ação pública organizada."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Em 1968, a morte do estudante Edson Luís em uma ação policial no Rio de Janeiro estimulou manifestações contra a ditadura. Na Passeata dos Cem Mil, estudantes se uniram a artistas, familiares e outros grupos para denunciar repressão e defender liberdades."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjgzMTIzMmNmOGY2Yzc3MmY3ZGY5MTgyYWZlNDk5Njc1NmY5MjY4ZTMzZGE3NjAyNDdlYmU5NGM2MGE2YmY4MWFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=6",
+        "sourcePage": 6
+      }
+    },
+    {
+      "sourceKey": "uel-2014-segunda-fase-historia--4",
+      "examSourceKey": "uel-2014-segunda-fase-historia",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Com base no texto de Laura de Mello e Souza, examine a expansão portuguesa e os sentidos posteriores de Brasil e brasileiros."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Apresente e explique dois fatores do pioneirismo marítimo português."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Por que, no momento da chegada dos portugueses, não existia o Brasil como nação de brasileiros?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Navegações e identidade histórica Com base no texto de Laura de Mello e Souza, examine a expansão portuguesa e os sentidos posteriores de Brasil e brasileiros. Apresente e explique dois fatores do pioneirismo marítimo português. Por que, no momento da chegada dos portugueses, não existia o Brasil como nação de brasileiros?",
+      "answer": "A monarquia relativamente centralizada podia reunir recursos para viagens sucessivas. A posição atlântica, as redes mercantis e a experiência acumulada em cartografia e navegação favoreceram o empreendimento. Havia território e numerosas sociedades indígenas com histórias e nomes próprios, mas não um Estado nacional brasileiro nem uma identidade nacional comum. Projetar as categorias de hoje sobre 1500 apagaria essas diferenças e o longo processo de colonização e independência.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjgzMTIzMmNmOGY2Yzc3MmY3ZGY5MTgyYWZlNDk5Njc1NmY5MjY4ZTMzZGE3NjAyNDdlYmU5NGM2MGE2YmY4MWFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 7,
+      "metadata": {
+        "topic": "Navegações e identidade histórica",
+        "originalNumber": 4,
+        "institution": "UEL",
+        "edition": 2014,
+        "sourcePage": 7,
+        "answerSourcePage": 8,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/146/Fase/2/Atividade/8096",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjgzMTIzMmNmOGY2Yzc3MmY3ZGY5MTgyYWZlNDk5Njc1NmY5MjY4ZTMzZGE3NjAyNDdlYmU5NGM2MGE2YmY4MWFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=8",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Navegações e identidade histórica",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A monarquia relativamente centralizada podia reunir recursos para viagens sucessivas. A posição atlântica, as redes mercantis e a experiência acumulada em cartografia e navegação favoreceram o empreendimento."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Havia território e numerosas sociedades indígenas com histórias e nomes próprios, mas não um Estado nacional brasileiro nem uma identidade nacional comum. Projetar as categorias de hoje sobre 1500 apagaria essas diferenças e o longo processo de colonização e independência."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjgzMTIzMmNmOGY2Yzc3MmY3ZGY5MTgyYWZlNDk5Njc1NmY5MjY4ZTMzZGE3NjAyNDdlYmU5NGM2MGE2YmY4MWFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=8",
+        "sourcePage": 8
+      }
+    }
+  ]
+}

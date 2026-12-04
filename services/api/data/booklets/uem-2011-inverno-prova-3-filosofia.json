@@ -1,0 +1,143 @@
+{
+  "exam": {
+    "sourceKey": "uem-2011-inverno-prova-3-filosofia",
+    "institutionSlug": "uem",
+    "year": 2011,
+    "phase": "Prova 3",
+    "booklet": "Inverno · Prova 3 - Filosofia · Gabarito 1",
+    "title": "Vestibular de Inverno 2011 · Prova 3 - Filosofia · Gabarito 1",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uem.br/anteriores/2011-I/uemI2011p3g1Filosofia.pdf",
+    "answerUrl": "https://www.vestibular.uem.br/anteriores/2011-I/gabaritop3.html",
+    "questionCount": 1,
+    "metadata": {
+      "totalOriginal": 20,
+      "originalQuestionCount": 20,
+      "originalFormat": "Somatória",
+      "officialKeyVersion": "Gabarito Definitivo Histórico",
+      "sourceIndexUrl": "https://cvu.uem.br/provas-gabaritos.html",
+      "sourceSha256": "e7035b775fff4595421c2ea7b71a647172d0549fda2bfb626697e20409974c54",
+      "includedNumbers": [
+        9
+      ]
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uem-2011-inverno-prova-3-filosofia--9",
+      "examSourceKey": "uem-2011-inverno-prova-3-filosofia",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.uem.br/anteriores/2011-I/uemI2011p3g1Filosofia.pdf",
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "A Filosofia existe há mais de 26 séculos. Nessa história tão longa e de períodos diferentes, surgiram temas, disciplinas e campos de investigação específicos. Sobre os diversos campos de atuação da Filosofia, assinale o que for correto. Chama-se metafísica o conhecimento das causas e primeiros princípios de toda a realidade, de todos os seres. A epistemologia (do grego episteme, “ciência”) estuda as relações de poder existentes entre as esferas pública e privada. Por essa razão, o debate epistemológico vale-se da psicologia social do imaginário, que lhe confere um estatuto intermediário entre a ciência e a filosofia. A filosofia da história tem por objeto a exegese dos mitos, sua participação no divino, o discurso dos trágicos e a história das narrativas que deram origem ao mundo. Chama-se filosofia analítica a corrente filosófica que se interessa pelas regras e modos de funcionamento da linguagem. Seu início é atribuído a Ludwig Wittgenstein. Chama-se estética o debate filosófico em torno da moralidade das obras de arte e da eticidade do artista. Para o campo da estética, recorre-se à filosofia moral e à ética, sem as quais ela perde a especificidade e o rigor metodológico.",
+      "metadata": {
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "parts": [],
+        "why": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A investigação das causas e princípios mais gerais do que existe é associada à metafísica (01). A análise da linguagem, de seus usos e das regras lógicas é uma das vertentes ligadas a Wittgenstein e à filosofia analítica (08)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A epistemologia examina o conhecimento e sua justificação, não é definida pelo estudo das relações de poder (02). A filosofia da história não se reduz à exegese de mitos de origem (04), e a estética não se define pelo critério moral ou pelo rigor metodológico de uma obra (16)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A soma das proposições indicadas na grade definitiva é 01 + 08 = 09."
+          }
+        ],
+        "sourceProvider": "CVU/UEM · Gabarito Definitivo Histórico",
+        "sourceUrl": "https://www.vestibular.uem.br/anteriores/2011-I/gabaritop3.html",
+        "sourcePage": 1
+      },
+      "context": null,
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "question",
+          "text": "A Filosofia existe há mais de 26 séculos. Nessa história tão longa e de períodos diferentes, surgiram temas, disciplinas e campos de investigação específicos. Sobre os diversos campos de atuação da Filosofia, assinale o que for correto."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Chama-se metafísica o conhecimento das causas e primeiros princípios de toda a realidade, de todos os seres."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A epistemologia (do grego episteme, “ciência”) estuda as relações de poder existentes entre as esferas pública e privada. Por essa razão, o debate epistemológico vale-se da psicologia social do imaginário, que lhe confere um estatuto intermediário entre a ciência e a filosofia."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A filosofia da história tem por objeto a exegese dos mitos, sua participação no divino, o discurso dos trágicos e a história das narrativas que deram origem ao mundo."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Chama-se filosofia analítica a corrente filosófica que se interessa pelas regras e modos de funcionamento da linguagem. Seu início é atribuído a Ludwig Wittgenstein."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Chama-se estética o debate filosófico em torno da moralidade das obras de arte e da eticidade do artista. Para o campo da estética, recorre-se à filosofia moral e à ética, sem as quais ela perde a especificidade e o rigor metodológico."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [],
+      "answer": "09 (01 + 08)."
+    }
+  ]
+}

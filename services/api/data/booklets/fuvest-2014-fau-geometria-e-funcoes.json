@@ -1,0 +1,185 @@
+{
+  "exam": {
+    "sourceKey": "fuvest-2014-fau-geometria-e-funcoes",
+    "institutionSlug": "fuvest",
+    "year": 2014,
+    "phase": "Habilidades específicas",
+    "booklet": "FAU · Geometria e funções",
+    "title": "Fuvest · 2014 · FAU · Geometria e funções",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.fau.usp.br/wp-content/uploads/2021/02/Geometria_2014.pdf",
+    "answerUrl": null,
+    "questionCount": 2,
+    "metadata": {
+      "sourceIndexUrl": "https://www.fau.usp.br/ensino/graduacao/apoio-ao-aluno/secretaria-cg/",
+      "sourceSha256": "d5697cabc9cfbd992dd137e9676eb44b81fbe27a016dd26d6bcd2ce9bd965f05",
+      "originalQuestionCount": 2,
+      "includedNumbers": [1, 2],
+      "pendingNumbers": [],
+      "coverage": "Caderno de geometria da FAU/USP completo, com as 2 questões e as respectivas partes do exame de ingresso.",
+      "totalOriginal": 2
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "fuvest-2014-fau-geometria-e-funcoes--1",
+      "examSourceKey": "fuvest-2014-fau-geometria-e-funcoes",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Reproduza na escala 3:1 os contornos do detalhe do mural de Burle Marx no Hospital Souza Aguiar mostrado na fotografia. Preserve as proporções, omita a textura das pedras e indique centros e pontos de tangência entre retas e arcos e entre dois arcos. Conserve o traçado auxiliar."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A figura ou a folha de respostas integra a questão. Consulte o original da FAU/USP."
+        },
+        {
+          "type": "source",
+          "provider": "FAU/USP",
+          "text": "Fotografia do mural e enunciado, página 2.",
+          "url": "https://www.fau.usp.br/wp-content/uploads/2021/02/Geometria_2014.pdf#page=2"
+        }
+      ],
+      "searchText": "Contornos e concordâncias no mural de Burle Marx Reproduza na escala 3:1 os contornos do detalhe do mural de Burle Marx no Hospital Souza Aguiar mostrado na fotografia. Preserve as proporções, omita a textura das pedras e indique centros e pontos de tangência entre retas e arcos e entre dois arcos. Conserve o traçado auxiliar.",
+      "answer": null,
+      "sourceUrl": "https://www.fau.usp.br/wp-content/uploads/2021/02/Geometria_2014.pdf",
+      "page": 2,
+      "metadata": {
+        "originalNumber": 1,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.fau.usp.br/ensino/graduacao/apoio-ao-aluno/secretaria-cg/",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "wording": "Enunciado adaptado a partir da prova da FAU/USP.",
+        "sourceMaterialRequired": true,
+        "sourcePages": [2],
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["leitura de evidência visual"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Contornos e concordâncias no mural de Burle Marx",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Tome a fotografia como matriz. Trace um retângulo de enquadramento e eixos pelos alinhamentos horizontais e verticais. Transfira para o papel as posições das extremidades, mudanças de direção e limites das manchas, multiplicando todas as distâncias pela mesma razão três. Isso mantém os pequenos retângulos e a faixa ondulada em posição relativa correta."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No contorno ondulado, construa cada centro pelas mediatrizes de duas cordas do mesmo arco. No encontro com um segmento, a perpendicular do centro à reta indica o ponto de tangência. Entre dois arcos concordantes o ponto de contato fica na reta dos centros. Aplique a construção às duas bordas da faixa, verificando a continuidade da tangente."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Finalize com os contornos ampliados, preserve as linhas de construção mais leves e identifique centros e contatos. A textura do revestimento não integra o desenho pedido."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "fuvest-2014-fau-geometria-e-funcoes--2",
+      "examSourceKey": "fuvest-2014-fau-geometria-e-funcoes",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Represente em perspectiva o paralelepípedo 0≤x≤4, 0≤y≤6, 0≤z≤4. Determine e desenhe a interseção com o plano pelos pontos P=(0,0,6), Q=(6,0,0) e R=(0,8,0). Deixe visíveis as linhas auxiliares; a prova sugere eixos a 120°."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Seção hexagonal de um paralelepípedo Represente em perspectiva o paralelepípedo 0≤x≤4, 0≤y≤6, 0≤z≤4. Determine e desenhe a interseção com o plano pelos pontos P=(0,0,6), Q=(6,0,0) e R=(0,8,0). Deixe visíveis as linhas auxiliares; a prova sugere eixos a 120°.",
+      "answer": null,
+      "sourceUrl": "https://www.fau.usp.br/wp-content/uploads/2021/02/Geometria_2014.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 2,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.fau.usp.br/ensino/graduacao/apoio-ao-aluno/secretaria-cg/",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "wording": "Enunciado adaptado a partir da prova da FAU/USP.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Seção hexagonal de um paralelepípedo",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Pelos interceptos, o plano satisfaz x/6+y/8+z/6=1, ou 4x+3y+4z=24. Em cada face do bloco, fixe uma coordenada no valor de sua fronteira e conserve só as interseções que caem nos segmentos das arestas."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A seção é o hexágono com vértices, em ordem, (2,0,4), (4,0,2), (4,8/3,0), (3/2,6,0), (0,6,3/2) e (0,8/3,4). Cada par consecutivo pertence a uma face comum; feche o desenho pelo segmento na face superior."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para conferir o traçado, os seis pontos satisfazem a equação do plano e os limites do sólido. P, Q e R ajudam a construir as retas das faces, mas nenhum dos três é vértice da seção."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

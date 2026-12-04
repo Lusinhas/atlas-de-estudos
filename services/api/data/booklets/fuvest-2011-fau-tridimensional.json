@@ -1,0 +1,93 @@
+{
+  "exam": {
+    "sourceKey": "fuvest-2011-fau-tridimensional",
+    "institutionSlug": "fuvest",
+    "year": 2011,
+    "phase": "Habilidades específicas",
+    "booklet": "FAU · Tridimensional",
+    "title": "Fuvest · 2011 · FAU · Tridimensional",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.fau.usp.br/wp-content/uploads/2021/02/Tridimensional_2011.pdf",
+    "answerUrl": null,
+    "questionCount": 1,
+    "metadata": {
+      "sourceIndexUrl": "https://www.fau.usp.br/ensino/graduacao/apoio-ao-aluno/secretaria-cg/",
+      "wholeOnly": false,
+      "totalOriginal": 1,
+      "coverage": "Todas as propostas deste documento específico. As opções de escolha e a numeração impressa estão indicadas em cada atividade.",
+      "pageCount": 2,
+      "questionCount": 1
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "fuvest-2011-fau-tridimensional--1",
+      "examSourceKey": "fuvest-2011-fau-tridimensional",
+      "number": 1,
+      "code": "Única",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Construa uma forma volumétrica com todos os materiais do kit, ainda que use apenas parte de cada um. Apoie a montagem sobre a base preta indicada. Nas duas folhas de resposta, represente a composição em grafite com os desenhos necessários, incluindo no mínimo duas perspectivas."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, páginas 1–2."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Compor e representar relações volumétricas Construa uma forma volumétrica com todos os materiais do kit, ainda que use apenas parte de cada um. Apoie a montagem sobre a base preta indicada. Nas duas folhas de resposta, represente a composição em grafite com os desenhos necessários, incluindo no mínimo duas perspectivas.",
+      "answer": null,
+      "sourceUrl": "https://www.fau.usp.br/wp-content/uploads/2021/02/Tridimensional_2011.pdf",
+      "page": 1,
+      "metadata": {
+        "sourceIndexUrl": "https://www.fau.usp.br/ensino/graduacao/apoio-ao-aluno/secretaria-cg/",
+        "originalLabel": "Única",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "1–2",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["argumentação em perspectivas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Compor e representar relações volumétricas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Faça um conjunto com uma parte vertical dominante e outra que se projete lateralmente, deixando entre ambas um vazio visível. Use as diferenças de rigidez e superfície dos materiais para resolver a ligação e o equilíbrio. Uma perspectiva de frente pode destacar o vazio. Outra, mais lateral e elevada, deve revelar de que modo a parte projetada se sustenta. Repita as proporções nas duas e elimine dos desenhos as marcas acidentais de cola ou fita."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

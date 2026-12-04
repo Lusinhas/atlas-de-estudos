@@ -1,0 +1,536 @@
+{
+  "exam": {
+    "sourceKey": "ufpr-2022-fase-unica-alemao",
+    "institutionSlug": "ufpr",
+    "year": 2022,
+    "phase": "Fase única",
+    "booklet": "Conhecimentos gerais · Alemão",
+    "title": "UFPR · 2022 · Conhecimentos gerais · Alemão",
+    "kind": "vestibular",
+    "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+    "answerUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+    "questionCount": 4,
+    "metadata": {
+      "language": "alemao",
+      "totalOriginal": 60,
+      "originalQuestionCount": 60,
+      "includedNumbers": [1, 2, 3, 4],
+      "questionCount": 4,
+      "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2022",
+      "relatedExamSourceKey": "ufpr-2022-fase-unica-ingles",
+      "alternativeTo": "ingles",
+      "sectionSize": 4,
+      "nativeCoverage": "4 posições próprias das 60 questões objetivas."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "ufpr-2022-fase-unica-alemao--1",
+      "examSourceKey": "ufpr-2022-fase-unica-alemao",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "alemao",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Der Text auf Seite 3 stellt einen Roman von T. C. Boyle vor. Welches Thema steht im Mittelpunkt?"
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "O texto-base e a marcação original estão no caderno do NC/UFPR, página 3."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Eine Anleitung zum Sprachunterricht für Tiere."
+            }
+          ],
+          "position": 0
+        },
+        {
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Die Kleidung von Haustieren vor fünfzig Jahren."
+            }
+          ],
+          "position": 1
+        },
+        {
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Tierarten, die in den Siebzigern ausgestorben sind."
+            }
+          ],
+          "position": 2
+        },
+        {
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Ein Buch über Tiere und Sprache."
+            }
+          ],
+          "position": 3
+        },
+        {
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Die Tierliebe eines amerikanischen Autors als biografisches Thema."
+            }
+          ],
+          "position": 4
+        }
+      ],
+      "answer": "D",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 1,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2022",
+        "answerSourcePage": 3,
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+        "wording": "Adaptação autoral conferida contra o caderno de conhecimentos gerais do NC/UFPR.",
+        "language": "alemao",
+        "sourceTextRequired": true,
+        "sourceTextPage": "3",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Der Text auf Seite 3 stellt einen Roman von T. C. Boyle vor. Welches Thema steht im Mittelpunkt?",
+      "solution": {
+        "title": "Resolução do Atlas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A presença de pesquisadores e de um chimpanzé explica o assunto do romance. O texto apresenta uma obra de ficção que explora a relação entre linguagem humana e comunicação animal. Não oferece um manual de treinamento nem uma biografia do escritor."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "NC/UFPR · prova e gabarito",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "ufpr-2022-fase-unica-alemao--2",
+      "examSourceKey": "ufpr-2022-fase-unica-alemao",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "alemao",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Was erfährt man in der Buchvorstellung über die Hauptfigur Sam?"
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "O texto-base e a marcação original estão no caderno do NC/UFPR, página 3."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Sie lebt heute in einem Tierheim."
+            }
+          ],
+          "position": 0
+        },
+        {
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Es handelt sich um ein Tier mit eigenem Namen."
+            }
+          ],
+          "position": 1
+        },
+        {
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Studierende befragen sie als Versuchsperson."
+            }
+          ],
+          "position": 2
+        },
+        {
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Sie lehnt Fleisch und alkoholische Getränke ab."
+            }
+          ],
+          "position": 3
+        },
+        {
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Auf Deutsch kann sie sich am besten ausdrücken."
+            }
+          ],
+          "position": 4
+        }
+      ],
+      "answer": "B",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 2,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2022",
+        "answerSourcePage": 3,
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+        "wording": "Adaptação autoral conferida contra o caderno de conhecimentos gerais do NC/UFPR.",
+        "language": "alemao",
+        "sourceTextRequired": true,
+        "sourceTextPage": "3",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Was erfährt man in der Buchvorstellung über die Hauptfigur Sam?",
+      "solution": {
+        "title": "Resolução do Atlas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Hauptfigur significa personagem principal. O trecho identifica Sam como chimpanzé e relata sua convivência com Guy e os estudantes. Os hábitos e a habilidade mencionados pelo texto não correspondem aos que lhe atribuem os demais distratores."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "NC/UFPR · prova e gabarito",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "ufpr-2022-fase-unica-alemao--3",
+      "examSourceKey": "ufpr-2022-fase-unica-alemao",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "alemao",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Welche Konjunktion passt in die Lücke der dritten Zeile, wenn der zweite Satz die vorherige Aussage einschränkt? Consulte o contexto na página 3."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "O texto-base e a marcação original estão no caderno do NC/UFPR, página 3."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "falls"
+            }
+          ],
+          "position": 0
+        },
+        {
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "oder"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "aber"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "mehr"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "somit"
+            }
+          ],
+          "position": 4
+        }
+      ],
+      "answer": "C",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 3,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2022",
+        "answerSourcePage": 3,
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+        "wording": "Adaptação autoral conferida contra o caderno de conhecimentos gerais do NC/UFPR.",
+        "language": "alemao",
+        "sourceTextRequired": true,
+        "sourceTextPage": "3",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Welche Konjunktion passt in die Lücke der dritten Zeile, wenn der zweite Satz die vorherige Aussage einschränkt? Consulte o contexto na página 3.",
+      "solution": {
+        "title": "Resolução do Atlas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A relação é adversativa. Aber equivale a mas e introduz a ressalva. Falls indicaria condição, oder introduziria alternativa e somit apresentaria consequência. Mehr não desempenha a função de conjunção adversativa."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "NC/UFPR · prova e gabarito",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "ufpr-2022-fase-unica-alemao--4",
+      "examSourceKey": "ufpr-2022-fase-unica-alemao",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "alemao",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Auf wen verweist das Dativpronomen „ihnen“ in Zeile 5 des Textes über die Forschung mit Schimpansen?"
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "O texto-base e a marcação original estão no caderno do NC/UFPR, página 3."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Auf die jungen Tiere."
+            }
+          ],
+          "position": 0
+        },
+        {
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Auf die amerikanischen Forscher."
+            }
+          ],
+          "position": 1
+        },
+        {
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Auf die Latzhosen."
+            }
+          ],
+          "position": 2
+        },
+        {
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Auf die Gebärden."
+            }
+          ],
+          "position": 3
+        },
+        {
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Auf die eigenen Kinder."
+            }
+          ],
+          "position": 4
+        }
+      ],
+      "answer": "A",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 4,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2022",
+        "answerSourcePage": 3,
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+        "wording": "Adaptação autoral conferida contra o caderno de conhecimentos gerais do NC/UFPR.",
+        "language": "alemao",
+        "sourceTextRequired": true,
+        "sourceTextPage": "3",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Auf wen verweist das Dativpronomen „ihnen“ in Zeile 5 des Textes über die Forschung mit Schimpansen?",
+      "solution": {
+        "title": "Resolução do Atlas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Ihnen é um pronome de dativo plural. O antecedente compatível é o grupo de animais jovens aos quais se dirigem os cuidados ou ensinamentos. Verificar quem recebe a ação distingue esse referente dos pesquisadores que a executam."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "NC/UFPR · prova e gabarito",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+        "sourcePage": 3
+      }
+    }
+  ]
+}

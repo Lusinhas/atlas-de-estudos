@@ -1,0 +1,933 @@
+{
+  "exam": {
+    "sourceKey": "ufpr-2027-fase-unica-italiano",
+    "institutionSlug": "ufpr",
+    "year": 2027,
+    "phase": "Fase única",
+    "booklet": "Conhecimentos gerais · Italiano",
+    "title": "UFPR · 2027 · Conhecimentos gerais · Italiano",
+    "kind": "vestibular",
+    "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+    "answerUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+    "questionCount": 7,
+    "metadata": {
+      "language": "italiano",
+      "totalOriginal": 80,
+      "originalQuestionCount": 80,
+      "includedNumbers": [74, 75, 76, 77, 78, 79, 80],
+      "questionCount": 7,
+      "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2027",
+      "languageRange": [74, 80],
+      "sectionSize": 7,
+      "nativeCoverage": "Modelo geral público. Questões 1–73 comuns, 74–80 em Italiano.",
+      "relatedExamSourceKey": "ufpr-2027-fase-unica-ingles",
+      "alternativeTo": "ingles"
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "ufpr-2027-fase-unica-italiano--74",
+      "examSourceKey": "ufpr-2027-fase-unica-italiano",
+      "number": 74,
+      "code": "74",
+      "subjectSlug": "italiano",
+      "kind": "objetiva",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+      "page": 25,
+      "searchText": "Il percorso di Samantha Cristoforetti Quale sintesi della biografia di Cristoforetti è sostenuta dal testo?",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quale sintesi della biografia di Cristoforetti è sostenuta dal testo?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Samantha Cristoforetti ha studiato all’estero e si è laureata in ingegneria meccanica e in scienze aeronautiche. È stata pilota prima di partecipare alle missioni spaziali. In seguito si è dedicata anche alla divulgazione scientifica."
+        },
+        {
+          "type": "source",
+          "text": "Biografieonline, perfil de Samantha Cristoforetti. Excerto integral no caderno geral da UFPR 2027, página 25.",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf#page=25",
+          "page": 25,
+          "provider": "Núcleo de Concursos da UFPR"
+        }
+      ],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Le due lauree precedono lo scambio internazionale."
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Il percorso comprende studi, attività di pilota ed esperienza nello spazio."
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "La divulgazione e l’incarico Unicef precedono la carriera di astronauta."
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Il comando della stazione spaziale è conseguenza diretta della Sciabola d’onore."
+            }
+          ]
+        }
+      ],
+      "answer": "B",
+      "metadata": {
+        "institution": "UFPR",
+        "edition": 2027,
+        "topic": "Il percorso di Samantha Cristoforetti",
+        "originalNumber": 74,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2027",
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+        "sourcePage": 25,
+        "sourceSupportPages": [25],
+        "answerSourcePage": 25,
+        "wording": "Questão adaptada com alternativas na ordem do modelo público geral.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Il percorso di Samantha Cristoforetti",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O texto articula formação universitária, aviação e missões espaciais. A biografia não atribui o comando da estação a uma única condecoração."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+        "sourcePage": 25
+      }
+    },
+    {
+      "sourceKey": "ufpr-2027-fase-unica-italiano--75",
+      "examSourceKey": "ufpr-2027-fase-unica-italiano",
+      "number": 75,
+      "code": "75",
+      "subjectSlug": "italiano",
+      "kind": "objetiva",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+      "page": 25,
+      "searchText": "Valore dei connettivi Quale osservazione linguistica è corretta nel ritratto dell’astronauta?",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quale osservazione linguistica è corretta nel ritratto dell’astronauta?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Samantha Cristoforetti ha studiato all’estero e si è laureata in ingegneria meccanica e in scienze aeronautiche. È stata pilota prima di partecipare alle missioni spaziali. In seguito si è dedicata anche alla divulgazione scientifica."
+        },
+        {
+          "type": "source",
+          "text": "Biografieonline, perfil de Samantha Cristoforetti. Excerto integral no caderno geral da UFPR 2027, página 25.",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf#page=25",
+          "page": 25,
+          "provider": "Núcleo de Concursos da UFPR"
+        }
+      ],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Le nella frase sulla Barbie rinvia alle bambine."
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Inoltre aggiunge un altro dato sulla formazione di Samantha."
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "La nel superlativo indica una quantità."
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Dove indica il momento della laurea."
+            }
+          ]
+        }
+      ],
+      "answer": "B",
+      "metadata": {
+        "institution": "UFPR",
+        "edition": 2027,
+        "topic": "Valore dei connettivi",
+        "originalNumber": 75,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2027",
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+        "sourcePage": 25,
+        "sourceSupportPages": [25],
+        "answerSourcePage": 25,
+        "wording": "Questão adaptada com alternativas na ordem do modelo público geral.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Valore dei connettivi",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Inoltre equivale a além disso e acrescenta informação. Dove remete a lugar, e le, no contexto do presente da Mattel, retoma a astronauta."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+        "sourcePage": 25
+      }
+    },
+    {
+      "sourceKey": "ufpr-2027-fase-unica-italiano--76",
+      "examSourceKey": "ufpr-2027-fase-unica-italiano",
+      "number": 76,
+      "code": "76",
+      "subjectSlug": "italiano",
+      "kind": "objetiva",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+      "page": 26,
+      "searchText": "Una parola nel titolo Nel titolo sul rapporto tra amici online e felicità, quale espressione mantiene il valore di anzi?",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Nel titolo sul rapporto tra amici online e felicità, quale espressione mantiene il valore di anzi?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Un questionario ha coinvolto più di 1.500 persone tra i trenta e i settant’anni e ha preso in esame dieci piattaforme. Lo studio distingue le conoscenze fatte solo online dai rapporti che esistono anche di persona. I risultati descrivono associazioni e non permettono di stabilire da soli un rapporto di causa ed effetto."
+        },
+        {
+          "type": "source",
+          "text": "Chiara Guzzonato, Focus, artigo sobre amizades nas redes sociais. Excerto integral no caderno geral da UFPR 2027, página 25.",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf#page=25",
+          "page": 25,
+          "provider": "Núcleo de Concursos da UFPR"
+        },
+        {
+          "type": "source",
+          "text": "UFPR 2027, modelo geral e gabarito definitivo, página 26.",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf#page=26",
+          "page": 26,
+          "provider": "Núcleo de Concursos da UFPR"
+        }
+      ],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Dunque."
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "In aggiunta."
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Difatti."
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Al contrario."
+            }
+          ]
+        }
+      ],
+      "answer": "D",
+      "metadata": {
+        "institution": "UFPR",
+        "edition": 2027,
+        "topic": "Una parola nel titolo",
+        "originalNumber": 76,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2027",
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+        "sourcePage": 26,
+        "sourceSupportPages": [25, 26],
+        "answerSourcePage": 26,
+        "wording": "Questão adaptada com alternativas na ordem do modelo público geral.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Una parola nel titolo",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Anzi reforça ou corrige o que veio antes, sugerindo aqui que o efeito pode seguir a direção contrária à esperada."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+        "sourcePage": 26
+      }
+    },
+    {
+      "sourceKey": "ufpr-2027-fase-unica-italiano--77",
+      "examSourceKey": "ufpr-2027-fase-unica-italiano",
+      "number": 77,
+      "code": "77",
+      "subjectSlug": "italiano",
+      "kind": "objetiva",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+      "page": 26,
+      "searchText": "Metodo dello studio sui social Quali dati metodologici sono confermati? 1. Oltre 1.500 persone tra 30 e 70 anni. 2. Uso di questionari. 3. Confronto tra statunitensi e campioni di altri paesi. 4. Dieci piattaforme considerate.",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quali dati metodologici sono confermati? 1. Oltre 1.500 persone tra 30 e 70 anni. 2. Uso di questionari. 3. Confronto tra statunitensi e campioni di altri paesi. 4. Dieci piattaforme considerate."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Un questionario ha coinvolto più di 1.500 persone tra i trenta e i settant’anni e ha preso in esame dieci piattaforme. Lo studio distingue le conoscenze fatte solo online dai rapporti che esistono anche di persona. I risultati descrivono associazioni e non permettono di stabilire da soli un rapporto di causa ed effetto."
+        },
+        {
+          "type": "source",
+          "text": "Chiara Guzzonato, Focus, artigo sobre amizades nas redes sociais. Excerto integral no caderno geral da UFPR 2027, página 25.",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf#page=25",
+          "page": 25,
+          "provider": "Núcleo de Concursos da UFPR"
+        },
+        {
+          "type": "source",
+          "text": "UFPR 2027, modelo geral e gabarito definitivo, página 26.",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf#page=26",
+          "page": 26,
+          "provider": "Núcleo de Concursos da UFPR"
+        }
+      ],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1 e 3."
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2 e 3."
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1, 2 e 4."
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1, 2, 3 e 4."
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "metadata": {
+        "institution": "UFPR",
+        "edition": 2027,
+        "topic": "Metodo dello studio sui social",
+        "originalNumber": 77,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2027",
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+        "sourcePage": 26,
+        "sourceSupportPages": [25, 26],
+        "answerSourcePage": 26,
+        "wording": "Questão adaptada com alternativas na ordem do modelo público geral.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Metodo dello studio sui social",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O desenho da pesquisa especifica amostra, questionários e plataformas. O texto não informa comparação internacional de participantes."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+        "sourcePage": 26
+      }
+    },
+    {
+      "sourceKey": "ufpr-2027-fase-unica-italiano--78",
+      "examSourceKey": "ufpr-2027-fase-unica-italiano",
+      "number": 78,
+      "code": "78",
+      "subjectSlug": "italiano",
+      "kind": "objetiva",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+      "page": 26,
+      "searchText": "Contatti sociali e solitudine Quale interpretazione è coerente con i risultati riportati?",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quale interpretazione è coerente con i risultati riportati?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Un questionario ha coinvolto più di 1.500 persone tra i trenta e i settant’anni e ha preso in esame dieci piattaforme. Lo studio distingue le conoscenze fatte solo online dai rapporti che esistono anche di persona. I risultati descrivono associazioni e non permettono di stabilire da soli un rapporto di causa ed effetto."
+        },
+        {
+          "type": "source",
+          "text": "Chiara Guzzonato, Focus, artigo sobre amizades nas redes sociais. Excerto integral no caderno geral da UFPR 2027, página 25.",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf#page=25",
+          "page": 25,
+          "provider": "Núcleo de Concursos da UFPR"
+        },
+        {
+          "type": "source",
+          "text": "UFPR 2027, modelo geral e gabarito definitivo, página 26.",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf#page=26",
+          "page": 26,
+          "provider": "Núcleo de Concursos da UFPR"
+        }
+      ],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I contatti online con persone già incontrate dal vivo non mostrano associazione con la solitudine."
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "La solitudine spinge necessariamente a fare amicizie online per superarla."
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Le amicizie nate in rete riducono nel tempo la solitudine di tutti."
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Pubblicare immagini migliora la percezione della propria vita sociale."
+            }
+          ]
+        }
+      ],
+      "answer": "A",
+      "metadata": {
+        "institution": "UFPR",
+        "edition": 2027,
+        "topic": "Contatti sociali e solitudine",
+        "originalNumber": 78,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2027",
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+        "sourcePage": 26,
+        "sourceSupportPages": [25, 26],
+        "answerSourcePage": 26,
+        "wording": "Questão adaptada com alternativas na ordem do modelo público geral.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Contatti sociali e solitudine",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O resultado distingue vínculos conforme a origem do contato. Uma associação observada por questionário não estabelece causa e efeito."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+        "sourcePage": 26
+      }
+    },
+    {
+      "sourceKey": "ufpr-2027-fase-unica-italiano--79",
+      "examSourceKey": "ufpr-2027-fase-unica-italiano",
+      "number": 79,
+      "code": "79",
+      "subjectSlug": "italiano",
+      "kind": "objetiva",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+      "page": 26,
+      "searchText": "Tempo medico e tecnologia Quale obiettivo assegnano gli autori all’IA nella sanità?",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quale obiettivo assegnano gli autori all’IA nella sanità?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Nel lavoro sanitario, ridurre gli adempimenti può lasciare ai professionisti più tempo per ascoltare i pazienti. Gli autori osservano che gli strumenti digitali richiedono anche formazione e cambiamenti nell’organizzazione del lavoro."
+        },
+        {
+          "type": "source",
+          "text": "Artigo sobre inteligência artificial e tempo de cuidado em saúde, citado pela UFPR. Excerto integral no caderno geral da UFPR 2027, página 26.",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf#page=26",
+          "page": 26,
+          "provider": "Núcleo de Concursos da UFPR"
+        }
+      ],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Aumentare la velocità come fine principale."
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Accentrare tutti i dati per risparmiare."
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Liberare tempo dalla burocrazia per la relazione di cura."
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Eliminare da sola gli ostacoli geografici alle cure."
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "metadata": {
+        "institution": "UFPR",
+        "edition": 2027,
+        "topic": "Tempo medico e tecnologia",
+        "originalNumber": 79,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2027",
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+        "sourcePage": 26,
+        "sourceSupportPages": [26],
+        "answerSourcePage": 26,
+        "wording": "Questão adaptada com alternativas na ordem do modelo público geral.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Tempo medico e tecnologia",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O argumento coloca a relação humana no centro. Automatizar parte da burocracia tem valor na medida em que devolve atenção e tempo ao paciente."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+        "sourcePage": 26
+      }
+    },
+    {
+      "sourceKey": "ufpr-2027-fase-unica-italiano--80",
+      "examSourceKey": "ufpr-2027-fase-unica-italiano",
+      "number": 80,
+      "code": "80",
+      "subjectSlug": "italiano",
+      "kind": "objetiva",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+      "page": 26,
+      "searchText": "Oltre gli strumenti digitali Quale altra condizione per la transizione digitale viene discussa nelle alternative?",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quale altra condizione per la transizione digitale viene discussa nelle alternative?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Nel lavoro sanitario, ridurre gli adempimenti può lasciare ai professionisti più tempo per ascoltare i pazienti. Gli autori osservano che gli strumenti digitali richiedono anche formazione e cambiamenti nell’organizzazione del lavoro."
+        },
+        {
+          "type": "source",
+          "text": "Artigo sobre inteligência artificial e tempo de cuidado em saúde, citado pela UFPR. Excerto integral no caderno geral da UFPR 2027, página 26.",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf#page=26",
+          "page": 26,
+          "provider": "Núcleo de Concursos da UFPR"
+        }
+      ],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Investire soltanto in hardware e programmi."
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Sostituire via via le decisioni cliniche."
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Aumentare gli addetti alla burocrazia."
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Trasformare l’organizzazione e la formazione dei professionisti."
+            }
+          ]
+        }
+      ],
+      "answer": null,
+      "metadata": {
+        "institution": "UFPR",
+        "edition": 2027,
+        "topic": "Oltre gli strumenti digitali",
+        "originalNumber": 80,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2027",
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+        "sourcePage": 26,
+        "sourceSupportPages": [26],
+        "answerSourcePage": 26,
+        "wording": "Questão adaptada com alternativas na ordem do modelo público geral.",
+        "annulled": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "title": "Oltre gli strumenti digitali",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A UFPR anulou a questão no gabarito definitivo. O artigo contrapõe a simples incorporação de ferramentas à reorganização do trabalho e à formação das pessoas. Não se atribui letra na correção."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2027/provas/definitivo/geral.pdf",
+        "sourcePage": 26
+      }
+    }
+  ]
+}

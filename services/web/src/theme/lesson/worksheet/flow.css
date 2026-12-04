@@ -1,0 +1,109 @@
+.divisionFlow {
+  display: inline-grid;
+  grid-template-columns: auto minmax(3rem, 1fr) auto minmax(3rem, 1fr) auto;
+  align-items: start;
+  column-gap: clamp(0.24rem, 1.7cqi, 1rem);
+  width: min(100%, 26rem);
+  justify-self: center;
+  color: #254363;
+}
+.divisionFlow[data-large] {
+  width: min(100%, 39rem);
+}
+.divisionFlow[data-first] {
+  grid-template-columns: auto minmax(4rem, 1fr) auto;
+  width: min(100%, 16rem);
+}
+.divisionNode {
+  display: grid;
+  justify-items: center;
+  gap: 0.24rem;
+}
+.divisionNode > b {
+  font:
+    500 clamp(1.47rem, 4.8cqi, 1.9rem) / 1.22 KaTeX_Main,
+    Georgia,
+    serif;
+  font-variant-numeric: tabular-nums;
+}
+.divisionNode > small {
+  font: 550 0.77rem / 1.25 var(--text);
+  color: #526a81;
+  text-align: center;
+  overflow-wrap: normal;
+  word-break: normal;
+}
+.divisionNode[data-final] > :is(b, small) {
+  color: #1a625d;
+  font-weight: 690;
+}
+.divisionConnector {
+  display: grid;
+  align-content: end;
+  gap: 0.21rem;
+  padding-bottom: 0.35rem;
+  min-height: 1.65rem;
+  box-sizing: border-box;
+  text-align: center;
+  color: #315989;
+}
+.divisionConnector > b {
+  font: 650 0.84rem / 1.2 var(--text);
+  white-space: nowrap;
+}
+.divisionConnector > span {
+  position: relative;
+  height: 1.8px;
+  background: #728ba5;
+}
+.divisionConnector > span::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 50%;
+  width: 0.42rem;
+  height: 0.42rem;
+  box-sizing: border-box;
+  border: solid #617e9b;
+  border-width: 1.8px 1.8px 0 0;
+  transform: translateY(-50%) rotate(45deg);
+}
+@container division (max-width: 21rem) {
+  .divisionFlow {
+    grid-template-columns: auto minmax(1.65rem, 1fr) auto minmax(1.65rem, 1fr) auto;
+  }
+  .divisionFlow[data-first] {
+    grid-template-columns: auto minmax(2.5rem, 1fr) auto;
+  }
+  .divisionNode > small {
+    inline-size: min-content;
+  }
+  .divisionFlow[data-first] .divisionNode > small {
+    inline-size: max-content;
+  }
+}
+@container division (max-width: 37rem) {
+  .divisionFlow[data-large] {
+    width: max-content;
+    max-width: 100%;
+    grid-template-columns: auto;
+    row-gap: 0.2rem;
+  }
+  .divisionFlow[data-large] .divisionNode {
+    display: flex;
+    align-items: baseline;
+    gap: 0.6rem;
+  }
+  .divisionFlow[data-large] .divisionConnector {
+    justify-self: start;
+    display: flex;
+    align-items: center;
+    flex-direction: row-reverse;
+    gap: 0.45rem;
+    padding: 0 0.1rem;
+  }
+  .divisionFlow[data-large] .divisionConnector > span {
+    width: 1.2rem;
+    transform: rotate(90deg);
+  }
+}

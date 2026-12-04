@@ -1,0 +1,573 @@
+{
+  "exam": {
+    "sourceKey": "comvest-2024-vagas-remanescentes-18782c55e15bc9",
+    "institutionSlug": "unicamp",
+    "year": 2024,
+    "phase": "Vagas Remanescentes",
+    "booklet": "Ciências Exatas e Tecnológicas · Dissertativa",
+    "title": "Unicamp 2024 · Vagas Remanescentes · Ciências Exatas e Tecnológicas · Dissertativa",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2023/10/CE_T-dissertativas.pdf",
+    "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2023/10/RE_VR_CET_nova.pdf",
+    "questionCount": 5,
+    "metadata": {
+      "modality": "Vagas Remanescentes",
+      "sourceIndexUrl": "https://www.comvest.unicamp.br/ingresso-2024/vagas-remanescentes-2024/provas-e-gabaritos/",
+      "originalQuestionCount": 5,
+      "questionCount": 5,
+      "includedNumbers": [1, 2, 3, 4, 5],
+      "pageCount": 7,
+      "totalOriginal": 5
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "comvest-2024-vagas-remanescentes-18782c55e15bc9--1",
+      "examSourceKey": "comvest-2024-vagas-remanescentes-18782c55e15bc9",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Modele os quatro hidrogênios pelos pontos (0,0,0), (1,1,0), (0,1,1) e (1,0,1). O carbono ocupa (1/2,1/2,1/2)."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Determine o cosseno do ângulo formado por dois segmentos carbono–hidrogênio distintos."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se a distância C–H for tomada como uma unidade, quanto mede a distância H–H?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Ângulo tetraédrico no metano Modele os quatro hidrogênios pelos pontos (0,0,0), (1,1,0), (0,1,1) e (1,0,1). O carbono ocupa (1/2,1/2,1/2). Determine o cosseno do ângulo formado por dois segmentos carbono–hidrogênio distintos. Se a distância C–H for tomada como uma unidade, quanto mede a distância H–H?",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2023/10/CE_T-dissertativas.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 1,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/ingresso-2024/vagas-remanescentes-2024/provas-e-gabaritos/",
+        "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2023/10/RE_VR_CET_nova.pdf",
+        "wording": "Comando adaptado pelo Atlas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "dificil",
+          "criteria": ["modelagem com restrições", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Ângulo tetraédrico no metano",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Escolha dois vetores a partir do centro, por exemplo (−1/2,−1/2,−1/2) e (1/2,1/2,−1/2). O produto interno é −1/4 e cada norma é \\(\\sqrt3/2\\). O quociente é −1/3. A simetria do tetraedro dá o mesmo resultado para qualquer par."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "No triângulo formado por dois hidrogênios e pelo carbono, os lados C–H medem 1. A lei dos cossenos dá \\(d^2=1+1-2(-1/3)=8/3\\). Assim \\(d=\\sqrt{8/3}\\) unidades."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "sourceProvider": "Comvest · respostas esperadas",
+        "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2023/10/RE_VR_CET_nova.pdf",
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "comvest-2024-vagas-remanescentes-18782c55e15bc9--2",
+      "examSourceKey": "comvest-2024-vagas-remanescentes-18782c55e15bc9",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "As incógnitas satisfazem \\(x+ky=1\\) e \\(kx+y=1\\), com k real."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Classifique o sistema quanto ao número de soluções para os diferentes valores de k."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Quando houver solução única, determine-a."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Um sistema que muda com o parâmetro As incógnitas satisfazem x+ky=1 e kx+y=1, com k real. Classifique o sistema quanto ao número de soluções para os diferentes valores de k. Quando houver solução única, determine-a.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2023/10/CE_T-dissertativas.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 2,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/ingresso-2024/vagas-remanescentes-2024/provas-e-gabaritos/",
+        "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2023/10/RE_VR_CET_nova.pdf",
+        "wording": "Comando adaptado pelo Atlas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Um sistema que muda com o parâmetro",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O determinante é \\(1-k^2\\). Se k não é 1 nem −1, há uma solução. Com k=1 as duas equações coincidem e dão infinitas soluções. Com k=−1, somá-las produz 0=2, o que é impossível."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Subtrair as equações dá \\((1-k)(x-y)=0\\). No caso único, x=y e, pela primeira equação, \\(x=y=1/(1+k)\\)."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "sourceProvider": "Comvest · respostas esperadas",
+        "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2023/10/RE_VR_CET_nova.pdf",
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "comvest-2024-vagas-remanescentes-18782c55e15bc9--3",
+      "examSourceKey": "comvest-2024-vagas-remanescentes-18782c55e15bc9",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na base canônica do plano, T tem matriz com linhas (41,7) e (−20,74)."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Explicite T(x,y)."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Mostre que a matriz é diagonal na base ordenada (1,4), (7,5)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Uma diagonal escondida na matriz Na base canônica do plano, T tem matriz com linhas (41,7) e (−20,74). Explicite T(x,y). Mostre que a matriz é diagonal na base ordenada (1,4), (7,5).",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2023/10/CE_T-dissertativas.pdf",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 3,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/ingresso-2024/vagas-remanescentes-2024/provas-e-gabaritos/",
+        "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2023/10/RE_VR_CET_nova.pdf",
+        "wording": "Comando adaptado pelo Atlas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "dificil",
+          "criteria": [
+            "demonstração ou generalização",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Uma diagonal escondida na matriz",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O produto matriz-vetor dá \\(T(x,y)=(41x+7y,-20x+74y)\\)."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Temos T(1,4)=(69,276)=69(1,4) e T(7,5)=(322,230)=46(7,5). Como esses vetores são independentes, as colunas na nova base são (69,0) e (0,46)."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "sourceProvider": "Comvest · respostas esperadas",
+        "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2023/10/RE_VR_CET_nova.pdf",
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "comvest-2024-vagas-remanescentes-18782c55e15bc9--4",
+      "examSourceKey": "comvest-2024-vagas-remanescentes-18782c55e15bc9",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A posição é \\(x(t)=t^3-6t^2+9t+2\\)."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Em que instantes e posições a partícula inverte o sentido?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Em quais intervalos ela se desloca para a direita?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Mudanças de direção em uma reta A posição é x(t)=t^3-6t^2+9t+2. Em que instantes e posições a partícula inverte o sentido? Em quais intervalos ela se desloca para a direita?",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2023/10/CE_T-dissertativas.pdf",
+      "page": 6,
+      "metadata": {
+        "originalNumber": 4,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/ingresso-2024/vagas-remanescentes-2024/provas-e-gabaritos/",
+        "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2023/10/RE_VR_CET_nova.pdf",
+        "wording": "Comando adaptado pelo Atlas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Mudanças de direção em uma reta",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A velocidade \\(x'(t)=3(t-1)(t-3)\\) muda de sinal em 1 e 3. As posições são x(1)=6 e x(3)=2."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A partícula vai para a direita quando a velocidade é positiva: t<1 ou t>3. Se t é contado a partir do início da observação, o primeiro intervalo começa em t=0."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "sourceProvider": "Comvest · respostas esperadas",
+        "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2023/10/RE_VR_CET_nova.pdf",
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "comvest-2024-vagas-remanescentes-18782c55e15bc9--5",
+      "examSourceKey": "comvest-2024-vagas-remanescentes-18782c55e15bc9",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Sejam \\(x(t)=e^t\\) e \\(y(t)=e^{2t}\\), para \\(-\\infty<t\\le1\\)."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A curva encontra o eixo x? Justifique."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Gire a região entre a curva e o eixo x, de x=0 a x=1, em torno desse eixo. Calcule o volume."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Uma parábola em coordenadas paramétricas Sejam x(t)=e^t e y(t)=e^{2t}, para -\\infty<t\\le1. A curva encontra o eixo x? Justifique. Gire a região entre a curva e o eixo x, de x=0 a x=1, em torno desse eixo. Calcule o volume.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2023/10/CE_T-dissertativas.pdf",
+      "page": 7,
+      "metadata": {
+        "originalNumber": 5,
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/ingresso-2024/vagas-remanescentes-2024/provas-e-gabaritos/",
+        "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2023/10/RE_VR_CET_nova.pdf",
+        "wording": "Comando adaptado pelo Atlas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "cálculo ou transformação",
+            "comparação ou inferência",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Uma parábola em coordenadas paramétricas",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Como a exponencial é estritamente positiva, não há ponto com y=0. A curva se aproxima da origem sem atingi-la. Eliminando o parâmetro, temos y=x² para 0<x≤e."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O disco a cada x tem raio x² e área πx⁴. O limite na origem existe mesmo sem haver ponto da parametrização em x=0. Integrando, \\(V=\\pi\\int_0^1x^4\\,dx=\\pi/5\\)."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "sourceProvider": "Comvest · respostas esperadas",
+        "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2023/10/RE_VR_CET_nova.pdf",
+        "sourcePage": null
+      }
+    }
+  ]
+}

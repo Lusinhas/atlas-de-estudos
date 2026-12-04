@@ -1,0 +1,79 @@
+.material .materialParts {
+  display: grid;
+  gap: 1rem;
+  padding: 0;
+  margin-inline: 0;
+}
+.material .materialParts > div {
+  display: grid;
+  grid-template-columns: fit-content(10ch) minmax(0, 1fr);
+  align-items: baseline;
+  gap: 0.5rem;
+}
+.material .materialParts dt {
+  color: #304e80;
+  font-weight: 680;
+}
+.material .materialParts[data-lettered="true"] dt::after {
+  content: ")" / "";
+}
+.material .materialParts dd {
+  min-width: 0;
+  margin: 0;
+}
+.material .materialParts dd > * {
+  margin: 0;
+}
+.material .materialParts dd > * + * {
+  margin-top: 0.65rem;
+}
+
+.material .materialParts[data-lettered]:not([data-lettered="false"]) {
+  gap: 0;
+  margin-block: var(--part-margin, 0.65rem 0.85rem);
+}
+
+.materialParts[data-lettered]:not([data-lettered="false"]) > div {
+  grid-template-columns: 1.38rem minmax(0, 1fr);
+  column-gap: 0.65rem;
+  padding-block: var(--part-padding, 0.65rem);
+}
+
+.materialParts[data-lettered]:not([data-lettered="false"]) > div + div {
+  border-top: 1px solid #d7e1ee;
+}
+
+.materialParts[data-lettered]:not([data-lettered="false"]) dd .paragraph {
+  text-wrap: pretty;
+}
+
+:where(.exerciseStatement, .promptSubitems, .lessonChapter:is(.exercise, .example))
+  > .material {
+  --part-padding: 0.55rem;
+  --part-margin: 0;
+}
+
+.promptSubitems > .material .materialParts dd .question {
+  color: #263e59;
+  font-weight: 510;
+}
+
+.material .materialParts[data-lettered]:not([data-lettered="false"]) dt {
+  display: inline-flex;
+  align-items: center;
+  justify-content: start;
+  min-block-size: 1.38rem;
+  color: #284d90;
+  font: 700 1em / 1.5 var(--text, sans-serif);
+}
+
+.material .materialParts > div:has(dd > :first-child:is(figure, div, dl, ul, ol)) {
+  align-items: start;
+}
+
+.exerciseStatement .material > .materialParts:first-child > div:first-child {
+  padding-block-start: 0;
+}
+.exerciseStatement .material > .materialParts:last-child > div:last-child {
+  padding-block-end: 0;
+}

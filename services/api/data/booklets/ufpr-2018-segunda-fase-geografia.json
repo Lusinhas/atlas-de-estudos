@@ -1,0 +1,536 @@
+{
+  "exam": {
+    "sourceKey": "ufpr-2018-segunda-fase-geografia",
+    "institutionSlug": "ufpr",
+    "year": 2018,
+    "phase": "2ª fase",
+    "booklet": "Geografia",
+    "kind": "vestibular",
+    "title": "UFPR · 2018 · 2ª fase · Geografia",
+    "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/011-geografia.pdf",
+    "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=333&prova=7",
+    "metadata": {
+      "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/",
+      "totalOriginal": 7,
+      "originalQuestionCount": 7,
+      "pageCount": 6,
+      "sourceSha256": "333f4c83e763990bb69bc772b441fbd206fbd9e534ed3020f11a4e718556b80c",
+      "questionCount": 7,
+      "includedNumbers": [1, 2, 3, 4, 5, 6, 7]
+    },
+    "questionCount": 7
+  },
+  "questions": [
+    {
+      "sourceKey": "ufpr-2018-segunda-fase-geografia--1",
+      "examSourceKey": "ufpr-2018-segunda-fase-geografia",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Identifique agentes que produzem o espaço urbano, explique seus interesses e conflitos e apresente duas maneiras de ampliar o direito à cidade no Brasil."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Geografia · material da questão 1, página 3 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/011-geografia.pdf#page=3",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 3
+        }
+      ],
+      "searchText": "Quem produz a cidade? Identifique agentes que produzem o espaço urbano, explique seus interesses e conflitos e apresente duas maneiras de ampliar o direito à cidade no Brasil.",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/011-geografia.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 1,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/",
+        "sourceSupportPages": [3],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=333&prova=7",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Quem produz a cidade?",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Proprietários e incorporadores buscam renda e valorização imobiliária; o Estado regula o solo e distribui infraestrutura; moradores e movimentos sociais reivindicam moradia e serviços. A concorrência por terrenos bem equipados pode expulsar famílias de baixa renda. Habitação social em áreas integradas e planejamento participativo com acesso a transporte e serviços são duas formas de enfrentar essa segregação."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=333&prova=7",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "ufpr-2018-segunda-fase-geografia--2",
+      "examSourceKey": "ufpr-2018-segunda-fase-geografia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma projeção citada pela prova concentra o crescimento demográfico futuro em nove países. Indique pelo menos três consequências possíveis para suas cidades em um mundo majoritariamente urbano."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Geografia · material da questão 2, página 3 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/011-geografia.pdf#page=3",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 3
+        }
+      ],
+      "searchText": "Urbanização e crescimento populacional Uma projeção citada pela prova concentra o crescimento demográfico futuro em nove países. Indique pelo menos três consequências possíveis para suas cidades em um mundo majoritariamente urbano.",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/011-geografia.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 2,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/",
+        "sourceSupportPages": [3],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=333&prova=7",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Urbanização e crescimento populacional",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O crescimento amplia a demanda por moradia, saneamento e mobilidade. Sem planejamento e investimento correspondentes, podem aumentar a ocupação precária de periferias, a pressão sobre mananciais e o tempo de deslocamento ao trabalho. A intensidade de cada efeito depende da rede urbana e da capacidade das políticas públicas locais."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=333&prova=7",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 4
+      }
+    },
+    {
+      "sourceKey": "ufpr-2018-segunda-fase-geografia--3",
+      "examSourceKey": "ufpr-2018-segunda-fase-geografia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na declaração do Acampamento Terra Livre de 2017, organizações indígenas criticam decisões sobre seus territórios. Relacione quatro pressões que motivavam essas disputas a quatro consequências para os povos atingidos."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Geografia · material da questão 3, página 4 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/011-geografia.pdf#page=4",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 4
+        }
+      ],
+      "searchText": "Territórios indígenas no debate de 2017 Na declaração do Acampamento Terra Livre de 2017, organizações indígenas criticam decisões sobre seus territórios. Relacione quatro pressões que motivavam essas disputas a quatro consequências para os povos atingidos.",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/011-geografia.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 3,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/",
+        "sourceSupportPages": [4],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=333&prova=7",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Territórios indígenas no debate de 2017",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A expansão agropecuária, os interesses minerários, as obras de infraestrutura e tentativas de rever ou atrasar demarcações aumentam a disputa por terras. Entre as consequências estão perda de acesso a áreas de uso tradicional, degradação de rios e florestas, aumento de conflitos e ameaças e enfraquecimento de práticas culturais que dependem daquele território."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=333&prova=7",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 5
+      }
+    },
+    {
+      "sourceKey": "ufpr-2018-segunda-fase-geografia--4",
+      "examSourceKey": "ufpr-2018-segunda-fase-geografia",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Defina globalização e analise seus efeitos nas relações econômicas, políticas e sociais."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Geografia · material da questão 4, página 4 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/011-geografia.pdf#page=4",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 4
+        }
+      ],
+      "searchText": "Dimensões da globalização Defina globalização e analise seus efeitos nas relações econômicas, políticas e sociais.",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/011-geografia.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 4,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/",
+        "sourceSupportPages": [4],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=333&prova=7",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Dimensões da globalização",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Trata-se da intensificação de fluxos e vínculos entre territórios em escala mundial. Cadeias produtivas, finanças e comércio ligam economias distantes; governos negociam com organismos e empresas transnacionais, mas continuam a regular fronteiras. Redes de informação e migração aproximam pessoas e culturas, com acesso desigual aos benefícios e exposição desigual às crises."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=333&prova=7",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 6
+      }
+    },
+    {
+      "sourceKey": "ufpr-2018-segunda-fase-geografia--5",
+      "examSourceKey": "ufpr-2018-segunda-fase-geografia",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O boletim descreve uma onda de frio no Paraná em julho de 2017. O que são massas de ar e de que forma a massa Polar Atlântica afeta diferentes áreas do Brasil?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Geografia · material da questão 5, página 5 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/011-geografia.pdf#page=5",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 5
+        }
+      ],
+      "searchText": "A massa Polar Atlântica O boletim descreve uma onda de frio no Paraná em julho de 2017. O que são massas de ar e de que forma a massa Polar Atlântica afeta diferentes áreas do Brasil?",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/011-geografia.pdf",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 5,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/",
+        "sourceSupportPages": [5],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=333&prova=7",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A massa Polar Atlântica",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Massas de ar são grandes porções da atmosfera que adquirem características de temperatura e umidade de sua região de origem. A massa Polar Atlântica é fria e avança pelo sul da América do Sul. Pode provocar queda de temperatura e geadas no Sul e Sudeste, contribuir para chuvas frontais no litoral e, em determinados avanços pelo interior, causar friagem na Amazônia ocidental."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=333&prova=7",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 7
+      }
+    },
+    {
+      "sourceKey": "ufpr-2018-segunda-fase-geografia--6",
+      "examSourceKey": "ufpr-2018-segunda-fase-geografia",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Explique a finalidade da escala cartográfica e identifique, nas figuras A e B, a menor e a maior escala, relacionando-as à extensão e ao detalhamento da área."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Geografia · material da questão 6, página 5 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/011-geografia.pdf#page=5",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 5
+        }
+      ],
+      "searchText": "Escalas de mapa Explique a finalidade da escala cartográfica e identifique, nas figuras A e B, a menor e a maior escala, relacionando-as à extensão e ao detalhamento da área.",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/011-geografia.pdf",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 6,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/",
+        "sourceSupportPages": [5],
+        "sourceMaterialRequired": true,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=333&prova=7",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Escalas de mapa",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A escala expressa a razão entre uma distância medida no mapa e sua correspondente real. A figura A abrange área mais extensa com menos pormenores e, por isso, tem escala pequena. B representa uma área menor com maior detalhe e tem escala grande. Uma escala grande corresponde a uma fração maior e a um denominador menor."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=333&prova=7",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 9
+      }
+    },
+    {
+      "sourceKey": "ufpr-2018-segunda-fase-geografia--7",
+      "examSourceKey": "ufpr-2018-segunda-fase-geografia",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Explique os processos de formação do relevo e os fatores que ajudam a compreender suas diferentes formas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Geografia · material da questão 7, página 6 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/011-geografia.pdf#page=6",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 6
+        }
+      ],
+      "searchText": "Como se modela o relevo? Explique os processos de formação do relevo e os fatores que ajudam a compreender suas diferentes formas.",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/011-geografia.pdf",
+      "page": 6,
+      "metadata": {
+        "originalNumber": 7,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/ps2018/provas2fase/",
+        "sourceSupportPages": [6],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=333&prova=7",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Como se modela o relevo?",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Movimentos tectônicos, soerguimentos, subsidência e vulcanismo criam desníveis e estruturas. Intemperismo, erosão, transporte e deposição os modificam continuamente pela ação da água, do vento, do gelo e da gravidade. O tipo e a resistência das rochas, o clima, a cobertura vegetal e o tempo de atuação ajudam a explicar por que surgem formas distintas."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=333&prova=7",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 10
+      }
+    }
+  ]
+}

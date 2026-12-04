@@ -1,0 +1,62 @@
+@media (max-width: 860px) {
+  .heroGrid {
+    min-height: 0;
+    gap: 24px;
+  }
+  .heroWords h1 {
+    font-size: clamp(3.8rem, 8vw, 5rem);
+  }
+  .featureGrid {
+    gap: 14px;
+  }
+  .featureBody {
+    padding: 15px;
+  }
+}
+@media (max-width: 690px) {
+  .heroGrid {
+    grid-template-columns: 1fr;
+    padding-block: 31px 39px;
+    gap: 31px;
+  }
+  .heroWords h1 {
+    font-size: clamp(3.6rem, 13vw, 5.2rem);
+  }
+  .heroWords {
+    max-width: 31rem;
+  }
+  .heroWords .actions {
+    margin-top: 1.2rem;
+  }
+  .poster {
+    width: min(92%, 390px);
+    margin-inline: auto;
+    padding: 9px;
+  }
+  .posterSheet {
+    aspect-ratio: 1.72;
+  }
+  .intro {
+    flex-direction: column;
+    align-items: start;
+    gap: 12px;
+    margin-bottom: 22px;
+  }
+  .featureGrid,
+  .journal {
+    grid-template-columns: 1fr;
+  }
+  .featureGrid {
+    gap: 20px;
+  }
+  .featureBody {
+    padding: 22px;
+  }
+  .features {
+    padding-block: 42px;
+  }
+  .journal {
+    gap: 27px;
+    padding: 24px 18px 29px;
+  }
+}

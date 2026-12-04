@@ -1,0 +1,144 @@
+{
+  "exam": {
+    "sourceKey": "uem-pas-2020-etapa-3",
+    "institutionSlug": "uem",
+    "year": 2020,
+    "phase": "Etapa 3",
+    "booklet": "Etapa 3 · Gabarito 1",
+    "title": "PAS/UEM 2020 · Etapa 3 · Gabarito 1",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uem.br/provas/pas20/e3.pdf",
+    "answerUrl": "https://www.vestibular.uem.br/provas/pas20/pasdef.pdf",
+    "questionCount": 1,
+    "metadata": {
+      "totalOriginal": 40,
+      "originalQuestionCount": 40,
+      "originalFormat": "Somatória",
+      "officialKeyVersion": "Gabarito Definitivo",
+      "sourceIndexUrl": "https://cvu.uem.br/provas-gabaritos.html",
+      "sourceSha256": "26896b0d4c69dbb4ed0c007b8dbfc9b44edab16c4675af2012c18d3ddcb420af",
+      "includedNumbers": [
+        7
+      ],
+      "candidateQuestionCount": 40
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uem-pas-2020-etapa-3--7",
+      "examSourceKey": "uem-pas-2020-etapa-3",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "page": 6,
+      "sourceUrl": "https://www.vestibular.uem.br/provas/pas20/e3.pdf",
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Acerca do conceito de cultura nas ciências sociais, assinale o que for correto. O conceito de cultura é construído a partir da análise da realidade social e pode ter diferentes pontos de vista. A antropologia busca demonstrar que os aspectos culturais de uma sociedade são transmitidos de uma geração a outra pela interação social. As diferenças entre as sociedades humanas são explicáveis pelos valores e pelas práticas aprendidas na vida em sociedade. Os aspectos geográficos são definitivos na elaboração das culturas. A transmissão dos valores culturais ocorre por meios biológicos.",
+      "metadata": {
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "parts": [],
+        "why": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A cultura pode ser investigada a partir de diferentes perspectivas (01). Aprendizagem e interação entre gerações transmitem valores e práticas (02 e 04)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O ambiente geográfico pode participar das condições de vida sem determinar de modo definitivo uma cultura, como pretende 08. O 16 confunde transmissão social de significados com herança biológica."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A soma das proposições indicadas na grade definitiva é 01 + 02 + 04 = 07."
+          }
+        ],
+        "sourceProvider": "CVU/UEM · Gabarito Definitivo",
+        "sourceUrl": "https://www.vestibular.uem.br/provas/pas20/pasdef.pdf",
+        "sourcePage": 3
+      },
+      "context": null,
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "question",
+          "text": "Acerca do conceito de cultura nas ciências sociais, assinale o que for correto."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O conceito de cultura é construído a partir da análise da realidade social e pode ter diferentes pontos de vista."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A antropologia busca demonstrar que os aspectos culturais de uma sociedade são transmitidos de uma geração a outra pela interação social."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "As diferenças entre as sociedades humanas são explicáveis pelos valores e pelas práticas aprendidas na vida em sociedade."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Os aspectos geográficos são definitivos na elaboração das culturas."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A transmissão dos valores culturais ocorre por meios biológicos."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [],
+      "answer": "07 (01 + 02 + 04)."
+    }
+  ]
+}

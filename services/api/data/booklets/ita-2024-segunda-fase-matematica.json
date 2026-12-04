@@ -1,0 +1,732 @@
+{
+  "exam": {
+    "sourceKey": "ita-2024-segunda-fase-matematica",
+    "institutionSlug": "ita",
+    "year": 2024,
+    "phase": "2ª fase",
+    "booklet": "Matemática",
+    "title": "ITA 2024 · 2ª fase · Matemática",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2024_2f.pdf",
+    "answerUrl": null,
+    "questionCount": 10,
+    "metadata": {
+      "questionCount": 10,
+      "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+      "coverage": "Conjunto integral de questões do PDF independente de Matemática publicado no acervo de segunda fase do ITA.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "ita-2024-segunda-fase-matematica--1",
+      "examSourceKey": "ita-2024-segunda-fase-matematica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma PA tem razão r ≠ 0, e uma PG tem razão 1/r. Ambas começam por 4. A soma dos cinco primeiros termos da PA é 50/3. Para qual n a soma dos primeiros n termos da PG é −80?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Dois tipos de progressão Uma PA tem razão r ≠ 0, e uma PG tem razão 1/r. Ambas começam por 4. A soma dos cinco primeiros termos da PA é 50/3. Para qual n a soma dos primeiros n termos da PG é −80? ",
+      "answer": "n = 4.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2024_2f.pdf",
+      "page": 1,
+      "metadata": {
+        "originalNumber": 1,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "wording": "Redação independente a partir dos dados matemáticos da questão.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "98cc234be181d8c870d0f52bde697e896b24b366fa084d22a24dbe44667516f4",
+            "skill": "Dois tipos de progressão"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A soma da PA é 20 + 10r, portanto r = −1/3 e a razão geométrica é −3. A soma geométrica simplifica a 4[1 − (−3)ⁿ]/4. Para que valha −80, precisa-se de (−3)ⁿ = 81, logo n = 4."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Dois tipos de progressão",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2024-segunda-fase-matematica--2",
+      "examSourceKey": "ita-2024-segunda-fase-matematica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Entre as cidades A, B, C, D há pontes AB, AC, BC, CD e duas pontes diferentes BD. Quantos caminhos atravessam cada uma das seis pontes uma única vez? As cidades podem ser revisitadas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Percursos que usam todas as pontes Entre as cidades A, B, C, D há pontes AB, AC, BC, CD e duas pontes diferentes BD. Quantos caminhos atravessam cada uma das seis pontes uma única vez? As cidades podem ser revisitadas. ",
+      "answer": "32 percursos orientados, ou 16 pares se um percurso for identificado com o seu reverso.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2024_2f.pdf",
+      "page": 2,
+      "metadata": {
+        "originalNumber": 2,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "wording": "Redação independente a partir dos dados matemáticos da questão.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "e372b3a1cbae138845386f8607dbb9f7e8869b0449f9f6dc9135605337e9c734",
+            "skill": "Percursos que usam todas as pontes"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Só C e D têm graus ímpares, logo são os extremos. Fixe o início em C. Como A tem grau 2, percorrê-la equivale a usar uma segunda ligação BC, via A. Restam duas ligações BC, duas BD e uma CD."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Ignorando as identidades das ligações paralelas, as ordens possíveis de cidades são CBDBCD, CBDCBD, CDBCBD e CBCDBD. Em cada uma há duas escolhas para qual BC é a passagem por A e duas para qual BD usar primeiro. São 4·2·2 = 16 saindo de C e outros 16 invertendo o sentido."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Percursos que usam todas as pontes",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2024-segunda-fase-matematica--3",
+      "examSourceKey": "ita-2024-segunda-fase-matematica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Resolva |log na base 1/2 de |x|| + |log₂|x|| < 4, com x real."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Módulos de logaritmos recíprocos Resolva |log na base 1/2 de |x|| + |log₂|x|| < 4, com x real. ",
+      "answer": "(−4, −1/4) ∪ (1/4, 4).",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2024_2f.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 3,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "wording": "Redação independente a partir dos dados matemáticos da questão.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "94a5d26a5cd2869b560a32b4f95f91f6ba7f57e910e3284ca1020fca76a91680",
+            "skill": "Módulos de logaritmos recíprocos"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para x ≠ 0, os dois logaritmos são opostos. Logo 2|log₂|x|| < 4, ou −2 < log₂|x| < 2. Elevando 2 às três expressões, vem 1/4 < |x| < 4."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Módulos de logaritmos recíprocos",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2024-segunda-fase-matematica--4",
+      "examSourceKey": "ita-2024-segunda-fase-matematica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Determine b real para que a matriz simétrica de linhas (1, b) e (b, 1) tenha forma quadrática estritamente positiva em todo vetor real não nulo."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Matriz positiva definida de ordem dois Determine b real para que a matriz simétrica de linhas (1, b) e (b, 1) tenha forma quadrática estritamente positiva em todo vetor real não nulo. ",
+      "answer": "−1 < b < 1.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2024_2f.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 4,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "wording": "Redação independente a partir dos dados matemáticos da questão.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "24c7a655fb267e027f41566b00594d3c610d8c61f2160ce3615d2eb74222bdd3",
+            "skill": "Matriz positiva definida de ordem dois"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As direções (1, 1) e (1, −1) são ortogonais e têm autovalores 1 + b e 1 − b. Decompor o vetor nessas duas direções mostra que a forma é positiva estrita exatamente quando ambos os autovalores são positivos."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Matriz positiva definida de ordem dois",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2024-segunda-fase-matematica--5",
+      "examSourceKey": "ita-2024-segunda-fase-matematica",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O polinômio p(x) = x⁴ − 4x³ + 9x² − 10x − 14 satisfaz p(1 + x) = p(1 − x). Encontre as suas raízes."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Simetria em torno de um argumento O polinômio p(x) = x⁴ − 4x³ + 9x² − 10x − 14 satisfaz p(1 + x) = p(1 − x). Encontre as suas raízes. ",
+      "answer": "1 ± √3 e 1 ± i√6.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2024_2f.pdf",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 5,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "wording": "Redação independente a partir dos dados matemáticos da questão.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "31f4ad491b8f8f5c1a1c8da1c174afd9a9a2903f1d0a39a16c76027cc3590f2a",
+            "skill": "Simetria em torno de um argumento"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Substitua x = 1 + u para transformar a simetria dada em paridade. A expansão produz u⁴ + 3u² − 18 = (u² − 3)(u² + 6). Resolva as duas quadráticas e some 1."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Simetria em torno de um argumento",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2024-segunda-fase-matematica--6",
+      "examSourceKey": "ita-2024-segunda-fase-matematica",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dois blocos retangulares congruentes ocupam a mesma profundidade de 4. Na vista frontal, a base horizontal vai de x = 0 a 8: de 0 a 3 a altura é 5, e de 3 a 8 a altura é 3. Determine o maior comprimento de um segmento inteiramente no sólido que contenha pelo menos um de seus vértices."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Maior segmento em um sólido em L Dois blocos retangulares congruentes ocupam a mesma profundidade de 4. Na vista frontal, a base horizontal vai de x = 0 a 8: de 0 a 3 a altura é 5, e de 3 a 8 a altura é 3. Determine o maior comprimento de um segmento inteiramente no sólido que contenha pelo menos um de seus vértices. ",
+      "answer": "4√161/5.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2024_2f.pdf",
+      "page": 6,
+      "metadata": {
+        "originalNumber": 6,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "wording": "Redação independente a partir dos dados matemáticos da questão.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "1d5448b99a857f4e1f90335b61dd2681277b70aa3d4c6dd8a15709ef43e51c9b",
+            "skill": "Maior segmento em um sólido em L"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na vista frontal, segmentos abaixo de altura 3 têm comprimento no máximo √73; os que ficam no bloco esquerdo têm no máximo √34. Para atravessar ambos e atingir altura maior que 3, a projeção desce da esquerda para a direita. Se o módulo da inclinação é t, as extensões horizontais antes e depois de x = 3 não excedem min(3, 2/t) e min(5, 3/t) quando a reta passa pelo canto (3, 3)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para 0 ≤ t ≤ 3/5, a largura máxima 8 dá comprimento ≤ 8√(1 + t²), máximo em 3/5. Para 3/5 ≤ t ≤ 2/3, mesmo que o cruzamento em x = 3 ocorra abaixo de 3, a projeção à esquerda não pode exceder 3 e a da direita não excede 3/t. A cota 3(1 + 1/t)√(1 + t²) decresce nesse intervalo (a derivada tem sinal de t³ − 1). Para t ≥ 2/3, a queda vertical total de no máximo 5 dá comprimento ≤ 5√(1 + 1/t²), máximo em 2/3, abaixo do máximo anterior."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O máximo frontal é 8√34/5 e ocorre de (8, 0) até (0, 24/5), tangenciando (3, 3). Use simultaneamente as duas extremidades da profundidade, com a primeira no vértice inferior dianteiro. O comprimento espacial é √[(8√34/5)² + 4²] = 4√161/5."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Maior segmento em um sólido em L",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2024-segunda-fase-matematica--7",
+      "examSourceKey": "ita-2024-segunda-fase-matematica",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Encontre a equação do círculo de maior raio que passa por (1, 4) e (3, 6) e tangencia o eixo y."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Círculos tangentes ao eixo vertical Encontre a equação do círculo de maior raio que passa por (1, 4) e (3, 6) e tangencia o eixo y. ",
+      "answer": "(x − 4 − √6)² + (y − 3 + √6)² = (4 + √6)².",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2024_2f.pdf",
+      "page": 7,
+      "metadata": {
+        "originalNumber": 7,
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "wording": "Redação independente a partir dos dados matemáticos da questão.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "b3085ab5af45d5d334b77fbd59ee1d9ea26ec9a15d2bafc116f2599118d9269e",
+            "skill": "Círculos tangentes ao eixo vertical"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Escreva o centro como (k, t); a tangência exige raio |k|. Pelos dois pontos, 2k = 1 + (4 − t)² e 6k = 9 + (6 − t)². Eliminar k dá t² − 6t + 3 = 0."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os valores de t são 3 ± √6, com k = 4 ∓ √6. O maior raio é 4 + √6, associado a t = 3 − √6."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Círculos tangentes ao eixo vertical",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2024-segunda-fase-matematica--8",
+      "examSourceKey": "ita-2024-segunda-fase-matematica",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na parábola y = 4x − x², seja V o vértice. O trapézio PABV tem P = (0, 0), A no eixo x entre x = 2 e x = 4 e B na parábola com ordenada positiva. Dado AB = 7√5/8, calcule a área."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Um trapézio junto à parábola Na parábola y = 4x − x², seja V o vértice. O trapézio PABV tem P = (0, 0), A no eixo x entre x = 2 e x = 4 e B na parábola com ordenada positiva. Dado AB = 7√5/8, calcule a área. ",
+      "answer": "483/64 unidades quadradas.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2024_2f.pdf",
+      "page": 8,
+      "metadata": {
+        "originalNumber": 8,
+        "sourcePage": 8,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "wording": "Redação independente a partir dos dados matemáticos da questão.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "8520132b36dac25422c48cdb392c3e6ac15801feadbabedd548b58e602a42e74",
+            "skill": "Um trapézio junto à parábola"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "V = (2, 4). BV não pode ser horizontal, pois o único ponto da parábola nessa altura é V. Logo AB é paralelo a PV, de inclinação 2. O deslocamento A→B é (7/8, 7/4)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na altura 7/4, as abscissas da parábola são 1/2 ou 7/2. Só a segunda permite A no intervalo indicado; assim A = (21/8, 0). As bases paralelas medem 7√5/8 e 2√5. A distância entre y = 2x e y = 2x − 21/4 é 21/(4√5). O semiproduto da soma das bases pela altura dá 483/64."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Um trapézio junto à parábola",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2024-segunda-fase-matematica--9",
+      "examSourceKey": "ita-2024-segunda-fase-matematica",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O polinômio x⁴ + 10x² + mx + 29, com m real, tem uma raiz de forma 1 + ai, com a real. Determine a área do quadrilátero formado pelas quatro raízes no plano complexo."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Área do polígono das raízes O polinômio x⁴ + 10x² + mx + 29, com m real, tem uma raiz de forma 1 + ai, com a real. Determine a área do quadrilátero formado pelas quatro raízes no plano complexo. ",
+      "answer": "No caso convexo, 4√5 unidades quadradas. O caso real a = 0 não forma um quadrilátero convexo; com concavidade permitida, ver as duas áreas da resolução.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2024_2f.pdf",
+      "page": 9,
+      "metadata": {
+        "originalNumber": 9,
+        "sourcePage": 9,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "wording": "Redação independente a partir dos dados matemáticos da questão.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "e05b81ea0620162e675ca4039fce2d7af2aa1c00eb4f2112fe146daea9d96a26",
+            "skill": "Área do polígono das raízes"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para uma raiz não real, seu conjugado fornece o fator x² − 2x + c, com c = 1 + a². O segundo fator precisa ser x² + 2x + d. A comparação dos coeficientes dá c + d = 14 e cd = 29, logo c e d são 7 ± 2√5, ambos maiores que 1."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os dois pares são 1 ± iA e −1 ± iB, com A, B > 0. Temos A² + B² = 12 e A²B² = (c − 1)(d − 1) = 16, portanto A + B = 2√5. Os lados verticais paralelos do trapézio medem 2A e 2B e distam 2."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O enunciado também permite a = 0 literalmente. Nesse caso m = −40, e o polinômio é (x − 1)(x³ + x² + 11x − 29). A cúbica crescente tem uma única raiz real s entre 1 e 2. O par restante tem parte real u = −(1 + s)/2 e partes imaginárias ±v, com v = √[29/s − u²]. O ponto 1 é interior ao triângulo de vértices s, u + iv e u − iv: não há quadrilátero convexo com os quatro vértices. Se forem admitidos quadriláteros côncavos, a área depende da ordem. Inserir 1 entre os dois conjugados no contorno do triângulo dá (s − 1)v; inseri-lo entre s e um conjugado dá (s + 1)v."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Área do polígono das raízes",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ita-2024-segunda-fase-matematica--10",
+      "examSourceKey": "ita-2024-segunda-fase-matematica",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Se λ e β estão entre 0 e π/2, tan(λ + β) = −2 e sen λ = (4 − √5) sen β. Calcule tan[(λ + β)/2], tan[(λ − β)/2] e a razão da segunda pela primeira."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Tangentes de meias somas e diferenças Se λ e β estão entre 0 e π/2, tan(λ + β) = −2 e sen λ = (4 − √5) sen β. Calcule tan[(λ + β)/2], tan[(λ − β)/2] e a razão da segunda pela primeira. ",
+      "answer": "(1 + √5)/2; √5/5; (5 − √5)/10, nessa ordem.",
+      "sourceUrl": "https://www.vestibular.ita.br/provas/matematica_2024_2f.pdf",
+      "page": 10,
+      "metadata": {
+        "originalNumber": 10,
+        "sourcePage": 10,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "wording": "Redação independente a partir dos dados matemáticos da questão.",
+        "answerProvenance": "Resolução autoral do Atlas.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "11de08a1d9f3cff5807d60b5fbd6222aa98e7261c90e71bcade24783cb21ad26",
+            "skill": "Tangentes de meias somas e diferenças"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para t = tan[(λ + β)/2] > 0, a fórmula do ângulo duplo resulta em t² − t − 1 = 0. A raiz positiva é (1 + √5)/2."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Escreva S = (λ + β)/2 e D = (λ − β)/2. Ao expandir sen(S + D) = k sen(S − D), com k = 4 − √5, resulta tan D/tan S = (k − 1)/(k + 1) = (5 − √5)/10. Multiplicar por t dá tan D = √5/5."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Tangentes de meias somas e diferenças",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

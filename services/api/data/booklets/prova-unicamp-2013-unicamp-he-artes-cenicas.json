@@ -1,0 +1,160 @@
+{
+  "exam": {
+    "sourceKey": "prova-unicamp-2013-unicamp-he-artes-cenicas",
+    "institutionSlug": "unicamp",
+    "year": 2013,
+    "phase": "Habilidades específicas",
+    "booklet": "Artes Cênicas",
+    "kind": "vestibular",
+    "title": "Unicamp · 2013 · Habilidades específicas · Artes Cênicas",
+    "sourceUrl": "https://www.comvest.unicamp.br/vest2013/F2/provas/he/cenicas2013.pdf",
+    "answerUrl": null,
+    "questionCount": 2,
+    "metadata": {
+      "group": "cadernos",
+      "bookId": "2013-unicamp-he-artes-cenicas",
+      "label": "Habilidades específicas · Artes Cênicas",
+      "aliases": [],
+      "wholeOnly": false,
+      "officialArchive": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2013/1a-fase-2a-fase-habilidades-especificas-2013/",
+      "pageCount": 1,
+      "totalOriginal": 2,
+      "coverage": "Todas as propostas deste documento específico. As opções de escolha e a numeração impressa estão indicadas em cada atividade.",
+      "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2013/",
+      "questionCount": 2
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "prova-unicamp-2013-unicamp-he-artes-cenicas--1",
+      "examSourceKey": "prova-unicamp-2013-unicamp-he-artes-cenicas",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A partir da passagem de Patrice Pavis, discuta os limites entre teatro e performance. Quando possível, fundamente a resposta num espetáculo a que tenha assistido."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, página 1."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Representação, presença e performance A partir da passagem de Patrice Pavis, discuta os limites entre teatro e performance. Quando possível, fundamente a resposta num espetáculo a que tenha assistido.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/vest2013/F2/provas/he/cenicas2013.pdf",
+      "page": 1,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2013/",
+        "originalLabel": "1",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "1",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Representação, presença e performance",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O ator pode representar uma personagem e simultaneamente deixar visível o trabalho de quem a constrói. Já uma ação performática pode estabelecer sua regra em torno do próprio corpo e da duração real do encontro. Não há, entretanto, fronteira que o uso de texto ou figurino resolva sozinho. Se um intérprete interrompe uma personagem para narrar um fato biográfico verificável, a mudança de pacto com a plateia é uma evidência que se pode descrever."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2013-unicamp-he-artes-cenicas--2",
+      "examSourceKey": "prova-unicamp-2013-unicamp-he-artes-cenicas",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Escolha dois dos dramaturgos indicados, entre eles Shakespeare, Molière, Pirandello, Brecht, Beckett e Nelson Rodrigues. Analise características de suas obras com exemplos."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Comparar dois dramaturgos Escolha dois dos dramaturgos indicados, entre eles Shakespeare, Molière, Pirandello, Brecht, Beckett e Nelson Rodrigues. Analise características de suas obras com exemplos.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/vest2013/F2/provas/he/cenicas2013.pdf",
+      "page": 1,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2013/",
+        "originalLabel": "2",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Comparar dois dramaturgos",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma comparação possível reúne Pirandello e Beckett. Em Seis personagens à procura de um autor, o encontro entre personagens e uma companhia põe em crise quem tem autoridade para contar a história. Em Esperando Godot, retornos, intervalos e repetições dão forma a uma espera sem desfecho seguro. Ambos frustram expectativas do drama convencional, por dispositivos bem distintos."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,384 @@
+{
+  "exam": {
+    "sourceKey": "uel-2019-segunda-fase-lingua-portuguesa",
+    "institutionSlug": "uel",
+    "year": 2019,
+    "phase": "2ª fase",
+    "booklet": "Língua Portuguesa e Literaturas",
+    "title": "UEL · 2019 · 2ª fase · Língua Portuguesa e Literaturas",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmYTljMTgwZmJlMDliYzJlMTkzOTA1ZWUxMjI1OWQ1Mzg4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmYTljMTgwZmJlMDliYzJlMTkzOTA1ZWUxMjI1OWQ1Mzg4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==",
+    "questionCount": 4,
+    "metadata": {
+      "totalOriginal": 4,
+      "questionCount": 4,
+      "includedNumbers": [1, 2, 3, 4],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/229/Fase/2/Atividade/6072",
+      "sourceSha256": "72d6860210abf1c6bb89ca9610cf745665473d0c770c0b7a9ad30e3476567503",
+      "nativeCoverage": "Bloco disciplinar completo, com 4 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2019-segunda-fase-lingua-portuguesa--1",
+      "examSourceKey": "uel-2019-segunda-fase-lingua-portuguesa",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No diálogo entre Alfredo e Azevedo apresentado na questão, identifique o conflito entre referências locais e estrangeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Qual tema frequente em José de Alencar reaparece e como é dramatizado?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Qual personagem está mais próxima da posição defendida pelo autor? Justifique."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Vida nacional em uma cena de Alencar No diálogo entre Alfredo e Azevedo apresentado na questão, identifique o conflito entre referências locais e estrangeiras. Qual tema frequente em José de Alencar reaparece e como é dramatizado? Qual personagem está mais próxima da posição defendida pelo autor? Justifique.",
+      "answer": "É o nacionalismo. Comparar convívio familiar e bailes de salão põe em cena a escolha entre valorizar costumes brasileiros e seguir modelos importados, em vez de apresentar uma discussão abstrata sobre pátria. Alfredo valoriza a vida e os costumes locais, enquanto Azevedo prefere referências estrangeiras e desqualifica práticas do Brasil. Esse contraste aproxima Alfredo do projeto nacional de Alencar.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmYTljMTgwZmJlMDliYzJlMTkzOTA1ZWUxMjI1OWQ1Mzg4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==",
+      "page": 1,
+      "metadata": {
+        "topic": "Vida nacional em uma cena de Alencar",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2019,
+        "sourcePage": 1,
+        "answerSourcePage": 2,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/229/Fase/2/Atividade/6072",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmYTljMTgwZmJlMDliYzJlMTkzOTA1ZWUxMjI1OWQ1Mzg4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=2",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "comparação ou inferência",
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Vida nacional em uma cena de Alencar",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "É o nacionalismo. Comparar convívio familiar e bailes de salão põe em cena a escolha entre valorizar costumes brasileiros e seguir modelos importados, em vez de apresentar uma discussão abstrata sobre pátria."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Alfredo valoriza a vida e os costumes locais, enquanto Azevedo prefere referências estrangeiras e desqualifica práticas do Brasil. Esse contraste aproxima Alfredo do projeto nacional de Alencar."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmYTljMTgwZmJlMDliYzJlMTkzOTA1ZWUxMjI1OWQ1Mzg4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=2",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "uel-2019-segunda-fase-lingua-portuguesa--2",
+      "examSourceKey": "uel-2019-segunda-fase-lingua-portuguesa",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Nos fragmentos da obra de Cristovão Tezza, explique duas perspectivas assumidas pelo pai ao saber que a criança tem síndrome de Down."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "O pai diante da notícia em O filho eterno Nos fragmentos da obra de Cristovão Tezza, explique duas perspectivas assumidas pelo pai ao saber que a criança tem síndrome de Down.",
+      "answer": "Em uma reação, afasta-se da experiência afetiva imediata procurando explicações e a história das classificações científicas. Em outra, imagina como narraria a notícia aos outros, quase como roteirista de uma cena. As duas estratégias revelam sua dificuldade inicial de aceitar o que acontece e sua preocupação com a imagem pública de pai.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmYTljMTgwZmJlMDliYzJlMTkzOTA1ZWUxMjI1OWQ1Mzg4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==",
+      "page": 3,
+      "metadata": {
+        "topic": "O pai diante da notícia em O filho eterno",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2019,
+        "sourcePage": 3,
+        "answerSourcePage": 3,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/229/Fase/2/Atividade/6072",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmYTljMTgwZmJlMDliYzJlMTkzOTA1ZWUxMjI1OWQ1Mzg4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=3",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["argumentação em perspectivas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "O pai diante da notícia em O filho eterno",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em uma reação, afasta-se da experiência afetiva imediata procurando explicações e a história das classificações científicas. Em outra, imagina como narraria a notícia aos outros, quase como roteirista de uma cena. As duas estratégias revelam sua dificuldade inicial de aceitar o que acontece e sua preocupação com a imagem pública de pai."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmYTljMTgwZmJlMDliYzJlMTkzOTA1ZWUxMjI1OWQ1Mzg4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=3",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "uel-2019-segunda-fase-lingua-portuguesa--3",
+      "examSourceKey": "uel-2019-segunda-fase-lingua-portuguesa",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Compare as expressões inventadas na crônica para designar ações de uma moça, de um doceiro e de um telespectador."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Qual se aproxima mais da explicação de tintim por tintim consultada no dicionário? Justifique."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Compare por nessas expressões com por na frase em que uma partícula seria formada por dois trizes. Classifique a palavra."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Tintim por tintim e o valor de por Compare as expressões inventadas na crônica para designar ações de uma moça, de um doceiro e de um telespectador. Qual se aproxima mais da explicação de tintim por tintim consultada no dicionário? Justifique. Compare por nessas expressões com por na frase em que uma partícula seria formada por dois trizes. Classifique a palavra.",
+      "answer": "Plim-plim por plim-plim também parte de uma onomatopeia: remete a um sinal sonoro de televisão. As outras invenções retomam palavras ou comportamentos sem a mesma imitação de som. Por é preposição nos dois usos. Nas expressões repetidas, sugere distribuição ou passagem de elemento em elemento. Em formada por dois trizes, introduz o termo da construção passiva que indica o que constitui a partícula.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmYTljMTgwZmJlMDliYzJlMTkzOTA1ZWUxMjI1OWQ1Mzg4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==",
+      "page": 4,
+      "metadata": {
+        "topic": "Tintim por tintim e o valor de por",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2019,
+        "sourcePage": 4,
+        "answerSourcePage": 4,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/229/Fase/2/Atividade/6072",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmYTljMTgwZmJlMDliYzJlMTkzOTA1ZWUxMjI1OWQ1Mzg4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=4",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "comparação ou inferência",
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Tintim por tintim e o valor de por",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Plim-plim por plim-plim também parte de uma onomatopeia: remete a um sinal sonoro de televisão. As outras invenções retomam palavras ou comportamentos sem a mesma imitação de som."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Por é preposição nos dois usos. Nas expressões repetidas, sugere distribuição ou passagem de elemento em elemento. Em formada por dois trizes, introduz o termo da construção passiva que indica o que constitui a partícula."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmYTljMTgwZmJlMDliYzJlMTkzOTA1ZWUxMjI1OWQ1Mzg4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=4",
+        "sourcePage": 4
+      }
+    },
+    {
+      "sourceKey": "uel-2019-segunda-fase-lingua-portuguesa--4",
+      "examSourceKey": "uel-2019-segunda-fase-lingua-portuguesa",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Observe a sequência de Edibar, Zé e o sorveteiro no caderno. Qual palavra produz o mal-entendido e como a imagem permite reconhecê-lo?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "O duplo sentido de ter numa tira Observe a sequência de Edibar, Zé e o sorveteiro no caderno. Qual palavra produz o mal-entendido e como a imagem permite reconhecê-lo?",
+      "answer": "É a forma tem. Diante do desmaio, Edibar espera que Zé descubra o que o homem sente ou qual problema apresenta. A resposta sobre sabores mostra que Zé entendeu o verbo no sentido de possuir ou disponibilizar sorvetes. A imagem dá plausibilidade à primeira leitura e a resposta revela a segunda.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmYTljMTgwZmJlMDliYzJlMTkzOTA1ZWUxMjI1OWQ1Mzg4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==",
+      "page": 5,
+      "metadata": {
+        "topic": "O duplo sentido de ter numa tira",
+        "originalNumber": 4,
+        "institution": "UEL",
+        "edition": 2019,
+        "sourcePage": 5,
+        "answerSourcePage": 5,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/229/Fase/2/Atividade/6072",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmYTljMTgwZmJlMDliYzJlMTkzOTA1ZWUxMjI1OWQ1Mzg4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=5",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "O duplo sentido de ter numa tira",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "É a forma tem. Diante do desmaio, Edibar espera que Zé descubra o que o homem sente ou qual problema apresenta. A resposta sobre sabores mostra que Zé entendeu o verbo no sentido de possuir ou disponibilizar sorvetes. A imagem dá plausibilidade à primeira leitura e a resposta revela a segunda."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmYTljMTgwZmJlMDliYzJlMTkzOTA1ZWUxMjI1OWQ1Mzg4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=5",
+        "sourcePage": 5
+      }
+    }
+  ]
+}

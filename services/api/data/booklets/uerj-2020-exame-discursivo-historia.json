@@ -1,0 +1,783 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2020-exame-discursivo-historia",
+    "institutionSlug": "uerj",
+    "year": 2020,
+    "phase": "2ª fase",
+    "booklet": "História",
+    "kind": "vestibular",
+    "title": "UERJ 2020 · Exame Discursivo · História",
+    "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_Historia.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Historia.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "questionCount": 10,
+      "originalQuestionCount": 10,
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+      "coverage": "Caderno integral de História, questões 01 a 10.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2020-discursivo-historia-01",
+      "examSourceKey": "uerj-2020-exame-discursivo-historia",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Identifique um elemento da pintura que expresse uma leitura da conquista e explique-o. Que crítica aparece no episódio contemporâneo da reportagem?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Pintura comemorativa da chegada de Colombo e reportagem de Detroit. Consulte o material na página 3 do caderno.",
+          "url": "https://www.vestibular.uerj.br/2020_ED_Historia.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Memórias concorrentes de Colombo Identifique um elemento da pintura que expresse uma leitura da conquista e explique-o. Que crítica aparece no episódio contemporâneo da reportagem?",
+      "answer": "A centralidade de Colombo e a cruz erguida apresentam a conquista como realização heroica e cristã. A contestação pública da homenagem denuncia o apagamento da violência colonial e da perspectiva dos povos indígenas.",
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_Historia.pdf",
+      "page": 3,
+      "metadata": {
+        "topic": "Memórias concorrentes de Colombo",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "sourcePage": 3,
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Historia.pdf",
+        "originalNumber": 1,
+        "institution": "UERJ",
+        "edition": 2020,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Memórias concorrentes de Colombo",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A pintura e a intervenção posterior não documentam apenas 1492: mostram disputas de memória em momentos históricos diferentes."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Historia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-discursivo-historia-02",
+      "examSourceKey": "uerj-2020-exame-discursivo-historia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Como se chama a prática de Francisco I ao acolher artistas? Dê duas características culturais do Renascimento."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "François-Guillaume Ménageot, A morte de Leonardo da Vinci, 1781. Consulte o material na página 4 do caderno.",
+          "url": "https://www.vestibular.uerj.br/2020_ED_Historia.pdf#page=4",
+          "page": 4,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "O rei como patrono de Leonardo Como se chama a prática de Francisco I ao acolher artistas? Dê duas características culturais do Renascimento.",
+      "answer": "Mecenato. Inspiração na Antiguidade clássica e valorização da perspectiva e da observação da natureza são duas características.",
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_Historia.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "O rei como patrono de Leonardo",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "sourcePage": 4,
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Historia.pdf",
+        "originalNumber": 2,
+        "institution": "UERJ",
+        "edition": 2020,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "O rei como patrono de Leonardo",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O apoio material da corte torna possível o trabalho artístico e projeta prestígio sobre quem o patrocina."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Historia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-discursivo-historia-03",
+      "examSourceKey": "uerj-2020-exame-discursivo-historia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que duas condições políticas limitavam a crítica pública na época do dramaturgo? Cite uma liderança dos séculos XX ou XXI que exemplifique o problema discutido."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto de Stephen Greenblatt sobre o modo como Shakespeare tratou da tirania. Consulte o material na página 5 do caderno.",
+          "url": "https://www.vestibular.uerj.br/2020_ED_Historia.pdf#page=5",
+          "page": 5,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Shakespeare e o poder arbitrário Que duas condições políticas limitavam a crítica pública na época do dramaturgo? Cite uma liderança dos séculos XX ou XXI que exemplifique o problema discutido.",
+      "answer": "Absolutismo e censura limitavam a exposição pública de críticas. A concentração de poder e a repressão a opositores sob Hitler dão um exemplo do século XX.",
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_Historia.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Shakespeare e o poder arbitrário",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "sourcePage": 5,
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Historia.pdf",
+        "originalNumber": 3,
+        "institution": "UERJ",
+        "edition": 2020,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Shakespeare e o poder arbitrário",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A atualidade apontada pelo crítico se refere a mecanismos de ascensão e conservação do poder autoritário, não à identidade entre monarquia inglesa e regime nazista."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Historia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-discursivo-historia-04",
+      "examSourceKey": "uerj-2020-exame-discursivo-historia",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que fator interno explica mudanças territoriais após as independências? Dê uma ação dos EUA entre 1840 e 1910 que alimentou a percepção de expansão norte-americana."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Quadro da divisão político-administrativa da América e texto sobre a construção da ideia de América Latina. Consulte o material na página 6 do caderno.",
+          "url": "https://www.vestibular.uerj.br/2020_ED_Historia.pdf#page=6",
+          "page": 6,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Fragmentação latino-americana e expansão dos EUA Que fator interno explica mudanças territoriais após as independências? Dê uma ação dos EUA entre 1840 e 1910 que alimentou a percepção de expansão norte-americana.",
+      "answer": "Disputas entre projetos centralizadores e autonomistas ou federalistas contribuíram para a fragmentação. A guerra contra o México e a incorporação de territórios mexicanos são um exemplo do expansionismo dos EUA.",
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_Historia.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "Fragmentação latino-americana e expansão dos EUA",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "sourcePage": 6,
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Historia.pdf",
+        "originalNumber": 4,
+        "institution": "UERJ",
+        "edition": 2020,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Fragmentação latino-americana e expansão dos EUA",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A primeira explicação é interna às sociedades emancipadas. A segunda diz respeito à formação de uma identidade regional diante da atuação de uma potência vizinha."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Historia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-discursivo-historia-05",
+      "examSourceKey": "uerj-2020-exame-discursivo-historia",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que duas características da economia brasileira dão contexto ao decreto? Exemplifique outro boato político do século XX e sua consequência."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Decreto do Governo Provisório republicano, março de 1890. Consulte o material na página 7 do caderno.",
+          "url": "https://www.vestibular.uerj.br/2020_ED_Historia.pdf#page=7",
+          "page": 7,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Especulação e boatos políticos Que duas características da economia brasileira dão contexto ao decreto? Exemplifique outro boato político do século XX e sua consequência.",
+      "answer": "Crédito e emissão monetária em expansão estimularam a especulação na Bolsa durante o Encilhamento. Em 1937, o falso Plano Cohen serviu de pretexto à implantação do Estado Novo.",
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_Historia.pdf",
+      "page": 7,
+      "metadata": {
+        "topic": "Especulação e boatos políticos",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "sourcePage": 7,
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Historia.pdf",
+        "originalNumber": 5,
+        "institution": "UERJ",
+        "edition": 2020,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Especulação e boatos políticos",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O boato pode produzir efeitos institucionais mesmo quando seu conteúdo é inventado. Convém separar o documento de 1890 do exemplo posterior."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Historia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-discursivo-historia-06",
+      "examSourceKey": "uerj-2020-exame-discursivo-historia",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que consequência o conflito teve para os interesses britânicos na região? Cite outra experiência de campos de concentração no século XX."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Fotografias e texto sobre campos de concentração na África austral. Consulte o material na página 8 do caderno.",
+          "url": "https://www.vestibular.uerj.br/2020_ED_Historia.pdf#page=8",
+          "page": 8,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "A Guerra dos Bôeres e o confinamento Que consequência o conflito teve para os interesses britânicos na região? Cite outra experiência de campos de concentração no século XX.",
+      "answer": "A derrota das repúblicas bôeres consolidou o poder britânico sobre áreas estratégicas e mineradoras. A Alemanha nazista criou depois uma ampla rede de campos de concentração.",
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_Historia.pdf",
+      "page": 8,
+      "metadata": {
+        "topic": "A Guerra dos Bôeres e o confinamento",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "sourcePage": 8,
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Historia.pdf",
+        "originalNumber": 6,
+        "institution": "UERJ",
+        "edition": 2020,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A Guerra dos Bôeres e o confinamento",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Compare a instituição do confinamento coletivo sem apagar as diferenças entre os regimes, os períodos e as finalidades históricas."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Historia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-discursivo-historia-07",
+      "examSourceKey": "uerj-2020-exame-discursivo-historia",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Por que Pedro I aparece na moeda? Cite dois movimentos ou acontecimentos dos anos 1920 que questionaram a ordem republicana."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Moeda comemorativa de 1922 e texto sobre as festas do centenário. Consulte o material na página 9 do caderno.",
+          "url": "https://www.vestibular.uerj.br/2020_ED_Historia.pdf#page=9",
+          "page": 9,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Independência e crítica à República Por que Pedro I aparece na moeda? Cite dois movimentos ou acontecimentos dos anos 1920 que questionaram a ordem republicana.",
+      "answer": "O príncipe conduziu a ruptura de 1822 que preservou o regime monárquico e tornou-se o primeiro imperador. O tenentismo e a fundação do Partido Comunista em 1922 expressaram contestações ao arranjo da Primeira República.",
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_Historia.pdf",
+      "page": 9,
+      "metadata": {
+        "topic": "Independência e crítica à República",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "sourcePage": 9,
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Historia.pdf",
+        "originalNumber": 7,
+        "institution": "UERJ",
+        "edition": 2020,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Independência e crítica à República",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A comemoração oficial seleciona um protagonista de 1822; as tensões políticas de 1922 revelam que a produção dessa memória ocorria numa sociedade dividida."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Historia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-discursivo-historia-08",
+      "examSourceKey": "uerj-2020-exame-discursivo-historia",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Indique um traço do franquismo em oposição às ideias do dirigente e de seu partido. Dê um exemplo brasileiro de perseguição a uma ideia e o respectivo contexto."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Fotografias e texto sobre a memória do dirigente socialista espanhol. Consulte o material na página 10 do caderno.",
+          "url": "https://www.vestibular.uerj.br/2020_ED_Historia.pdf#page=10",
+          "page": 10,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "O busto de Pablo Iglesias Posse Indique um traço do franquismo em oposição às ideias do dirigente e de seu partido. Dê um exemplo brasileiro de perseguição a uma ideia e o respectivo contexto.",
+      "answer": "O franquismo era autoritário e anticomunista, contrapondo-se ao socialismo e à organização independente dos trabalhadores. No Brasil, em 1947, a cassação do registro do PCB restringiu a atividade comunista no contexto inicial da Guerra Fria.",
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_Historia.pdf",
+      "page": 10,
+      "metadata": {
+        "topic": "O busto de Pablo Iglesias Posse",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "sourcePage": 10,
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Historia.pdf",
+        "originalNumber": 8,
+        "institution": "UERJ",
+        "edition": 2020,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "O busto de Pablo Iglesias Posse",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O exercício solicita uma correspondência entre projeto e repressão, não uma simples enumeração de regimes."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Historia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-discursivo-historia-09",
+      "examSourceKey": "uerj-2020-exame-discursivo-historia",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que dois benefícios econômicos decorrem da redução de controles nas fronteiras internas? Que situação ameaçava sua preservação no contexto da prova?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Mapa e documentos sobre o Espaço Schengen. Consulte o material na página 11 do caderno.",
+          "url": "https://www.vestibular.uerj.br/2020_ED_Historia.pdf#page=11",
+          "page": 11,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "A livre circulação em Schengen Que dois benefícios econômicos decorrem da redução de controles nas fronteiras internas? Que situação ameaçava sua preservação no contexto da prova?",
+      "answer": "Facilitação das viagens de trabalho e turismo e redução de atrasos e custos logísticos. O restabelecimento de controles nacionais em resposta a tensões migratórias ameaçava a livre circulação.",
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_Historia.pdf",
+      "page": 11,
+      "metadata": {
+        "topic": "A livre circulação em Schengen",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "sourcePage": 11,
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Historia.pdf",
+        "originalNumber": 9,
+        "institution": "UERJ",
+        "edition": 2020,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A livre circulação em Schengen",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Distinga Schengen das regras tarifárias da União Europeia. O ganho decorre diretamente da facilidade de atravessar fronteiras internas."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 3,
+        "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Historia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-discursivo-historia-10",
+      "examSourceKey": "uerj-2020-exame-discursivo-historia",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual projeto de ocupação foi incentivado na década de 1970? Aponte um posicionamento indígena contemporâneo sobre a região."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Reportagem de El País e materiais sobre o território yanomami. Consulte o material na página 12 do caderno.",
+          "url": "https://www.vestibular.uerj.br/2020_ED_Historia.pdf#page=12",
+          "page": 12,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "A Amazônia dos governos militares e das lideranças indígenas Qual projeto de ocupação foi incentivado na década de 1970? Aponte um posicionamento indígena contemporâneo sobre a região.",
+      "answer": "Os governos promoveram integração territorial por rodovias, colonização dirigida e incentivos à exploração agropecuária e mineral. Lideranças indígenas defendem a demarcação e proteção das terras e sua relação com a conservação da floresta.",
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_Historia.pdf",
+      "page": 12,
+      "metadata": {
+        "topic": "A Amazônia dos governos militares e das lideranças indígenas",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "sourcePage": 12,
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Historia.pdf",
+        "originalNumber": 10,
+        "institution": "UERJ",
+        "edition": 2020,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A Amazônia dos governos militares e das lideranças indígenas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A ação estatal tratava amplas áreas como fronteira a explorar. A reivindicação indígena parte de territórios já habitados e de direitos coletivos anteriores aos grandes projetos."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 3,
+        "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Historia.pdf"
+      }
+    }
+  ]
+}

@@ -1,0 +1,786 @@
+{
+  "exam": {
+    "sourceKey": "ufpr-2020-segunda-fase-matematica",
+    "institutionSlug": "ufpr",
+    "year": 2020,
+    "phase": "2ª fase",
+    "booklet": "Matemática",
+    "title": "UFPR 2020 · 2ª fase · Matemática",
+    "kind": "vestibular",
+    "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/matematica.pdf",
+    "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=394&prova=9",
+    "questionCount": 7,
+    "metadata": {
+      "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/index.html",
+      "questionCount": 7,
+      "originalSourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/matematica.pdf",
+      "verifiedMirrorUrl": null,
+      "coverage": "Caderno completo de Matemática. As figuras necessárias estão descritas no enunciado.",
+      "totalOriginal": 7
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "ufpr-2020-segunda-fase-matematica--1",
+      "examSourceKey": "ufpr-2020-segunda-fase-matematica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma pirâmide regular tem altura 12 cm e sua base é um quadrado de lado 10 cm."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Determine o volume."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Encontre a área total."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Pirâmide de base quadrada Uma pirâmide regular tem altura 12 cm e sua base é um quadrado de lado 10 cm. Determine o volume. Encontre a área total.",
+      "answer": "a) 400 cm³. b) 360 cm².",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/matematica.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 1,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/index.html",
+        "originalSourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/matematica.pdf",
+        "verifiedMirrorUrl": null,
+        "wording": "Adaptação do Atlas a partir do caderno do NC/UFPR.",
+        "answerProvenance": "Resolução autoral do Atlas, acompanhada dos critérios oficiais do NC/UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=394&prova=9",
+        "answerPage": 2,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Pirâmide de base quadrada",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A base tem área 100 cm², então V = 100·12/3."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O apótema de uma face mede √(12² + 5²) = 13 cm. As quatro faces somam 4·10·13/2 = 260 cm². Inclua a base para obter 360."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2020-segunda-fase-matematica--2",
+      "examSourceKey": "ufpr-2020-segunda-fase-matematica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Três equipes disputam tarefas. Em cada tarefa a primeira equipe a completá-la recebe 2 pontos, e as outras não pontuam. Para a parte probabilística, considere que a vencedora de cada tarefa é escolhida de maneira equiprovável e independente."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Quantas tarefas garantem que alguma equipe chegue a 10 pontos?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Após cinco tarefas, qual a probabilidade de alguma equipe ter exatamente 6 pontos?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Pontuação numa gincana Três equipes disputam tarefas. Em cada tarefa a primeira equipe a completá-la recebe 2 pontos, e as outras não pontuam. Para a parte probabilística, considere que a vencedora de cada tarefa é escolhida de maneira equiprovável e independente. Quantas tarefas garantem que alguma equipe chegue a 10 pontos? Após cinco tarefas, qual a probabilidade de alguma equipe ter exatamente 6 pontos?",
+      "answer": "a) 13 tarefas. b) 40/81.",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/matematica.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 2,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/index.html",
+        "originalSourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/matematica.pdf",
+        "verifiedMirrorUrl": null,
+        "wording": "Adaptação do Atlas a partir do caderno do NC/UFPR.",
+        "answerProvenance": "Resolução autoral do Atlas, acompanhada dos critérios oficiais do NC/UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=394&prova=9",
+        "answerPage": 3,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Pontuação numa gincana",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Cada equipe pode vencer até quatro vezes sem chegar a 10 pontos. Isso permite 12 tarefas sem atingir a meta. Na décima terceira, alguma equipe terá pelo menos cinco vitórias."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Ela precisa de três vitórias. Para uma equipe fixa a chance é C(5,3)(1/3)³(2/3)². Duas equipes não conseguem três vitórias cada em cinco tarefas; multiplique o resultado por três para obter 40/81."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2020-segunda-fase-matematica--3",
+      "examSourceKey": "ufpr-2020-segunda-fase-matematica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No gráfico dado, f é estritamente decrescente e passa por (−3, 3), (−1, 1), (1, 0), (3, −1) e (4, −4). O gráfico de g é periódico de período 4: em cada ciclo de −1 até 3 há um arco em U que vai de (−1, 2) até (3, 2), com mínimo em (1, −2)."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Complete a tabela para g(1), f⁻¹(−4), f(f(−1)) e g(f(−3))."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Esboce h(x) = g(x + 1) − 2."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Leitura e translação de gráficos No gráfico dado, f é estritamente decrescente e passa por (−3, 3), (−1, 1), (1, 0), (3, −1) e (4, −4). O gráfico de g é periódico de período 4: em cada ciclo de −1 até 3 há um arco em U que vai de (−1, 2) até (3, 2), com mínimo em (1, −2). Complete a tabela para g(1), f⁻¹(−4), f(f(−1)) e g(f(−3)). Esboce h(x) = g(x + 1) − 2.",
+      "answer": "a) −2; 4; 0; 2. b) Deslocamento de uma unidade à esquerda e duas para baixo.",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/matematica.pdf",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 3,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/index.html",
+        "originalSourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/matematica.pdf",
+        "verifiedMirrorUrl": null,
+        "wording": "Adaptação do Atlas a partir do caderno do NC/UFPR.",
+        "answerProvenance": "Resolução autoral do Atlas, acompanhada dos critérios oficiais do NC/UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=394&prova=9",
+        "answerPage": 4,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "leitura de evidência visual",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Leitura e translação de gráficos",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Leia g(1) = −2 e f(4) = −4, que dá f⁻¹(−4) = 4. Como f(−1) = 1, a terceira entrada é f(1) = 0. A quarta é g(3) = 2."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Leve cada ponto (x, y) de g a (x − 1, y − 2). O arco de um ciclo de h passa pelos extremos (−2, 0) e (2, 0), com mínimo em (0, −4). Repita com período 4."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2020-segunda-fase-matematica--4",
+      "examSourceKey": "ufpr-2020-segunda-fase-matematica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Encontre os conjuntos de soluções reais das inequações."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "x² − 9x − 10 > 0."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "x³ − 9x − 10 > 0."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Sinal de dois polinômios Encontre os conjuntos de soluções reais das inequações. x² − 9x − 10 > 0. x³ − 9x − 10 > 0.",
+      "answer": "a) (−∞, −1) ∪ (10, +∞). b) (−2, 1 − √6) ∪ (1 + √6, +∞).",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/matematica.pdf",
+      "page": 6,
+      "metadata": {
+        "originalNumber": 4,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/index.html",
+        "originalSourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/matematica.pdf",
+        "verifiedMirrorUrl": null,
+        "wording": "Adaptação do Atlas a partir do caderno do NC/UFPR.",
+        "answerProvenance": "Resolução autoral do Atlas, acompanhada dos critérios oficiais do NC/UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=394&prova=9",
+        "answerPage": 5,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Sinal de dois polinômios",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O produto (x + 1)(x − 10) é positivo quando ambos os fatores têm o mesmo sinal."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Fatorando, resulta (x + 2)(x² − 2x − 5). As raízes simples estão na ordem −2, 1 − √6 e 1 + √6. O sinal alterna, sendo positivo à direita da maior raiz e entre as duas primeiras."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2020-segunda-fase-matematica--5",
+      "examSourceKey": "ufpr-2020-segunda-fase-matematica",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A tem linhas (1, −1, 2, 1), (1, 0, 1, 1), (x, 2, 0, 0), (y, z, 0, 0). B tem linhas (0, 0, 3, 2), (0, 0, 2, 1), (1, −1, 2, 1), (−1, 2, −5, −3)."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule AB para x = y = 1 e z = −2."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Quando B é a inversa de A?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Produto e inversão de matrizes A tem linhas (1, −1, 2, 1), (1, 0, 1, 1), (x, 2, 0, 0), (y, z, 0, 0). B tem linhas (0, 0, 3, 2), (0, 0, 2, 1), (1, −1, 2, 1), (−1, 2, −5, −3). Calcule AB para x = y = 1 e z = −2. Quando B é a inversa de A?",
+      "answer": "a) Linhas de AB: (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 7, 4), (0, 0, −1, 0). b) x = −1, y = 2, z = −3.",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/matematica.pdf",
+      "page": 7,
+      "metadata": {
+        "originalNumber": 5,
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/index.html",
+        "originalSourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/matematica.pdf",
+        "verifiedMirrorUrl": null,
+        "wording": "Adaptação do Atlas a partir do caderno do NC/UFPR.",
+        "answerProvenance": "Resolução autoral do Atlas, acompanhada dos critérios oficiais do NC/UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=394&prova=9",
+        "answerPage": 7,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Produto e inversão de matrizes",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Faça os produtos das linhas de A pelas colunas de B. As duas primeiras linhas de AB coincidem com as da identidade; o bloco inferior direito tem linhas (3x + 4, 2x + 2) e (3y + 2z, 2y + z). Substitua os valores dados."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O bloco inferior direito de AB deve ser a identidade. Logo 3x + 4 = 1 e 2x + 2 = 0, ambos com x = −1. As condições 3y + 2z = 0 e 2y + z = 1 dão y = 2 e z = −3."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2020-segunda-fase-matematica--6",
+      "examSourceKey": "ufpr-2020-segunda-fase-matematica",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Use pH = −log₁₀[H⁺], onde a concentração é dada em mol/L."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Compare as concentrações de íons H⁺ em água de pH 7 e em uma bebida energética de pH 3. Quantas vezes a da bebida supera a da água?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Suco de limão apresenta [H⁺] = 0,0072 mol/L. Estime o pH com log₁₀2 ≈ 0,30 e log₁₀3 ≈ 0,48."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Concentração na escala de pH Use pH = −log₁₀[H⁺], onde a concentração é dada em mol/L. Compare as concentrações de íons H⁺ em água de pH 7 e em uma bebida energética de pH 3. Quantas vezes a da bebida supera a da água? Suco de limão apresenta [H⁺] = 0,0072 mol/L. Estime o pH com log₁₀2 ≈ 0,30 e log₁₀3 ≈ 0,48.",
+      "answer": "a) 10.000 vezes. b) Aproximadamente 2,14.",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/matematica.pdf",
+      "page": 8,
+      "metadata": {
+        "originalNumber": 6,
+        "sourcePage": 8,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/index.html",
+        "originalSourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/matematica.pdf",
+        "verifiedMirrorUrl": null,
+        "wording": "Adaptação do Atlas a partir do caderno do NC/UFPR.",
+        "answerProvenance": "Resolução autoral do Atlas, acompanhada dos critérios oficiais do NC/UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=394&prova=9",
+        "answerPage": 8,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "cálculo ou transformação",
+            "comparação ou inferência",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Concentração na escala de pH",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "As concentrações são 10⁻⁷ e 10⁻³, respectivamente. A razão bebida/água é 10⁴."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Escreva 0,0072 = 2³·3²·10⁻⁴. O logaritmo vale aproximadamente 3·0,30 + 2·0,48 − 4 = −2,14. Trocar o sinal dá o pH."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2020-segunda-fase-matematica--7",
+      "examSourceKey": "ufpr-2020-segunda-fase-matematica",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere um arco x estritamente no primeiro quadrante."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se cos x = 3/8, qual é o seno?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se 8 tan x = 3 cos x, quanto vale sen x?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Seno no primeiro quadrante Considere um arco x estritamente no primeiro quadrante. Se cos x = 3/8, qual é o seno? Se 8 tan x = 3 cos x, quanto vale sen x?",
+      "answer": "a) √55/8. b) 1/3.",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/matematica.pdf",
+      "page": 9,
+      "metadata": {
+        "originalNumber": 7,
+        "sourcePage": 9,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/index.html",
+        "originalSourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2020/provas2fase/matematica.pdf",
+        "verifiedMirrorUrl": null,
+        "wording": "Adaptação do Atlas a partir do caderno do NC/UFPR.",
+        "answerProvenance": "Resolução autoral do Atlas, acompanhada dos critérios oficiais do NC/UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=394&prova=9",
+        "answerPage": 10,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Seno no primeiro quadrante",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Pela identidade pitagórica, sen²x = 1 − 9/64 = 55/64. Use a raiz positiva."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Como o cosseno não se anula, multiplique por ele: 8 sen x = 3(1 − sen²x). As raízes para o seno são 1/3 e −3; somente 1/3 é válida."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    }
+  ]
+}

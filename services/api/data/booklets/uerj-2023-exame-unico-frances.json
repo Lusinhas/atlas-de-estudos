@@ -1,0 +1,936 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2023-exame-unico-frances",
+    "institutionSlug": "uerj",
+    "year": 2023,
+    "phase": "Exame único",
+    "booklet": "Francês · seção alternativa",
+    "kind": "vestibular",
+    "title": "UERJ · 2023 · Exame Único · Francês · seção alternativa",
+    "sourceUrl": "https://www.vestibular.uerj.br/anexos/233/prova_vetibular_2023.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/anexos/233/gabarito_vestibular_2023_retificado.pdf",
+    "questionCount": 7,
+    "metadata": {
+      "questionCount": 7,
+      "totalOriginal": 60,
+      "originalQuestionCount": 60,
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=12911",
+      "nativeCoverage": "Questões 12 a 18, seção alternativa de Francês. As 53 questões comuns estão no caderno principal da edição.",
+      "languageOption": "Francês",
+      "languageRange": [12, 18],
+      "includedNumbers": [12, 13, 14, 15, 16, 17, 18],
+      "relatedExamSourceKey": "uerj-2023-exame-unico-ingles"
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2023-exame-unico-frances-12",
+      "examSourceKey": "uerj-2023-exame-unico-frances",
+      "number": 12,
+      "code": "12",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quelle intention principale explique le récit du locuteur yanomami?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Davi Kopenawa e Bruce Albert, La chute du ciel, trecho em francês. Caderno oficial, página 12.",
+          "url": "https://www.vestibular.uerj.br/anexos/233/prova_vetibular_2023.pdf#page=12",
+          "provider": "UERJ",
+          "page": 12
+        },
+        {
+          "type": "source",
+          "text": "Material e alternativas da questão 12. Caderno oficial, página 13.",
+          "url": "https://www.vestibular.uerj.br/anexos/233/prova_vetibular_2023.pdf#page=13",
+          "provider": "UERJ",
+          "page": 13
+        }
+      ],
+      "searchText": "À qui transmettre les paroles? Quelle intention principale explique le récit du locuteur yanomami?",
+      "answer": "A",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/233/prova_vetibular_2023.pdf",
+      "page": 13,
+      "metadata": {
+        "topic": "À qui transmettre les paroles?",
+        "edition": 2023,
+        "institution": "UERJ",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=12911",
+        "sourcePage": 13,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/233/gabarito_vestibular_2023_retificado.pdf",
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/42.pdf",
+        "originalNumber": 12,
+        "wording": "Enunciado adaptado pelo Atlas; para obras, figuras e dados, ver o material oficial vinculado.",
+        "answerProvenance": "Gabarito oficial da UERJ, confrontado com a questão e a fundamentação da banca.",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "medio",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/42.pdf",
+          "sourcePage": 20,
+          "percentCorrect": 35.2,
+          "sourceSha256": "feeb623d28ddd953f494e96f02b03bc8af038095f2b56114498c87eea2c1d062"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Faire connaître ses savoirs aux Blancs."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Se rendre célèbre auprès de son interlocuteur."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Montrer ses pouvoirs à des adversaires."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Recruter des adeptes pour ses croyances."
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "hasSolution": true,
+      "solution": {
+        "title": "À qui transmettre les paroles?",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/233/gabarito_vestibular_2023_retificado.pdf",
+        "sourcePage": 1,
+        "sourceProvider": "UERJ",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O relato se dirige a um interlocutor capaz de transmitir os conhecimentos a outros. Seu objetivo é fazê-los ouvir e respeitar a palavra do povo yanomami."
+          }
+        ],
+        "parts": [],
+        "why": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2023-exame-unico-frances-13",
+      "examSourceKey": "uerj-2023-exame-unico-frances",
+      "number": 13,
+      "code": "13",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Comment qualifier la remarque selon laquelle peu de Blancs ont réellement écouté ces paroles?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Davi Kopenawa e Bruce Albert, La chute du ciel, trecho em francês. Caderno oficial, página 12.",
+          "url": "https://www.vestibular.uerj.br/anexos/233/prova_vetibular_2023.pdf#page=12",
+          "provider": "UERJ",
+          "page": 12
+        },
+        {
+          "type": "source",
+          "text": "Material e alternativas da questão 13. Caderno oficial, página 13.",
+          "url": "https://www.vestibular.uerj.br/anexos/233/prova_vetibular_2023.pdf#page=13",
+          "provider": "UERJ",
+          "page": 13
+        }
+      ],
+      "searchText": "Une remarque sur l’écoute Comment qualifier la remarque selon laquelle peu de Blancs ont réellement écouté ces paroles?",
+      "answer": "B",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/233/prova_vetibular_2023.pdf",
+      "page": 13,
+      "metadata": {
+        "topic": "Une remarque sur l’écoute",
+        "edition": 2023,
+        "institution": "UERJ",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=12911",
+        "sourcePage": 13,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/233/gabarito_vestibular_2023_retificado.pdf",
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/42.pdf",
+        "originalNumber": 13,
+        "wording": "Enunciado adaptado pelo Atlas; para obras, figuras e dados, ver o material oficial vinculado.",
+        "answerProvenance": "Gabarito oficial da UERJ, confrontado com a questão e a fundamentação da banca.",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "medio",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/42.pdf",
+          "sourcePage": 20,
+          "percentCorrect": 61.73,
+          "sourceSha256": "feeb623d28ddd953f494e96f02b03bc8af038095f2b56114498c87eea2c1d062"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Un appel."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Une critique."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Une proposition."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Une mise en garde."
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "hasSolution": true,
+      "solution": {
+        "title": "Une remarque sur l’écoute",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/233/gabarito_vestibular_2023_retificado.pdf",
+        "sourcePage": 1,
+        "sourceProvider": "UERJ",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A observação avalia negativamente uma atitude de pouco interesse pela escuta. Não enuncia uma proposta nem um perigo futuro."
+          }
+        ],
+        "parts": [],
+        "why": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2023-exame-unico-frances-14",
+      "examSourceKey": "uerj-2023-exame-unico-frances",
+      "number": 14,
+      "code": "14",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dans la phrase sur la langue des ancêtres qui a pris en lui, quel verbe exprime le sens de prendre?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Davi Kopenawa e Bruce Albert, La chute du ciel, trecho em francês. Caderno oficial, página 12.",
+          "url": "https://www.vestibular.uerj.br/anexos/233/prova_vetibular_2023.pdf#page=12",
+          "provider": "UERJ",
+          "page": 12
+        },
+        {
+          "type": "source",
+          "text": "Material e alternativas da questão 14. Caderno oficial, página 13.",
+          "url": "https://www.vestibular.uerj.br/anexos/233/prova_vetibular_2023.pdf#page=13",
+          "provider": "UERJ",
+          "page": 13
+        }
+      ],
+      "searchText": "Le sens figuré de prendre Dans la phrase sur la langue des ancêtres qui a pris en lui, quel verbe exprime le sens de prendre?",
+      "answer": "C",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/233/prova_vetibular_2023.pdf",
+      "page": 13,
+      "metadata": {
+        "topic": "Le sens figuré de prendre",
+        "edition": 2023,
+        "institution": "UERJ",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=12911",
+        "sourcePage": 13,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/233/gabarito_vestibular_2023_retificado.pdf",
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/42.pdf",
+        "originalNumber": 14,
+        "wording": "Enunciado adaptado pelo Atlas; para obras, figuras e dados, ver o material oficial vinculado.",
+        "answerProvenance": "Gabarito oficial da UERJ, confrontado com a questão e a fundamentação da banca.",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "medio",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/42.pdf",
+          "sourcePage": 21,
+          "percentCorrect": 41.33,
+          "sourceSha256": "feeb623d28ddd953f494e96f02b03bc8af038095f2b56114498c87eea2c1d062"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "S’endurcir"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "S’éteindre"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "S’enraciner"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "S’embrouiller"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "hasSolution": true,
+      "solution": {
+        "title": "Le sens figuré de prendre",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/233/gabarito_vestibular_2023_retificado.pdf",
+        "sourcePage": 1,
+        "sourceProvider": "UERJ",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A língua passa a fazer parte da pessoa de forma profunda e duradoura. Enraizar-se recupera esse sentido figurado."
+          }
+        ],
+        "parts": [],
+        "why": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2023-exame-unico-frances-15",
+      "examSourceKey": "uerj-2023-exame-unico-frances",
+      "number": 15,
+      "code": "15",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quel passage décrit le contraire du manque de prévoyance attribué aux Blancs?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Davi Kopenawa e Bruce Albert, La chute du ciel, trecho em francês. Caderno oficial, página 12.",
+          "url": "https://www.vestibular.uerj.br/anexos/233/prova_vetibular_2023.pdf#page=12",
+          "provider": "UERJ",
+          "page": 12
+        },
+        {
+          "type": "source",
+          "text": "Material e alternativas da questão 15. Caderno oficial, página 13.",
+          "url": "https://www.vestibular.uerj.br/anexos/233/prova_vetibular_2023.pdf#page=13",
+          "provider": "UERJ",
+          "page": 13
+        }
+      ],
+      "searchText": "Penser à l’avenir Quel passage décrit le contraire du manque de prévoyance attribué aux Blancs?",
+      "answer": "D",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/233/prova_vetibular_2023.pdf",
+      "page": 13,
+      "metadata": {
+        "topic": "Penser à l’avenir",
+        "edition": 2023,
+        "institution": "UERJ",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=12911",
+        "sourcePage": 13,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/233/gabarito_vestibular_2023_retificado.pdf",
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/42.pdf",
+        "originalNumber": 15,
+        "wording": "Enunciado adaptado pelo Atlas; para obras, figuras e dados, ver o material oficial vinculado.",
+        "answerProvenance": "Gabarito oficial da UERJ, confrontado com a questão e a fundamentação da banca.",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "medio",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/42.pdf",
+          "sourcePage": 21,
+          "sourceSha256": "feeb623d28ddd953f494e96f02b03bc8af038095f2b56114498c87eea2c1d062"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Leur présence dans la forêt depuis les premiers temps, ligne 18."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Un raisonnement différent de celui des marchandises, lignes 18–19."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Le souhait de vivre à leur façon, ligne 19."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Le souci que leurs enfants disposent encore d’un lieu où vivre, ligne 21."
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "hasSolution": true,
+      "solution": {
+        "title": "Penser à l’avenir",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/233/gabarito_vestibular_2023_retificado.pdf",
+        "sourcePage": 1,
+        "sourceProvider": "UERJ",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A ideia de proteger agora um espaço para os filhos implica considerar consequências futuras. Ela se opõe diretamente à visão de curto prazo."
+          }
+        ],
+        "parts": [],
+        "why": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2023-exame-unico-frances-16",
+      "examSourceKey": "uerj-2023-exame-unico-frances",
+      "number": 16,
+      "code": "16",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Parmi les pronoms indiqués sur la page de l’épreuve, lequel ne reprend pas les paroles du narrateur?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Davi Kopenawa e Bruce Albert, La chute du ciel, trecho em francês. Caderno oficial, página 12.",
+          "url": "https://www.vestibular.uerj.br/anexos/233/prova_vetibular_2023.pdf#page=12",
+          "provider": "UERJ",
+          "page": 12
+        },
+        {
+          "type": "source",
+          "text": "Material e alternativas da questão 16. Caderno oficial, página 14.",
+          "url": "https://www.vestibular.uerj.br/anexos/233/prova_vetibular_2023.pdf#page=14",
+          "provider": "UERJ",
+          "page": 14
+        }
+      ],
+      "searchText": "Le pronom qui a une autre référence Parmi les pronoms indiqués sur la page de l’épreuve, lequel ne reprend pas les paroles du narrateur?",
+      "answer": "A",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/233/prova_vetibular_2023.pdf",
+      "page": 14,
+      "metadata": {
+        "topic": "Le pronom qui a une autre référence",
+        "edition": 2023,
+        "institution": "UERJ",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=12911",
+        "sourcePage": 14,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/233/gabarito_vestibular_2023_retificado.pdf",
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/42.pdf",
+        "originalNumber": 16,
+        "wording": "Enunciado adaptado pelo Atlas; para obras, figuras e dados, ver o material oficial vinculado.",
+        "answerProvenance": "Gabarito oficial da UERJ, confrontado com a questão e a fundamentação da banca.",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "dificil",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/42.pdf",
+          "sourcePage": 22,
+          "percentCorrect": 25.51,
+          "sourceSha256": "feeb623d28ddd953f494e96f02b03bc8af038095f2b56114498c87eea2c1d062"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Celui de la demande adressée à l’interlocuteur, ligne 8."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Celui relatif aux signes tracés, ligne 15."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Celui de l’action de renouveler les paroles, lignes 26–27."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Celui du passage sur leur fixation, lignes 30–31."
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "hasSolution": true,
+      "solution": {
+        "title": "Le pronom qui a une autre référence",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/233/gabarito_vestibular_2023_retificado.pdf",
+        "sourcePage": 1,
+        "sourceProvider": "UERJ",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na primeira opção, l’ recupera uma ação solicitada, e não as palavras em si como ocorre nas demais retomadas."
+          }
+        ],
+        "parts": [],
+        "why": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2023-exame-unico-frances-17",
+      "examSourceKey": "uerj-2023-exame-unico-frances",
+      "number": 17,
+      "code": "17",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quel passage montre le mécanisme de transmission de la parole chez les Yanomami?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Davi Kopenawa e Bruce Albert, La chute du ciel, trecho em francês. Caderno oficial, página 12.",
+          "url": "https://www.vestibular.uerj.br/anexos/233/prova_vetibular_2023.pdf#page=12",
+          "provider": "UERJ",
+          "page": 12
+        },
+        {
+          "type": "source",
+          "text": "Material e alternativas da questão 17. Caderno oficial, página 14.",
+          "url": "https://www.vestibular.uerj.br/anexos/233/prova_vetibular_2023.pdf#page=14",
+          "provider": "UERJ",
+          "page": 14
+        }
+      ],
+      "searchText": "Transmission entre générations Quel passage montre le mécanisme de transmission de la parole chez les Yanomami?",
+      "answer": "D",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/233/prova_vetibular_2023.pdf",
+      "page": 14,
+      "metadata": {
+        "topic": "Transmission entre générations",
+        "edition": 2023,
+        "institution": "UERJ",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=12911",
+        "sourcePage": 14,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/233/gabarito_vestibular_2023_retificado.pdf",
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/42.pdf",
+        "originalNumber": 17,
+        "wording": "Enunciado adaptado pelo Atlas; para obras, figuras e dados, ver o material oficial vinculado.",
+        "answerProvenance": "Gabarito oficial da UERJ, confrontado com a questão e a fundamentação da banca.",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "medio",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/42.pdf",
+          "sourcePage": 23,
+          "percentCorrect": 42.35,
+          "sourceSha256": "feeb623d28ddd953f494e96f02b03bc8af038095f2b56114498c87eea2c1d062"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Le récit destiné à répondre aux questions des étrangers, lignes 5–6."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Le souhait de diffuser les paroles au loin, lignes 8–9."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "L’absence d’anciens livres familiaux, lignes 22–23."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Le passage de la parole aux enfants, aux gendres et aux générations suivantes, lignes 25–26."
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "hasSolution": true,
+      "solution": {
+        "title": "Transmission entre générations",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/233/gabarito_vestibular_2023_retificado.pdf",
+        "sourcePage": 1,
+        "sourceProvider": "UERJ",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A passagem entre gerações explicita a transmissão oral. Mencionar a ausência de livros, sozinho, apenas informa como esse saber não é transmitido."
+          }
+        ],
+        "parts": [],
+        "why": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2023-exame-unico-frances-18",
+      "examSourceKey": "uerj-2023-exame-unico-frances",
+      "number": 18,
+      "code": "18",
+      "subjectSlug": "frances",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quel sentiment exprime la question qui termine le récit?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Davi Kopenawa e Bruce Albert, La chute du ciel, trecho em francês. Caderno oficial, página 12.",
+          "url": "https://www.vestibular.uerj.br/anexos/233/prova_vetibular_2023.pdf#page=12",
+          "provider": "UERJ",
+          "page": 12
+        },
+        {
+          "type": "source",
+          "text": "Material e alternativas da questão 18. Caderno oficial, página 14.",
+          "url": "https://www.vestibular.uerj.br/anexos/233/prova_vetibular_2023.pdf#page=14",
+          "provider": "UERJ",
+          "page": 14
+        }
+      ],
+      "searchText": "Le sentiment de la dernière question Quel sentiment exprime la question qui termine le récit?",
+      "answer": "B",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/233/prova_vetibular_2023.pdf",
+      "page": 14,
+      "metadata": {
+        "topic": "Le sentiment de la dernière question",
+        "edition": 2023,
+        "institution": "UERJ",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=12911",
+        "sourcePage": 14,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/233/gabarito_vestibular_2023_retificado.pdf",
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/42.pdf",
+        "originalNumber": 18,
+        "wording": "Enunciado adaptado pelo Atlas; para obras, figuras e dados, ver o material oficial vinculado.",
+        "answerProvenance": "Gabarito oficial da UERJ, confrontado com a questão e a fundamentação da banca.",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "medio",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/42.pdf",
+          "sourcePage": 23,
+          "percentCorrect": 53.06,
+          "sourceSha256": "feeb623d28ddd953f494e96f02b03bc8af038095f2b56114498c87eea2c1d062"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "La peur."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "L’espoir."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "L’embarras."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "La nostalgie."
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "hasSolution": true,
+      "solution": {
+        "title": "Le sentiment de la dernière question",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/233/gabarito_vestibular_2023_retificado.pdf",
+        "sourcePage": 1,
+        "sourceProvider": "UERJ",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O narrador considera a possibilidade de que a escuta transforme a relação dos outros com a floresta e seus habitantes. A interrogação projeta uma mudança desejada."
+          }
+        ],
+        "parts": [],
+        "why": null
+      }
+    }
+  ]
+}

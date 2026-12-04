@@ -1,0 +1,2302 @@
+[
+  {
+    "before": [
+      {
+        "title": "Polinômios, multiplicidade e raízes complexas",
+        "content": [
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Quais números fazem o polinômio valer zero?"
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "text": "O que significa repetir um fator"
+          },
+          {
+            "type": "paragraph",
+            "text": "Um polinômio em x é uma soma finita de potências de x com expoentes inteiros não negativos, cada qual multiplicada por um coeficiente. Por exemplo, em 2x³−5x+1 os coeficientes de x³, x e do termo constante são 2, −5 e 1. O grau é 3, o maior expoente cujo coeficiente é diferente de zero.\n\nUma raiz é um valor r para o qual P(r)=0. Para a reconhecer no gráfico real, procure um ponto de altura zero.",
+            "role": "body"
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "text": "Onde entram os números complexos"
+          },
+          {
+            "type": "paragraph",
+            "text": "O teorema do fator diz que P(r)=0 exatamente quando x−r divide o polinômio. Para um polinômio não nulo, a multiplicidade de r é o maior inteiro m para o qual (x−r)ᵐ aparece como fator. Em P(x)=(x−4)²(x+2), perto de x=4 o fator x+2 é positivo e o quadrado se mantém não negativo. A curva toca o eixo e volta ao mesmo lado. Perto de x=−2, o quadrado é positivo e x+2 muda de sinal, portanto a curva atravessa o eixo.\n\nEm geral a paridade da multiplicidade define esse comportamento. O desenho pode sugerir a paridade, mas não basta para distinguir, por exemplo, multiplicidades 2 e 4.",
+            "role": "body"
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "text": "Reconstruir a expressão e verificar o grau"
+          },
+          {
+            "type": "paragraph",
+            "text": "Nos números reais, x²+1=0 não tem solução. Nos complexos, usa-se a unidade i, definida por i²=−1. Os números i e −i resolvem essa equação. Um complexo tem forma a+bi, com a e b reais. Seu conjugado é a−bi.\n\nSe um polinômio tem coeficientes reais e z é raiz, o conjugado de z também é raiz, com a mesma multiplicidade. Isso decorre de que conjugar o valor do polinômio equivale a substituir a entrada pelo conjugado. A conclusão sobre pares conjugados exige coeficientes reais.",
+            "role": "body"
+          },
+          {
+            "type": "paragraph",
+            "text": "Um polinômio de grau n tem n raízes complexas quando contamos multiplicidades. Escreva um fator para cada ocorrência e um coeficiente líder para fixar a escala. O termo mônico significa que o coeficiente da maior potência é 1. Um par a±bi produz o fator real (x−a−bi)(x−a+bi)=(x−a)²+b². Confira o grau final e se há espaço para repetições adicionais antes de multiplicar tudo.",
+            "role": "body"
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "text": "Exemplo resolvido"
+          },
+          {
+            "type": "paragraph",
+            "text": "Quais as raízes e multiplicidades de (x−2)²(x+1)?",
+            "role": "question"
+          },
+          {
+            "type": "list",
+            "ordered": true,
+            "items": [
+              "O produto se anula se x−2=0 ou x+1=0.",
+              "O fator x−2 aparece ao quadrado e x+1 não zera em 2. Assim, a multiplicidade de 2 é exatamente 2.",
+              "O fator x+1 aparece uma vez e o outro fator vale 9 em −1. As multiplicidades somam 3, o grau do polinômio."
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "success",
+            "text": "As raízes são 2, com multiplicidade 2, e −1, com multiplicidade 1.",
+            "title": "Resposta"
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "text": "Problema de aprofundamento"
+          },
+          {
+            "type": "paragraph",
+            "text": "Um polinômio mônico real de grau três tem raízes 2 e 1+i. Determine-o.",
+            "role": "question"
+          },
+          {
+            "type": "list",
+            "ordered": true,
+            "items": [
+              "Como os coeficientes são reais, a raiz 1+i exige a raiz conjugada 1−i. Junto com 2 temos três raízes distintas, suficientes para o grau três.",
+              "O par conjugado fornece ((x−1)−i)((x−1)+i)=(x−1)²+1=x²−2x+2.",
+              "Multiplique por (x−2). O produto é x³−4x²+6x−4, já mônico. Seu valor em 2 é zero e seu fator quadrático zera em 1±i."
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "success",
+            "text": "O polinômio é x³−4x²+6x−4.",
+            "title": "Resposta"
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "text": "Quantas vezes uma raiz aparece?"
+          },
+          {
+            "type": "paragraph",
+            "text": "O fator \\((x-2)^3\\) significa que \\(x-2\\) aparece três vezes na multiplicação. Se os outros fatores não zerarem em 2, esse número é uma raiz de multiplicidade três.",
+            "role": "body"
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "text": "Sinal e raízes complexas"
+          },
+          {
+            "type": "paragraph",
+            "text": "Uma raiz real repetida um número ímpar de vezes faz o gráfico cruzar o eixo. Para um polinômio de coeficientes reais, uma raiz como \\(2+3i\\) vem acompanhada de \\(2-3i\\), seu conjugado.",
+            "role": "body"
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "text": "O que o gráfico revela"
+          },
+          {
+            "type": "paragraph",
+            "text": "Perto de uma raiz real, os fatores que não zeram conservam o sinal, deixando ao fator que zera a decisão de atravessar ou apenas tocar o eixo. Essa observação distingue a paridade da multiplicidade, mas descobrir se a multiplicidade é, por exemplo, dois ou quatro pode exigir fatoração.",
+            "role": "body"
+          },
+          {
+            "type": "paragraph",
+            "text": "Conte quantas vezes o fator associado à raiz aparece. Uma multiplicidade ímpar muda o sinal do polinômio ao atravessar a raiz; uma par conserva o sinal dos dois lados.",
+            "role": "body"
+          },
+          {
+            "type": "table",
+            "caption": "Fator e comportamento de um polinômio real perto de uma raiz r",
+            "headers": [
+              "Fator presente",
+              "Multiplicidade exata",
+              "Efeito perto de r"
+            ],
+            "rows": [
+              [
+                "(x−r)",
+                "1",
+                "Atravessa o eixo"
+              ],
+              [
+                "(x−r)²",
+                "2",
+                "Toca e fica no mesmo lado"
+              ],
+              [
+                "(x−r)³",
+                "3",
+                "Atravessa o eixo com achatamento"
+              ]
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Como escolher o método"
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "text": "Pedem raízes e multiplicidades na forma fatorada"
+          },
+          {
+            "type": "paragraph",
+            "text": "Identifique os fatores que zeram e conte as repetições.",
+            "role": "body"
+          },
+          {
+            "type": "paragraph",
+            "text": "Confira o grau quando toda a fatoração estiver disponível.",
+            "role": "note"
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "text": "Há uma raiz não real em um polinômio real"
+          },
+          {
+            "type": "paragraph",
+            "text": "Inclua a conjugada e multiplique o par.",
+            "role": "body"
+          },
+          {
+            "type": "paragraph",
+            "text": "Confira o coeficiente líder solicitado.",
+            "role": "note"
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Polinômio mônico e coeficiente do termo de maior grau"
+          },
+          {
+            "type": "paragraph",
+            "text": "O grau de um polinômio não nulo é o maior expoente com coeficiente diferente de zero. Ele se chama mônico quando o coeficiente desse termo é 1. Conhecer as raízes e suas multiplicidades define os fatores. A condição de ser mônico fixa o fator multiplicativo restante.",
+            "role": "body"
+          },
+          {
+            "type": "paragraph",
+            "text": "\\[P(x)=(x-r_1)^{m_1}(x-r_2)^{m_2}\\cdots(x-r_k)^{m_k}\\quad\\text{para o polinômio mônico}\\]",
+            "role": "body"
+          },
+          {
+            "type": "callout",
+            "tone": "note",
+            "text": "Os polinômios (x−1)(x+2) e 3(x−1)(x+2) têm as mesmas raízes. Somente o primeiro é mônico, pois o coeficiente de x² é 1.",
+            "title": "Exemplo"
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Termo independente e expoente de um produto"
+          },
+          {
+            "type": "paragraph",
+            "text": "Um termo independente de x tem expoente zero. Para x ≠ 0, fatores com a mesma base têm seus expoentes somados, inclusive quando um expoente é negativo. Conte quantas vezes se escolhe cada parcela do binômio e iguale a zero o expoente total. Para expoentes positivos, o produto reúne duas listas de fatores iguais, então seus comprimentos se somam. Para potências inversas, cada par \\(x\\) e \\(1/x\\) vale 1 e pode ser cancelado. Isso mantém a regra dos expoentes também quando um deles é negativo.",
+            "role": "body"
+          },
+          {
+            "type": "paragraph",
+            "text": "\\[x^a x^b=x^{a+b},\\qquad x^0=1\\quad(x\\ne0,\\ a,b\\in\\mathbb Z)\\]",
+            "role": "body"
+          },
+          {
+            "type": "callout",
+            "tone": "note",
+            "text": "Ao expandir (x² + 1/x)³, escolher x² uma vez e 1/x duas vezes dá expoente 2−2 = 0. Há três escolhas para o fator que fornece x², logo o termo independente é 3.",
+            "title": "Exemplo"
+          },
+          {
+            "type": "callout",
+            "tone": "note",
+            "text": "Trocar o sinal da parte imaginária fornece a raiz companheira quando todos os coeficientes são reais.",
+            "title": "Para lembrar"
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "text": "Uma raiz é um valor que anula o polinômio. Observe agora o efeito de fatores repetidos e a necessidade de ampliar o conjunto de números.",
+            "title": "Retomada: Quadráticas, raízes e valores extremos"
+          },
+          {
+            "type": "source",
+            "text": "UFABC · Funções algébricas · Relacione os zeros da função com os fatores do polinômio.",
+            "url": "https://danielmiranda.prof.ufabc.edu.br/livros/calculo/capitulo-03-funcoes-algebricas.html"
+          },
+          {
+            "type": "source",
+            "text": "Me Salva! · Polinômios e gráficos · Observe o que acontece ao gráfico perto de uma raiz repetida.",
+            "url": "https://cdn.mesalva.com/uploads/medium/attachment/ZnVuY29lcy1paWktcG9saW5vbWlvcy1lLWdyYWZpY29zLTIwMTgtdjExOTAxMjAxOFQxMjM5.pdf"
+          },
+          {
+            "type": "source",
+            "text": "PROFMAT · Máximos e mínimos e polinômios · Examine o comportamento local perto de raízes múltiplas.",
+            "url": "https://sca.profmat-sbm.org.br/busca_tcc_det.php?id=170610521&id1=5348"
+          },
+          {
+            "type": "source",
+            "text": "UE · Grau, fatores e raízes de polinômios · Pratique a relação entre divisão e fator.",
+            "url": "https://ue.com.br/h/matematica/polinomios"
+          },
+          {
+            "type": "source",
+            "text": "UFABC · Estruturas algébricas e polinômios · Aprofunde a definição da multiplicidade de uma raiz.",
+            "url": "https://danielmiranda.prof.ufabc.edu.br/livros/ala/capitulo-01-estruturas-algebricas-e-polinomios.html"
+          },
+          {
+            "type": "source",
+            "text": "OBMEP · Equações algébricas · Relacione fatoração e contagem de raízes.",
+            "url": "https://cdnportaldaobmep.impa.br/portaldaobmep/uploads/material_teorico/zsywerqjoyog4.pdf"
+          },
+          {
+            "type": "source",
+            "text": "Portal da OBMEP · Polinômios e sinal · Examine mudanças de sinal em torno de zeros reais.",
+            "url": "https://cdnportaldaobmep.impa.br/portaldaobmep/uploads/material_teorico/wn51i8zcdkgo0.pdf"
+          },
+          {
+            "type": "source",
+            "text": "UEL · Polinômios · Trabalhe com raízes e fatores repetidos.",
+            "url": "https://www.uel.br/programas/petmat/pages/arquivos/livro/livro_online-compactado.pdf"
+          },
+          {
+            "type": "source",
+            "text": "OpenStax · Graphs of Polynomial Functions · Compare raízes de multiplicidade par e ímpar.",
+            "url": "https://openstax.org/books/precalculus-2e/pages/3-4-graphs-of-polynomial-functions"
+          },
+          {
+            "type": "source",
+            "text": "OpenStax · Zeros of Polynomial Functions · Use o teorema do fator para reconhecer e contar zeros.",
+            "url": "https://openstax.org/books/precalculus/pages/3-6-zeros-of-polynomial-functions?modal=MH"
+          },
+          {
+            "type": "source",
+            "text": "Albuquerque Public Schools · Polynomial Functions and Their Graphs · Relacione o gráfico real à forma fatorada.",
+            "url": "https://cec-code-lab.aps.edu/downloads/precalc-text/precalcchapters/precalc-ch3.pdf"
+          },
+          {
+            "type": "source",
+            "text": "Université Lyon 1 · Racines multiples · Consulte a definição de ordem de uma raiz.",
+            "url": "https://math.univ-lyon1.fr/~alachal/diaporamas/cours_PC/chap2022_02_Polynomes_CM.pdf"
+          },
+          {
+            "type": "source",
+            "text": "Université Côte d’Azur · Polynômes · Conecte divisibilidade por uma potência de fator e multiplicidade.",
+            "url": "https://math.univ-cotedazur.fr/u/parus/A2/ResumecoursPC-SF_Phy-chap2.pdf"
+          },
+          {
+            "type": "source",
+            "text": "Universität Stuttgart · Multiplicité d’une racine · Pratique a determinação da ordem de uma raiz.",
+            "url": "https://pnp.mathematik.uni-stuttgart.de/igt/eiserm/enseignement/mao/mao-polynomes.paper-2x4.pdf"
+          },
+          {
+            "type": "source",
+            "text": "R. Duroux · Nombres complexes et polynômes · Compare o número de raízes distintas com o grau.",
+            "url": "https://www.rduroux.ovh/Maths_expertes/cours/Complexes_Forme_algebrique.pdf"
+          },
+          {
+            "type": "source",
+            "text": "CommeUnJeu · Polynômes · Explore raízes simples e múltiplas.",
+            "url": "https://commeunjeu.org/cours/fr-bcpst-polynomials/"
+          },
+          {
+            "type": "source",
+            "text": "Sup et Spé · Polynômes réels · Consolide o significado algébrico de multiplicidade.",
+            "url": "https://www.supetspe.com/bcpst/maths/polynomes-reels/"
+          },
+          {
+            "type": "source",
+            "text": "Unisciel · Ordre de multiplicité d’une racine · Verifique o maior expoente do fator linear.",
+            "url": "https://uel.unisciel.fr/mathematiques/polynomes1/polynomes1_ch03/co/apprendre_ch3_1_05.html"
+          },
+          {
+            "type": "source",
+            "text": "PROFMAT · Encontrando raízes · Pratique a identificação das raízes de um polinômio.",
+            "url": "https://sca.profmat-sbm.org.br/busca_tcc_det.php?id=170240384&id1=4888"
+          },
+          {
+            "type": "source",
+            "text": "PROFMAT · Polinômios e números complexos · Explore a conjugação em equações polinomiais reais.",
+            "url": "https://sca.profmat-sbm.org.br/busca_tcc_det.php?id=171053933&id1=6289"
+          },
+          {
+            "type": "source",
+            "text": "Instituto Politécnico de Bragança · Números complexos e polinómios · Relacione conjugação e fatoração.",
+            "url": "https://pages.unipb.pt/~mar/CalculoII2019/PolinomiosFRacionais.pdf"
+          },
+          {
+            "type": "source",
+            "text": "OBMEP · Equações algébricas e raízes conjugadas · Reconstrua o fator real produzido por um par de raízes.",
+            "url": "https://cdnportaldaobmep.impa.br/portaldaobmep/uploads/material_teorico/5oyktm73aogsc.pdf"
+          },
+          {
+            "type": "source",
+            "text": "PROFMAT · Fatoração de polinômios reais · Examine as consequências da existência de uma raiz não real.",
+            "url": "https://sca.profmat-sbm.org.br/busca_tcc_det.php?id=30704&id1=196"
+          },
+          {
+            "type": "source",
+            "text": "UFRN · Números complexos e polinômios · Veja como o par conjugado entra no estudo de raízes.",
+            "url": "https://repositorio.ufrn.br/jspui/bitstream/123456789/29255/1/Polinomiosequacoespolinomiais_Cortes_2020.pdf"
+          },
+          {
+            "type": "source",
+            "text": "UFCG · O conjugado e as raízes de polinômios · Acompanhe o argumento que usa os coeficientes reais.",
+            "url": "https://mat.ufcg.edu.br/profmat/wp-content/uploads/sites/5/2019/10/TCC-PROFMAT_Luis_Sales_Carneiro.pdf"
+          },
+          {
+            "type": "source",
+            "text": "Só Matemática · Raízes complexas conjugadas · Pratique o preenchimento da raiz companheira.",
+            "url": "https://www.somatematica.com.br/emedio/polinomios/polinomios12.php"
+          },
+          {
+            "type": "source",
+            "text": "CUNY City Tech · Complex zeros · Use raízes para formar um polinômio.",
+            "url": "https://openlab.citytech.cuny.edu/mat1375coursehub/files/2024/05/Precalculus.pdf"
+          },
+          {
+            "type": "source",
+            "text": "Heriot-Watt University · Complex Numbers · Compare o produto de conjugados com seu fator quadrático real.",
+            "url": "https://www.macs.hw.ac.uk/~markl/teaching/ALGEBRA/Chapter5.pdf"
+          },
+          {
+            "type": "source",
+            "text": "Technical University of Denmark · Real Polynomials · Examine a fatoração de polinômios reais sobre os complexos.",
+            "url": "https://01006.compute.dtu.dk/enotes/enotesvol1.pdf"
+          },
+          {
+            "type": "source",
+            "text": "Waterloo · Roots of Polynomials with Real Coefficients · Entenda a hipótese dos coeficientes reais.",
+            "url": "https://ece.uwaterloo.ca/~ne112/Lecture_materials/Course_text.1.pdf"
+          },
+          {
+            "type": "source",
+            "text": "LibreTexts · The Fundamental Theorem of Algebra · Conte as raízes com multiplicidade.",
+            "url": "https://math.libretexts.org/Bookshelves/Precalculus/Precalculus_%28Tradler_and_Carley%29/10%3A_Roots_of_Polynomials/10.02%3A_The_Fundamental_Theorem_of_Algebra"
+          },
+          {
+            "type": "source",
+            "text": "University of Wisconsin–Madison · Complex Numbers · Revise os efeitos da conjugação nas operações.",
+            "url": "https://people.math.wisc.edu/~angenent/519.2016s/notes/complexnumbers.html"
+          },
+          {
+            "type": "source",
+            "text": "LibreTexts · Complex Zeros and the Fundamental Theorem of Algebra · Pratique formar fatores a partir de zeros complexos.",
+            "url": "https://math.libretexts.org/Bookshelves/Precalculus/Precalculus_%28Stitz-Zeager%29/03%3A_Polynomial_Functions/3.04%3A_Complex_Zeros_and_the_Fundamental_Theorem_of_Algebra"
+          },
+          {
+            "type": "source",
+            "text": "Université Lyon 1 · Racines complexes d’un polynôme réel · Acompanhe a justificativa para o aparecimento de conjugados.",
+            "url": "https://math.univ-lyon1.fr/~frabetti/Math2B/TMB-CM-25-26.pdf"
+          },
+          {
+            "type": "source",
+            "text": "Université d’Angers · Polynômes à coefficients réels ou complexes · Compare as duas situações para os coeficientes.",
+            "url": "https://www.math.univ-angers.fr/~naie/varia/cours_calculAlgebrique.pdf"
+          },
+          {
+            "type": "source",
+            "text": "Université Paris Dauphine · Notes d’algèbre · Relacione a decomposição em fatores reais com pares conjugados.",
+            "url": "https://www.ceremade.dauphine.fr/~viossat/PDFs/algebre1/2010-11/cours2009-10-dec09.pdf"
+          },
+          {
+            "type": "source",
+            "text": "OpenStax · Zeros de funções polinomiais (em inglês)",
+            "url": "https://openstax.org/books/college-algebra-2e/pages/5-5-zeros-of-polynomial-functions"
+          },
+          {
+            "type": "source",
+            "text": "Vídeo complementar · Teorema da Decomposição e Multiplicidade de uma Raiz",
+            "url": "https://www.youtube.com/watch?v=be4PK59osIw"
+          },
+          {
+            "type": "source",
+            "text": "Material da videoaula · Portal da OBMEP · Multiplicidade de uma Raiz",
+            "url": "https://cdnportaldaobmep.impa.br/portaldaobmep/uploads/material_teorico/a1eojbbyrvccc.pdf"
+          },
+          {
+            "type": "source",
+            "text": "OpenStax · Raízes e gráficos de polinômios (em inglês)",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/5-3-graphs-of-polynomial-functions"
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Primeiro olhar"
+          },
+          {
+            "type": "paragraph",
+            "text": "Uma planilha calcula \\(\\left(x - 2\\right) \\times \\left(x - 2\\right)\\). A letra x é um valor que você escolhe. Em que valor o resultado zera?",
+            "role": "body"
+          },
+          {
+            "type": "list",
+            "ordered": true,
+            "items": [
+              "Um produto vale zero se pelo menos um fator vale zero. Aqui os dois fatores se anulam quando \\(x = 2\\). Por isso dizemos que 2 é uma raiz de multiplicidade dois.",
+              "Teste os vizinhos: para \\(x = 1\\) e \\(x = 3\\), o resultado é 1. Nesse exemplo, o gráfico toca o zero e volta a subir."
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "text": "Raiz"
+          },
+          {
+            "type": "paragraph",
+            "text": "Valor da entrada que faz o resultado de uma expressão valer zero.",
+            "role": "body"
+          },
+          {
+            "type": "paragraph",
+            "text": "Qual é a raiz de \\(\\left(x - 5\\right) \\times \\left(x - 5\\right)\\)?",
+            "role": "question"
+          },
+          {
+            "type": "callout",
+            "tone": "success",
+            "text": "5, novamente com multiplicidade dois.",
+            "title": "Resposta"
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Resolução comentada"
+          },
+          {
+            "type": "list",
+            "ordered": true,
+            "items": [
+              "O fator \\(x-2\\) zera em \\(x=2\\). Ele aparece ao quadrado, por isso 2 é uma raiz real de multiplicidade dois.",
+              "O fator \\(x^2+1\\) zera quando \\(x^2=-1\\). Introduzimos \\(i\\), o número cujo quadrado é \\(-1\\). Tanto \\(i\\) como \\(-i\\) resolvem a equação.",
+              "Cada uma dessas duas raízes complexas não reais aparece uma vez. Contando as repetições, temos quatro raízes, o que combina com o grau quatro do polinômio."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Um polinômio de coeficientes reais tem raiz \\(1 + 2 i\\). Qual fator quadrático real pode ser retirado?",
+            "role": "question"
+          },
+          {
+            "type": "paragraph",
+            "text": "Quais raízes tem \\(P(x)=(x-2)^2(x^2+1)\\)? Quais são reais, quais são complexas e quantas vezes cada uma aparece?",
+            "role": "question"
+          },
+          {
+            "type": "paragraph",
+            "text": "Como os coeficientes são reais, \\(1+2i\\) vem junto de \\(1-2i\\). Os fatores são \\((x-1-2i)\\) e \\((x-1+2i)\\). Usando a conta abaixo, o produto fica \\((x-1)^2-(2i)^2\\). \\[(a-b)(a+b)=a^2-b^2\\] Como \\(i^2=-1\\), vale \\((2i)^2=-4\\). O produto é \\((x-1)^2+4=x^2-2x+5\\). Esse fator tem coeficientes reais e reúne as duas raízes.",
+            "role": "body"
+          },
+          {
+            "type": "list",
+            "ordered": true,
+            "items": [
+              "Como os coeficientes são reais, \\(1+2i\\) vem junto de \\(1-2i\\). Os fatores são \\((x-1-2i)\\) e \\((x-1+2i)\\).",
+              "Usando a conta abaixo, o produto fica \\((x-1)^2-(2i)^2\\). \\[(a-b)(a+b)=a^2-b^2\\] Como \\(i^2=-1\\), vale \\((2i)^2=-4\\).",
+              "O produto é \\((x-1)^2+4=x^2-2x+5\\). Esse fator tem coeficientes reais e reúne as duas raízes."
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Uma raiz que encosta no eixo"
+          },
+          {
+            "type": "paragraph",
+            "text": "Em p(x) = (x − 2)²(x² + 1), o único zero real é 2. O fator x² + 1 é positivo em toda a reta real e o quadrado não muda de sinal ao passar por 2, por isso o gráfico toca o eixo e volta. No conjunto complexo, i e −i completam as quatro raízes contadas com multiplicidade.",
+            "role": "body"
+          },
+          {
+            "type": "source",
+            "text": "Toda Matéria · Teorema de D’Alembert: enunciado, exemplos e exercícios",
+            "url": "https://www.todamateria.com.br/teorema-de-d-alembert-enunciado-exemplos-e-exercicios/"
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Reconstruindo um polinômio pelo que o gráfico revela"
+          },
+          {
+            "type": "paragraph",
+            "text": "Um polinômio de quarto grau, com coeficientes reais e coeficiente líder 1, toca o eixo horizontal em \\(x = -2\\) sem atravessá-lo. Sabe-se que i é outra raiz. Quanto vale P(0)? E se o coeficiente líder passar a 3, mantendo as raízes e suas multiplicidades?",
+            "role": "question"
+          },
+          {
+            "type": "list",
+            "ordered": true,
+            "items": [
+              "O toque sem cruzar o eixo indica que \\(-2\\) tem multiplicidade par. A raiz \\(i\\) traz junto \\(-i\\), pois os coeficientes são reais. Sobram exatamente duas das quatro vagas para a raiz \\(-2\\).",
+              "Com coeficiente líder 1, os fatores dão \\(P(x)=(x+2)^2(x^2+1)\\). Em zero, o produto vale \\(4\\cdot1=4\\).",
+              "Se o coeficiente líder vira 3 e as raízes ficam iguais, multiplique o polinômio inteiro por 3. O novo \\(P(0)\\) vale 12."
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warning",
+            "text": "Uma raiz também contribui com sua multiplicidade para o grau."
+          },
+          {
+            "type": "source",
+            "text": "OpenStax · Algebra and Trigonometry 2e (em inglês)",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/preface"
+          },
+          {
+            "type": "source",
+            "text": "OpenStax · Raízes e gráficos de polinômios (em inglês)",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/5-3-graphs-of-polynomial-functions"
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Como procurar raízes racionais e reduzir o grau"
+          },
+          {
+            "type": "paragraph",
+            "text": "Para um polinômio de coeficientes inteiros e termo constante diferente de zero, uma raiz racional, escrita como \\(p/q\\) em forma irredutível e com \\(q>0\\), tem \\(p\\) divisor do termo constante e \\(q\\) divisor do coeficiente de maior grau. Isso produz candidatos que ainda precisam ser testados.",
+            "role": "body"
+          },
+          {
+            "type": "paragraph",
+            "text": "Em \\(P(x)=2x^3-3x^2-8x+12\\), testar \\(x=2\\) dá zero, logo \\(x-2\\) é fator. Para dividir por \\(x-2\\) usando Briot–Ruffini, escreva os coeficientes 2, −3, −8, 12. Baixe o 2, multiplique por 2 e some ao coeficiente seguinte. Repetindo, obtém-se 2, 1, −6 e resto 0. O quociente é \\(2x^2+x-6=(2x-3)(x+2)\\). Assim aparecem também as raízes \\(3/2\\) e −2.",
+            "role": "body"
+          },
+          {
+            "type": "source",
+            "text": "Trecho da videoaula · 14:13",
+            "url": "https://www.youtube.com/watch?v=nktU8ehxaJM&t=853s"
+          },
+          {
+            "type": "source",
+            "text": "Questão 87 · 1ª fase · Unesp 2015 · Use a raiz de multiplicidade três para reduzir o polinômio e encontrar as outras raízes complexas."
+          },
+          {
+            "type": "source",
+            "text": "Questão 13 · Etapa única · FAMEMA 2020 · Use a raiz complexa dada e a relação entre raízes conjugadas para descobrir os coeficientes reais."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Que entradas fazem a conta valer zero?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Escolha um número e chame-o de \\(x\\). Subtraia dois e multiplique o resultado por ele mesmo. Escrevemos essa conta como \\((x-2)^2\\). O dois no alto é o expoente e diz que há duas cópias do mesmo fator. Por exemplo, se você começar com cinco, primeiro sobram três e depois três vezes três dá nove. Se abrirmos o produto, aparece \\(x^2-4x+4\\). Essa expressão é um polinômio. Seus termos somam ou subtraem números e potências de \\(x\\) com expoentes inteiros iguais ou maiores que zero, cada uma com seu multiplicador.",
+            "role": "lead"
+          },
+          {
+            "type": "paragraph",
+            "text": "Escrever a conta como um produto é fatorar. Nessa forma é fácil enxergar a raiz, uma entrada que zera o resultado. Com \\(x=2\\), o fator \\(x-2\\) zera. Ele aparece duas vezes no produto, então 2 é uma raiz de multiplicidade dois. Se uma expressão tem fatores diferentes, basta que um deles zere para o produto inteiro zerar.",
+            "role": "body"
+          },
+          {
+            "type": "paragraph",
+            "text": "Há casos em que nenhum número da reta real serve. Zerar \\(x^2+1\\) exigiria um quadrado igual a \\(-1\\). Para ampliar o conjunto de números, introduzimos a unidade imaginária \\(i\\), definida por \\(i^2=-1\\). Tanto \\(i\\) quanto \\(-i\\) zeram esse polinômio. São exemplos de números complexos.",
+            "role": "body"
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Raízes repetidas e mudança de sinal"
+          },
+          {
+            "type": "paragraph",
+            "text": "Experimente \\(x=-1,0,1\\) em \\(x^2\\). Os resultados são 1, 0, 1. O gráfico toca o eixo em zero e volta para o mesmo lado. Agora use \\(x^3\\). Os resultados são \\(-1,0,1\\), e o gráfico atravessa o eixo. Em geral, olhe o expoente do fator que zera naquela raiz. Um expoente par mantém o sinal ao passar pela raiz. Um ímpar troca o sinal. Os outros fatores permanecem sem trocar de sinal nessa vizinhança.",
+            "role": "body"
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Fatores reais a partir de raízes complexas"
+          },
+          {
+            "type": "paragraph",
+            "text": "Em \\(x^2+1\\), tente multiplicar \\((x-i)(x+i)\\). Os termos com \\(xi\\) se cancelam e \\(i^2=-1\\) deixa \\(x^2+1\\). As duas raízes, \\(i\\) e \\(-i\\), trabalham em par para dar um polinômio com coeficientes reais. De modo geral, se \\(a+bi\\) é uma raiz não real de um polinômio de coeficientes reais, \\(a-bi\\) também é. Esse segundo número é o conjugado do primeiro.",
+            "role": "body"
+          },
+          {
+            "type": "paragraph",
+            "text": "Uma raiz é um valor que zera o polinômio. Sua multiplicidade conta quantas vezes o mesmo fator aparece.",
+            "role": "body"
+          },
+          {
+            "type": "formula",
+            "tex": "P(x)=(x-r)^mQ(x),\\qquad Q(r)\\ne0",
+            "display": true
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Símbolo",
+              "Significado"
+            ],
+            "rows": [
+              [
+                "P",
+                "polinômio"
+              ],
+              [
+                "r",
+                "raiz"
+              ],
+              [
+                "m",
+                "multiplicidade, inteiro positivo"
+              ],
+              [
+                "Q",
+                "fator restante"
+              ],
+              [
+                "x",
+                "variável"
+              ]
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "text": "Exemplo"
+          },
+          {
+            "type": "list",
+            "ordered": true,
+            "items": [
+              "P(x)=(x-2)^2(x+1)"
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "success",
+            "text": "O fator que zera em 2 aparece duas vezes. A outra raiz é −1 e aparece uma vez.",
+            "title": "Resposta"
+          },
+          {
+            "type": "paragraph",
+            "text": "Cada fator \\(x-2\\) zera quando \\(x=2\\). Leia o expoente do fator para saber quantas vezes essa raiz é contada.",
+            "role": "note"
+          },
+          {
+            "type": "paragraph",
+            "text": "O expoente 2 indica duas cópias do fator \\(x-2\\). O outro fator vale 3 em \\(x=2\\), logo não acrescenta outra cópia.",
+            "role": "body"
+          },
+          {
+            "type": "paragraph",
+            "text": "Dividir \\(P(x)\\) por \\(x-r\\) deixa um resto constante que, ao tomar \\(x=r\\), vale \\(P(r)\\). Uma raiz permite, portanto, retirar esse fator. Para um polinômio não nulo, repetir até o quociente deixar de zerar em \\(r\\) define a multiplicidade \\(m\\).",
+            "role": "body"
+          },
+          {
+            "type": "source",
+            "text": "OpenStax · Zeros de polinômios",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/5-5-zeros-of-polynomial-functions"
+          },
+          {
+            "type": "source",
+            "text": "OpenStax · Raízes e gráficos de polinômios (em inglês)",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/5-3-graphs-of-polynomial-functions"
+          }
+        ],
+        "subtitle": "O que uma fatoração revela que o gráfico real pode esconder?",
+        "kind": "base"
+      },
+      {
+        "title": "Polinômios, multiplicidade e raízes complexas",
+        "content": [
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Quais números fazem o polinômio valer zero?"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Um polinômio em x é uma soma finita de potências de x com expoentes inteiros não negativos, cada qual multiplicada por um coeficiente. Por exemplo, em 2x³−5x+1 os coeficientes de x³, x e do termo constante são 2, −5 e 1. O grau é 3, o maior expoente cujo coeficiente é diferente de zero.\n\nUma raiz é um valor r para o qual P(r)=0. Para a reconhecer no gráfico real, procure um ponto de altura zero."
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "text": "O que significa repetir um fator",
+            "id": "aula-secao-2"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O teorema do fator diz que P(r)=0 exatamente quando x−r divide o polinômio. Para um polinômio não nulo, a multiplicidade de r é o maior inteiro m para o qual (x−r)ᵐ aparece como fator. Em P(x)=(x−4)²(x+2), perto de x=4 o fator x+2 é positivo e o quadrado se mantém não negativo. A curva toca o eixo e volta ao mesmo lado. Perto de x=−2, o quadrado é positivo e x+2 muda de sinal, portanto a curva atravessa o eixo.\n\nEm geral a paridade da multiplicidade define esse comportamento. O desenho pode sugerir a paridade, mas não basta para distinguir, por exemplo, multiplicidades 2 e 4."
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "text": "Onde entram os números complexos",
+            "id": "aula-secao-4"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Nos números reais, x²+1=0 não tem solução. Nos complexos, usa-se a unidade i, definida por i²=−1. Os números i e −i resolvem essa equação. Um complexo tem forma a+bi, com a e b reais. Seu conjugado é a−bi.\n\nSe um polinômio tem coeficientes reais e z é raiz, o conjugado de z também é raiz, com a mesma multiplicidade. Isso decorre de que conjugar o valor do polinômio equivale a substituir a entrada pelo conjugado. A conclusão sobre pares conjugados exige coeficientes reais."
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "text": "Reconstruir a expressão e verificar o grau",
+            "id": "aula-secao-6"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Um polinômio de grau n tem n raízes complexas quando contamos multiplicidades. Escreva um fator para cada ocorrência e um coeficiente líder para fixar a escala. O termo mônico significa que o coeficiente da maior potência é 1. Um par a±bi produz o fator real (x−a−bi)(x−a+bi)=(x−a)²+b². Confira o grau final e se há espaço para repetições adicionais antes de multiplicar tudo."
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "text": "Exemplo resolvido"
+          },
+          {
+            "type": "paragraph",
+            "role": "question",
+            "text": "Quais as raízes e multiplicidades de (x−2)²(x+1)?"
+          },
+          {
+            "type": "list",
+            "items": [
+              "O produto se anula se x−2=0 ou x+1=0.",
+              "O fator x−2 aparece ao quadrado e x+1 não zera em 2. Assim, a multiplicidade de 2 é exatamente 2.",
+              "O fator x+1 aparece uma vez e o outro fator vale 9 em −1. As multiplicidades somam 3, o grau do polinômio."
+            ],
+            "ordered": true
+          },
+          {
+            "type": "callout",
+            "title": "Resposta",
+            "text": "As raízes são 2, com multiplicidade 2, e −1, com multiplicidade 1.",
+            "tone": "success"
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "text": "Problema de aprofundamento"
+          },
+          {
+            "type": "paragraph",
+            "role": "question",
+            "text": "Um polinômio mônico real de grau três tem raízes 2 e 1+i. Determine-o."
+          },
+          {
+            "type": "list",
+            "items": [
+              "Como os coeficientes são reais, a raiz 1+i exige a raiz conjugada 1−i. Junto com 2 temos três raízes distintas, suficientes para o grau três.",
+              "O par conjugado fornece ((x−1)−i)((x−1)+i)=(x−1)²+1=x²−2x+2.",
+              "Multiplique por (x−2). O produto é x³−4x²+6x−4, já mônico. Seu valor em 2 é zero e seu fator quadrático zera em 1±i."
+            ],
+            "ordered": true
+          },
+          {
+            "type": "callout",
+            "title": "Resposta",
+            "text": "O polinômio é x³−4x²+6x−4.",
+            "tone": "success"
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "text": "Quantas vezes uma raiz aparece?"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O fator \\((x-2)^3\\) significa que \\(x-2\\) aparece três vezes na multiplicação. Se os outros fatores não zerarem em 2, esse número é uma raiz de multiplicidade três."
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "text": "Sinal e raízes complexas"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma raiz real repetida um número ímpar de vezes faz o gráfico cruzar o eixo. Para um polinômio de coeficientes reais, uma raiz como \\(2+3i\\) vem acompanhada de \\(2-3i\\), seu conjugado."
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "text": "O que o gráfico revela"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Perto de uma raiz real, os fatores que não zeram conservam o sinal, deixando ao fator que zera a decisão de atravessar ou apenas tocar o eixo. Essa observação distingue a paridade da multiplicidade, mas descobrir se a multiplicidade é, por exemplo, dois ou quatro pode exigir fatoração."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Conte quantas vezes o fator associado à raiz aparece. Uma multiplicidade ímpar muda o sinal do polinômio ao atravessar a raiz; uma par conserva o sinal dos dois lados."
+          },
+          {
+            "type": "table",
+            "caption": "Fator e comportamento de um polinômio real perto de uma raiz r",
+            "rows": [
+              [
+                "(x−r)",
+                "1",
+                "Atravessa o eixo"
+              ],
+              [
+                "(x−r)²",
+                "2",
+                "Toca e fica no mesmo lado"
+              ],
+              [
+                "(x−r)³",
+                "3",
+                "Atravessa o eixo com achatamento"
+              ]
+            ],
+            "headers": [
+              "Fator presente",
+              "Multiplicidade exata",
+              "Efeito perto de r"
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Como escolher o método"
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "text": "Pedem raízes e multiplicidades na forma fatorada"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Identifique os fatores que zeram e conte as repetições."
+          },
+          {
+            "type": "paragraph",
+            "role": "note",
+            "text": "Confira o grau quando toda a fatoração estiver disponível."
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "text": "Há uma raiz não real em um polinômio real"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Inclua a conjugada e multiplique o par."
+          },
+          {
+            "type": "paragraph",
+            "role": "note",
+            "text": "Confira o coeficiente líder solicitado."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Polinômio mônico e coeficiente do termo de maior grau"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O grau de um polinômio não nulo é o maior expoente com coeficiente diferente de zero. Ele se chama mônico quando o coeficiente desse termo é 1. Conhecer as raízes e suas multiplicidades define os fatores. A condição de ser mônico fixa o fator multiplicativo restante."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "\\[P(x)=(x-r_1)^{m_1}(x-r_2)^{m_2}\\cdots(x-r_k)^{m_k}\\quad\\text{para o polinômio mônico}\\]"
+          },
+          {
+            "type": "callout",
+            "title": "Exemplo",
+            "text": "Os polinômios (x−1)(x+2) e 3(x−1)(x+2) têm as mesmas raízes. Somente o primeiro é mônico, pois o coeficiente de x² é 1.",
+            "tone": "note"
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Termo independente e expoente de um produto"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Um termo independente de x tem expoente zero. Para x ≠ 0, fatores com a mesma base têm seus expoentes somados, inclusive quando um expoente é negativo. Conte quantas vezes se escolhe cada parcela do binômio e iguale a zero o expoente total. Para expoentes positivos, o produto reúne duas listas de fatores iguais, então seus comprimentos se somam. Para potências inversas, cada par \\(x\\) e \\(1/x\\) vale 1 e pode ser cancelado. Isso mantém a regra dos expoentes também quando um deles é negativo."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "\\[x^a x^b=x^{a+b},\\qquad x^0=1\\quad(x\\ne0,\\ a,b\\in\\mathbb Z)\\]"
+          },
+          {
+            "type": "callout",
+            "title": "Exemplo",
+            "text": "Ao expandir (x² + 1/x)³, escolher x² uma vez e 1/x duas vezes dá expoente 2−2 = 0. Há três escolhas para o fator que fornece x², logo o termo independente é 3.",
+            "tone": "note"
+          },
+          {
+            "type": "callout",
+            "title": "Para lembrar",
+            "text": "Trocar o sinal da parte imaginária fornece a raiz companheira quando todos os coeficientes são reais.",
+            "tone": "note"
+          },
+          {
+            "type": "callout",
+            "title": "Retomada: Quadráticas, raízes e valores extremos",
+            "text": "Uma raiz é um valor que anula o polinômio. Observe agora o efeito de fatores repetidos e a necessidade de ampliar o conjunto de números.",
+            "tone": "info"
+          },
+          {
+            "type": "source",
+            "text": "UFABC · Funções algébricas · Relacione os zeros da função com os fatores do polinômio.",
+            "url": "https://danielmiranda.prof.ufabc.edu.br/livros/calculo/capitulo-03-funcoes-algebricas.html"
+          },
+          {
+            "type": "source",
+            "text": "Me Salva! · Polinômios e gráficos · Observe o que acontece ao gráfico perto de uma raiz repetida.",
+            "url": "https://cdn.mesalva.com/uploads/medium/attachment/ZnVuY29lcy1paWktcG9saW5vbWlvcy1lLWdyYWZpY29zLTIwMTgtdjExOTAxMjAxOFQxMjM5.pdf"
+          },
+          {
+            "type": "source",
+            "text": "PROFMAT · Máximos e mínimos e polinômios · Examine o comportamento local perto de raízes múltiplas.",
+            "url": "https://sca.profmat-sbm.org.br/busca_tcc_det.php?id=170610521&id1=5348"
+          },
+          {
+            "type": "source",
+            "text": "UE · Grau, fatores e raízes de polinômios · Pratique a relação entre divisão e fator.",
+            "url": "https://ue.com.br/h/matematica/polinomios"
+          },
+          {
+            "type": "source",
+            "text": "UFABC · Estruturas algébricas e polinômios · Aprofunde a definição da multiplicidade de uma raiz.",
+            "url": "https://danielmiranda.prof.ufabc.edu.br/livros/ala/capitulo-01-estruturas-algebricas-e-polinomios.html"
+          },
+          {
+            "type": "source",
+            "text": "OBMEP · Equações algébricas · Relacione fatoração e contagem de raízes.",
+            "url": "https://cdnportaldaobmep.impa.br/portaldaobmep/uploads/material_teorico/zsywerqjoyog4.pdf"
+          },
+          {
+            "type": "source",
+            "text": "Portal da OBMEP · Polinômios e sinal · Examine mudanças de sinal em torno de zeros reais.",
+            "url": "https://cdnportaldaobmep.impa.br/portaldaobmep/uploads/material_teorico/wn51i8zcdkgo0.pdf"
+          },
+          {
+            "type": "source",
+            "text": "UEL · Polinômios · Trabalhe com raízes e fatores repetidos.",
+            "url": "https://www.uel.br/programas/petmat/pages/arquivos/livro/livro_online-compactado.pdf"
+          },
+          {
+            "type": "source",
+            "text": "OpenStax · Graphs of Polynomial Functions · Compare raízes de multiplicidade par e ímpar.",
+            "url": "https://openstax.org/books/precalculus-2e/pages/3-4-graphs-of-polynomial-functions"
+          },
+          {
+            "type": "source",
+            "text": "OpenStax · Zeros of Polynomial Functions · Use o teorema do fator para reconhecer e contar zeros.",
+            "url": "https://openstax.org/books/precalculus/pages/3-6-zeros-of-polynomial-functions?modal=MH"
+          },
+          {
+            "type": "source",
+            "text": "Albuquerque Public Schools · Polynomial Functions and Their Graphs · Relacione o gráfico real à forma fatorada.",
+            "url": "https://cec-code-lab.aps.edu/downloads/precalc-text/precalcchapters/precalc-ch3.pdf"
+          },
+          {
+            "type": "source",
+            "text": "Université Lyon 1 · Racines multiples · Consulte a definição de ordem de uma raiz.",
+            "url": "https://math.univ-lyon1.fr/~alachal/diaporamas/cours_PC/chap2022_02_Polynomes_CM.pdf"
+          },
+          {
+            "type": "source",
+            "text": "Université Côte d’Azur · Polynômes · Conecte divisibilidade por uma potência de fator e multiplicidade.",
+            "url": "https://math.univ-cotedazur.fr/u/parus/A2/ResumecoursPC-SF_Phy-chap2.pdf"
+          },
+          {
+            "type": "source",
+            "text": "Universität Stuttgart · Multiplicité d’une racine · Pratique a determinação da ordem de uma raiz.",
+            "url": "https://pnp.mathematik.uni-stuttgart.de/igt/eiserm/enseignement/mao/mao-polynomes.paper-2x4.pdf"
+          },
+          {
+            "type": "source",
+            "text": "R. Duroux · Nombres complexes et polynômes · Compare o número de raízes distintas com o grau.",
+            "url": "https://www.rduroux.ovh/Maths_expertes/cours/Complexes_Forme_algebrique.pdf"
+          },
+          {
+            "type": "source",
+            "text": "CommeUnJeu · Polynômes · Explore raízes simples e múltiplas.",
+            "url": "https://commeunjeu.org/cours/fr-bcpst-polynomials/"
+          },
+          {
+            "type": "source",
+            "text": "Sup et Spé · Polynômes réels · Consolide o significado algébrico de multiplicidade.",
+            "url": "https://www.supetspe.com/bcpst/maths/polynomes-reels/"
+          },
+          {
+            "type": "source",
+            "text": "Unisciel · Ordre de multiplicité d’une racine · Verifique o maior expoente do fator linear.",
+            "url": "https://uel.unisciel.fr/mathematiques/polynomes1/polynomes1_ch03/co/apprendre_ch3_1_05.html"
+          },
+          {
+            "type": "source",
+            "text": "PROFMAT · Encontrando raízes · Pratique a identificação das raízes de um polinômio.",
+            "url": "https://sca.profmat-sbm.org.br/busca_tcc_det.php?id=170240384&id1=4888"
+          },
+          {
+            "type": "source",
+            "text": "PROFMAT · Polinômios e números complexos · Explore a conjugação em equações polinomiais reais.",
+            "url": "https://sca.profmat-sbm.org.br/busca_tcc_det.php?id=171053933&id1=6289"
+          },
+          {
+            "type": "source",
+            "text": "Instituto Politécnico de Bragança · Números complexos e polinómios · Relacione conjugação e fatoração.",
+            "url": "https://pages.unipb.pt/~mar/CalculoII2019/PolinomiosFRacionais.pdf"
+          },
+          {
+            "type": "source",
+            "text": "OBMEP · Equações algébricas e raízes conjugadas · Reconstrua o fator real produzido por um par de raízes.",
+            "url": "https://cdnportaldaobmep.impa.br/portaldaobmep/uploads/material_teorico/5oyktm73aogsc.pdf"
+          },
+          {
+            "type": "source",
+            "text": "PROFMAT · Fatoração de polinômios reais · Examine as consequências da existência de uma raiz não real.",
+            "url": "https://sca.profmat-sbm.org.br/busca_tcc_det.php?id=30704&id1=196"
+          },
+          {
+            "type": "source",
+            "text": "UFRN · Números complexos e polinômios · Veja como o par conjugado entra no estudo de raízes.",
+            "url": "https://repositorio.ufrn.br/jspui/bitstream/123456789/29255/1/Polinomiosequacoespolinomiais_Cortes_2020.pdf"
+          },
+          {
+            "type": "source",
+            "text": "UFCG · O conjugado e as raízes de polinômios · Acompanhe o argumento que usa os coeficientes reais.",
+            "url": "https://mat.ufcg.edu.br/profmat/wp-content/uploads/sites/5/2019/10/TCC-PROFMAT_Luis_Sales_Carneiro.pdf"
+          },
+          {
+            "type": "source",
+            "text": "Só Matemática · Raízes complexas conjugadas · Pratique o preenchimento da raiz companheira.",
+            "url": "https://www.somatematica.com.br/emedio/polinomios/polinomios12.php"
+          },
+          {
+            "type": "source",
+            "text": "CUNY City Tech · Complex zeros · Use raízes para formar um polinômio.",
+            "url": "https://openlab.citytech.cuny.edu/mat1375coursehub/files/2024/05/Precalculus.pdf"
+          },
+          {
+            "type": "source",
+            "text": "Heriot-Watt University · Complex Numbers · Compare o produto de conjugados com seu fator quadrático real.",
+            "url": "https://www.macs.hw.ac.uk/~markl/teaching/ALGEBRA/Chapter5.pdf"
+          },
+          {
+            "type": "source",
+            "text": "Technical University of Denmark · Real Polynomials · Examine a fatoração de polinômios reais sobre os complexos.",
+            "url": "https://01006.compute.dtu.dk/enotes/enotesvol1.pdf"
+          },
+          {
+            "type": "source",
+            "text": "Waterloo · Roots of Polynomials with Real Coefficients · Entenda a hipótese dos coeficientes reais.",
+            "url": "https://ece.uwaterloo.ca/~ne112/Lecture_materials/Course_text.1.pdf"
+          },
+          {
+            "type": "source",
+            "text": "LibreTexts · The Fundamental Theorem of Algebra · Conte as raízes com multiplicidade.",
+            "url": "https://math.libretexts.org/Bookshelves/Precalculus/Precalculus_%28Tradler_and_Carley%29/10%3A_Roots_of_Polynomials/10.02%3A_The_Fundamental_Theorem_of_Algebra"
+          },
+          {
+            "type": "source",
+            "text": "University of Wisconsin–Madison · Complex Numbers · Revise os efeitos da conjugação nas operações.",
+            "url": "https://people.math.wisc.edu/~angenent/519.2016s/notes/complexnumbers.html"
+          },
+          {
+            "type": "source",
+            "text": "LibreTexts · Complex Zeros and the Fundamental Theorem of Algebra · Pratique formar fatores a partir de zeros complexos.",
+            "url": "https://math.libretexts.org/Bookshelves/Precalculus/Precalculus_%28Stitz-Zeager%29/03%3A_Polynomial_Functions/3.04%3A_Complex_Zeros_and_the_Fundamental_Theorem_of_Algebra"
+          },
+          {
+            "type": "source",
+            "text": "Université Lyon 1 · Racines complexes d’un polynôme réel · Acompanhe a justificativa para o aparecimento de conjugados.",
+            "url": "https://math.univ-lyon1.fr/~frabetti/Math2B/TMB-CM-25-26.pdf"
+          },
+          {
+            "type": "source",
+            "text": "Université d’Angers · Polynômes à coefficients réels ou complexes · Compare as duas situações para os coeficientes.",
+            "url": "https://www.math.univ-angers.fr/~naie/varia/cours_calculAlgebrique.pdf"
+          },
+          {
+            "type": "source",
+            "text": "Université Paris Dauphine · Notes d’algèbre · Relacione a decomposição em fatores reais com pares conjugados.",
+            "url": "https://www.ceremade.dauphine.fr/~viossat/PDFs/algebre1/2010-11/cours2009-10-dec09.pdf"
+          },
+          {
+            "type": "source",
+            "text": "OpenStax · Zeros de funções polinomiais (em inglês)",
+            "url": "https://openstax.org/books/college-algebra-2e/pages/5-5-zeros-of-polynomial-functions"
+          },
+          {
+            "type": "source",
+            "text": "Vídeo complementar · Teorema da Decomposição e Multiplicidade de uma Raiz",
+            "url": "https://www.youtube.com/watch?v=be4PK59osIw"
+          },
+          {
+            "type": "source",
+            "text": "Material da videoaula · Portal da OBMEP · Multiplicidade de uma Raiz",
+            "url": "https://cdnportaldaobmep.impa.br/portaldaobmep/uploads/material_teorico/a1eojbbyrvccc.pdf"
+          },
+          {
+            "type": "source",
+            "text": "OpenStax · Raízes e gráficos de polinômios (em inglês)",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/5-3-graphs-of-polynomial-functions"
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Primeiro olhar"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma planilha calcula \\(\\left(x - 2\\right) \\times \\left(x - 2\\right)\\). A letra x é um valor que você escolhe. Em que valor o resultado zera?"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Um produto vale zero se pelo menos um fator vale zero. Aqui os dois fatores se anulam quando \\(x = 2\\). Por isso dizemos que 2 é uma raiz de multiplicidade dois.",
+              "Teste os vizinhos: para \\(x = 1\\) e \\(x = 3\\), o resultado é 1. Nesse exemplo, o gráfico toca o zero e volta a subir."
+            ],
+            "ordered": true
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "text": "Raiz"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Valor da entrada que faz o resultado de uma expressão valer zero."
+          },
+          {
+            "type": "paragraph",
+            "role": "question",
+            "text": "Qual é a raiz de \\(\\left(x - 5\\right) \\times \\left(x - 5\\right)\\)?"
+          },
+          {
+            "type": "callout",
+            "title": "Resposta",
+            "text": "5, novamente com multiplicidade dois.",
+            "tone": "success"
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Resolução comentada"
+          },
+          {
+            "type": "list",
+            "items": [
+              "O fator \\(x-2\\) zera em \\(x=2\\). Ele aparece ao quadrado, por isso 2 é uma raiz real de multiplicidade dois.",
+              "O fator \\(x^2+1\\) zera quando \\(x^2=-1\\). Introduzimos \\(i\\), o número cujo quadrado é \\(-1\\). Tanto \\(i\\) como \\(-i\\) resolvem a equação.",
+              "Cada uma dessas duas raízes complexas não reais aparece uma vez. Contando as repetições, temos quatro raízes, o que combina com o grau quatro do polinômio."
+            ],
+            "ordered": true
+          },
+          {
+            "type": "paragraph",
+            "role": "question",
+            "text": "Um polinômio de coeficientes reais tem raiz \\(1 + 2 i\\). Qual fator quadrático real pode ser retirado?"
+          },
+          {
+            "type": "paragraph",
+            "role": "question",
+            "text": "Quais raízes tem \\(P(x)=(x-2)^2(x^2+1)\\)? Quais são reais, quais são complexas e quantas vezes cada uma aparece?"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Como os coeficientes são reais, \\(1+2i\\) vem junto de \\(1-2i\\). Os fatores são \\((x-1-2i)\\) e \\((x-1+2i)\\). Usando a conta abaixo, o produto fica \\((x-1)^2-(2i)^2\\). \\[(a-b)(a+b)=a^2-b^2\\] Como \\(i^2=-1\\), vale \\((2i)^2=-4\\). O produto é \\((x-1)^2+4=x^2-2x+5\\). Esse fator tem coeficientes reais e reúne as duas raízes."
+          },
+          {
+            "type": "list",
+            "items": [
+              "Como os coeficientes são reais, \\(1+2i\\) vem junto de \\(1-2i\\). Os fatores são \\((x-1-2i)\\) e \\((x-1+2i)\\).",
+              "Usando a conta abaixo, o produto fica \\((x-1)^2-(2i)^2\\). \\[(a-b)(a+b)=a^2-b^2\\] Como \\(i^2=-1\\), vale \\((2i)^2=-4\\).",
+              "O produto é \\((x-1)^2+4=x^2-2x+5\\). Esse fator tem coeficientes reais e reúne as duas raízes."
+            ],
+            "ordered": true
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Uma raiz que encosta no eixo"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em p(x) = (x − 2)²(x² + 1), o único zero real é 2. O fator x² + 1 é positivo em toda a reta real e o quadrado não muda de sinal ao passar por 2, por isso o gráfico toca o eixo e volta. No conjunto complexo, i e −i completam as quatro raízes contadas com multiplicidade.",
+            "activity": {
+              "kind": "example",
+              "id": "revisao-exemplo-96",
+              "title": "Uma raiz que encosta no eixo"
+            }
+          },
+          {
+            "type": "source",
+            "text": "Toda Matéria · Teorema de D’Alembert: enunciado, exemplos e exercícios",
+            "url": "https://www.todamateria.com.br/teorema-de-d-alembert-enunciado-exemplos-e-exercicios/"
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Reconstruindo um polinômio pelo que o gráfico revela"
+          },
+          {
+            "type": "paragraph",
+            "role": "question",
+            "text": "Um polinômio de quarto grau, com coeficientes reais e coeficiente líder 1, toca o eixo horizontal em \\(x = -2\\) sem atravessá-lo. Sabe-se que i é outra raiz. Quanto vale P(0)? E se o coeficiente líder passar a 3, mantendo as raízes e suas multiplicidades?"
+          },
+          {
+            "type": "list",
+            "items": [
+              "O toque sem cruzar o eixo indica que \\(-2\\) tem multiplicidade par. A raiz \\(i\\) traz junto \\(-i\\), pois os coeficientes são reais. Sobram exatamente duas das quatro vagas para a raiz \\(-2\\).",
+              "Com coeficiente líder 1, os fatores dão \\(P(x)=(x+2)^2(x^2+1)\\). Em zero, o produto vale \\(4\\cdot1=4\\).",
+              "Se o coeficiente líder vira 3 e as raízes ficam iguais, multiplique o polinômio inteiro por 3. O novo \\(P(0)\\) vale 12."
+            ],
+            "ordered": true
+          },
+          {
+            "type": "callout",
+            "text": "Uma raiz também contribui com sua multiplicidade para o grau.",
+            "tone": "warning"
+          },
+          {
+            "type": "source",
+            "text": "OpenStax · Algebra and Trigonometry 2e (em inglês)",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/preface"
+          },
+          {
+            "type": "source",
+            "text": "OpenStax · Raízes e gráficos de polinômios (em inglês)",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/5-3-graphs-of-polynomial-functions"
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Como procurar raízes racionais e reduzir o grau"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para um polinômio de coeficientes inteiros e termo constante diferente de zero, uma raiz racional, escrita como \\(p/q\\) em forma irredutível e com \\(q>0\\), tem \\(p\\) divisor do termo constante e \\(q\\) divisor do coeficiente de maior grau. Isso produz candidatos que ainda precisam ser testados."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em \\(P(x)=2x^3-3x^2-8x+12\\), testar \\(x=2\\) dá zero, logo \\(x-2\\) é fator. Para dividir por \\(x-2\\) usando Briot–Ruffini, escreva os coeficientes 2, −3, −8, 12. Baixe o 2, multiplique por 2 e some ao coeficiente seguinte. Repetindo, obtém-se 2, 1, −6 e resto 0. O quociente é \\(2x^2+x-6=(2x-3)(x+2)\\). Assim aparecem também as raízes \\(3/2\\) e −2."
+          },
+          {
+            "type": "source",
+            "text": "Trecho da videoaula · 14:13",
+            "url": "https://www.youtube.com/watch?v=nktU8ehxaJM&t=853s"
+          },
+          {
+            "type": "source",
+            "text": "Questão 87 · 1ª fase · Unesp 2015 · Use a raiz de multiplicidade três para reduzir o polinômio e encontrar as outras raízes complexas."
+          },
+          {
+            "type": "source",
+            "text": "Questão 13 · Etapa única · FAMEMA 2020 · Use a raiz complexa dada e a relação entre raízes conjugadas para descobrir os coeficientes reais."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Que entradas fazem a conta valer zero?"
+          },
+          {
+            "type": "paragraph",
+            "role": "lead",
+            "text": "Escolha um número e chame-o de \\(x\\). Subtraia dois e multiplique o resultado por ele mesmo. Escrevemos essa conta como \\((x-2)^2\\). O dois no alto é o expoente e diz que há duas cópias do mesmo fator. Por exemplo, se você começar com cinco, primeiro sobram três e depois três vezes três dá nove. Se abrirmos o produto, aparece \\(x^2-4x+4\\). Essa expressão é um polinômio. Seus termos somam ou subtraem números e potências de \\(x\\) com expoentes inteiros iguais ou maiores que zero, cada uma com seu multiplicador."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Escrever a conta como um produto é fatorar. Nessa forma é fácil enxergar a raiz, uma entrada que zera o resultado. Com \\(x=2\\), o fator \\(x-2\\) zera. Ele aparece duas vezes no produto, então 2 é uma raiz de multiplicidade dois. Se uma expressão tem fatores diferentes, basta que um deles zere para o produto inteiro zerar."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Há casos em que nenhum número da reta real serve. Zerar \\(x^2+1\\) exigiria um quadrado igual a \\(-1\\). Para ampliar o conjunto de números, introduzimos a unidade imaginária \\(i\\), definida por \\(i^2=-1\\). Tanto \\(i\\) quanto \\(-i\\) zeram esse polinômio. São exemplos de números complexos."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Raízes repetidas e mudança de sinal"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Experimente \\(x=-1,0,1\\) em \\(x^2\\). Os resultados são 1, 0, 1. O gráfico toca o eixo em zero e volta para o mesmo lado. Agora use \\(x^3\\). Os resultados são \\(-1,0,1\\), e o gráfico atravessa o eixo. Em geral, olhe o expoente do fator que zera naquela raiz. Um expoente par mantém o sinal ao passar pela raiz. Um ímpar troca o sinal. Os outros fatores permanecem sem trocar de sinal nessa vizinhança."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Fatores reais a partir de raízes complexas"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em \\(x^2+1\\), tente multiplicar \\((x-i)(x+i)\\). Os termos com \\(xi\\) se cancelam e \\(i^2=-1\\) deixa \\(x^2+1\\). As duas raízes, \\(i\\) e \\(-i\\), trabalham em par para dar um polinômio com coeficientes reais. De modo geral, se \\(a+bi\\) é uma raiz não real de um polinômio de coeficientes reais, \\(a-bi\\) também é. Esse segundo número é o conjugado do primeiro."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma raiz é um valor que zera o polinômio. Sua multiplicidade conta quantas vezes o mesmo fator aparece."
+          },
+          {
+            "type": "formula",
+            "tex": "P(x)=(x-r)^mQ(x),\\qquad Q(r)\\ne0",
+            "display": true
+          },
+          {
+            "type": "table",
+            "rows": [
+              [
+                "P",
+                "polinômio"
+              ],
+              [
+                "r",
+                "raiz"
+              ],
+              [
+                "m",
+                "multiplicidade, inteiro positivo"
+              ],
+              [
+                "Q",
+                "fator restante"
+              ],
+              [
+                "x",
+                "variável"
+              ]
+            ],
+            "headers": [
+              "Símbolo",
+              "Significado"
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 4,
+            "text": "Exemplo"
+          },
+          {
+            "type": "list",
+            "items": [
+              "P(x)=(x-2)^2(x+1)"
+            ],
+            "ordered": true
+          },
+          {
+            "type": "callout",
+            "title": "Resposta",
+            "text": "O fator que zera em 2 aparece duas vezes. A outra raiz é −1 e aparece uma vez.",
+            "tone": "success"
+          },
+          {
+            "type": "paragraph",
+            "role": "note",
+            "text": "Cada fator \\(x-2\\) zera quando \\(x=2\\). Leia o expoente do fator para saber quantas vezes essa raiz é contada."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O expoente 2 indica duas cópias do fator \\(x-2\\). O outro fator vale 3 em \\(x=2\\), logo não acrescenta outra cópia."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Dividir \\(P(x)\\) por \\(x-r\\) deixa um resto constante que, ao tomar \\(x=r\\), vale \\(P(r)\\). Uma raiz permite, portanto, retirar esse fator. Para um polinômio não nulo, repetir até o quociente deixar de zerar em \\(r\\) define a multiplicidade \\(m\\)."
+          },
+          {
+            "type": "source",
+            "text": "OpenStax · Zeros de polinômios",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/5-5-zeros-of-polynomial-functions"
+          },
+          {
+            "type": "source",
+            "text": "OpenStax · Raízes e gráficos de polinômios (em inglês)",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/5-3-graphs-of-polynomial-functions"
+          }
+        ],
+        "subtitle": "O que uma fatoração revela que o gráfico real pode esconder?",
+        "kind": "base"
+      }
+    ],
+    "parts": [
+      {
+        "sourceKey": "matematica--polinomios-multiplicidade-e-raizes-complexas",
+        "slug": "matematica--polinomios-multiplicidade-e-raizes-complexas",
+        "title": "Polinômios, raízes e multiplicidade",
+        "subtitle": "Como um fator determina onde o gráfico toca ou atravessa o eixo?",
+        "readingMinutes": 8,
+        "kind": "base",
+        "content": [
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "O que o zero de uma função revela?",
+            "id": "aula-abertura"
+          },
+          {
+            "type": "paragraph",
+            "role": "lead",
+            "text": "Ao programar uma planilha, você escolhe uma entrada \\(x\\) e ela calcula \\(P(x)=(x+2)(x-1)^2\\). Para quais entradas a saída será zero? A forma de produto permite responder sem experimentar uma longa lista de números."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Um polinômio é uma soma finita de potências inteiras não negativas de \\(x\\), com coeficientes constantes. O grau de um polinômio não nulo é o maior expoente de coeficiente diferente de zero. Em \\(2x^3-3x+5\\), o grau é 3, o coeficiente de \\(x^2\\) é zero e o termo independente é 5."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "De uma raiz a um fator",
+            "id": "aula-secao-1"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma raiz \\(r\\) satisfaz \\(P(r)=0\\). Ao dividir \\(P(x)\\) por \\(x-r\\), o resto é constante. Substituir \\(x=r\\) na igualdade da divisão mostra que esse resto é justamente \\(P(r)\\). Assim, verificar uma raiz também identifica um fator."
+          },
+          {
+            "type": "formula",
+            "tex": "P(x)=(x-r)Q(x)+P(r)",
+            "display": true
+          },
+          {
+            "type": "paragraph",
+            "role": "question",
+            "text": "Para \\(P(x)=x^3-4x^2+x+6\\), teste 2. Encontre os demais fatores reais.",
+            "activity": {
+              "kind": "example",
+              "id": "poli-divisao",
+              "title": "O resto que decide a divisibilidade"
+            }
+          },
+          {
+            "type": "list",
+            "ordered": true,
+            "items": [
+              "\\(P(2)=8-16+2+6=0\\). O fator é \\(x-2\\).",
+              "A divisão por \\(x-2\\) produz \\(x^2-2x-3\\). Como \\(x^2-2x-3=(x-3)(x+1)\\), as outras raízes são 3 e −1."
+            ],
+            "activity": {
+              "kind": "example",
+              "id": "poli-divisao",
+              "title": "O resto que decide a divisibilidade"
+            }
+          },
+          {
+            "type": "callout",
+            "title": "Resposta",
+            "tone": "success",
+            "text": "\\(P(x)=(x-2)(x-3)(x+1)\\).",
+            "activity": {
+              "kind": "example",
+              "id": "poli-divisao",
+              "title": "O resto que decide a divisibilidade"
+            }
+          },
+          {
+            "type": "heading",
+            "id": "aula-secao-104",
+            "level": 3,
+            "text": "Como procurar uma raiz racional"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Se o termo constante é zero, experimente \\(x=0\\) e coloque \\(x\\) em evidência. Nos demais casos, para um polinômio com coeficientes inteiros, liste as frações irredutíveis \\(p/q\\) em que \\(p\\) divide o termo constante e \\(q>0\\) divide o coeficiente de maior grau. Inclua os dois sinais. A lista dá candidatos. A substituição confirma quais são raízes."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em \\(P(x)=2x^3-3x^2-8x+12\\), os numeradores possíveis são os divisores de \\(12\\), e os denominadores são \\(1\\) e \\(2\\). Comece pelos inteiros pequenos. Como \\(P(1)=3\\), descarte \\(1\\). Ao testar \\(2\\), obtemos \\(16-12-16+12=0\\). Isso permite retirar o fator \\(x-2\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Acompanhe a divisão por \\(x-2\\). Cada passo produz o próximo coeficiente do quociente. A última coluna dá o resto."
+          },
+          {
+            "type": "formula",
+            "display": true,
+            "tex": "\\begin{array}{r|rrr|r} &2&-3&-8&12\\\\ 2& &4&2&-12\\\\ \\hline &2&1&-6&0\\end{array}"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O quociente é \\(2x^2+x-6=(2x-3)(x+2)\\). Agora cada fator revela uma raiz. Além de \\(2\\), encontramos \\(3/2\\) e \\(-2\\). Se nenhum candidato da lista zerar o polinômio, ainda podem existir raízes irracionais."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Contar repetições e ler o sinal",
+            "id": "aula-secao-2"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A multiplicidade de \\(r\\) é o maior inteiro \\(m\\) para o qual \\((x-r)^m\\) divide \\(P(x)\\). Se o fator restante também zera em \\(r\\), a contagem ainda não terminou."
+          },
+          {
+            "type": "formula",
+            "tex": "P(x)=(x-r)^mQ(x),\\qquad Q(r)\\ne0",
+            "display": true
+          },
+          {
+            "type": "figure",
+            "asset": {
+              "key": "media/6110e2864b7e10ae257ef5a4.webp",
+              "width": 1184,
+              "height": 664,
+              "alt": "Gráfico de P(x) = (x + 2)(x − 1)². Cruza o eixo em −2 e toca o eixo sem mudar de sinal em 1.",
+              "caption": "O fator de expoente ímpar muda o sinal em −2. O fator quadrático preserva o sinal em 1.",
+              "credit": "Atlas de Estudos · Diagrama autoral"
+            },
+            "layout": "wide"
+          },
+          {
+            "type": "table",
+            "caption": "Dois fatores do mesmo polinômio",
+            "headers": [
+              "Raiz",
+              "Fator que zera",
+              "Sinal nas proximidades"
+            ],
+            "rows": [
+              [
+                "−2",
+                "\\(x+2\\)",
+                "Negativo à esquerda, positivo à direita."
+              ],
+              [
+                "1",
+                "\\((x-1)^2\\)",
+                "Positivo nos dois lados, zero em 1."
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Nos reais, uma raiz de multiplicidade ímpar muda o sinal e uma de multiplicidade par o conserva. O desenho pode distinguir as paridades. Sozinho, ele não separa com segurança multiplicidade 1 de 3 ou 2 de 4."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Reconstruir um modelo a partir de medidas",
+            "id": "aula-secao-3"
+          },
+          {
+            "type": "paragraph",
+            "role": "question",
+            "text": "Um modelo cúbico cruza o eixo em \\(x=-2\\), toca-o em \\(x=1\\) e satisfaz \\(P(0)=6\\). Que expressão reproduz os dados?",
+            "activity": {
+              "kind": "example",
+              "id": "poli-modelo",
+              "title": "Do comportamento do gráfico à expressão"
+            }
+          },
+          {
+            "type": "list",
+            "ordered": true,
+            "items": [
+              "O cruzamento exige multiplicidade ímpar, no mínimo 1. O toque exige multiplicidade par, no mínimo 2. O grau 3 esgota essas possibilidades.",
+              "Escreva \\(P(x)=k(x+2)(x-1)^2\\). Em zero resulta \\(6=2k\\), logo \\(k=3\\)."
+            ],
+            "activity": {
+              "kind": "example",
+              "id": "poli-modelo",
+              "title": "Do comportamento do gráfico à expressão"
+            }
+          },
+          {
+            "type": "callout",
+            "title": "Resposta",
+            "tone": "success",
+            "text": "\\(P(x)=3(x+2)(x-1)^2\\). Os zeros e o grau não determinariam sozinhos o valor de k.",
+            "activity": {
+              "kind": "example",
+              "id": "poli-modelo",
+              "title": "Do comportamento do gráfico à expressão"
+            }
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Revisão",
+            "id": "aula-secao-4"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Compare \\(P(2)=0\\) com \\(P(2)=3\\). Qual dos dois resultados garante o fator \\(x-2\\)?",
+              "Um polinômio de grau quatro apresenta uma raiz simples e uma dupla. Quantas multiplicidades ainda faltam para atingir o grau?",
+              "O que distingue \\((x-1)^2\\) de \\(4(x-1)^2\\) se você olhar para os zeros e depois para o valor em zero?"
+            ],
+            "ordered": false
+          },
+          {
+            "type": "callout",
+            "title": "Conferência",
+            "text": "1. O teorema do fator diz que o resto da divisão por \\(x-2\\) é \\(P(2)\\). Se \\(P(2)=0\\), a divisão é exata. Se \\(P(2)=3\\), sobra 3.\n\n2. A raiz simples conta uma vez e a dupla conta duas. Já contamos \\(1+2=3\\) das quatro ocorrências. Falta \\(4-3=1\\), contando as raízes em \\(\\mathbb{C}\\) com suas multiplicidades.\n\n3. Ambos têm o zero duplo \\(x=1\\). Na origem, porém, \\((0-1)^2=1\\) e \\(4(0-1)^2=4\\). O fator 4 multiplica os valores do polinômio e preserva seus zeros. Para estudar raízes fora do eixo real, prossiga para Números complexos no plano.",
+            "tone": "info"
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "id": "pratica-da-aula",
+            "text": "Exercício · O sinal em dois zeros"
+          },
+          {
+            "type": "paragraph",
+            "role": "question",
+            "text": "Em \\(F(x)=(x+3)^2(x-1)\\), onde o gráfico atravessa o eixo horizontal? Onde apenas o toca?"
+          },
+          {
+            "type": "callout",
+            "tone": "success",
+            "title": "Resposta",
+            "text": "Em \\(x=-3\\), o fator quadrático é positivo dos dois lados, e o outro fator é negativo. O gráfico toca o eixo e volta. Em \\(x=1\\), o fator linear muda de sinal e o quadrático é positivo. O gráfico atravessa o eixo."
+          },
+          {
+            "type": "source",
+            "text": "OpenStax · Gráficos de funções polinomiais",
+            "url": "https://openstax.org/books/precalculus-2e/pages/3-4-graphs-of-polynomial-functions"
+          },
+          {
+            "type": "source",
+            "text": "OpenStax · Zeros de funções polinomiais",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/5-5-zeros-of-polynomial-functions"
+          }
+        ],
+        "tags": [
+          "polinômio",
+          "raízes reais",
+          "multiplicidade",
+          "teorema do resto"
+        ],
+        "id": "6b2a2888-e3fa-547b-ae3b-3fa6ce4d5013",
+        "study": {
+          "examples": [],
+          "guided": null,
+          "concept": {
+            "title": "Polinômios, raízes e multiplicidade",
+            "definition": "Um zero determina um fator linear; sua multiplicidade conta quantas vezes esse fator se repete.",
+            "outline": "Resto e fator · Sinal e paridade",
+            "sections": [
+              {
+                "title": "Resto e fator",
+                "text": "O resto na divisão por \\(x-r\\) é \\(P(r)\\)."
+              },
+              {
+                "title": "Sinal e paridade",
+                "text": "Perto de um zero real, uma multiplicidade ímpar muda o sinal e uma par o conserva."
+              }
+            ]
+          },
+          "unit": {
+            "title": "Geometria analítica, sistemas e polinômios",
+            "opening": [],
+            "terms": [
+              [
+                "Vetor",
+                "Deslocamento caracterizado por componentes em cada direção."
+              ],
+              [
+                "Lugar geométrico",
+                "Conjunto de pontos que satisfazem uma condição de posição ou distância."
+              ],
+              [
+                "Determinante",
+                "Número associado a uma matriz quadrada que indica, entre outras propriedades, se ela é invertível."
+              ],
+              [
+                "Raiz de um polinômio",
+                "Valor que faz o polinômio valer zero."
+              ],
+              [
+                "Conjugado complexo",
+                "Número obtido mantendo a parte real e trocando o sinal da parte imaginária."
+              ],
+              [
+                "Unidade imaginária",
+                "Número \\(i\\) tal que \\(i^2=-1\\)."
+              ]
+            ],
+            "lessons": [
+              {
+                "sourceKey": "matematica--vetores-no-plano-distancia-e-ponto-medio"
+              },
+              {
+                "sourceKey": "matematica--retas-circunferencias-e-intersecoes"
+              },
+              {
+                "sourceKey": "matematica--parabola-como-lugar-geometrico-de-foco-e-diretriz"
+              },
+              {
+                "sourceKey": "matematica--matrizes-transformacoes-e-determinantes"
+              },
+              {
+                "sourceKey": "matematica--sistemas-com-parametro-e-mudanca-no-numero-de-solucoes"
+              },
+              {
+                "sourceKey": "matematica--polinomios-multiplicidade-e-raizes-complexas"
+              },
+              {
+                "sourceKey": "matematica--numeros-complexos-no-plano"
+              }
+            ]
+          },
+          "application": {
+            "sourceKey": "unesp-2015-1-fase-vestibular-regular-conhecimentos-gerais-versao-1-objetiva--87",
+            "title": "Três cópias do fator"
+          },
+          "formulaGuide": {
+            "idea": "A forma fatorada conecta zeros, multiplicidade e sinal.",
+            "equations": [
+              "P(x)=(x-r)^mQ(x),\\quad Q(r)\\ne0"
+            ],
+            "symbols": [
+              [
+                "r",
+                "raiz"
+              ],
+              [
+                "m",
+                "multiplicidade de r"
+              ],
+              [
+                "Q",
+                "fator que não se anula em r"
+              ]
+            ],
+            "notes": [
+              "O grau limita a soma das multiplicidades."
+            ],
+            "example": {
+              "prompt": "Determine a multiplicidade de 2 em \\(P(x)=(x-2)^2(x+1)\\).",
+              "method": "Verifique que o fator restante não zera em 2.",
+              "steps": [
+                "Q(2)=2+1=3"
+              ],
+              "notes": [
+                "O expoente não esconde repetições adicionais."
+              ],
+              "answer": "A multiplicidade é 2."
+            }
+          },
+          "assessment": [
+            {
+              "prompt": "Um cúbico tem a forma \\(P(x)=k(x+1)(x-2)^2\\) e satisfaz \\(P(0)=8\\). Qual é k?",
+              "choices": [
+                "1",
+                "2",
+                "4"
+              ],
+              "answer": "B",
+              "explanation": "Em zero temos \\(P(0)=4k=8\\), portanto \\(k=2\\)."
+            },
+            {
+              "prompt": "Uma raiz real de um polinômio tem multiplicidade 3. Qual afirmação vale em um intervalo suficientemente pequeno em torno dela?",
+              "choices": [
+                "O sinal muda ao atravessar a raiz.",
+                "O sinal é positivo dos dois lados.",
+                "O polinômio tem exatamente três raízes reais distintas."
+              ],
+              "answer": "A",
+              "explanation": "O fator cúbico troca o sinal. O fator restante não se anula ali e mantém seu sinal num intervalo pequeno."
+            },
+            {
+              "prompt": "Em qual situação o resto da divisão por x − 4 é 3?",
+              "choices": [
+                "\\(P(3)=4\\).",
+                "\\(P(x)\\) tem raiz 4.",
+                "\\(P(4)=3\\)."
+              ],
+              "answer": "C",
+              "explanation": "No divisor x − r, o resto é o valor do polinômio em r."
+            }
+          ]
+        },
+        "revisions": [
+          {
+            "block": 10,
+            "from": "Se o termo constante é zero, experimente \\\\(x=0\\\\) e coloque \\\\(x\\\\) em evidência. Nos demais casos, para um polinômio com coeficientes inteiros, liste as frações irredutíveis \\\\(p/q\\\\) em que \\\\(p\\\\) divide o termo constante e \\\\(q>0\\\\) divide o coeficiente de maior grau. Inclua os dois sinais. A lista dá candidatos. A substituição confirma quais são raízes."
+          },
+          {
+            "block": 11,
+            "from": "Em \\\\(P(x)=2x^3-3x^2-8x+12\\\\), os numeradores possíveis são os divisores de \\\\(12\\\\), e os denominadores são \\\\(1\\\\) e \\\\(2\\\\). Comece pelos inteiros pequenos. Como \\\\(P(1)=3\\\\), descarte \\\\(1\\\\). Ao testar \\\\(2\\\\), obtemos \\\\(16-12-16+12=0\\\\). Isso permite retirar o fator \\\\(x-2\\\\)."
+          },
+          {
+            "block": 12,
+            "from": "Acompanhe a divisão por \\\\(x-2\\\\). Cada passo produz o próximo coeficiente do quociente. A última coluna dá o resto."
+          },
+          {
+            "block": 14,
+            "from": "O quociente é \\\\(2x^2+x-6=(2x-3)(x+2)\\\\). Agora cada fator revela uma raiz. Além de \\\\(2\\\\), encontramos \\\\(3/2\\\\) e \\\\(-2\\\\). Se nenhum candidato da lista zerar o polinômio, ainda podem existir raízes irracionais."
+          },
+          {
+            "block": 29,
+            "from": "Em \\\\(F(x)=(x+3)^2(x-1)\\\\), onde o gráfico atravessa o eixo horizontal? Onde apenas o toca?"
+          },
+          {
+            "block": 30,
+            "from": "Em \\\\(x=-3\\\\), o fator quadrático é positivo dos dois lados, e o outro fator é negativo. O gráfico toca o eixo e volta. Em \\\\(x=1\\\\), o fator linear muda de sinal e o quadrático é positivo. O gráfico atravessa o eixo."
+          },
+          {
+            "block": 27,
+            "from": "Somente o resto zero garante o fator. Falta uma multiplicidade para o grau quatro, contando raízes em \\(\\mathbb C\\). Os dois últimos polinômios têm o mesmo zero duplo, mas valem 1 e 4 na origem. Para interpretar raízes que não aparecem sobre o eixo real, prossiga para Números complexos no plano."
+          }
+        ]
+      },
+      {
+        "sourceKey": "matematica--numeros-complexos-no-plano",
+        "slug": "matematica--numeros-complexos-no-plano",
+        "title": "Números complexos no plano",
+        "subtitle": "Onde fica um número cujo quadrado é negativo?",
+        "readingMinutes": 9,
+        "kind": "base",
+        "content": [
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Duas coordenadas para um número",
+            "id": "aula-abertura"
+          },
+          {
+            "type": "paragraph",
+            "role": "lead",
+            "text": "Nenhum número real ao quadrado vale −1. Nos complexos, introduzimos a unidade imaginária \\(i\\) pela relação \\(i^2=-1\\). Assim, \\(2i\\) e \\(-2i\\) são soluções de \\(z^2=-4\\). A construção conserva as regras usuais de soma, produto e distribuição."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Todo número complexo se escreve \\(z=a+bi\\), com \\(a\\) e \\(b\\) reais. Sua parte real é \\(a\\) e sua parte imaginária é o número real \\(b\\). O ponto \\((a,b)\\) representa \\(z\\) no plano de Argand-Gauss. O eixo horizontal contém os números reais; o eixo vertical contém os números da forma \\(bi\\)."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Conjugado, oposto e módulo",
+            "id": "aula-secao-1"
+          },
+          {
+            "type": "figure",
+            "asset": {
+              "key": "media/617b65479618528747e908b3.webp",
+              "width": 1184,
+              "height": 664,
+              "alt": "No plano complexo, z = 3 + 2i está em (3,2); o conjugado está em (3,−2). Os dois têm a mesma distância à origem.",
+              "caption": "A reflexão no eixo real conserva a abscissa e o módulo.",
+              "credit": "Atlas de Estudos · Diagrama autoral"
+            },
+            "layout": "wide"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Conjugar \\(3+2i\\) produz \\(3-2i\\). Tomar o oposto produz \\(-3-2i\\). A primeira transformação reflete o ponto no eixo real; a segunda leva ao ponto simétrico em relação à origem. O módulo é a distância até a origem e vem do teorema de Pitágoras."
+          },
+          {
+            "type": "formula",
+            "tex": "\\overline{a+bi}=a-bi,\\qquad |a+bi|=\\sqrt{a^2+b^2}",
+            "display": true
+          },
+          {
+            "type": "table",
+            "caption": "Três leituras do mesmo ponto",
+            "headers": [
+              "Número",
+              "Coordenadas",
+              "Módulo"
+            ],
+            "rows": [
+              [
+                "\\(3+2i\\)",
+                "(3, 2)",
+                "\\(\\sqrt{13}\\)"
+              ],
+              [
+                "\\(3-2i\\)",
+                "(3, −2)",
+                "\\(\\sqrt{13}\\)"
+              ],
+              [
+                "\\(-3-2i\\)",
+                "(−3, −2)",
+                "\\(\\sqrt{13}\\)"
+              ]
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Somar no plano e multiplicar na forma algébrica",
+            "id": "aula-secao-2"
+          },
+          {
+            "type": "figure",
+            "asset": {
+              "key": "media/adea0f249d9235e48261266c.webp",
+              "width": 1184,
+              "height": 664,
+              "alt": "Um segmento parte da origem até (2,1); outro segue até (1,3), somando −1 na horizontal e 2 na vertical.",
+              "caption": "A soma é representada pelo ponto final do segundo deslocamento.",
+              "credit": "Atlas de Estudos · Diagrama autoral"
+            },
+            "layout": "wide"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Some parte real com parte real e parte imaginária com parte imaginária. No diagrama, \\((2+i)+(-1+2i)=1+3i\\). Para multiplicar, distribua todos os termos e substitua \\(i^2\\) por −1."
+          },
+          {
+            "type": "paragraph",
+            "role": "question",
+            "text": "Uma equação pede todas as soluções de \\(z^2=3+4i\\). Uma colega propõe \\(z=2+i\\). Como verificar a proposta e encontrar a outra solução?",
+            "activity": {
+              "kind": "example",
+              "id": "cx-produto",
+              "title": "O quadrado que volta ao enunciado"
+            }
+          },
+          {
+            "type": "list",
+            "ordered": true,
+            "items": [
+              "\\((2+i)^2=4+4i+i^2=3+4i\\), então a proposta funciona.",
+              "O oposto \\(-2-i\\) tem o mesmo quadrado. A fatoração \\(z^2-(2+i)^2=(z-2-i)(z+2+i)\\) garante que não falta outra solução."
+            ],
+            "activity": {
+              "kind": "example",
+              "id": "cx-produto",
+              "title": "O quadrado que volta ao enunciado"
+            }
+          },
+          {
+            "type": "callout",
+            "title": "Resposta",
+            "tone": "success",
+            "text": "As duas soluções são \\(2+i\\) e \\(-2-i\\). O conjugado \\(2-i\\) tem quadrado \\(3-4i\\) e não resolve esta equação.",
+            "activity": {
+              "kind": "example",
+              "id": "cx-produto",
+              "title": "O quadrado que volta ao enunciado"
+            }
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Dividir usando o conjugado",
+            "id": "aula-secao-3"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O produto de um número pelo conjugado é real: \\((a+bi)(a-bi)=a^2+b^2\\). Para dividir por um complexo não nulo, multiplique numerador e denominador pelo conjugado do denominador. Isso conserva o valor do quociente."
+          },
+          {
+            "type": "formula",
+            "tex": "\\frac{3+i}{1-i}=\\frac{(3+i)(1+i)}{(1-i)(1+i)}=\\frac{2+4i}2=1+2i",
+            "display": true
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Confira multiplicando de volta: \\((1+2i)(1-i)=3+i\\). O denominador só poderia zerar se suas duas coordenadas fossem zero."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Aplicação: medir uma separação no plano",
+            "id": "aula-secao-4"
+          },
+          {
+            "type": "paragraph",
+            "role": "question",
+            "text": "Os marcadores de uma maquete estão em \\(z_A=1+2i\\) e \\(z_B=4-2i\\), com a escala de um metro por unidade. Qual o deslocamento de A até B e qual a distância em linha reta?",
+            "activity": {
+              "kind": "example",
+              "id": "cx-distancia",
+              "title": "Dois marcadores em uma malha"
+            }
+          },
+          {
+            "type": "list",
+            "ordered": true,
+            "items": [
+              "Subtraia a origem do destino: \\(z_B-z_A=(4-1)+(-2-2)i=3-4i\\). O deslocamento avança 3 m e desce 4 m.",
+              "A distância é o módulo \\(|3-4i|=\\sqrt{3^2+(-4)^2}=5\\) m."
+            ],
+            "activity": {
+              "kind": "example",
+              "id": "cx-distancia",
+              "title": "Dois marcadores em uma malha"
+            }
+          },
+          {
+            "type": "callout",
+            "title": "Resposta",
+            "tone": "success",
+            "text": "O deslocamento é \\(3-4i\\) na malha e a separação é 5 m.",
+            "activity": {
+              "kind": "example",
+              "id": "cx-distancia",
+              "title": "Dois marcadores em uma malha"
+            }
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Revisão",
+            "id": "aula-secao-5"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Em \\(-3+5i\\), quais são a parte real e a parte imaginária?",
+              "Para \\(w=1-2i\\), represente o oposto e o conjugado por pontos distintos.",
+              "Por que \\(2+i\\) e \\(2-i\\) são zeros de um mesmo polinômio quadrático com coeficientes reais?"
+            ],
+            "ordered": false
+          },
+          {
+            "type": "callout",
+            "title": "Conferência",
+            "text": "As partes são −3 e 5. O oposto de w é o ponto (−1,2); seu conjugado é (1,2). O produto \\((x-2-i)(x-2+i)=(x-2)^2+1\\) tem coeficientes reais e se anula nos dois pontos. A aula Raízes complexas como rotações no plano retoma essa representação para trabalhar com argumentos e raízes de ordem maior.",
+            "tone": "info"
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "id": "pratica-da-aula",
+            "text": "Exercício · Do ponto ao conjugado"
+          },
+          {
+            "type": "paragraph",
+            "role": "question",
+            "text": "O ponto de coordenadas \\((-3,4)\\) representa \\(z\\). Onde fica o conjugado? Qual é a distância de cada ponto à origem?"
+          },
+          {
+            "type": "callout",
+            "tone": "success",
+            "title": "Resposta",
+            "text": "Temos \\(z=-3+4i\\) e \\(\\bar z=-3-4i\\). O conjugado fica em \\((-3,-4)\\). A distância de ambos à origem é \\(\\sqrt{9+16}=5\\)."
+          },
+          {
+            "type": "source",
+            "text": "OpenStax · Números complexos",
+            "url": "https://openstax.org/books/college-algebra-2e/pages/2-4-complex-numbers"
+          },
+          {
+            "type": "source",
+            "text": "Portal da OBMEP · O plano de Argand-Gauss",
+            "url": "https://cdnportaldaobmep.impa.br/portaldaobmep/uploads/material_teorico/81vzxb5vfrwgw.pdf"
+          }
+        ],
+        "tags": [
+          "unidade imaginária",
+          "plano complexo",
+          "conjugado",
+          "módulo",
+          "operações"
+        ],
+        "id": "3139da95-ad63-5dab-a78d-a962a70cdd33",
+        "study": {
+          "examples": [],
+          "guided": null,
+          "concept": {
+            "title": "Números complexos no plano",
+            "definition": "Um número complexo combina dois números reais em \\(a+bi\\), com \\(i^2=-1\\).",
+            "outline": "Plano e distância · Conjugação · Operações",
+            "sections": [
+              {
+                "title": "Plano e distância",
+                "text": "O ponto (a,b) representa \\(a+bi\\); o módulo mede a distância à origem."
+              },
+              {
+                "title": "Conjugação",
+                "text": "A reflexão no eixo real conserva a parte real e troca o sinal da imaginária."
+              },
+              {
+                "title": "Operações",
+                "text": "A soma agrega componentes; o produto exige distribuir e usar o quadrado da unidade imaginária."
+              }
+            ]
+          },
+          "unit": {
+            "title": "Geometria analítica, sistemas e polinômios",
+            "opening": [],
+            "terms": [
+              [
+                "Vetor",
+                "Deslocamento caracterizado por componentes em cada direção."
+              ],
+              [
+                "Lugar geométrico",
+                "Conjunto de pontos que satisfazem uma condição de posição ou distância."
+              ],
+              [
+                "Determinante",
+                "Número associado a uma matriz quadrada que indica, entre outras propriedades, se ela é invertível."
+              ],
+              [
+                "Raiz de um polinômio",
+                "Valor que faz o polinômio valer zero."
+              ],
+              [
+                "Conjugado complexo",
+                "Número obtido mantendo a parte real e trocando o sinal da parte imaginária."
+              ],
+              [
+                "Unidade imaginária",
+                "Número \\(i\\) tal que \\(i^2=-1\\)."
+              ]
+            ],
+            "lessons": [
+              {
+                "sourceKey": "matematica--vetores-no-plano-distancia-e-ponto-medio"
+              },
+              {
+                "sourceKey": "matematica--retas-circunferencias-e-intersecoes"
+              },
+              {
+                "sourceKey": "matematica--parabola-como-lugar-geometrico-de-foco-e-diretriz"
+              },
+              {
+                "sourceKey": "matematica--matrizes-transformacoes-e-determinantes"
+              },
+              {
+                "sourceKey": "matematica--sistemas-com-parametro-e-mudanca-no-numero-de-solucoes"
+              },
+              {
+                "sourceKey": "matematica--polinomios-multiplicidade-e-raizes-complexas"
+              },
+              {
+                "sourceKey": "matematica--numeros-complexos-no-plano"
+              }
+            ]
+          },
+          "application": {
+            "sourceKey": "unifesp-2011-prova-complementar-2-dia-conhecimentos-especificos-discursiva--19",
+            "title": "Ler um afixo e refletir o ponto"
+          },
+          "formulaGuide": {
+            "idea": "As coordenadas fazem a ponte entre a conta e a figura.",
+            "equations": [
+              "z=a+bi,\\quad i^2=-1",
+              "|z|^2=z\\bar z=a^2+b^2"
+            ],
+            "symbols": [
+              [
+                "a",
+                "parte real"
+              ],
+              [
+                "b",
+                "parte imaginária"
+              ],
+              [
+                "i",
+                "unidade imaginária"
+              ]
+            ],
+            "notes": [
+              "Só se pode dividir por um número de módulo não nulo."
+            ],
+            "example": {
+              "prompt": "Calcule o módulo e o conjugado de \\(z=-3+4i\\).",
+              "method": "Leia as componentes como catetos do triângulo e reflita no eixo real.",
+              "steps": [
+                "|z|=\\sqrt{(-3)^2+4^2}=5",
+                "\\bar z=-3-4i"
+              ],
+              "notes": [
+                "O conjugado conserva o módulo."
+              ],
+              "answer": "Módulo 5 e conjugado \\(-3-4i\\)."
+            }
+          },
+          "assessment": [
+            {
+              "prompt": "Qual é a parte imaginária de \\(z=4-3i\\)?",
+              "choices": [
+                "4",
+                "−3",
+                "−3i"
+              ],
+              "answer": "B",
+              "explanation": "Na forma a + bi, a parte imaginária é o coeficiente real b."
+            },
+            {
+              "prompt": "Os pontos \\(1+i\\) e \\(4+5i\\) representam duas posições. Qual a distância entre eles?",
+              "choices": [
+                "3",
+                "4",
+                "5"
+              ],
+              "answer": "C",
+              "explanation": "O deslocamento é \\(3+4i\\), de módulo \\(\\sqrt{9+16}=5\\)."
+            },
+            {
+              "prompt": "Que fator, usado no numerador e no denominador de uma divisão por \\(2+i\\), transforma o denominador em real?",
+              "choices": [
+                "\\(2-i\\)",
+                "\\(-2-i\\)",
+                "\\(2+i\\)"
+              ],
+              "answer": "A",
+              "explanation": "O produto pelo conjugado é \\((2+i)(2-i)=5\\)."
+            }
+          ]
+        },
+        "revisions": [
+          {
+            "block": 26,
+            "from": "O ponto de coordenadas \\\\((-3,4)\\\\) representa \\\\(z\\\\). Onde fica o conjugado? Qual é a distância de cada ponto à origem?"
+          },
+          {
+            "block": 27,
+            "from": "Temos \\\\(z=-3+4i\\\\) e \\\\(\\\\bar z=-3-4i\\\\). O conjugado fica em \\\\((-3,-4)\\\\). A distância de ambos à origem é \\\\(\\\\sqrt{9+16}=5\\\\)."
+          }
+        ]
+      }
+    ]
+  }
+]

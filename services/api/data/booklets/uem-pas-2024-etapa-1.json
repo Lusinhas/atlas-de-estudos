@@ -1,0 +1,266 @@
+{
+  "exam": {
+    "sourceKey": "uem-pas-2024-etapa-1",
+    "institutionSlug": "uem",
+    "year": 2024,
+    "phase": "Etapa 1",
+    "booklet": "Etapa 1 · Gabarito 1",
+    "title": "PAS/UEM 2024 · Etapa 1 · Gabarito 1",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uem.br/provas/pas24/E1.pdf",
+    "answerUrl": "https://www.vestibular.uem.br/provas/pas24/gabdef.pdf",
+    "questionCount": 2,
+    "metadata": {
+      "totalOriginal": 40,
+      "originalQuestionCount": 40,
+      "originalFormat": "Somatória",
+      "officialKeyVersion": "Gabarito Definitivo",
+      "sourceIndexUrl": "https://cvu.uem.br/provas-gabaritos.html",
+      "sourceSha256": "31d9c2bf1cc71995578e33f71eb6d30542fa962751b305f741501c8ea4b2896f",
+      "includedNumbers": [
+        2,
+        3
+      ],
+      "candidateQuestionCount": 40
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uem-pas-2024-etapa-1--2",
+      "examSourceKey": "uem-pas-2024-etapa-1",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.uem.br/provas/pas24/E1.pdf",
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "“A procura da maneira de evitar o erro faz surgir a principal indagação do pensamento moderno: a questão do método, que centraliza as atenções não apenas no conhecimento do ser (metafísica), mas sobretudo no problema do conhecimento (teoria do conhecimento ou epistemologia).” (ARANHA, M. L. A; MARTINS, M. H. P. Filosofando. Introdução à filosofia. 3 ed. São Paulo: Moderna, 2003). Sobre a teoria do conhecimento na modernidade, assinale o que for correto. Descartes afirma que o “Cogito ergo sum” (Penso, logo existo) é a primeira certeza indubitável, pois, como ideia clara e distinta que resiste à dúvida hiperbólica, tem a sua origem na intuição racional e, como ideia inata intuída, não necessita de demonstração mediante raciocínio lógico-dedutivo. De acordo com David Hume, as percepções do espírito são de dois tipos: as impressões dos sentidos e as ideias. As primeiras se caracterizam por seus diferentes graus de força e vivacidade, ao passo que as ideias, menos fortes e menos vivas, são cópias daquelas. O raciocínio dedutivo em silogismos é, segundo Hume, o único princípio de associação de ideias do entendimento e a condição a priori da validade das ideias metafísicas como fonte legítima de conhecimento. John Locke considera o inatismo e o seu método racional e dedutivo fontes confiáveis e seguras de ideias, visto que alguns dos princípios mais conhecidos (por exemplo, o de que “é impossível uma coisa ser e não ser ao mesmo tempo”) não têm origem na experiência. O lema “saber é poder” é atribuído a Francis Bacon. Esse lema expressa sua preocupação com a questão do método das ciências e com a importância do método experimental como instrumento de dominação e conhecimento da natureza.",
+      "metadata": {
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "parts": [],
+        "why": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O cogito cartesiano é apresentado como certeza diretamente apreendida quando o sujeito pensa (01). Em Hume, impressões mais vivas distinguem-se das ideias que delas derivam (02). A defesa baconiana do método experimental articula conhecimento e intervenção sobre a natureza (16)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O 04 atribui a Hume uma fundamentação silogística e a priori que seu empirismo recusa. O 08 transforma Locke em defensor de ideias inatas, quando sua crítica ao inatismo faz da experiência a origem das ideias."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A soma das proposições indicadas na grade definitiva é 01 + 02 + 16 = 19."
+          }
+        ],
+        "sourceProvider": "CVU/UEM · Gabarito Definitivo",
+        "sourceUrl": "https://www.vestibular.uem.br/provas/pas24/gabdef.pdf",
+        "sourcePage": 1
+      },
+      "context": null,
+      "statement": [
+        {
+          "type": "quote",
+          "text": "A procura da maneira de evitar o erro faz surgir a principal indagação do pensamento moderno: a questão do método, que centraliza as atenções não apenas no conhecimento do ser (metafísica), mas sobretudo no problema do conhecimento (teoria do conhecimento ou epistemologia).",
+          "attribution": "(ARANHA, M. L. A; MARTINS, M. H. P. Filosofando. Introdução à filosofia. 3 ed. São Paulo: Moderna, 2003)."
+        },
+        {
+          "type": "paragraph",
+          "role": "question",
+          "text": "Sobre a teoria do conhecimento na modernidade, assinale o que for correto."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Descartes afirma que o “Cogito ergo sum” (Penso, logo existo) é a primeira certeza indubitável, pois, como ideia clara e distinta que resiste à dúvida hiperbólica, tem a sua origem na intuição racional e, como ideia inata intuída, não necessita de demonstração mediante raciocínio lógico-dedutivo."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "De acordo com David Hume, as percepções do espírito são de dois tipos: as impressões dos sentidos e as ideias. As primeiras se caracterizam por seus diferentes graus de força e vivacidade, ao passo que as ideias, menos fortes e menos vivas, são cópias daquelas."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O raciocínio dedutivo em silogismos é, segundo Hume, o único princípio de associação de ideias do entendimento e a condição a priori da validade das ideias metafísicas como fonte legítima de conhecimento."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "John Locke considera o inatismo e o seu método racional e dedutivo fontes confiáveis e seguras de ideias, visto que alguns dos princípios mais conhecidos (por exemplo, o de que “é impossível uma coisa ser e não ser ao mesmo tempo”) não têm origem na experiência."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O lema “saber é poder” é atribuído a Francis Bacon. Esse lema expressa sua preocupação com a questão do método das ciências e com a importância do método experimental como instrumento de dominação e conhecimento da natureza."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [],
+      "answer": "19 (01 + 02 + 16)."
+    },
+    {
+      "sourceKey": "uem-pas-2024-etapa-1--3",
+      "examSourceKey": "uem-pas-2024-etapa-1",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.uem.br/provas/pas24/E1.pdf",
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Sobre a história da Grécia antiga e da filosofia grega antiga, assinale o que for correto. A filosofia grega antiga corresponde a um longo período que começou por volta do final do século VII a.C. e se estendeu até o século III d.C. Está dividida em três grandes momentos: o pré-socrático, o clássico e o helenístico. A vitória dos gregos sobre os persas nas Guerras Médicas, que ocorreu no século V a.C., assinalou o momento mais próspero das cidades gregas. Nessa época, sob o governo de Péricles, Atenas tornou-se a cidade de maior poder. No século IV a.C. a supremacia ateniense chocou-se com o militarismo espartano, fato que desencadeou a Guerra do Peloponeso, deixando as cidades gregas em crise e facilitando a sua conquista pelos macedônios. O Período Clássico da filosofia grega antiga representou o momento de decadência da civilização grega (séculos V e IV a.C.). Os principais filósofos foram: Epicuro, Zenão de Cito e Diógenes. As obras A República e Leis sintetizam o pensamento político de Platão. Contemporâneo da derrota de Atenas para Esparta, Platão expressa, nessas obras, um certo desalento em relação à experiência da democracia ateniense. Diante disso, propõe que o governo não deveria ser confiado às “pessoas comuns”, mas àqueles que considerava os “mais capazes”: os filósofos.",
+      "metadata": {
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "parts": [],
+        "why": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A grade aceita a divisão didática da filosofia antiga em períodos (01), a projeção ateniense no século de Péricles (02) e os problemas do melhor governo em Platão (16). O 08 desloca filósofos e escolas do período helenístico para o clássico."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O 04 integra a soma oficial. Há uma ressalva cronológica no texto: a Guerra do Peloponeso ocorreu de 431 a 404 a.C., no século V a.C. A expansão macedônica que se seguiu pertence ao século IV a.C. É importante distinguir a data da guerra e a da conquista posterior."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A soma das proposições indicadas na grade definitiva é 01 + 02 + 04 + 16 = 23."
+          }
+        ],
+        "sourceProvider": "CVU/UEM · Gabarito Definitivo",
+        "sourceUrl": "https://www.vestibular.uem.br/provas/pas24/gabdef.pdf",
+        "sourcePage": 1
+      },
+      "context": null,
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "question",
+          "text": "Sobre a história da Grécia antiga e da filosofia grega antiga, assinale o que for correto."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A filosofia grega antiga corresponde a um longo período que começou por volta do final do século VII a.C. e se estendeu até o século III d.C. Está dividida em três grandes momentos: o pré-socrático, o clássico e o helenístico."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A vitória dos gregos sobre os persas nas Guerras Médicas, que ocorreu no século V a.C., assinalou o momento mais próspero das cidades gregas. Nessa época, sob o governo de Péricles, Atenas tornou-se a cidade de maior poder."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "No século IV a.C. a supremacia ateniense chocou-se com o militarismo espartano, fato que desencadeou a Guerra do Peloponeso, deixando as cidades gregas em crise e facilitando a sua conquista pelos macedônios."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O Período Clássico da filosofia grega antiga representou o momento de decadência da civilização grega (séculos V e IV a.C.). Os principais filósofos foram: Epicuro, Zenão de Cito e Diógenes."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "As obras A República e Leis sintetizam o pensamento político de Platão. Contemporâneo da derrota de Atenas para Esparta, Platão expressa, nessas obras, um certo desalento em relação à experiência da democracia ateniense. Diante disso, propõe que o governo não deveria ser confiado às “pessoas comuns”, mas àqueles que considerava os “mais capazes”: os filósofos."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [],
+      "answer": "23 (01 + 02 + 04 + 16)."
+    }
+  ]
+}

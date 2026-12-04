@@ -1,0 +1,54 @@
+# Atlas de Estudos
+
+## Responsabilidade dos pacotes
+
+- Atribua cada biblioteca de `packages/` e cada serviço de `services/` a um subagente exclusivo. Se houver limite de execução simultânea, trabalhe em lotes e mantenha o responsável de cada pacote.
+- Comece uma reescrita integral com fontes e testes novos. Consulte contratos públicos, formatos persistidos, migrações e comportamento esperado para manter compatibilidade. Não restaure implementações e suítes descartadas.
+- Antes de entregar cada pacote, execute a verificação estrutural, a checagem de tipos e os testes próprios. Registre o que foi executado e seus resultados. A integração testa os pacotes em conjunto.
+- A regra de diretórios cobre fontes, testes e scripts escritos pela equipe. Manifestos de workspace, configuração de ferramenta na raiz do pacote, dados, ativos estáticos e artefatos gerados conservam a organização exigida por suas ferramentas.
+
+## Organização do código
+
+- Use nomes em inglês de uma palavra para arquivos e diretórios. Preserve as convenções de extensão das ferramentas, como `.test.ts`.
+- Organize o código por domínio e responsabilidade. Distribua módulos relacionados em uma árvore equilibrada e com poucos itens por nível.
+- Cada diretório de código ou testes contém um `index.ts` e no máximo quatro arquivos além dele. Um diretório de agrupamento contém apenas esse arquivo e subdiretórios. Um diretório final contém apenas arquivos e inclui pelo menos uma implementação além de `index.ts`.
+- Use o índice como entrada do módulo. Dê um propósito claro a cada arquivo. Divida arquivos grandes por responsabilidade e mantenha as dependências explícitas.
+- Limite o código quebrável a 88 colunas. Distribua assinaturas, tipos, argumentos e propriedades JSX longos em várias linhas. Literais indivisíveis, como URLs e vetores de teste, podem ocupar uma linha maior.
+- Prefira funções de até 25 linhas e arquivos focados de 40 a 80 linhas. Ao ultrapassar 100 linhas, separe responsabilidades coesas. Preserve nomes legíveis e a continuidade de uma mesma operação.
+- Separe com uma linha em branco a preparação, a validação, o processamento e o retorno quando forem etapas distintas. Dentro de um laço, dê espaço entre a leitura, o cálculo e a escrita. Mantenha juntas as declarações que descrevem uma só operação.
+- Escreva uma instrução por linha e use chaves em blocos condicionais e laços. Escreva código sem comentários e dê nomes claros a valores intermediários.
+- Use classes quando várias operações de uma mesma responsabilidade compartilham estado, dependências ou invariantes. Encapsule nesse objeto o ciclo de vida e as regras comuns. Para operações puras que apenas repetem uma transformação, extraia uma função compartilhada.
+- Dedique cada arquivo a uma responsabilidade. Separe persistência, transporte, validação e apresentação quando tiverem motivos independentes para mudar. Mantenha um pequeno grupo de módulos relacionados por diretório.
+- Organize as declarações para que seja possível seguir o fluxo do arquivo. Agrupe os imports por origem, apresente os contratos e constantes necessários, e deixe a operação pública principal seguida de seus auxiliares em ordem de uso. Respeite dependências de inicialização.
+- Em classes, apresente o estado e o construtor, os métodos públicos na sequência em que o consumidor os usa e os auxiliares privados relacionados. Em testes, ordene os cenários para apresentar o fluxo principal e depois as variações.
+- Antes de prosseguir com novas funcionalidades, revise todo o código já existente do pacote. Corrija primeiro o respiro, a organização das funções e os casos concretos de encapsulamento em classes. Registre as verificações e aplique os mesmos critérios aos novos arquivos.
+- Priorize segurança, velocidade e facilidade de manutenção. Centralize regras repetidas e valide entradas nas fronteiras do sistema. Verifique autorização, persistência, concorrência e desempenho pelos fluxos que as pessoas usam.
+- Escreva os testes de cada pacote em `tests/`, ao lado de `src/`. Reserve `tests/` da raiz para fluxos entre pacotes. Aplique as regras de índices também às suítes. Rode `bun run check:tree` e `bun run check:space` antes de encerrar uma entrega.
+- Depois da implementação e da integração, faça uma revisão independente de todo o repositório. Verifique estrutura, responsabilidades, ordem, legibilidade, segurança, consultas, compatibilidade e fluxos de uso. Corrija os problemas encontrados e repita as verificações relevantes.
+
+## Plataforma
+
+- Execute o site e a API exclusivamente em Cloudflare Workers. Use D1 para os dados relacionais e R2 para os arquivos. O desenvolvimento local usa o runtime de Workers.
+- Publique a plataforma a partir da raiz com `bun run deploy`. O domínio público pertence ao Worker web, que encaminha `/api/*` à API interna pelo binding de serviço.
+- Use o `.env` da raiz e variáveis do ambiente para configurar os dois Workers. Centralize as propriedades públicas em `scripts/cloudflare/` e mantenha tokens e credenciais S3 fora de configurações geradas e bundles.
+- Mantenha Docker e servidores alternativos fora do projeto.
+- Antes de uma reconstrução integral, crie e verifique um backup recuperável. Quando a solicitação for começar do zero, remova a implementação anterior em uma operação antes de construir a nova.
+- Proteja o acervo, as anotações, as respostas, os rascunhos, o progresso e as frases de sincronização dos estudantes.
+
+## Experiência visual
+
+- Trate o Atlas como uma plataforma de estudos para muitos alunos. Use português claro e profissional nos títulos, instruções e ações.
+- Use azul e branco como cores principais. Distribua cores complementares coerentes pelas áreas e mantenha contraste suficiente nos textos e controles.
+- Use tipografia sans-serif com identidade própria, hierarquia forte, espaço de leitura e ilustrações com acabamento de quadrinhos. Use artes já publicadas na internet com licença de uso e crédito correspondente. Tome o cartaz ilustrado fornecido pelo usuário como referência de estilo.
+- Aplique a direção visual a todas as páginas, incluindo leitura, busca, provas, redação, treino, caderno, sincronização e administração.
+- Use navegação superior em duas faixas. A primeira reúne marca, busca, caderno e sincronização. A segunda reúne as seções de estudo. A seleção deve ocupar o botão inteiro com um retângulo branco arredondado e pouco espaço entre itens. Evite barra lateral de navegação e sublinhados de seleção.
+- Prefira caixas e botões retangulares com cantos moderadamente arredondados, sombras e profundidade ilustrada. Mantenha essa profundidade nos estados de foco, passagem do ponteiro e pressão.
+- Nomeie cada ação de forma explícita, inclusive “Sincronizar aparelhos”. Dê destaque visual aos controles de abertura, às perguntas frequentes e aos seletores.
+- Faça transições intencionais nas mudanças de página, abertura de painéis, cliques, seleção e redimensionamento. Respeite a preferência por movimento reduzido.
+- Confira navegação, foco, contraste, legibilidade e dimensões no celular e no desktop.
+
+## Repositório
+
+- Mantenha as bibliotecas no workspace da raiz, diretamente em `packages/`. A pasta `services/` contém somente os dois diretórios `api/` e `web/`. Cada serviço é um pacote Bun independente com nome, manifesto, lockfile, dependências, comandos e configuração de Worker próprios. Os scripts da raiz coordenam os testes e builds.
+- Escreva testes de sistema independentes em `tests/` na raiz, inclusive fluxos Playwright em desktop e celular.
+- Registre a arquitetura, contratos, armazenamento, comandos de verificação e limitações confirmadas no `SPEC.md` da raiz após concluir o site.

@@ -1,0 +1,681 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2027-qualificacao-2-espanhol",
+    "institutionSlug": "uerj",
+    "year": 2027,
+    "phase": "1ª fase",
+    "booklet": "2º Exame de Qualificação · Espanhol",
+    "title": "UERJ · 2027 · 2º Exame de Qualificação · Espanhol",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uerj.br/anexos/272/prova.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/anexos/272/Gabarito_272_09-09-2026.pdf",
+    "questionCount": 5,
+    "metadata": {
+      "questionCount": 5,
+      "totalOriginal": 60,
+      "originalQuestionCount": 60,
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=17124",
+      "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/58.pdf",
+      "qualificationExam": 2,
+      "language": "espanhol",
+      "languageRange": [23, 27],
+      "includedNumbers": [23, 24, 25, 26, 27],
+      "sectionSize": 5,
+      "nativeCoverage": "Questões presentes: 23, 24, 25, 26, 27.",
+      "relatedExamSourceKey": "uerj-2027-qualificacao-2-ingles",
+      "alternativeTo": "ingles"
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2027-qualificacao-2-espanhol-23",
+      "examSourceKey": "uerj-2027-qualificacao-2-espanhol",
+      "number": 23,
+      "code": "23",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "kind": "objetiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "¿Con qué intención plantea el título del artículo sobre cerebro y emociones la posibilidad de elegir qué sentir?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto de apoio. Caderno da UERJ, página 14.",
+          "url": "https://www.vestibular.uerj.br/anexos/272/prova.pdf#page=14",
+          "page": 14,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Material da questão 23. Caderno da UERJ, página 15.",
+          "url": "https://www.vestibular.uerj.br/anexos/272/prova.pdf#page=15",
+          "page": 15,
+          "provider": "UERJ"
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "refutación"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "hipótesis"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "sugerencia"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "constatación"
+            }
+          ]
+        }
+      ],
+      "answer": "B",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/272/prova.pdf",
+      "page": 15,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "¿Con qué intención plantea el título del artículo sobre cerebro y emociones la posibilidad de elegir qué sentir?",
+      "metadata": {
+        "topic": "es",
+        "originalNumber": 23,
+        "institution": "UERJ",
+        "edition": 2027,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=17124",
+        "sourcePage": 15,
+        "sourceSupportPages": [14, 15],
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/272/Gabarito_272_09-09-2026.pdf",
+        "answerSourcePage": 1,
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/58.pdf",
+        "wording": "Comando adaptado conforme a numeração e as alternativas da prova.",
+        "answerProvenance": "Gabarito da UERJ confrontado com a prova e sua edição comentada.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A pergunta abre uma hipótese a ser examinada, em vez de apresentar uma conclusão já demonstrada."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/272/Gabarito_272_09-09-2026.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2027-qualificacao-2-espanhol-24",
+      "examSourceKey": "uerj-2027-qualificacao-2-espanhol",
+      "number": 24,
+      "code": "24",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "kind": "objetiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "¿Para qué menciona el artículo repetidamente resultados de investigaciones científicas?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto de apoio. Caderno da UERJ, página 14.",
+          "url": "https://www.vestibular.uerj.br/anexos/272/prova.pdf#page=14",
+          "page": 14,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Material da questão 24. Caderno da UERJ, página 15.",
+          "url": "https://www.vestibular.uerj.br/anexos/272/prova.pdf#page=15",
+          "page": 15,
+          "provider": "UERJ"
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Dar orden cronológico a un relato."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Validar un refrán popular."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Incorporar una voz de autoridad."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Burlarse de los especialistas."
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/272/prova.pdf",
+      "page": 15,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "¿Para qué menciona el artículo repetidamente resultados de investigaciones científicas?",
+      "metadata": {
+        "topic": "es",
+        "originalNumber": 24,
+        "institution": "UERJ",
+        "edition": 2027,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=17124",
+        "sourcePage": 15,
+        "sourceSupportPages": [14, 15],
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/272/Gabarito_272_09-09-2026.pdf",
+        "answerSourcePage": 1,
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/58.pdf",
+        "wording": "Comando adaptado conforme a numeração e as alternativas da prova.",
+        "answerProvenance": "Gabarito da UERJ confrontado com a prova e sua edição comentada.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As pesquisas citadas fornecem apoio especializado às explicações sobre os processos emocionais."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/272/Gabarito_272_09-09-2026.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2027-qualificacao-2-espanhol-25",
+      "examSourceKey": "uerj-2027-qualificacao-2-espanhol",
+      "number": 25,
+      "code": "25",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "objetiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "¿Qué expresión cumple la misma función reformuladora de es decir?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto de apoio. Caderno da UERJ, página 14.",
+          "url": "https://www.vestibular.uerj.br/anexos/272/prova.pdf#page=14",
+          "page": 14,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Material da questão 25. Caderno da UERJ, página 15.",
+          "url": "https://www.vestibular.uerj.br/anexos/272/prova.pdf#page=15",
+          "page": 15,
+          "provider": "UERJ"
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Pero."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Además."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "No obstante."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O sea."
+            }
+          ]
+        }
+      ],
+      "answer": "D",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/272/prova.pdf",
+      "page": 15,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "¿Qué expresión cumple la misma función reformuladora de es decir?",
+      "metadata": {
+        "topic": "es",
+        "originalNumber": 25,
+        "institution": "UERJ",
+        "edition": 2027,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=17124",
+        "sourcePage": 15,
+        "sourceSupportPages": [14, 15],
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/272/Gabarito_272_09-09-2026.pdf",
+        "answerSourcePage": 1,
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/58.pdf",
+        "wording": "Comando adaptado conforme a numeração e as alternativas da prova.",
+        "answerProvenance": "Gabarito da UERJ confrontado com a prova e sua edição comentada.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O sea e es decir reapresentam uma ideia em outras palavras. Os demais conectores marcam adição ou contraste."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/272/Gabarito_272_09-09-2026.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2027-qualificacao-2-espanhol-26",
+      "examSourceKey": "uerj-2027-qualificacao-2-espanhol",
+      "number": 26,
+      "code": "26",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "kind": "objetiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "En desde el siglo pasado, ¿qué información añade la expresión al comentario sobre las investigaciones?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto de apoio. Caderno da UERJ, página 14.",
+          "url": "https://www.vestibular.uerj.br/anexos/272/prova.pdf#page=14",
+          "page": 14,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Material da questão 26. Caderno da UERJ, página 15.",
+          "url": "https://www.vestibular.uerj.br/anexos/272/prova.pdf#page=15",
+          "page": 15,
+          "provider": "UERJ"
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "establecer marco temporal"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "introducir causa factual"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "indicar posibilidades"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "presentar conclusión"
+            }
+          ]
+        }
+      ],
+      "answer": "A",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/272/prova.pdf",
+      "page": 15,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "En desde el siglo pasado, ¿qué información añade la expresión al comentario sobre las investigaciones?",
+      "metadata": {
+        "topic": "es",
+        "originalNumber": 26,
+        "institution": "UERJ",
+        "edition": 2027,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=17124",
+        "sourcePage": 15,
+        "sourceSupportPages": [14, 15],
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/272/Gabarito_272_09-09-2026.pdf",
+        "answerSourcePage": 1,
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/58.pdf",
+        "wording": "Comando adaptado conforme a numeração e as alternativas da prova.",
+        "answerProvenance": "Gabarito da UERJ confrontado com a prova e sua edição comentada.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A expressão fixa um ponto de partida no tempo para o desenvolvimento das pesquisas."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/272/Gabarito_272_09-09-2026.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2027-qualificacao-2-espanhol-27",
+      "examSourceKey": "uerj-2027-qualificacao-2-espanhol",
+      "number": 27,
+      "code": "27",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "kind": "objetiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "¿Qué sustantivo puede sustituir hallazgos al hablar de resultados recientes de investigación?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto de apoio. Caderno da UERJ, página 14.",
+          "url": "https://www.vestibular.uerj.br/anexos/272/prova.pdf#page=14",
+          "page": 14,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Material da questão 27. Caderno da UERJ, página 15.",
+          "url": "https://www.vestibular.uerj.br/anexos/272/prova.pdf#page=15",
+          "page": 15,
+          "provider": "UERJ"
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "pérdidas"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "indagaciones"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "aprobaciones"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "descubrimientos"
+            }
+          ]
+        }
+      ],
+      "answer": "D",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/272/prova.pdf",
+      "page": 15,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "¿Qué sustantivo puede sustituir hallazgos al hablar de resultados recientes de investigación?",
+      "metadata": {
+        "topic": "es",
+        "originalNumber": 27,
+        "institution": "UERJ",
+        "edition": 2027,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=17124",
+        "sourcePage": 15,
+        "sourceSupportPages": [14, 15],
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/272/Gabarito_272_09-09-2026.pdf",
+        "answerSourcePage": 1,
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/58.pdf",
+        "wording": "Comando adaptado conforme a numeração e as alternativas da prova.",
+        "answerProvenance": "Gabarito da UERJ confrontado com a prova e sua edição comentada.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Hallazgo designa algo que foi encontrado, portanto corresponde a descobrimento, não a uma pergunta ainda em investigação."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/272/Gabarito_272_09-09-2026.pdf",
+        "sourcePage": 1
+      }
+    }
+  ]
+}

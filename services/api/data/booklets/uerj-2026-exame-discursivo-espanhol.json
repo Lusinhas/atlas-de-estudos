@@ -1,0 +1,867 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2026-exame-discursivo-espanhol",
+    "institutionSlug": "uerj",
+    "year": 2026,
+    "phase": "2ª fase",
+    "booklet": "Espanhol",
+    "title": "UERJ 2026 · Exame Discursivo · Espanhol",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/Linguas_estrangeiras.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Espanhol.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "questionCount": 10,
+      "coverage": "Seção completa de Espanhol, questões 01–10, páginas físicas 2–8 do caderno de Língua Estrangeira. Os textos de apoio de Isabel Allende e Quino podem ser lidos no PDF oficial.",
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+      "sectionPages": [2, 8],
+      "existingQuestionLinks": {
+        "previousExamSourceKey": "treino-ext--uerj-2026-2-fase",
+        "questions": [
+          "uerj-2026-discursivo-espanhol-02",
+          "uerj-2026-discursivo-espanhol-09"
+        ],
+        "preserve": "Os registros são os originais, com mudança apenas da chave do caderno."
+      },
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2026-discursivo-espanhol-01",
+      "examSourceKey": "uerj-2026-exame-discursivo-espanhol",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Leia o fragmento de Isabel Allende na página 2 do caderno. Qual é a função dos trechos descritivos dos dois parágrafos iniciais? No terceiro, identifique a tipologia que passa a predominar e explique o que ela acrescenta. Responda em português."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Isabel Allende, “Una venganza”, em Cuentos de Eva Luna. Fragmento apresentado na página 2 da prova.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/263/provas/Linguas_estrangeiras.pdf#page=2",
+          "page": 2
+        }
+      ],
+      "searchText": "Da caracterização à ação Leia o fragmento de Isabel Allende na página 2 do caderno. Qual é a função dos trechos descritivos dos dois parágrafos iniciais? No terceiro, identifique a tipologia que passa a predominar e explique o que ela acrescenta. Responda em português.",
+      "answer": "A descrição apresenta e caracteriza os personagens. No terceiro parágrafo predomina a narração, que organiza os acontecimentos em sequência.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/Linguas_estrangeiras.pdf",
+      "page": 3,
+      "metadata": {
+        "topic": "Da caracterização à ação",
+        "institution": "UERJ",
+        "edition": 2026,
+        "originalNumber": 1,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Espanhol.pdf",
+        "sourceSupportPages": [2],
+        "requiresSourceReading": true,
+        "wording": "Adaptação editorial do comando. Os textos literários e os quadrinhos da prova devem ser consultados nas páginas indicadas.",
+        "answerProvenance": "Análise autoral do Atlas, conferida no padrão de respostas de Espanhol da UERJ.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na abertura, observe de quem se fala e quais traços permitem reconhecer as figuras que estarão em conflito. Essas informações constroem uma imagem dos personagens para o leitor."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No terceiro parágrafo, a leitura depende do encadeamento entre acontecimentos. O centro deixa de ser a caracterização e passa a ser o desenrolar das ações."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Da caracterização à ação",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-discursivo-espanhol-02",
+      "examSourceKey": "uerj-2026-exame-discursivo-espanhol",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "la hija del Senador (l. 3)",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "verdugo (l. 24)",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "As expressões acima são utilizadas para designar Dulce Rosa e Tadeo Céspedes, respectivamente.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Transcreva, em espanhol, duas outras designações relacionadas a Dulce, uma presente no primeiro e outra no quinto parágrafo. Em seguida, com base nas ações de Tadeo Céspedes, aponte o sentido da expressão utilizada para designá-lo.",
+          "role": "body"
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "AS QUESTÕES DEVERÃO SER RESPONDIDAS EM LÍNGUA PORTUGUESA. A LÍNGUA ESTRANGEIRA SÓ DEVERÁ SER UTILIZADA QUANDO O ENUNCIADO O EXIGIR.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "O texto a seguir é um fragmento do conto Una venganza, da escritora chilena Isabel Allende. Nele, relata-se o conflito entre os personagens Senador Anselmo Orellano e Tadeo Céspedes, além de seus desdobramentos na vida de Dulce Rosa Orellano.",
+          "role": "body"
+        },
+        {
+          "type": "quote",
+          "text": "El mediodía radiante en que coronaron a Dulce Rosa Orellano con los jazmines de la Reina del Carnaval, las madres de las otras candidatas murmuraron que se trataba de un premio injusto, que se lo daban a ella solo porque era la hija del Senador Anselmo Orellano, el hombre más poderoso de toda la provincia de Santa Tereza. Admitían que la muchacha resultaba agraciada, tocaba el piano y bailaba como ninguna, pero había otras postulantes a ese galardón mucho más hermosas.\n\nEl rumor de esa belleza floreciendo en la casa del Senador Orellano llegó a oídos de Tadeo Céspedes. En aquel entonces, él se ocupaba solo de la Guerra Civil. Desde que empezó a afeitarse el bigote, tenía un arma en la mano y desde hacía mucho vivía en el fragor de la pólvora. Era hombre habituado a la violencia y así habría continuado si su partido no hubiera ganado las elecciones presidenciales. De la noche a la mañana, pasó de la clandestinidad a hacerse cargo del poder y se le terminaron los pretextos para seguir alborotando.\n\nLa última misión de Tadeo Céspedes fue la expedición punitiva a Santa Tereza. Con ciento veinte hombres, entró al pueblo de noche para dar un escarmiento y eliminar a los cabecillas de la oposición. Balearon las ventanas de los edificios públicos, destrozaron la iglesia y siguieron al galope con un estrépito de guerra en dirección a la villa del Senador Orellano.\n\nA la cabeza de una docena de sirvientes leales, el Senador esperó a Tadeo Céspedes, después de encerrar a su hija en la última habitación del patio y soltar los perros. Vio en las laderas del cerro1 el destello terrible de ciento veinte antorchas2 que se aproximaban espantando la noche. Repartió las últimas municiones en silencio a sus empleados y les ordenó que no dejaran que su hija cayera viva en las manos de Tadeo Céspedes. Lo único que jamás pensó el Senador Orellano fue que el último en morir sería él. “Es la hora, hija”, dijo, gatillando el arma mientras a sus pies crecía un charco de sangre. “No me mate, padre”, replicó ella con voz firme. “Déjeme viva, para vengarlo y para vengarme”. El Senador Anselmo Orellano observó el rostro de quince años de su hija, vio que había gran fortaleza en sus ojos transparentes y supo que podría sobrevivir para castigar a su verdugo.\n\nTadeo Céspedes entró a la habitación y creyó estar soñando al ver un ángel coronado de jazmines, pero no le alcanzó la piedad para una segunda mirada porque venía borracho de violencia. Se llevó al Senador aún vivo. Desde ese mismo instante, Dulce Rosa vivió para vengarse. Tadeo Céspedes tampoco pudo quitarse de la memoria esa noche aciaga3.\n\nAños después, saliendo sin despedirse de nadie, Tadeo Céspedes fue a reparar un daño antiguo. No tuvo necesidad de buscarla porque siempre supo que se encontraba en la misma casa de su desdicha y hacia allá dirigió su coche. Dulce Rosa suspiró satisfecha cuando lo vio. Lo había llamado con el pensamiento de día y de noche durante todo ese tiempo y, por fin, estaba allí. Había llegado su hora. Pero lo miró a los ojos y no descubrió en ellos ni rastros del verdugo, solo lágrimas frescas. Buscó en su propio corazón el odio cultivado a lo largo de su vida y no fue capaz de encontrarlo. Entonces, ella comprendió aterrada que de tanto pensar en él a cada momento, saboreando el castigo por anticipado, se le dio vuelta el sentimiento y acabó por amarlo."
+        },
+        {
+          "type": "paragraph",
+          "text": "1 cerro − colina",
+          "role": "note"
+        },
+        {
+          "type": "paragraph",
+          "text": "2 antorchas − tochas",
+          "role": "note"
+        },
+        {
+          "type": "paragraph",
+          "text": "3 aciaga − infeliz",
+          "role": "note"
+        },
+        {
+          "type": "source",
+          "text": "ISABEL ALLENDE Adaptado de Cuentos de Eva Luna. Buenos Aires: Debolsillo, 2016."
+        }
+      ],
+      "searchText": null,
+      "answer": null,
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/Linguas_estrangeiras.pdf#page=3",
+      "page": null,
+      "metadata": {
+        "group": "treino",
+        "external": true,
+        "sourceLabel": "UERJ 2026",
+        "phaseLabel": "2ª fase · Exame Discursivo",
+        "method": "Em cada parágrafo solicitado, procure uma expressão que possa ser substituída por Dulce Rosa sem mudar o referente. Para a segunda parte, relacione o vocábulo às ações narradas.",
+        "originalSource": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/55.pdf#page=73",
+        "alias": "uerj-2026-discursivo-espanhol-02"
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": null,
+        "steps": [],
+        "why": "No primeiro parágrafo, «la Reina del Carnaval» identifica Dulce pelo título que ela recebe. No quinto, Tadeo a vê como «un ángel coronado de jazmines». Os atos de violência de Tadeo explicam por que a narrativa o chama de «verdugo», ou carrasco.",
+        "parts": [],
+        "sourceProvider": null,
+        "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/55.pdf#page=73",
+        "sourcePage": null,
+        "author": "Atlas",
+        "kind": "editorial"
+      },
+      "external": true
+    },
+    {
+      "sourceKey": "uerj-2026-discursivo-espanhol-03",
+      "examSourceKey": "uerj-2026-exame-discursivo-espanhol",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No segundo parágrafo do fragmento da página 2, considere a frase em que o narrador imagina a continuidade da vida de Tadeo caso o partido dele não tivesse vencido a eleição. Que sentido tem a combinação das duas formas verbais nessa hipótese? Transcreva em espanhol a expressão temporal usada logo depois para marcar a transformação do personagem."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Isabel Allende, “Una venganza”, em Cuentos de Eva Luna. Fragmento apresentado na página 2 da prova.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/263/provas/Linguas_estrangeiras.pdf#page=2",
+          "page": 2
+        }
+      ],
+      "searchText": "Hipótese retrospectiva e mudança súbita No segundo parágrafo do fragmento da página 2, considere a frase em que o narrador imagina a continuidade da vida de Tadeo caso o partido dele não tivesse vencido a eleição. Que sentido tem a combinação das duas formas verbais nessa hipótese? Transcreva em espanhol a expressão temporal usada logo depois para marcar a transformação do personagem.",
+      "answer": "É uma possibilidade passada que não chegou a ocorrer. A expressão temporal é “De la noche a la mañana”.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/Linguas_estrangeiras.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "Hipótese retrospectiva e mudança súbita",
+        "institution": "UERJ",
+        "edition": 2026,
+        "originalNumber": 3,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Espanhol.pdf",
+        "sourceSupportPages": [2],
+        "requiresSourceReading": true,
+        "wording": "Adaptação editorial do comando. Os textos literários e os quadrinhos da prova devem ser consultados nas páginas indicadas.",
+        "answerProvenance": "Análise autoral do Atlas, conferida no padrão de respostas de Espanhol da UERJ.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A condição imaginada contraria o acontecimento narrado: o partido venceu. A continuidade da vida anterior é apresentada como o resultado possível de uma condição não realizada."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A expressão temporal marca uma mudança brusca de posição. Ela não estabelece um intervalo de duração que precise ser contado no calendário."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Hipótese retrospectiva e mudança súbita",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-discursivo-espanhol-04",
+      "examSourceKey": "uerj-2026-exame-discursivo-espanhol",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Releia, no terceiro parágrafo da página 2, a chegada do grupo com tochas. Explique separadamente como a referência às cento e vinte tochas representa quem se aproxima e como se constrói a imagem da noite sendo afugentada."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Isabel Allende, “Una venganza”, em Cuentos de Eva Luna. Fragmento apresentado na página 2 da prova.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/263/provas/Linguas_estrangeiras.pdf#page=2",
+          "page": 2
+        }
+      ],
+      "searchText": "Metonímia e metáfora em uma mesma cena Releia, no terceiro parágrafo da página 2, a chegada do grupo com tochas. Explique separadamente como a referência às cento e vinte tochas representa quem se aproxima e como se constrói a imagem da noite sendo afugentada.",
+      "answer": "Na metonímia, os objetos carregados representam as pessoas que os carregam. Na metáfora, o efeito da luz sobre a escuridão é apresentado como se a noite pudesse ser expulsa.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/Linguas_estrangeiras.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "Metonímia e metáfora em uma mesma cena",
+        "institution": "UERJ",
+        "edition": 2026,
+        "originalNumber": 4,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Espanhol.pdf",
+        "sourceSupportPages": [2],
+        "requiresSourceReading": true,
+        "wording": "Adaptação editorial do comando. Os textos literários e os quadrinhos da prova devem ser consultados nas páginas indicadas.",
+        "answerProvenance": "Análise autoral do Atlas, conferida no padrão de respostas de Espanhol da UERJ.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No primeiro caso há uma relação de proximidade concreta: o leitor vê as tochas, mas quem caminha é o grupo de pessoas. O objeto remete ao portador."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No segundo, o verbo atribui à noite uma reação que ela não pode ter literalmente. O que a cena permite ver é a escuridão cedendo à luz de muitas chamas."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Metonímia e metáfora em uma mesma cena",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-discursivo-espanhol-05",
+      "examSourceKey": "uerj-2026-exame-discursivo-espanhol",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No quarto parágrafo da página 2, identifique o acontecimento que leva Dulce Rosa a desejar vingança. Confronte esse desejo com o desfecho que aparece no último parágrafo do fragmento."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Isabel Allende, “Una venganza”, em Cuentos de Eva Luna. Fragmento apresentado na página 2 da prova.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/263/provas/Linguas_estrangeiras.pdf#page=2",
+          "page": 2
+        }
+      ],
+      "searchText": "Uma intenção e sua mudança ao final No quarto parágrafo da página 2, identifique o acontecimento que leva Dulce Rosa a desejar vingança. Confronte esse desejo com o desfecho que aparece no último parágrafo do fragmento.",
+      "answer": "O assassinato do pai motiva a intenção de se vingar. No desfecho, esse desejo se converte em amor e a vingança não se realiza.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/Linguas_estrangeiras.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Uma intenção e sua mudança ao final",
+        "institution": "UERJ",
+        "edition": 2026,
+        "originalNumber": 5,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Espanhol.pdf",
+        "sourceSupportPages": [2],
+        "requiresSourceReading": true,
+        "wording": "Adaptação editorial do comando. Os textos literários e os quadrinhos da prova devem ser consultados nas páginas indicadas.",
+        "answerProvenance": "Análise autoral do Atlas, conferida no padrão de respostas de Espanhol da UERJ.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A motivação aparece ligada ao que aconteceu com o pai de Dulce, e não apenas ao conflito político entre os grupos."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Ao ler o fechamento, compare o sentimento que ela esperava manter com o que passou a sentir por Tadeo. A alteração desse sentimento impede que a intenção inicial se cumpra."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Uma intenção e sua mudança ao final",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-discursivo-espanhol-06",
+      "examSourceKey": "uerj-2026-exame-discursivo-espanhol",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na cena do encontro entre Tadeo e Dulce, no quinto parágrafo da página 2, como é descrito o estado emocional de Tadeo? Indique em espanhol um fragmento desse parágrafo que mostre que a lembrança da noite também persistiu para ele."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Isabel Allende, “Una venganza”, em Cuentos de Eva Luna. Fragmento apresentado na página 2 da prova.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/263/provas/Linguas_estrangeiras.pdf#page=2",
+          "page": 2
+        }
+      ],
+      "searchText": "Estado emocional e vestígio na memória Na cena do encontro entre Tadeo e Dulce, no quinto parágrafo da página 2, como é descrito o estado emocional de Tadeo? Indique em espanhol um fragmento desse parágrafo que mostre que a lembrança da noite também persistiu para ele.",
+      "answer": "Tadeo está tomado pela violência, afastado de seu estado racional. O trecho “tampoco pudo quitarse de la memoria esa noche aciaga” mostra a persistência da lembrança.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/Linguas_estrangeiras.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Estado emocional e vestígio na memória",
+        "institution": "UERJ",
+        "edition": 2026,
+        "originalNumber": 6,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Espanhol.pdf",
+        "sourceSupportPages": [2],
+        "requiresSourceReading": true,
+        "wording": "Adaptação editorial do comando. Os textos literários e os quadrinhos da prova devem ser consultados nas páginas indicadas.",
+        "answerProvenance": "Análise autoral do Atlas, conferida no padrão de respostas de Espanhol da UERJ.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "dificil",
+          "criteria": ["demonstração ou generalização"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Diferencie a figura usada para o estado emocional de uma descrição literal de consumo de bebida: o que domina o personagem naquele momento é a violência."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na passagem citada, o advérbio de adição com valor negativo liga a experiência de Tadeo à de Dulce. O que ambos compartilham é a impossibilidade de simplesmente esquecer o encontro."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Estado emocional e vestígio na memória",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-discursivo-espanhol-07",
+      "examSourceKey": "uerj-2026-exame-discursivo-espanhol",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Consulte os quatro recortes numerados da questão 7, na página 6, e releia seu contexto na página 2. Dê em espanhol, na ordem I–IV, o referente de cada pronome destacado."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Isabel Allende, “Una venganza”, em Cuentos de Eva Luna. Fragmento apresentado na página 2 da prova.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/263/provas/Linguas_estrangeiras.pdf#page=2",
+          "page": 2
+        }
+      ],
+      "searchText": "Referentes de pronomes Consulte os quatro recortes numerados da questão 7, na página 6, e releia seu contexto na página 2. Dê em espanhol, na ordem I–IV, o referente de cada pronome destacado.",
+      "answer": "I: el premio. II: Tadeo Céspedes. III: sus empleados. IV: el Senador Orellano.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/Linguas_estrangeiras.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "Referentes de pronomes",
+        "institution": "UERJ",
+        "edition": 2026,
+        "originalNumber": 7,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Espanhol.pdf",
+        "sourceSupportPages": [2],
+        "requiresSourceReading": true,
+        "wording": "Adaptação editorial do comando. Os textos literários e os quadrinhos da prova devem ser consultados nas páginas indicadas.",
+        "answerProvenance": "Análise autoral do Atlas, conferida no padrão de respostas de Espanhol da UERJ.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em I, recupere o objeto que se concede, não a pessoa que o recebe. Em II, determine a pessoa a quem se refere a mudança de situação descrita."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em III, procure o grupo ao qual a ordem é dirigida. Em IV, volte ao personagem cuja morte Dulce pretende vingar. A função do pronome e o contexto, juntos, afastam outros nomes próximos."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Referentes de pronomes",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-discursivo-espanhol-08",
+      "examSourceKey": "uerj-2026-exame-discursivo-espanhol",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na página 7, observe os dois sons destacados no item 8. Para cada um, indique que ruído se procura reproduzir e o que está fazendo ou sentindo o personagem que o emite."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Quino. Tirinhas apresentadas na página 7 da prova de Espanhol.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/263/provas/Linguas_estrangeiras.pdf#page=7",
+          "page": 7
+        }
+      ],
+      "searchText": "Som e intenção nos quadrinhos Na página 7, observe os dois sons destacados no item 8. Para cada um, indique que ruído se procura reproduzir e o que está fazendo ou sentindo o personagem que o emite.",
+      "answer": "O primeiro imita o riso de satisfação do pai ao imaginar que seu plano funcionará. O segundo imita a fungada da formiga que examina pelo cheiro o que encontrou.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/Linguas_estrangeiras.pdf",
+      "page": 7,
+      "metadata": {
+        "topic": "Som e intenção nos quadrinhos",
+        "institution": "UERJ",
+        "edition": 2026,
+        "originalNumber": 8,
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Espanhol.pdf",
+        "sourceSupportPages": [7],
+        "requiresSourceReading": true,
+        "wording": "Adaptação editorial do comando. Os textos literários e os quadrinhos da prova devem ser consultados nas páginas indicadas.",
+        "answerProvenance": "Análise autoral do Atlas, conferida no padrão de respostas de Espanhol da UERJ.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O sentido do primeiro som depende da expectativa do pai sobre o desfecho da situação; trata-se de uma comemoração antecipada."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No outro quadro, a ação da formiga ajuda a reconhecer uma investigação pelo olfato. As duas onomatopeias representam sons de naturezas distintas."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Som e intenção nos quadrinhos",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2026-discursivo-espanhol-09",
+      "examSourceKey": "uerj-2026-exame-discursivo-espanhol",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "No contexto da tirinha, o vocábulo sorpresa remete a situações distintas.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Explicite duas dessas situações. Traduza, ainda, a palavra hormiguicida.",
+          "role": "body"
+        },
+        {
+          "type": "figure",
+          "asset": {
+            "key": "media/29271d83bf4a18cf5917f745.webp",
+            "alt": "Na primeira tira, o pai espalha grânulos para as formigas levarem ao formigueiro. Na segunda, Mafalda segue as formigas e anuncia que estão levando o produto. Quando diz «¡La sorpresa que les espera!», encontra o pai cercado pelas formigas.",
+            "caption": "Tiras de Quino reproduzidas no caderno de Língua Estrangeira da UERJ, 2026."
+          },
+          "layout": "wide"
+        }
+      ],
+      "context": [
+        {
+          "type": "figure",
+          "asset": {
+            "key": "media/c7446240134318cf6e50ad31.webp",
+            "alt": "Duas tiras de Quino sobre as formigas e o formicida."
+          },
+          "layout": "wide"
+        },
+        {
+          "type": "source",
+          "text": "QUINO Adaptdo de google.com."
+        }
+      ],
+      "searchText": null,
+      "answer": null,
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/Linguas_estrangeiras.pdf#page=8",
+      "page": null,
+      "metadata": {
+        "group": "treino",
+        "external": true,
+        "sourceLabel": "UERJ 2026",
+        "phaseLabel": "2ª fase · Exame Discursivo",
+        "method": "Em cada tira, observe quem fala e o que surpreende essa personagem. Para traduzir «hormiguicida», separe a palavra que nomeia o inseto do elemento que indica a função do produto.",
+        "figure": {
+          "src": "/figuras-treinos/uerj-2026-espanhol-tiras-quino.webp",
+          "alt": "Na primeira tira, o pai espalha grânulos para as formigas levarem ao formigueiro. Na segunda, Mafalda segue as formigas e anuncia que estão levando o produto. Quando diz «¡La sorpresa que les espera!», encontra o pai cercado pelas formigas.",
+          "caption": "Tiras de Quino reproduzidas no caderno de Língua Estrangeira da UERJ, 2026."
+        },
+        "originalSource": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/55.pdf#page=78",
+        "alias": "uerj-2026-discursivo-espanhol-09"
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": null,
+        "steps": [],
+        "why": "O pai imagina a surpresa que as formigas terão ao levar o veneno ao formigueiro. No último quadro, quem se surpreende é a filha, ao ver as formigas cercarem o pai. «Hormiguicida» significa formicida, um veneno para formigas.",
+        "parts": [],
+        "sourceProvider": null,
+        "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/55.pdf#page=78",
+        "sourcePage": null,
+        "author": "Atlas",
+        "kind": "editorial"
+      },
+      "external": true
+    },
+    {
+      "sourceKey": "uerj-2026-discursivo-espanhol-10",
+      "examSourceKey": "uerj-2026-exame-discursivo-espanhol",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Retome o conto na página 2 e os quadrinhos na página 7. Como se distinguem as atitudes de Dulce Rosa e das formigas diante da possibilidade de vingança? Responda em português, considerando o que cada uma efetivamente faz."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Isabel Allende, “Una venganza”, em Cuentos de Eva Luna. Fragmento apresentado na página 2 da prova.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/263/provas/Linguas_estrangeiras.pdf#page=2",
+          "page": 2
+        },
+        {
+          "type": "source",
+          "text": "Quino. Tirinhas apresentadas na página 7 da prova de Espanhol.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/anexos/263/provas/Linguas_estrangeiras.pdf#page=7",
+          "page": 7
+        }
+      ],
+      "searchText": "Vingança no conto e nos quadrinhos Retome o conto na página 2 e os quadrinhos na página 7. Como se distinguem as atitudes de Dulce Rosa e das formigas diante da possibilidade de vingança? Responda em português, considerando o que cada uma efetivamente faz.",
+      "answer": "Dulce aguarda o reencontro, sem elaborar e executar um plano de represália. As formigas agem e se organizam contra o homem.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/263/provas/Linguas_estrangeiras.pdf",
+      "page": 8,
+      "metadata": {
+        "topic": "Vingança no conto e nos quadrinhos",
+        "institution": "UERJ",
+        "edition": 2026,
+        "originalNumber": 10,
+        "sourcePage": 8,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=16334",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/263/padroes/Espanhol.pdf",
+        "sourceSupportPages": [2, 7],
+        "requiresSourceReading": true,
+        "wording": "Adaptação editorial do comando. Os textos literários e os quadrinhos da prova devem ser consultados nas páginas indicadas.",
+        "answerProvenance": "Análise autoral do Atlas, conferida no padrão de respostas de Espanhol da UERJ.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O contraste está na passagem da intenção à ação. No conto, a espera prolongada de Dulce não equivale à execução de uma vingança."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Nos quadrinhos, o movimento das formigas muda o rumo da situação. A resposta precisa distinguir essa iniciativa do comportamento de quem apenas esperou."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Vingança no conto e nos quadrinhos",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

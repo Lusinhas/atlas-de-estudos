@@ -1,0 +1,341 @@
+{
+  "exam": {
+    "sourceKey": "uel-2012-segunda-fase-filosofia",
+    "institutionSlug": "uel",
+    "year": 2012,
+    "phase": "2ª fase",
+    "booklet": "Filosofia",
+    "title": "UEL · 2012 · 2ª fase · Filosofia",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmYWM0ZGNjNDYzY2ZhYWU2MWFhY2UwNWQzNDI4MGUzODk5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmYWM0ZGNjNDYzY2ZhYWU2MWFhY2UwNWQzNDI4MGUzODk5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+    "questionCount": 4,
+    "metadata": {
+      "totalOriginal": 4,
+      "questionCount": 4,
+      "includedNumbers": [1, 2, 3, 4],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/105/Fase/2/Atividade/17516",
+      "sourceSha256": "36aef543f474539e22ca29fcd91327fded1744360045dbab83a82ac1138fb425",
+      "nativeCoverage": "Bloco disciplinar completo, com 4 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2012-segunda-fase-filosofia--1",
+      "examSourceKey": "uel-2012-segunda-fase-filosofia",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Nas Meditações de Descartes, até a hipótese de um enganador radical é considerada. Examine a relação dessa hipótese com a investigação do conhecimento."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Explique o objetivo e os diferentes graus da dúvida metódica."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Mostre por que o pensamento permite encontrar uma primeira certeza."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "O cogito como primeira certeza Nas Meditações de Descartes, até a hipótese de um enganador radical é considerada. Examine a relação dessa hipótese com a investigação do conhecimento. Explique o objetivo e os diferentes graus da dúvida metódica. Mostre por que o pensamento permite encontrar uma primeira certeza.",
+      "answer": "Descartes suspende crenças duvidosas para procurar um fundamento que resista a qualquer objeção. Os sentidos às vezes enganam; o sonho amplia a dúvida sobre a experiência inteira; o enganador hipotético estende o teste às próprias operações matemáticas. Enganar-se, sonhar ou duvidar já são maneiras de pensar. Enquanto penso, negar minha própria existência exige precisamente o ato que a confirma. A certeza inicial diz respeito a mim como ser que pensa, sem provar ainda a existência do mundo exterior.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmYWM0ZGNjNDYzY2ZhYWU2MWFhY2UwNWQzNDI4MGUzODk5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+      "page": 1,
+      "metadata": {
+        "topic": "O cogito como primeira certeza",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2012,
+        "sourcePage": 1,
+        "answerSourcePage": 1,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/105/Fase/2/Atividade/17516",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmYWM0ZGNjNDYzY2ZhYWU2MWFhY2UwNWQzNDI4MGUzODk5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==#page=1",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "O cogito como primeira certeza",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Descartes suspende crenças duvidosas para procurar um fundamento que resista a qualquer objeção. Os sentidos às vezes enganam; o sonho amplia a dúvida sobre a experiência inteira; o enganador hipotético estende o teste às próprias operações matemáticas."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Enganar-se, sonhar ou duvidar já são maneiras de pensar. Enquanto penso, negar minha própria existência exige precisamente o ato que a confirma. A certeza inicial diz respeito a mim como ser que pensa, sem provar ainda a existência do mundo exterior."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmYWM0ZGNjNDYzY2ZhYWU2MWFhY2UwNWQzNDI4MGUzODk5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==#page=1",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uel-2012-segunda-fase-filosofia--2",
+      "examSourceKey": "uel-2012-segunda-fase-filosofia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere a discussão de Walter Benjamin sobre reprodução técnica da arte na página 2. Por que reproduzir a aparência não conserva as condições de autenticidade da obra?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Autenticidade da obra em Walter Benjamin Considere a discussão de Walter Benjamin sobre reprodução técnica da arte na página 2. Por que reproduzir a aparência não conserva as condições de autenticidade da obra?",
+      "answer": "Uma cópia não passou pela mesma história material: não traz as mesmas marcas de idade, de uso, de lugar e de circulação. Ao tornar uma imagem disponível longe do original e de sua tradição, a técnica também transforma sua experiência social. A perda da aura concerne a esse aqui e agora singular, mesmo quando a cópia é visualmente precisa.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmYWM0ZGNjNDYzY2ZhYWU2MWFhY2UwNWQzNDI4MGUzODk5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+      "page": 2,
+      "metadata": {
+        "topic": "Autenticidade da obra em Walter Benjamin",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2012,
+        "sourcePage": 2,
+        "answerSourcePage": 2,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/105/Fase/2/Atividade/17516",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmYWM0ZGNjNDYzY2ZhYWU2MWFhY2UwNWQzNDI4MGUzODk5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==#page=2",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Autenticidade da obra em Walter Benjamin",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma cópia não passou pela mesma história material: não traz as mesmas marcas de idade, de uso, de lugar e de circulação. Ao tornar uma imagem disponível longe do original e de sua tradição, a técnica também transforma sua experiência social. A perda da aura concerne a esse aqui e agora singular, mesmo quando a cópia é visualmente precisa."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmYWM0ZGNjNDYzY2ZhYWU2MWFhY2UwNWQzNDI4MGUzODk5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==#page=2",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "uel-2012-segunda-fase-filosofia--3",
+      "examSourceKey": "uel-2012-segunda-fase-filosofia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Compare a instituição do poder político por contrato em Hobbes e em Locke, a partir dos excertos da página 3."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Estado e consentimento em Hobbes e Locke Compare a instituição do poder político por contrato em Hobbes e em Locke, a partir dos excertos da página 3.",
+      "answer": "Para Hobbes, indivíduos que não dispõem de segurança suficiente autorizam um soberano a agir em seu nome. O pacto entre eles estabelece uma autoridade comum capaz de impedir a guerra de todos contra todos. Para Locke, já há direitos naturais; a sociedade política dá leis, juiz e força comuns para protegê-los. O poder é limitado por esse fim, e romper a confiança pode legitimar a resistência.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmYWM0ZGNjNDYzY2ZhYWU2MWFhY2UwNWQzNDI4MGUzODk5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+      "page": 3,
+      "metadata": {
+        "topic": "Estado e consentimento em Hobbes e Locke",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2012,
+        "sourcePage": 3,
+        "answerSourcePage": 3,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/105/Fase/2/Atividade/17516",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmYWM0ZGNjNDYzY2ZhYWU2MWFhY2UwNWQzNDI4MGUzODk5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==#page=3",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Estado e consentimento em Hobbes e Locke",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para Hobbes, indivíduos que não dispõem de segurança suficiente autorizam um soberano a agir em seu nome. O pacto entre eles estabelece uma autoridade comum capaz de impedir a guerra de todos contra todos. Para Locke, já há direitos naturais; a sociedade política dá leis, juiz e força comuns para protegê-los. O poder é limitado por esse fim, e romper a confiança pode legitimar a resistência."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmYWM0ZGNjNDYzY2ZhYWU2MWFhY2UwNWQzNDI4MGUzODk5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==#page=3",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "uel-2012-segunda-fase-filosofia--4",
+      "examSourceKey": "uel-2012-segunda-fase-filosofia",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Explique em que sentido as vidas dedicadas ao prazer, à honra e à razão se aproximam ou se afastam da felicidade em Aristóteles."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Que vida realiza a felicidade? Explique em que sentido as vidas dedicadas ao prazer, à honra e à razão se aproximam ou se afastam da felicidade em Aristóteles.",
+      "answer": "O prazer pode acompanhar uma boa atividade, mas tomá-lo como fim último reduz a vida à satisfação. A honra depende de quem a concede; por isso, o reconhecimento público não é um bem plenamente próprio e autossuficiente. A atividade racional conforme à virtude realiza a função propriamente humana. Na vida contemplativa, essa atividade pode ser procurada por si mesma.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmYWM0ZGNjNDYzY2ZhYWU2MWFhY2UwNWQzNDI4MGUzODk5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+      "page": 4,
+      "metadata": {
+        "topic": "Que vida realiza a felicidade?",
+        "originalNumber": 4,
+        "institution": "UEL",
+        "edition": 2012,
+        "sourcePage": 4,
+        "answerSourcePage": 4,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/105/Fase/2/Atividade/17516",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmYWM0ZGNjNDYzY2ZhYWU2MWFhY2UwNWQzNDI4MGUzODk5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==#page=4",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Que vida realiza a felicidade?",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O prazer pode acompanhar uma boa atividade, mas tomá-lo como fim último reduz a vida à satisfação. A honra depende de quem a concede; por isso, o reconhecimento público não é um bem plenamente próprio e autossuficiente. A atividade racional conforme à virtude realiza a função propriamente humana. Na vida contemplativa, essa atividade pode ser procurada por si mesma."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmYWM0ZGNjNDYzY2ZhYWU2MWFhY2UwNWQzNDI4MGUzODk5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==#page=4",
+        "sourcePage": 4
+      }
+    }
+  ]
+}

@@ -1,0 +1,723 @@
+{
+  "exam": {
+    "sourceKey": "treino-ext--uerj-2010-2-fase",
+    "institutionSlug": "uerj",
+    "year": 2010,
+    "phase": "2ª fase",
+    "booklet": "Matemática",
+    "title": "UERJ 2010 · Exame Discursivo · Matemática",
+    "kind": "vestibular",
+    "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/26250/uerj-2009-uerj-vestibular-matematica-discursiva-prova.pdf",
+    "answerUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/26250/uerj-2009-uerj-vestibular-matematica-discursiva-gabarito.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/exame_discursivo/ed_provas_e_padroes_de_respostas.html",
+      "questionCount": 10,
+      "coverage": "Todas as dez questões numeradas do caderno, com redação independente, dados matemáticos preservados e resoluções do Atlas conferidas com o padrão da UERJ.",
+      "existingSourceKey": "treino-ext--uerj-2010-2-fase",
+      "sourceHosting": "Fac-símiles da prova e do padrão de respostas da UERJ em espelho. Índice institucional histórico indicado separadamente.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2010-discursivo-matematica-01",
+      "examSourceKey": "treino-ext--uerj-2010-2-fase",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Duas séries mensais começam em janeiro de 2010. A primeira vale R$ 12.000 nesse mês e diminui R$ 600 a cada mês. A segunda começa em R$ 300 e cresce R$ 300 por mês. Mantidos esses padrões, em que mês e ano os valores coincidem?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Encontro de duas progressões Duas séries mensais começam em janeiro de 2010. A primeira vale R$ 12.000 nesse mês e diminui R$ 600 a cada mês. A segunda começa em R$ 300 e cresce R$ 300 por mês. Mantidos esses padrões, em que mês e ano os valores coincidem?",
+      "answer": "Fevereiro de 2011.",
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/26250/uerj-2009-uerj-vestibular-matematica-discursiva-prova.pdf",
+      "page": 3,
+      "metadata": {
+        "topic": "Encontro de duas progressões",
+        "institution": "UERJ",
+        "edition": 2010,
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/exame_discursivo/ed_provas_e_padroes_de_respostas.html",
+        "originalNumber": 1,
+        "sourcePage": 3,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/26250/uerj-2009-uerj-vestibular-matematica-discursiva-gabarito.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A diferença inicial é de R$ 11.700. A cada passagem de um mês para o seguinte, uma série desce 600 e a outra sobe 300; portanto, a distância diminui R$ 900."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "São necessárias \\(11\\,700/900=13\\) passagens. Doze levam de janeiro de 2010 a janeiro de 2011. A seguinte leva a fevereiro de 2011, quando os dois valores são R$ 4.200."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Encontro de duas progressões",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2010-discursivo-matematica-02",
+      "examSourceKey": "treino-ext--uerj-2010-2-fase",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Num quadrado ABCD de lado \\(2x\\), com os vértices em ordem, M e N são os pontos médios de DC e AB. Separam-se as peças pelas retas AM e CN e pelo segmento que parte de D e encontra AM perpendicularmente em E. Elas são rearranjadas sem lacunas num retângulo cuja altura é DE. Qual é a razão entre a base maior desse retângulo e a altura?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Área conservada num rearranjo Num quadrado ABCD de lado \\(2x\\), com os vértices em ordem, M e N são os pontos médios de DC e AB. Separam-se as peças pelas retas AM e CN e pelo segmento que parte de D e encontra AM perpendicularmente em E. Elas são rearranjadas sem lacunas num retângulo cuja altura é DE. Qual é a razão entre a base maior desse retângulo e a altura?",
+      "answer": "5.",
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/26250/uerj-2009-uerj-vestibular-matematica-discursiva-prova.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "Área conservada num rearranjo",
+        "institution": "UERJ",
+        "edition": 2010,
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/exame_discursivo/ed_provas_e_padroes_de_respostas.html",
+        "originalNumber": 2,
+        "sourcePage": 4,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/26250/uerj-2009-uerj-vestibular-matematica-discursiva-gabarito.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O triângulo ADM é retângulo em D, tem catetos \\(2x\\) e \\(x\\) e hipotenusa \\(AM=x\\sqrt5\\). A área pode ser escrita como \\(x^2=AM\\cdot DE/2\\), o que dá \\(DE=2x/\\sqrt5\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O retângulo tem a área original, \\(4x^2\\). Sua base mede \\(4x^2/DE=2x\\sqrt5\\). Dividindo essa base pela altura, obtém-se 5."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Área conservada num rearranjo",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2010-discursivo-matematica-03",
+      "examSourceKey": "treino-ext--uerj-2010-2-fase",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um painel utiliza seleções de três teclas distintas, sem levar em conta a ordem dos toques. Com seis teclas disponíveis há \\(n\\) seleções possíveis. Com cinco, há \\(m\\). Qual é a diferença \\(n-m\\)?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Contagem de subconjuntos Um painel utiliza seleções de três teclas distintas, sem levar em conta a ordem dos toques. Com seis teclas disponíveis há \\(n\\) seleções possíveis. Com cinco, há \\(m\\). Qual é a diferença \\(n-m\\)?",
+      "answer": "10.",
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/26250/uerj-2009-uerj-vestibular-matematica-discursiva-prova.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Contagem de subconjuntos",
+        "institution": "UERJ",
+        "edition": 2010,
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/exame_discursivo/ed_provas_e_padroes_de_respostas.html",
+        "originalNumber": 3,
+        "sourcePage": 5,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/26250/uerj-2009-uerj-vestibular-matematica-discursiva-gabarito.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As seleções que desaparecem são exatamente as que usavam a tecla retirada. Para completar uma dessas seleções é preciso escolher duas entre as cinco teclas que ficaram."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Como a ordem não altera a seleção, há \\(\\binom52=5\\cdot4/2=10\\) pares. Equivalentemente, \\(\\binom63-\\binom53=20-10\\)."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Contagem de subconjuntos",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2010-discursivo-matematica-04",
+      "examSourceKey": "treino-ext--uerj-2010-2-fase",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Há 12 moedas de um real e 15 de cinquenta centavos em uma caixa. Acrescentam-se apenas moedas de um real, vindas de outra caixa. Quantas devem ser acrescentadas para que uma moeda sorteada ao acaso tenha probabilidade de 50% de valer um real?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Equiprobabilidade em uma urna Há 12 moedas de um real e 15 de cinquenta centavos em uma caixa. Acrescentam-se apenas moedas de um real, vindas de outra caixa. Quantas devem ser acrescentadas para que uma moeda sorteada ao acaso tenha probabilidade de 50% de valer um real?",
+      "answer": "3 moedas.",
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/26250/uerj-2009-uerj-vestibular-matematica-discursiva-prova.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "Equiprobabilidade em uma urna",
+        "institution": "UERJ",
+        "edition": 2010,
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/exame_discursivo/ed_provas_e_padroes_de_respostas.html",
+        "originalNumber": 4,
+        "sourcePage": 6,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/26250/uerj-2009-uerj-vestibular-matematica-discursiva-gabarito.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Como cada moeda tem a mesma chance de ser sorteada e há duas categorias, a probabilidade será de 50% quando as quantidades das duas categorias coincidirem."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As 15 moedas de cinquenta centavos permanecem. Faltam \\(15-12=3\\) moedas de um real. Ao final, são 15 moedas desse tipo entre 30."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Equiprobabilidade em uma urna",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2010-discursivo-matematica-05",
+      "examSourceKey": "treino-ext--uerj-2010-2-fase",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um plano que passa por diagonais correspondentes de duas faces opostas divide um cubo de aresta \\(a\\) em dois prismas triangulares. Em um deles se inscreve um cilindro reto de altura \\(a\\): sua base é o círculo inscrito no triângulo de catetos \\(a\\) e \\(a\\). Determine a fração do volume do cubo ocupada pelo cilindro."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Cilindro inscrito em meio cubo Um plano que passa por diagonais correspondentes de duas faces opostas divide um cubo de aresta \\(a\\) em dois prismas triangulares. Em um deles se inscreve um cilindro reto de altura \\(a\\): sua base é o círculo inscrito no triângulo de catetos \\(a\\) e \\(a\\). Determine a fração do volume do cubo ocupada pelo cilindro.",
+      "answer": "\\(\\pi(2-\\sqrt2)^2/4\\).",
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/26250/uerj-2009-uerj-vestibular-matematica-discursiva-prova.pdf",
+      "page": 7,
+      "metadata": {
+        "topic": "Cilindro inscrito em meio cubo",
+        "institution": "UERJ",
+        "edition": 2010,
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/exame_discursivo/ed_provas_e_padroes_de_respostas.html",
+        "originalNumber": 5,
+        "sourcePage": 7,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/26250/uerj-2009-uerj-vestibular-matematica-discursiva-gabarito.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A hipotenusa do triângulo mede \\(a\\sqrt2\\). Igualando sua área ao produto do raio inscrito pelo semiperímetro, temos \\(a^2/2=r(2a+a\\sqrt2)/2\\). Assim, \\(r=a/(2+\\sqrt2)=a(2-\\sqrt2)/2\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O cilindro ocupa \\(\\pi r^2 a\\), enquanto o cubo ocupa \\(a^3\\). A divisão elimina o comprimento de referência e fornece \\(\\pi(r/a)^2=\\pi(2-\\sqrt2)^2/4\\)."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Cilindro inscrito em meio cubo",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2010-discursivo-matematica-06",
+      "examSourceKey": "treino-ext--uerj-2010-2-fase",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para dois reais \\(a>b>0\\), formam-se, nesta ordem, a média aritmética, a geométrica e a harmônica. Essa lista é uma PG de razão \\(\\sqrt3/2\\). Encontre \\(a/b\\)."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Médias em progressão geométrica Para dois reais \\(a>b>0\\), formam-se, nesta ordem, a média aritmética, a geométrica e a harmônica. Essa lista é uma PG de razão \\(\\sqrt3/2\\). Encontre \\(a/b\\).",
+      "answer": "3.",
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/26250/uerj-2009-uerj-vestibular-matematica-discursiva-prova.pdf",
+      "page": 8,
+      "metadata": {
+        "topic": "Médias em progressão geométrica",
+        "institution": "UERJ",
+        "edition": 2010,
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/exame_discursivo/ed_provas_e_padroes_de_respostas.html",
+        "originalNumber": 6,
+        "sourcePage": 8,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/26250/uerj-2009-uerj-vestibular-matematica-discursiva-gabarito.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Use os dois primeiros termos: \\(\\sqrt{ab}/[(a+b)/2]=\\sqrt3/2\\). Os termos são positivos; ao elevar ao quadrado, obtém-se \\(16ab=3(a+b)^2\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Com \\(t=a/b\\), a equação vira \\(3t^2-10t+3=(3t-1)(t-3)=0\\). Apenas 3 atende a \\(t>1\\). A terceira média é compatível porque o produto da aritmética pela harmônica é \\(ab\\), o quadrado da geométrica."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Médias em progressão geométrica",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2010-discursivo-matematica-07",
+      "examSourceKey": "treino-ext--uerj-2010-2-fase",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere um retângulo de base \\(w\\), altura \\(h\\) e perímetro 800 m, com \\(w>h\\). A bissetriz interna do vértice inferior esquerdo atinge a borda superior; a do vértice superior direito atinge a borda inferior. Os dois segmentos delimitam um paralelogramo entre as bordas horizontais. Determine a maior área possível desse paralelogramo."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Área máxima entre bissetrizes Considere um retângulo de base \\(w\\), altura \\(h\\) e perímetro 800 m, com \\(w>h\\). A bissetriz interna do vértice inferior esquerdo atinge a borda superior; a do vértice superior direito atinge a borda inferior. Os dois segmentos delimitam um paralelogramo entre as bordas horizontais. Determine a maior área possível desse paralelogramo.",
+      "answer": "20.000 m².",
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/26250/uerj-2009-uerj-vestibular-matematica-discursiva-prova.pdf",
+      "page": 9,
+      "metadata": {
+        "topic": "Área máxima entre bissetrizes",
+        "institution": "UERJ",
+        "edition": 2010,
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/exame_discursivo/ed_provas_e_padroes_de_respostas.html",
+        "originalNumber": 7,
+        "sourcePage": 9,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/26250/uerj-2009-uerj-vestibular-matematica-discursiva-gabarito.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Cada bissetriz faz 45° com as bordas. Ao percorrer a altura \\(h\\), também avança horizontalmente \\(h\\). A base do paralelogramo mede \\(w-h\\), e sua altura é \\(h\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Do perímetro, \\(w=400-h\\). A área vale \\(h(400-2h)=20\\,000-2(h-100)^2\\). Ela atinge 20.000 m² para \\(h=100\\) m e \\(w=300\\) m, dimensões admissíveis."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Área máxima entre bissetrizes",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2010-discursivo-matematica-08",
+      "examSourceKey": "treino-ext--uerj-2010-2-fase",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "educacao-fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Ao final de um campeonato de futebol, foram premiados todos os jogadores que marcaram 13, 14 ou 15 gols cada um. O número total de gols realizados pelos premiados foi igual a 125 e, desses atletas, apenas cinco marcaram mais de 13 gols.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Calcule o número de atletas que fizeram 15 gols.",
+          "role": "body"
+        }
+      ],
+      "context": null,
+      "searchText": null,
+      "answer": null,
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/26250/uerj-2009-uerj-vestibular-matematica-discursiva-prova.pdf#page=10",
+      "page": null,
+      "metadata": {
+        "group": "treino",
+        "external": true,
+        "sourceLabel": "UERJ 2010",
+        "phaseLabel": "2ª fase · Matemática aplicada ao esporte",
+        "method": "Se todos fizessem 13 ou todos fizessem 15 gols, quantos premiados seriam necessários para somar 125? Use esses limites antes de distribuir os gols extras.",
+        "originalSource": "https://www.vestibulardauerj.com.br/wp-content/uploads/2013/06/ex_disc_matematica.pdf#:~:text=Ao%20final%20de%20um%20campeonato",
+        "alias": "uerj-2010-discursivo-matematica-08"
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": null,
+        "steps": [],
+        "why": "Oito premiados fariam no máximo 8 × 15 = 120 gols. Dez fariam pelo menos 10 × 13 = 130. Portanto, são nove atletas. Conte primeiro 13 gols de cada um, totalizando 117. Restam oito gols, distribuídos entre os cinco que passaram de 13. Um gol a mais para cada um deles consome cinco desses oito. Sobram três gols, cada um de um atleta que chegou a 15. Assim, três jogadores fizeram 15 gols.",
+        "parts": [],
+        "sourceProvider": null,
+        "sourceUrl": "https://www.vestibulardauerj.com.br/wp-content/uploads/2013/06/ex_disc_matematica.pdf#:~:text=Ao%20final%20de%20um%20campeonato",
+        "sourcePage": null,
+        "author": "Atlas",
+        "kind": "editorial"
+      },
+      "external": true
+    },
+    {
+      "sourceKey": "uerj-2010-discursivo-matematica-09",
+      "examSourceKey": "treino-ext--uerj-2010-2-fase",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dois números positivos \\(x\\) e \\(y\\) satisfazem \\(\\log_9 x=\\log_6 y=\\log_4(x+y)\\). A partir dessas três condições, determine \\(y/x\\)."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Razão comum a três logaritmos Dois números positivos \\(x\\) e \\(y\\) satisfazem \\(\\log_9 x=\\log_6 y=\\log_4(x+y)\\). A partir dessas três condições, determine \\(y/x\\).",
+      "answer": "\\((1+\\sqrt5)/2\\).",
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/26250/uerj-2009-uerj-vestibular-matematica-discursiva-prova.pdf",
+      "page": 11,
+      "metadata": {
+        "topic": "Razão comum a três logaritmos",
+        "institution": "UERJ",
+        "edition": 2010,
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/exame_discursivo/ed_provas_e_padroes_de_respostas.html",
+        "originalNumber": 9,
+        "sourcePage": 11,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/26250/uerj-2009-uerj-vestibular-matematica-discursiva-gabarito.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Chame de \\(k\\) o valor comum. Então \\(x=9^k\\), \\(y=6^k\\) e \\(x+y=4^k\\). Logo \\(t=y/x=(2/3)^k\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Dividindo a última igualdade por \\(x\\), temos \\(1+t=(4/9)^k=t^2\\). Das raízes de \\(t^2-t-1=0\\), só a positiva pode ser razão entre dois valores positivos."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Razão comum a três logaritmos",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2010-discursivo-matematica-10",
+      "examSourceKey": "treino-ext--uerj-2010-2-fase",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Das raízes de \\(z^6+z^3+1=0\\), uma tem argumento no intervalo aberto entre \\(\\pi/2\\) e \\(\\pi\\). Encontre esse argumento em radianos."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Argumentos das raízes complexas Das raízes de \\(z^6+z^3+1=0\\), uma tem argumento no intervalo aberto entre \\(\\pi/2\\) e \\(\\pi\\). Encontre esse argumento em radianos.",
+      "answer": "\\(8\\pi/9\\).",
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/26250/uerj-2009-uerj-vestibular-matematica-discursiva-prova.pdf",
+      "page": 12,
+      "metadata": {
+        "topic": "Argumentos das raízes complexas",
+        "institution": "UERJ",
+        "edition": 2010,
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/exame_discursivo/ed_provas_e_padroes_de_respostas.html",
+        "originalNumber": 10,
+        "sourcePage": 12,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/26250/uerj-2009-uerj-vestibular-matematica-discursiva-gabarito.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A identidade \\((z^3-1)(z^6+z^3+1)=z^9-1\\) permite usar as raízes nonas da unidade. É preciso retirar as raízes de \\(z^3=1\\), pois nelas o segundo fator vale 3."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os candidatos têm argumento \\(2k\\pi/9\\). No intervalo indicado cabem \\(k=3\\) e \\(k=4\\). O primeiro pertence a uma raiz cúbica da unidade e é excluído. Resta \\(8\\pi/9\\)."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Argumentos das raízes complexas",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

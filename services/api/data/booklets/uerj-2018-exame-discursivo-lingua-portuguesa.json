@@ -1,0 +1,847 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2018-exame-discursivo-lingua-portuguesa",
+    "institutionSlug": "uerj",
+    "year": 2018,
+    "phase": "2ª fase",
+    "booklet": "Língua Portuguesa e Literaturas",
+    "title": "UERJ 2018 · Exame Discursivo · Língua Portuguesa e Literaturas",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_LPL.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_LPL.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "questionCount": 10,
+      "originalQuestionCount": 10,
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+      "coverage": "Questões 01–10 da prova específica de Língua Portuguesa e Literaturas (integral).",
+      "sectionPages": [3, 15],
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2018-discursivo-lingua-portuguesa-01",
+      "examSourceKey": "uerj-2018-exame-discursivo-lingua-portuguesa",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quais dois elementos caracterizam o poema como texto teatral? Cite duas marcas de interação oral com o público."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "João Cabral de Melo Neto, Morte e vida severina. Caderno oficial, página 3.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_LPL.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 1 e trechos destacados, página 5.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_LPL.pdf#page=5",
+          "page": 5
+        }
+      ],
+      "searchText": "O auto e a oralidade Quais dois elementos caracterizam o poema como texto teatral? Cite duas marcas de interação oral com o público.",
+      "answer": "Há rubricas e a identificação do texto como auto. O uso de Vossas Senhorias e a forma de convite vejamos são marcas de interlocução.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_LPL.pdf",
+      "metadata": {
+        "topic": "O auto e a oralidade",
+        "originalNumber": 1,
+        "edition": 2018,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [3],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_LPL.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "O auto e a oralidade",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma resposta distingue organização cênica da maneira como a personagem se dirige a quem a escuta."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_LPL.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2018-discursivo-lingua-portuguesa-02",
+      "examSourceKey": "uerj-2018-exame-discursivo-lingua-portuguesa",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quais as classes da palavra Severino nas duas ocorrências indicadas e que sentido tem morte severina?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "João Cabral de Melo Neto, Morte e vida severina. Caderno oficial, página 3.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_LPL.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 2 e trechos destacados, página 5.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_LPL.pdf#page=5",
+          "page": 5
+        }
+      ],
+      "searchText": "Do nome ao adjetivo Quais as classes da palavra Severino nas duas ocorrências indicadas e que sentido tem morte severina?",
+      "answer": "Primeiro, substantivo próprio; depois, adjetivo. A morte severina é penosa e partilhada pelos muitos retirantes sujeitos às mesmas condições.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_LPL.pdf",
+      "metadata": {
+        "topic": "Do nome ao adjetivo",
+        "originalNumber": 2,
+        "edition": 2018,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [3],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_LPL.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Do nome ao adjetivo",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O nome da personagem deixa de individualizar e passa a qualificar uma experiência social comum."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_LPL.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2018-discursivo-lingua-portuguesa-03",
+      "examSourceKey": "uerj-2018-exame-discursivo-lingua-portuguesa",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que relação une os versos sobre haver muitos Severinos na freguesia? Reescreva com conectivo equivalente."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "João Cabral de Melo Neto, Morte e vida severina. Caderno oficial, página 3.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_LPL.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 3 e trechos destacados, página 7.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_LPL.pdf#page=7",
+          "page": 7
+        }
+      ],
+      "searchText": "Explicar com outro conector Que relação une os versos sobre haver muitos Severinos na freguesia? Reescreva com conectivo equivalente.",
+      "answer": "Explicação ou causa: “Mas isso ainda diz pouco, porque há muitos na freguesia”.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 7,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_LPL.pdf",
+      "metadata": {
+        "topic": "Explicar com outro conector",
+        "originalNumber": 3,
+        "edition": 2018,
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [3],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_LPL.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Explicar com outro conector",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O segundo trecho explica por que o nome sozinho não identifica o narrador."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_LPL.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2018-discursivo-lingua-portuguesa-04",
+      "examSourceKey": "uerj-2018-exame-discursivo-lingua-portuguesa",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que figura associa as feições do ambiente às dos retirantes? Explique o vínculo construído."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "João Cabral de Melo Neto, Morte e vida severina. Caderno oficial, página 3.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_LPL.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 4 e trechos destacados, página 7.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_LPL.pdf#page=7",
+          "page": 7
+        }
+      ],
+      "searchText": "O lugar com traços humanos Que figura associa as feições do ambiente às dos retirantes? Explique o vínculo construído.",
+      "answer": "Personificação. O ambiente recebe características físicas que também definem os homens do sertão no poema.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 7,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_LPL.pdf",
+      "metadata": {
+        "topic": "O lugar com traços humanos",
+        "originalNumber": 4,
+        "edition": 2018,
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [3],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_LPL.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "O lugar com traços humanos",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Não se trata de descrever isoladamente uma paisagem: a atribuição aproxima as condições de existência do espaço que habitam."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_LPL.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2018-discursivo-lingua-portuguesa-05",
+      "examSourceKey": "uerj-2018-exame-discursivo-lingua-portuguesa",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que narrador aparece no fragmento de Saramago e por qual processo se forma a palavra assinalada? Indique o morfema relevante."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "José Saramago, Ensaio sobre a cegueira. Caderno oficial, página 9.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_LPL.pdf#page=9",
+          "page": 9,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Voz narrativa e derivação Que narrador aparece no fragmento de Saramago e por qual processo se forma a palavra assinalada? Indique o morfema relevante.",
+      "answer": "Narrador em terceira pessoa, com acesso aos acontecimentos e estados das personagens. Há derivação sufixal com -eco.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 9,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_LPL.pdf",
+      "metadata": {
+        "topic": "Voz narrativa e derivação",
+        "originalNumber": 5,
+        "edition": 2018,
+        "sourcePage": 9,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [9],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_LPL.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Voz narrativa e derivação",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para o item morfológico, separe a base da parte acrescentada ao final. A classificação do narrador depende da perspectiva do relato."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_LPL.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2018-discursivo-lingua-portuguesa-06",
+      "examSourceKey": "uerj-2018-exame-discursivo-lingua-portuguesa",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Compare os sentidos de afinal nas duas posições propostas e diga por que a primeira é importante para caracterizar o ladrão."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "José Saramago, Ensaio sobre a cegueira. Caderno oficial, página 9.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_LPL.pdf#page=9",
+          "page": 9,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 6 e trechos destacados, página 11.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_LPL.pdf#page=11",
+          "page": 11
+        }
+      ],
+      "searchText": "O alcance de afinal Compare os sentidos de afinal nas duas posições propostas e diga por que a primeira é importante para caracterizar o ladrão.",
+      "answer": "Na primeira, ele se torna um falso samaritano ao efetivar o roubo. Na segunda, a pessoa só teria aceitado a oferta depois de insistência. O original admite uma motivação inicialmente generosa, que depois muda.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 11,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_LPL.pdf",
+      "metadata": {
+        "topic": "O alcance de afinal",
+        "originalNumber": 6,
+        "edition": 2018,
+        "sourcePage": 11,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [9],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_LPL.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "O alcance de afinal",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A diferença depende de a palavra modificar a caracterização nominal ou o ato verbal de aceitar, e não de uma mudança no significado de roubar."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_LPL.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2018-discursivo-lingua-portuguesa-07",
+      "examSourceKey": "uerj-2018-exame-discursivo-lingua-portuguesa",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Compare a nomeação dos retirantes no poema à forma de identificar personagens no romance. Cite duas construções do poema que tentam particularizar Severino."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "João Cabral de Melo Neto e José Saramago, textos comparados na prova. Caderno oficial, páginas 3 e 9.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_LPL.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 7 e trechos destacados, página 11.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_LPL.pdf#page=11",
+          "page": 11
+        }
+      ],
+      "searchText": "Dois modos de não individualizar Compare a nomeação dos retirantes no poema à forma de identificar personagens no romance. Cite duas construções do poema que tentam particularizar Severino.",
+      "answer": "O mesmo nome serve a muitos retirantes; no romance predominam características, parentescos ou profissões no lugar de nomes próprios. O poema tenta distinguir Severino pela mãe Maria e pelo pai, o finado Zacarias, entre outros traços.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 11,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_LPL.pdf",
+      "metadata": {
+        "topic": "Dois modos de não individualizar",
+        "originalNumber": 7,
+        "edition": 2018,
+        "sourcePage": 11,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [3, 9],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_LPL.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Dois modos de não individualizar",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A tentativa de individualização esbarra na repetição das condições e nomes. No romance, a ausência de nomes também desloca o foco para experiências coletivas."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_LPL.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2018-discursivo-lingua-portuguesa-08",
+      "examSourceKey": "uerj-2018-exame-discursivo-lingua-portuguesa",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que escassez estrutura cada obra, que consequência tem no poema e que valor simbólico adquire no romance?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "João Cabral de Melo Neto e José Saramago, textos comparados na prova. Caderno oficial, páginas 3 e 9.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_LPL.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 8 e trechos destacados, página 13.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_LPL.pdf#page=13",
+          "page": 13
+        }
+      ],
+      "searchText": "Duas escassezes Que escassez estrutura cada obra, que consequência tem no poema e que valor simbólico adquire no romance?",
+      "answer": "No poema, a privação material pode levar à fome, ao êxodo ou à morte. No romance, a perda física da visão simboliza a indiferença diante de problemas sociais.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 13,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_LPL.pdf",
+      "metadata": {
+        "topic": "Duas escassezes",
+        "originalNumber": 8,
+        "edition": 2018,
+        "sourcePage": 13,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [3, 9],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_LPL.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Duas escassezes",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Relacione uma condição concreta em cada texto ao significado que ela assume na construção do conjunto."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_LPL.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2018-discursivo-lingua-portuguesa-09",
+      "examSourceKey": "uerj-2018-exame-discursivo-lingua-portuguesa",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Como Saramago marca as falas sem recorrer à convenção usual e que efeito isso cria?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "José Saramago, Ensaio sobre a cegueira, fragmento final. Caderno oficial, página 13.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_LPL.pdf#page=13",
+          "page": 13,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 9 e trechos destacados, página 15.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_LPL.pdf#page=15",
+          "page": 15
+        }
+      ],
+      "searchText": "A pontuação do diálogo Como Saramago marca as falas sem recorrer à convenção usual e que efeito isso cria?",
+      "answer": "Uma vírgula seguida por maiúscula pode introduzir a fala. A continuidade do período aproxima o relato da oralidade e faz as vozes de narrador e personagens se tocarem.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 15,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_LPL.pdf",
+      "metadata": {
+        "topic": "A pontuação do diálogo",
+        "originalNumber": 9,
+        "edition": 2018,
+        "sourcePage": 15,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [13],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_LPL.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "A pontuação do diálogo",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A ausência de travessões não é ausência de organização. A mudança de voz é sugerida por marcas menos separadoras."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_LPL.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2018-discursivo-lingua-portuguesa-10",
+      "examSourceKey": "uerj-2018-exame-discursivo-lingua-portuguesa",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Explique os sentidos do verbo destacado nas duas ocorrências e desenvolva a reduzida da frase paradoxal dos cegos."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "José Saramago, Ensaio sobre a cegueira, fragmento final. Caderno oficial, página 13.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_LPL.pdf#page=13",
+          "page": 13,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 10 e trechos destacados, página 15.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_LPL.pdf#page=15",
+          "page": 15
+        }
+      ],
+      "searchText": "Dois sentidos e uma concessão Explique os sentidos do verbo destacado nas duas ocorrências e desenvolva a reduzida da frase paradoxal dos cegos.",
+      "answer": "Os sentidos são observar atentamente e consertar. Uma reescrita é “cegos que, embora vejam, não veem”.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 15,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_LPL.pdf",
+      "metadata": {
+        "topic": "Dois sentidos e uma concessão",
+        "originalNumber": 10,
+        "edition": 2018,
+        "sourcePage": 15,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [13],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_LPL.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Dois sentidos e uma concessão",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A conjunção concessiva torna explícita a coexistência paradoxal da visão física com a incapacidade de compreender aquilo que se vê."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_ED_PR_LPL.pdf",
+        "sourcePage": 1
+      }
+    }
+  ]
+}

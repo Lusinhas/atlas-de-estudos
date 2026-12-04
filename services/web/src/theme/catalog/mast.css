@@ -1,0 +1,104 @@
+.page {
+  padding-block: 1.1rem 1rem;
+}
+.crumb {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin: 0.4rem 0 1.3rem;
+  color: var(--sub);
+  font-size: 0.86rem;
+}
+.crumb a {
+  font-weight: 650;
+  text-decoration: none;
+  border-radius: 4px;
+}
+.crumb a:is(:hover, :focus-visible) {
+  background: #dce9fd;
+}
+.mast {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(180px, 0.38fr);
+  min-height: 205px;
+  padding: 0;
+  background: #c9e2ff;
+  border: var(--edge);
+  border-radius: 17px;
+  overflow: hidden;
+  box-shadow: var(--lift);
+}
+.mastCopy {
+  padding: clamp(25px, 3.3vw, 48px);
+  align-self: center;
+}
+.mast h1 {
+  font-size: clamp(2.7rem, 5vw, 5rem);
+  line-height: 0.99;
+  letter-spacing: -0.045em;
+}
+.mast p {
+  max-width: 65ch;
+  color: #32476b;
+  font-size: clamp(1rem, 1.25vw, 1.12rem);
+  margin-top: 0.8rem;
+}
+.mastArt {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 130px;
+  align-self: stretch;
+  background-color: #9ecaff;
+  background-image: radial-gradient(#80afe9 1.5px, transparent 1.5px);
+  background-size: 12px 12px;
+  border-left: var(--edge);
+}
+.mastArt .art {
+  max-height: 212px;
+  padding: 10px;
+  width: 90%;
+}
+.mast:has(.mastArt .art[hidden]) .mastArt {
+  display: none;
+}
+.mast:has(.mastArt .art[hidden]),
+.mast.compact:has(.mastCopy:only-child) {
+  display: block;
+  min-height: 0;
+}
+.mast.compact h1 {
+  font-size: clamp(2rem, 3.8vw, 4rem);
+}
+.pageBody {
+  display: grid;
+  gap: 1.8rem;
+  padding-top: 2rem;
+}
+.pageBody > * {
+  min-width: 0;
+}
+.section {
+  display: grid;
+  gap: 1rem;
+}
+.sectionHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.sectionHead h2 {
+  font-size: clamp(1.65rem, 2.5vw, 2.7rem);
+}
+
+.mastAction {
+  display: flex;
+  flex-wrap: wrap;
+  margin-block-start: 1rem;
+}
+.mastAction:empty {
+  display: none;
+}

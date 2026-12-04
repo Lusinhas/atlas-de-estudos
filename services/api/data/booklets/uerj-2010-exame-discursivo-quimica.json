@@ -1,0 +1,783 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2010-exame-discursivo-quimica",
+    "institutionSlug": "uerj",
+    "year": 2010,
+    "phase": "2ª fase",
+    "booklet": "Química",
+    "kind": "vestibular",
+    "title": "UERJ 2010 · Exame Discursivo · Química",
+    "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/599a83dc-92d2-433b-9ebb-1c40df769a45/prova.pdf",
+    "answerUrl": "https://www.acheprovas.com.br/arquivos/academicas/027da873-130d-4463-82c2-f009263c793a/prova.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "questionCount": 10,
+      "originalQuestionCount": 10,
+      "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/exame_discursivo/ed_provas_e_padroes_de_respostas.html",
+      "coverage": "Caderno integral de Química, questões 01 a 10.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2010-discursivo-quimica-01",
+      "examSourceKey": "uerj-2010-exame-discursivo-quimica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Determine quantas partículas alfa e beta menos são emitidas nessa etapa e indique os isóbaros presentes na série."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Na etapa III, Pa-234 (Z = 91) dá origem a Po-210 (Z = 84). A sequência também contém Th-234. Consulte o material na página 3 do caderno.",
+          "url": "https://www.acheprovas.com.br/arquivos/academicas/599a83dc-92d2-433b-9ebb-1c40df769a45/prova.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Balanço de partículas Determine quantas partículas alfa e beta menos são emitidas nessa etapa e indique os isóbaros presentes na série.",
+      "answer": "São seis partículas alfa e cinco beta menos. Os isóbaros são Th-234 e Pa-234.",
+      "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/599a83dc-92d2-433b-9ebb-1c40df769a45/prova.pdf",
+      "page": 3,
+      "metadata": {
+        "topic": "Balanço de partículas",
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/exame_discursivo/ed_provas_e_padroes_de_respostas.html",
+        "sourcePage": 3,
+        "answerUrl": "https://www.acheprovas.com.br/arquivos/academicas/027da873-130d-4463-82c2-f009263c793a/prova.pdf",
+        "originalNumber": 1,
+        "institution": "UERJ",
+        "edition": 2010,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Balanço de partículas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A redução de 24 unidades de massa exige 24/4 = 6 emissões alfa. Elas deixariam o número atômico em 79. Cinco emissões beta menos elevam esse número até 84. Isóbaros têm o mesmo número de massa."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/027da873-130d-4463-82c2-f009263c793a/prova.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2010-discursivo-quimica-02",
+      "examSourceKey": "uerj-2010-exame-discursivo-quimica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Identifique os íons com a mesma quantidade de elétrons e represente o íon análogo ao amônio cujo átomo central está no terceiro período."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Conjunto de espécies na figura da prova, incluindo amônio e óxido. Consulte o material na página 4 do caderno.",
+          "url": "https://www.acheprovas.com.br/arquivos/academicas/599a83dc-92d2-433b-9ebb-1c40df769a45/prova.pdf#page=4",
+          "page": 4,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Espécies isoeletrônicas Identifique os íons com a mesma quantidade de elétrons e represente o íon análogo ao amônio cujo átomo central está no terceiro período.",
+      "answer": "NH₄⁺ e O²⁻ têm dez elétrons. O análogo é PH₄⁺, com P central ligado por quatro ligações simples P–H e carga total +1.",
+      "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/599a83dc-92d2-433b-9ebb-1c40df769a45/prova.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "Espécies isoeletrônicas",
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/exame_discursivo/ed_provas_e_padroes_de_respostas.html",
+        "sourcePage": 4,
+        "answerUrl": "https://www.acheprovas.com.br/arquivos/academicas/027da873-130d-4463-82c2-f009263c793a/prova.pdf",
+        "originalNumber": 2,
+        "institution": "UERJ",
+        "edition": 2010,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Espécies isoeletrônicas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Somando números atômicos e descontando a carga, NH₄⁺ tem 7 + 4 − 1 elétrons e O²⁻ tem 8 + 2. O fósforo é o elemento abaixo do nitrogênio no grupo 15."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/027da873-130d-4463-82c2-f009263c793a/prova.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2010-discursivo-quimica-03",
+      "examSourceKey": "uerj-2010-exame-discursivo-quimica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Calcule a taxa média de formação de água em g/min e o NOX do carbono primário do grupo carboxilato do 3-aminoftalato."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "A reação do luminol forma três mols de água por mol de luminol. Consumo em 1 min: 3,54 mg, com M = 177 g/mol. Consulte o material na página 5 do caderno.",
+          "url": "https://www.acheprovas.com.br/arquivos/academicas/599a83dc-92d2-433b-9ebb-1c40df769a45/prova.pdf#page=5",
+          "page": 5,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Quimiluminescência e velocidade média Calcule a taxa média de formação de água em g/min e o NOX do carbono primário do grupo carboxilato do 3-aminoftalato.",
+      "answer": "1,08 × 10⁻³ g/min e NOX +3.",
+      "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/599a83dc-92d2-433b-9ebb-1c40df769a45/prova.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Quimiluminescência e velocidade média",
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/exame_discursivo/ed_provas_e_padroes_de_respostas.html",
+        "sourcePage": 5,
+        "answerUrl": "https://www.acheprovas.com.br/arquivos/academicas/027da873-130d-4463-82c2-f009263c793a/prova.pdf",
+        "originalNumber": 3,
+        "institution": "UERJ",
+        "edition": 2010,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Quimiluminescência e velocidade média",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A amostra corresponde a 2 × 10⁻⁵ mol, que geram 6 × 10⁻⁵ mol de água. Multiplicar por 18 g/mol fornece a massa. No carboxilato, os três pares ligantes atribuídos ao oxigênio dão +3 ao carbono."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/027da873-130d-4463-82c2-f009263c793a/prova.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2010-discursivo-quimica-04",
+      "examSourceKey": "uerj-2010-exame-discursivo-quimica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Represente a configuração trans do ácido com dupla entre C9 e C10 e identifique os conteúdos de X e Y."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "X não descora a solução de bromo e Y consome duas moléculas de H₂ por molécula de ácido. Considere os ácidos esteárico, oleico e linoleico. Consulte o material na página 6 do caderno.",
+          "url": "https://www.acheprovas.com.br/arquivos/academicas/599a83dc-92d2-433b-9ebb-1c40df769a45/prova.pdf#page=6",
+          "page": 6,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Dupla ligação em ácidos graxos Represente a configuração trans do ácido com dupla entre C9 e C10 e identifique os conteúdos de X e Y.",
+      "answer": "(E)-CH₃(CH₂)₇CH=CH(CH₂)₇COOH, com as duas cadeias carbônicas em lados opostos da dupla. X é ácido esteárico e Y é ácido linoleico.",
+      "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/599a83dc-92d2-433b-9ebb-1c40df769a45/prova.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "Dupla ligação em ácidos graxos",
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/exame_discursivo/ed_provas_e_padroes_de_respostas.html",
+        "sourcePage": 6,
+        "answerUrl": "https://www.acheprovas.com.br/arquivos/academicas/027da873-130d-4463-82c2-f009263c793a/prova.pdf",
+        "originalNumber": 4,
+        "institution": "UERJ",
+        "edition": 2010,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Dupla ligação em ácidos graxos",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A ausência de reação de adição indica saturação em X. Duas adições de hidrogênio indicam duas ligações duplas em Y."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/027da873-130d-4463-82c2-f009263c793a/prova.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2010-discursivo-quimica-05",
+      "examSourceKey": "uerj-2010-exame-discursivo-quimica",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Determine o pH inicial da solução alcalina e identifique entre os produtos gasosos da equação original as moléculas apolares."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "No balanço de neutralização do tratamento de efluente reproduzido pela banca, foram consumidos ao todo 100 mol de OH⁻ inicialmente presentes em 1000 L. Consulte o material na página 7 do caderno.",
+          "url": "https://www.acheprovas.com.br/arquivos/academicas/599a83dc-92d2-433b-9ebb-1c40df769a45/prova.pdf#page=7",
+          "page": 7,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Análise de efluente Determine o pH inicial da solução alcalina e identifique entre os produtos gasosos da equação original as moléculas apolares.",
+      "answer": "pH 13. CO₂ e N₂ são apolares.",
+      "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/599a83dc-92d2-433b-9ebb-1c40df769a45/prova.pdf",
+      "page": 7,
+      "metadata": {
+        "topic": "Análise de efluente",
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/exame_discursivo/ed_provas_e_padroes_de_respostas.html",
+        "sourcePage": 7,
+        "answerUrl": "https://www.acheprovas.com.br/arquivos/academicas/027da873-130d-4463-82c2-f009263c793a/prova.pdf",
+        "originalNumber": 5,
+        "institution": "UERJ",
+        "edition": 2010,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Análise de efluente",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A concentração inicial de OH⁻ é 0,10 mol/L. Logo pOH = 1 e pH = 13 no modelo a 25 °C. A geometria linear do CO₂ cancela os dipolos e o N₂ é homonuclear."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/027da873-130d-4463-82c2-f009263c793a/prova.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2010-discursivo-quimica-06",
+      "examSourceKey": "uerj-2010-exame-discursivo-quimica",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual a massa do oxigênio recolhido? Represente a decomposição do clorato de potássio formando cloreto e oxigênio."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Oxigênio recolhido sobre água ocupa 123 mL a 27 °C. Pressão total de 786,7 mmHg e pressão de vapor de água de 26,7 mmHg. Consulte o material na página 8 do caderno.",
+          "url": "https://www.acheprovas.com.br/arquivos/academicas/599a83dc-92d2-433b-9ebb-1c40df769a45/prova.pdf#page=8",
+          "page": 8,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Pressão parcial e lei dos gases Qual a massa do oxigênio recolhido? Represente a decomposição do clorato de potássio formando cloreto e oxigênio.",
+      "answer": "0,16 g de O₂. A equação é 2 KClO₃ → 2 KCl + 3 O₂.",
+      "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/599a83dc-92d2-433b-9ebb-1c40df769a45/prova.pdf",
+      "page": 8,
+      "metadata": {
+        "topic": "Pressão parcial e lei dos gases",
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/exame_discursivo/ed_provas_e_padroes_de_respostas.html",
+        "sourcePage": 8,
+        "answerUrl": "https://www.acheprovas.com.br/arquivos/academicas/027da873-130d-4463-82c2-f009263c793a/prova.pdf",
+        "originalNumber": 6,
+        "institution": "UERJ",
+        "edition": 2010,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Pressão parcial e lei dos gases",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A pressão parcial de O₂ é 760 mmHg ou 1 atm. Pela equação do gás ideal, n = 0,123/(0,082 × 300) = 0,0050 mol. Multiplique por 32 g/mol."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/027da873-130d-4463-82c2-f009263c793a/prova.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2010-discursivo-quimica-07",
+      "examSourceKey": "uerj-2010-exame-discursivo-quimica",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual a isomeria entre os álcoois? Nomeie o ácido mais forte entre os produtos da oxidação por clivagem do alceno comum."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Dois álcoois lineares C₅H₁₂O originam preferencialmente o mesmo alceno na desidratação. Consulte o material na página 9 do caderno.",
+          "url": "https://www.acheprovas.com.br/arquivos/academicas/599a83dc-92d2-433b-9ebb-1c40df769a45/prova.pdf#page=9",
+          "page": 9,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Isomeria de posição Qual a isomeria entre os álcoois? Nomeie o ácido mais forte entre os produtos da oxidação por clivagem do alceno comum.",
+      "answer": "Isomeria de posição. O ácido de maior caráter ácido é o etanoico.",
+      "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/599a83dc-92d2-433b-9ebb-1c40df769a45/prova.pdf",
+      "page": 9,
+      "metadata": {
+        "topic": "Isomeria de posição",
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/exame_discursivo/ed_provas_e_padroes_de_respostas.html",
+        "sourcePage": 9,
+        "answerUrl": "https://www.acheprovas.com.br/arquivos/academicas/027da873-130d-4463-82c2-f009263c793a/prova.pdf",
+        "originalNumber": 7,
+        "institution": "UERJ",
+        "edition": 2010,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Isomeria de posição",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Pentan-2-ol e pentan-3-ol podem originar pent-2-eno. A clivagem gera ácidos etanoico e propanoico. O grupo etila exerce efeito doador maior que o metila e desfavorece um pouco mais a dissociação."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/027da873-130d-4463-82c2-f009263c793a/prova.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2010-discursivo-quimica-08",
+      "examSourceKey": "uerj-2010-exame-discursivo-quimica",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Pelo modelo ácido-base da prova, adicionar água neutraliza a suposta acidez do etanol? Represente a transferência de próton em que o etanol é a base."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Na comparação proposta pela questão, K do etanol é 10⁻¹⁶ e o valor atribuído à água é 10⁻¹⁴. Consulte o material na página 10 do caderno.",
+          "url": "https://www.acheprovas.com.br/arquivos/academicas/599a83dc-92d2-433b-9ebb-1c40df769a45/prova.pdf#page=10",
+          "page": 10,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Caráter ácido e básico Pelo modelo ácido-base da prova, adicionar água neutraliza a suposta acidez do etanol? Represente a transferência de próton em que o etanol é a base.",
+      "answer": "Não, segundo esse modelo. O equilíbrio pedido é C₂H₅OH + H₂O ⇌ C₂H₅OH₂⁺ + OH⁻.",
+      "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/599a83dc-92d2-433b-9ebb-1c40df769a45/prova.pdf",
+      "page": 10,
+      "metadata": {
+        "topic": "Caráter ácido e básico",
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/exame_discursivo/ed_provas_e_padroes_de_respostas.html",
+        "sourcePage": 10,
+        "answerUrl": "https://www.acheprovas.com.br/arquivos/academicas/027da873-130d-4463-82c2-f009263c793a/prova.pdf",
+        "originalNumber": 8,
+        "institution": "UERJ",
+        "edition": 2010,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Caráter ácido e básico",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Nos dados do exercício, a água é tratada como o ácido relativamente mais forte e o etanol pode aceitar um próton. Essa comparação entre substâncias não determina o pH do estômago."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/027da873-130d-4463-82c2-f009263c793a/prova.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2010-discursivo-quimica-09",
+      "examSourceKey": "uerj-2010-exame-discursivo-quimica",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Como o excesso de álcool influencia o rendimento no equilíbrio? Dê o nome do éster de etanol com cinco carbonos no total, na série de ésteres saturados de cadeia normal."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "A transesterificação de triacilgliceróis consome álcool e produz ésteres. Consulte o material na página 11 do caderno.",
+          "url": "https://www.acheprovas.com.br/arquivos/academicas/599a83dc-92d2-433b-9ebb-1c40df769a45/prova.pdf#page=11",
+          "page": 11,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Equilíbrio na transesterificação Como o excesso de álcool influencia o rendimento no equilíbrio? Dê o nome do éster de etanol com cinco carbonos no total, na série de ésteres saturados de cadeia normal.",
+      "answer": "O equilíbrio favorece a formação de ésteres. O composto é o propanoato de etila.",
+      "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/599a83dc-92d2-433b-9ebb-1c40df769a45/prova.pdf",
+      "page": 11,
+      "metadata": {
+        "topic": "Equilíbrio na transesterificação",
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/exame_discursivo/ed_provas_e_padroes_de_respostas.html",
+        "sourcePage": 11,
+        "answerUrl": "https://www.acheprovas.com.br/arquivos/academicas/027da873-130d-4463-82c2-f009263c793a/prova.pdf",
+        "originalNumber": 9,
+        "institution": "UERJ",
+        "edition": 2010,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Equilíbrio na transesterificação",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Ao aumentar a concentração do reagente, o quociente da reação fica abaixo de K. O grupo etila fornece dois carbonos e a parte derivada do ácido fornece os outros três."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/027da873-130d-4463-82c2-f009263c793a/prova.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2010-discursivo-quimica-10",
+      "examSourceKey": "uerj-2010-exame-discursivo-quimica",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Ache a força eletromotriz da célula e a entalpia da reação CH₄ + 2 H₂O(g) → CO₂ + 4 H₂."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Potenciais de redução −0,83 V e +0,40 V. Entalpias de formação em kJ/mol: CH₄ −75, H₂O(g) −241, CO₂ −394 e H₂ zero. Consulte o material na página 12 do caderno.",
+          "url": "https://www.acheprovas.com.br/arquivos/academicas/599a83dc-92d2-433b-9ebb-1c40df769a45/prova.pdf#page=12",
+          "page": 12,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Pilha e lei de Hess Ache a força eletromotriz da célula e a entalpia da reação CH₄ + 2 H₂O(g) → CO₂ + 4 H₂.",
+      "answer": "1,23 V e +163 kJ por reação como escrita.",
+      "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/599a83dc-92d2-433b-9ebb-1c40df769a45/prova.pdf",
+      "page": 12,
+      "metadata": {
+        "topic": "Pilha e lei de Hess",
+        "sourceIndexUrl": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2010/exame_discursivo/ed_provas_e_padroes_de_respostas.html",
+        "sourcePage": 12,
+        "answerUrl": "https://www.acheprovas.com.br/arquivos/academicas/027da873-130d-4463-82c2-f009263c793a/prova.pdf",
+        "originalNumber": 10,
+        "institution": "UERJ",
+        "edition": 2010,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["integração de conceitos avançados"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Pilha e lei de Hess",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A diferença entre cátodo e ânodo é 0,40 − (−0,83). Para a entalpia, subtraia a soma dos reagentes da soma dos produtos: −394 − [−75 + 2(−241)] = +163."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.acheprovas.com.br/arquivos/academicas/027da873-130d-4463-82c2-f009263c793a/prova.pdf"
+      }
+    }
+  ]
+}

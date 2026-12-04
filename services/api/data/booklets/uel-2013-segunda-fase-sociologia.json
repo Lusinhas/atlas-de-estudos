@@ -1,0 +1,470 @@
+{
+  "exam": {
+    "sourceKey": "uel-2013-segunda-fase-sociologia",
+    "institutionSlug": "uel",
+    "year": 2013,
+    "phase": "2ª fase",
+    "booklet": "Sociologia",
+    "title": "UEL · 2013 · 2ª fase · Sociologia",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwMWY5NjlmNWZlYzFmZGJiNzYyMDQ1ZTRiYmI1OWYyNmM4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwMWY5NjlmNWZlYzFmZGJiNzYyMDQ1ZTRiYmI1OWYyNmM4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+    "questionCount": 4,
+    "metadata": {
+      "totalOriginal": 4,
+      "questionCount": 4,
+      "includedNumbers": [1, 2, 3, 4],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/127/Fase/2/Atividade/8180",
+      "sourceSha256": "790ce83efea0c53042a58aa683a482786cf18771b3d3a9c2e3ab3fbfbe35432b",
+      "nativeCoverage": "Bloco disciplinar completo, com 4 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2013-segunda-fase-sociologia--1",
+      "examSourceKey": "uel-2013-segunda-fase-sociologia",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O episódio ambientado em Ilhéus reproduzido na página 1 apresenta um jornal de oposição que critica o abandono do porto."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Identifique o modelo econômico da década de 1920 exemplificado pelo trecho."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Aponte três características das relações de poder que nele aparecem."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Cacau, porto e poder local O episódio ambientado em Ilhéus reproduzido na página 1 apresenta um jornal de oposição que critica o abandono do porto. Identifique o modelo econômico da década de 1920 exemplificado pelo trecho. Aponte três características das relações de poder que nele aparecem.",
+      "answer": "A exportação de produtos primários, como cacau, integrava a região a mercados externos. O porto era essencial para essa economia agrário-exportadora e para a renda dos proprietários. A concentração fundiária sustentava o comando político local; facções das elites disputavam recursos e influência; e interesses particulares eram apresentados como se fossem o interesse público. O jornal torna visível essa disputa pelo controle da agenda local.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwMWY5NjlmNWZlYzFmZGJiNzYyMDQ1ZTRiYmI1OWYyNmM4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+      "page": 1,
+      "metadata": {
+        "topic": "Cacau, porto e poder local",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2013,
+        "sourcePage": 1,
+        "answerSourcePage": 1,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/127/Fase/2/Atividade/8180",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwMWY5NjlmNWZlYzFmZGJiNzYyMDQ1ZTRiYmI1OWYyNmM4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==#page=1",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Cacau, porto e poder local",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A exportação de produtos primários, como cacau, integrava a região a mercados externos. O porto era essencial para essa economia agrário-exportadora e para a renda dos proprietários."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A concentração fundiária sustentava o comando político local; facções das elites disputavam recursos e influência; e interesses particulares eram apresentados como se fossem o interesse público. O jornal torna visível essa disputa pelo controle da agenda local."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwMWY5NjlmNWZlYzFmZGJiNzYyMDQ1ZTRiYmI1OWYyNmM4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==#page=1",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uel-2013-segunda-fase-sociologia--2",
+      "examSourceKey": "uel-2013-segunda-fase-sociologia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Relacione a análise apresentada na página 2 aos tipos de dominação em Weber."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Indique três traços do patrimonialismo associado à dominação tradicional."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Defina os três tipos ideais de dominação legítima."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Patrimonialismo e legitimidade Relacione a análise apresentada na página 2 aos tipos de dominação em Weber. Indique três traços do patrimonialismo associado à dominação tradicional. Defina os três tipos ideais de dominação legítima.",
+      "answer": "Confundem-se administração pública e patrimônio pessoal; cargos e benefícios são distribuídos por favor; a lealdade ao governante pesa mais que regras impessoais de recrutamento. A tradição sustenta a aceitação desse mando. A tradicional se legitima pelos costumes; a carismática, pela devoção a qualidades extraordinárias de uma pessoa; a racional-legal, pela validade de regras impessoais que delimitam poderes de um cargo.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwMWY5NjlmNWZlYzFmZGJiNzYyMDQ1ZTRiYmI1OWYyNmM4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+      "page": 2,
+      "metadata": {
+        "topic": "Patrimonialismo e legitimidade",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2013,
+        "sourcePage": 2,
+        "answerSourcePage": 2,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/127/Fase/2/Atividade/8180",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwMWY5NjlmNWZlYzFmZGJiNzYyMDQ1ZTRiYmI1OWYyNmM4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==#page=2",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Patrimonialismo e legitimidade",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Confundem-se administração pública e patrimônio pessoal; cargos e benefícios são distribuídos por favor; a lealdade ao governante pesa mais que regras impessoais de recrutamento. A tradição sustenta a aceitação desse mando."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A tradicional se legitima pelos costumes; a carismática, pela devoção a qualidades extraordinárias de uma pessoa; a racional-legal, pela validade de regras impessoais que delimitam poderes de um cargo."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwMWY5NjlmNWZlYzFmZGJiNzYyMDQ1ZTRiYmI1OWYyNmM4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==#page=2",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "uel-2013-segunda-fase-sociologia--3",
+      "examSourceKey": "uel-2013-segunda-fase-sociologia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O texto da página 3 descreve políticas esportivas francesas. Interprete-o com o conceito de capital de Pierre Bourdieu."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Explique o conceito e indique suas principais formas."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Relacione duas medidas ou características da política esportiva aos capitais de que dispõem as famílias."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Capitais e acesso ao esporte O texto da página 3 descreve políticas esportivas francesas. Interprete-o com o conceito de capital de Pierre Bourdieu. Explique o conceito e indique suas principais formas. Relacione duas medidas ou características da política esportiva aos capitais de que dispõem as famílias.",
+      "answer": "Capitais são recursos com valor em determinado espaço social. Dinheiro e patrimônio formam capital econômico; conhecimentos, disposições e diplomas, capital cultural; relações mobilizáveis, capital social. Seu reconhecimento pode conferir capital simbólico. Oferecer na escola várias modalidades dá experiência esportiva a quem não a herdou da família. Ampliar instalações, formação e acesso reduz barreiras econômicas que, por exemplo, tornariam tênis ou esgrima menos disponíveis a crianças de baixa renda.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwMWY5NjlmNWZlYzFmZGJiNzYyMDQ1ZTRiYmI1OWYyNmM4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+      "page": 3,
+      "metadata": {
+        "topic": "Capitais e acesso ao esporte",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2013,
+        "sourcePage": 3,
+        "answerSourcePage": 3,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/127/Fase/2/Atividade/8180",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwMWY5NjlmNWZlYzFmZGJiNzYyMDQ1ZTRiYmI1OWYyNmM4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==#page=3",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "comparação ou inferência",
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Capitais e acesso ao esporte",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Capitais são recursos com valor em determinado espaço social. Dinheiro e patrimônio formam capital econômico; conhecimentos, disposições e diplomas, capital cultural; relações mobilizáveis, capital social. Seu reconhecimento pode conferir capital simbólico."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Oferecer na escola várias modalidades dá experiência esportiva a quem não a herdou da família. Ampliar instalações, formação e acesso reduz barreiras econômicas que, por exemplo, tornariam tênis ou esgrima menos disponíveis a crianças de baixa renda."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwMWY5NjlmNWZlYzFmZGJiNzYyMDQ1ZTRiYmI1OWYyNmM4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==#page=3",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "uel-2013-segunda-fase-sociologia--4",
+      "examSourceKey": "uel-2013-segunda-fase-sociologia",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Examine a propaganda e a reação de Mafalda na tirinha da página 4."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Defina indústria cultural em Adorno e Horkheimer."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Identifique dois elementos da tirinha que permitem discutir comunicação de massa."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Mafalda e indústria cultural Examine a propaganda e a reação de Mafalda na tirinha da página 4. Defina indústria cultural em Adorno e Horkheimer. Identifique dois elementos da tirinha que permitem discutir comunicação de massa.",
+      "answer": "Produzir cultura em escala industrial transforma obras e entretenimento em mercadorias padronizadas, capazes de formar preferências e desencorajar o questionamento da ordem social. O anúncio aproxima a compra do produto de uma promessa de felicidade. A atenção de uma criança ao apelo publicitário mostra como se criam desejos que parecem espontâneos, embora tenham sido orientados pela comunicação comercial.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwMWY5NjlmNWZlYzFmZGJiNzYyMDQ1ZTRiYmI1OWYyNmM4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+      "page": 4,
+      "metadata": {
+        "topic": "Mafalda e indústria cultural",
+        "originalNumber": 4,
+        "institution": "UEL",
+        "edition": 2013,
+        "sourcePage": 4,
+        "answerSourcePage": 4,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/127/Fase/2/Atividade/8180",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwMWY5NjlmNWZlYzFmZGJiNzYyMDQ1ZTRiYmI1OWYyNmM4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==#page=4",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Mafalda e indústria cultural",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Produzir cultura em escala industrial transforma obras e entretenimento em mercadorias padronizadas, capazes de formar preferências e desencorajar o questionamento da ordem social."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O anúncio aproxima a compra do produto de uma promessa de felicidade. A atenção de uma criança ao apelo publicitário mostra como se criam desejos que parecem espontâneos, embora tenham sido orientados pela comunicação comercial."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjZkM2E0Njg5OTY4MjI2NWI5ZjIyN2VmYjY0NGE0MjQwMWY5NjlmNWZlYzFmZGJiNzYyMDQ1ZTRiYmI1OWYyNmM4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==#page=4",
+        "sourcePage": 4
+      }
+    }
+  ]
+}

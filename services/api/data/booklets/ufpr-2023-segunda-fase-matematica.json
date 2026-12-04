@@ -1,0 +1,731 @@
+{
+  "exam": {
+    "sourceKey": "ufpr-2023-segunda-fase-matematica",
+    "institutionSlug": "ufpr",
+    "year": 2023,
+    "phase": "2ª fase",
+    "booklet": "Matemática",
+    "kind": "vestibular",
+    "title": "UFPR · 2023 · 2ª fase · Matemática",
+    "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2023/provas/2fase/012-Matematica.pdf",
+    "answerUrl": "https://servicos.nc.ufpr.br/documentos/ps2023/criterios/2fase/matematica.pdf",
+    "questionCount": 7,
+    "metadata": {
+      "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/ps2023/provas/2fase/provas_2fase.html",
+      "coverage": "Prova específica completa",
+      "wording": "Redação matemática independente do Atlas",
+      "totalOriginal": 7
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "ufpr-2023-segunda-fase-matematica--1",
+      "examSourceKey": "ufpr-2023-segunda-fase-matematica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um reservatório tem base quadrada de lado 2 m e altura perpendicular de 4 m."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule sua capacidade em metros cúbicos."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Quanto tempo leva para encher o reservatório vazio a 16 litros por minuto?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Volume e vazão Um reservatório tem base quadrada de lado 2 m e altura perpendicular de 4 m. Calcule sua capacidade em metros cúbicos. Quanto tempo leva para encher o reservatório vazio a 16 litros por minuto?",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2023/provas/2fase/012-Matematica.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 1,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/ps2023/provas/2fase/provas_2fase.html",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A base tem 4 m² e o volume é \\(4\\cdot4=16\\) m³."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A capacidade equivale a 16.000 litros. Dividindo por 16 L/min, obtemos 1.000 minutos."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "title": "Volume e vazão",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "NC/UFPR · Critérios de avaliação",
+        "sourcePage": null,
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2023/criterios/2fase/matematica.pdf"
+      }
+    },
+    {
+      "sourceKey": "ufpr-2023-segunda-fase-matematica--2",
+      "examSourceKey": "ufpr-2023-segunda-fase-matematica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dois testes registraram, nessa ordem, placebo, vacinados sem efeitos colaterais e vacinados com efeitos. No primeiro as contagens foram 58, 28 e 14. No segundo foram 50, 35 e 15."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Entre todos os participantes do primeiro teste, qual a frequência do último grupo?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Pelo critério da menor frequência de efeitos entre os vacinados, qual vacina apresenta o melhor resultado nesses dados?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Probabilidade e grupo de referência Dois testes registraram, nessa ordem, placebo, vacinados sem efeitos colaterais e vacinados com efeitos. No primeiro as contagens foram 58, 28 e 14. No segundo foram 50, 35 e 15. Entre todos os participantes do primeiro teste, qual a frequência do último grupo? Pelo critério da menor frequência de efeitos entre os vacinados, qual vacina apresenta o melhor resultado nesses dados?",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2023/provas/2fase/012-Matematica.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 2,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/ps2023/provas/2fase/provas_2fase.html",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O grupo com efeitos tem 14 dos 100 participantes. A probabilidade é 14%."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "No primeiro teste a fração é \\(14/(28+14)=1/3\\). No segundo, \\(15/(35+15)=3/10\\). A segunda vacina tem a menor proporção observada."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "title": "Probabilidade e grupo de referência",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "NC/UFPR · Critérios de avaliação",
+        "sourcePage": null,
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2023/criterios/2fase/matematica.pdf"
+      }
+    },
+    {
+      "sourceKey": "ufpr-2023-segunda-fase-matematica--3",
+      "examSourceKey": "ufpr-2023-segunda-fase-matematica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em um plano cartesiano, \\(O=(0,0)\\), \\(P=(0,-3)\\), \\(R=(4,0)\\) e \\(S=(4,k)\\), com \\(k>0\\). Chame de \\(Q\\) o encontro da reta \\(PS\\) com o eixo horizontal."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Exprima a área de \\(OQP\\) em função de \\(k\\)."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Para que valor de \\(k\\) a área de \\(QRS\\) vale metade da área de \\(OQP\\)?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Áreas e interceptos Em um plano cartesiano, \\(O=(0,0)\\), \\(P=(0,-3)\\), \\(R=(4,0)\\) e \\(S=(4,k)\\), com \\(k>0\\). Chame de \\(Q\\) o encontro da reta \\(PS\\) com o eixo horizontal. Exprima a área de \\(OQP\\) em função de \\(k\\). Para que valor de \\(k\\) a área de \\(QRS\\) vale metade da área de \\(OQP\\)?",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2023/provas/2fase/012-Matematica.pdf",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 3,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/ps2023/provas/2fase/provas_2fase.html",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A inclinação de \\(PS\\) é \\((k+3)/4\\). Subir três unidades a partir de \\(P\\) leva até \\(Q\\), cuja abscissa é \\(12/(k+3)\\). A área vale \\(18/(k+3)\\)."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Os triângulos são semelhantes, com razão dos catetos verticais \\(k/3\\). A razão das áreas é \\((k/3)^2=1/2\\). Como \\(k>0\\), \\(k=3/\\sqrt2\\)."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "title": "Áreas e interceptos",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "NC/UFPR · Critérios de avaliação",
+        "sourcePage": null,
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2023/criterios/2fase/matematica.pdf"
+      }
+    },
+    {
+      "sourceKey": "ufpr-2023-segunda-fase-matematica--4",
+      "examSourceKey": "ufpr-2023-segunda-fase-matematica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dadas \\(f(x)=x^3-2x^2-3x\\) e \\(g(x)=x/2-3/2\\), trabalhe com valores reais."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Resolva \\(f(x)\\le0\\)."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule \\((f\\circ g^{-1})(-2)\\)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Sinal e composição Dadas \\(f(x)=x^3-2x^2-3x\\) e \\(g(x)=x/2-3/2\\), trabalhe com valores reais. Resolva \\(f(x)\\le0\\). Calcule \\((f\\circ g^{-1})(-2)\\).",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2023/provas/2fase/012-Matematica.pdf",
+      "page": 6,
+      "metadata": {
+        "originalNumber": 4,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/ps2023/provas/2fase/provas_2fase.html",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A fatoração \\(x(x-3)(x+1)\\) tem três zeros simples. Partindo do sinal negativo à esquerda de −1 e alternando o sinal em cada zero, obtemos \\((-\\infty,-1]\\cup[0,3]\\)."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Para obter \\(g^{-1}(-2)\\) resolva \\(x/2-3/2=-2\\), o que dá \\(x=-1\\). Esse é um zero de \\(f\\). Portanto a composição vale zero."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "title": "Sinal e composição",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "NC/UFPR · Critérios de avaliação",
+        "sourcePage": null,
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2023/criterios/2fase/matematica.pdf"
+      }
+    },
+    {
+      "sourceKey": "ufpr-2023-segunda-fase-matematica--5",
+      "examSourceKey": "ufpr-2023-segunda-fase-matematica",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere \\(0\\le\\theta\\le\\pi\\) e números reais \\(a,b,c\\). As linhas de \\(A\\) são \\((1/2,\\sin 2\\theta)\\) e \\((-\\sqrt2,2)\\). As de \\(B\\) são \\((2^{a-2b},0)\\) e \\((2^{c+2a-3b},2^{a-b})\\)."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Quais valores de \\(\\theta\\) tornam \\(A\\) singular?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Encontre \\(\\theta,a,b,c\\) para os quais \\(AB=I\\)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Determinante e matriz inversa Considere \\(0\\le\\theta\\le\\pi\\) e números reais \\(a,b,c\\). As linhas de \\(A\\) são \\((1/2,\\sin 2\\theta)\\) e \\((-\\sqrt2,2)\\). As de \\(B\\) são \\((2^{a-2b},0)\\) e \\((2^{c+2a-3b},2^{a-b})\\). Quais valores de \\(\\theta\\) tornam \\(A\\) singular? Encontre \\(\\theta,a,b,c\\) para os quais \\(AB=I\\).",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2023/provas/2fase/012-Matematica.pdf",
+      "page": 7,
+      "metadata": {
+        "originalNumber": 5,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/ps2023/provas/2fase/provas_2fase.html",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O determinante é \\(1+\\sqrt2\\sin 2\\theta\\). Ele se anula quando \\(\\sin 2\\theta=-\\sqrt2/2\\), isto é, em \\(\\theta=5\\pi/8\\) ou \\(7\\pi/8\\)."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A entrada superior direita do produto impõe \\(\\sin2\\theta=0\\): cabem \\(0,\\pi/2,\\pi\\). Agora as linhas de \\(A^{-1}\\) são \\((2,0)\\) e \\((\\sqrt2,1/2)\\). Comparar os expoentes em \\(B\\) dá \\(a-2b=1\\), \\(a-b=-1\\), \\(c+2a-3b=1/2\\). Resulta \\((a,b,c)=(-3,-2,1/2)\\)."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "title": "Determinante e matriz inversa",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "NC/UFPR · Critérios de avaliação",
+        "sourcePage": null,
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2023/criterios/2fase/matematica.pdf"
+      }
+    },
+    {
+      "sourceKey": "ufpr-2023-segunda-fase-matematica--6",
+      "examSourceKey": "ufpr-2023-segunda-fase-matematica",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere \\(z=1+\\sqrt3\\,i\\) e \\(w=2\\sqrt3-2i\\)."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Escreva \\(zw\\) na forma polar."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Quais \\(a,b\\) reais satisfazem \\(z^2+az+b=0\\)?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Produto e raízes complexas Considere \\(z=1+\\sqrt3\\,i\\) e \\(w=2\\sqrt3-2i\\). Escreva \\(zw\\) na forma polar. Quais \\(a,b\\) reais satisfazem \\(z^2+az+b=0\\)?",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2023/provas/2fase/012-Matematica.pdf",
+      "page": 8,
+      "metadata": {
+        "originalNumber": 6,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/ps2023/provas/2fase/provas_2fase.html",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Os módulos são 2 e 4, e os argumentos são \\(\\pi/3\\) e \\(-\\pi/6\\). O produto é \\(8(\\cos(\\pi/6)+i\\sin(\\pi/6))\\)."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Como os coeficientes são reais, a outra raiz é o conjugado de \\(z\\). As raízes somam 2 e seu produto é 4. Assim \\(a=-2\\) e \\(b=4\\)."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "title": "Produto e raízes complexas",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "NC/UFPR · Critérios de avaliação",
+        "sourcePage": null,
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2023/criterios/2fase/matematica.pdf"
+      }
+    },
+    {
+      "sourceKey": "ufpr-2023-segunda-fase-matematica--7",
+      "examSourceKey": "ufpr-2023-segunda-fase-matematica",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma circunferência de centro \\(Q\\) e raio \\(2/3\\) toca por cima a horizontal \\(y=1/3\\), no ponto \\(P\\), à direita de \\(R=(0,1/3)\\). O triângulo \\(PQR\\) tem área 1."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Determine \\(Q\\)."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Qual a inclinação da reta \\(RQ\\), expressa pelo coeficiente angular?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Tangência e inclinação Uma circunferência de centro \\(Q\\) e raio \\(2/3\\) toca por cima a horizontal \\(y=1/3\\), no ponto \\(P\\), à direita de \\(R=(0,1/3)\\). O triângulo \\(PQR\\) tem área 1. Determine \\(Q\\). Qual a inclinação da reta \\(RQ\\), expressa pelo coeficiente angular?",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2023/provas/2fase/012-Matematica.pdf",
+      "page": 9,
+      "metadata": {
+        "originalNumber": 7,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/ps2023/provas/2fase/provas_2fase.html",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "\\(PQ=2/3\\) é perpendicular à base \\(RP\\). Da área vem \\(RP=3\\). Subindo o raio a partir de \\(P=(3,1/3)\\), encontra-se \\(Q=(3,1)\\)."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "De \\(R\\) a \\(Q\\) a variação vertical é \\(2/3\\), e a horizontal é 3. O quociente é \\(2/9\\)."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "title": "Tangência e inclinação",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "NC/UFPR · Critérios de avaliação",
+        "sourcePage": null,
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2023/criterios/2fase/matematica.pdf"
+      }
+    }
+  ]
+}

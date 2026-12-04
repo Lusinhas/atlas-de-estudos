@@ -1,0 +1,380 @@
+{
+  "exam": {
+    "sourceKey": "uel-2014-segunda-fase-lingua-portuguesa",
+    "institutionSlug": "uel",
+    "year": 2014,
+    "phase": "2ª fase",
+    "booklet": "Língua Portuguesa e Literaturas",
+    "title": "UEL · 2014 · 2ª fase · Língua Portuguesa e Literaturas",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmMTM5ZTM1OTk1OWM4MmQxNGU5NzhkNTFmY2JkZGQ4NmM4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmMTM5ZTM1OTk1OWM4MmQxNGU5NzhkNTFmY2JkZGQ4NmM4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==",
+    "questionCount": 4,
+    "metadata": {
+      "totalOriginal": 4,
+      "questionCount": 4,
+      "includedNumbers": [1, 2, 3, 4],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/146/Fase/2/Atividade/8096",
+      "sourceSha256": "1ad58291323f4a67c07d2a819a616bf6dfc548de9cae77858c5ab0c6ef136a94",
+      "nativeCoverage": "Bloco disciplinar completo, com 4 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2014-segunda-fase-lingua-portuguesa--1",
+      "examSourceKey": "uel-2014-segunda-fase-lingua-portuguesa",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em Teoria do medalhão, de Machado de Assis, o pai orienta o filho a conquistar prestígio. Por que Simão Bacamarte, de O alienista, não corresponde a esse modelo?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Simão Bacamarte e o medalhão Em Teoria do medalhão, de Machado de Assis, o pai orienta o filho a conquistar prestígio. Por que Simão Bacamarte, de O alienista, não corresponde a esse modelo?",
+      "answer": "O medalhão prospera com fórmulas consagradas, evita ideias próprias e cultiva a aparência pública. Bacamarte, ao contrário, adota hipóteses próprias, revê seus critérios e afronta a opinião de Itaguaí, até se submeter à própria teoria. Sua ciência é objeto da sátira machadiana, mas seu excesso intelectual difere da vacuidade recomendada pelo pai ao filho.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmMTM5ZTM1OTk1OWM4MmQxNGU5NzhkNTFmY2JkZGQ4NmM4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==",
+      "page": 1,
+      "metadata": {
+        "topic": "Simão Bacamarte e o medalhão",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2014,
+        "sourcePage": 1,
+        "answerSourcePage": 2,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/146/Fase/2/Atividade/8096",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmMTM5ZTM1OTk1OWM4MmQxNGU5NzhkNTFmY2JkZGQ4NmM4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=2",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Simão Bacamarte e o medalhão",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O medalhão prospera com fórmulas consagradas, evita ideias próprias e cultiva a aparência pública. Bacamarte, ao contrário, adota hipóteses próprias, revê seus critérios e afronta a opinião de Itaguaí, até se submeter à própria teoria. Sua ciência é objeto da sátira machadiana, mas seu excesso intelectual difere da vacuidade recomendada pelo pai ao filho."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmMTM5ZTM1OTk1OWM4MmQxNGU5NzhkNTFmY2JkZGQ4NmM4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=2",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "uel-2014-segunda-fase-lingua-portuguesa--2",
+      "examSourceKey": "uel-2014-segunda-fase-lingua-portuguesa",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No trecho do romance de Pepetela que apresenta o encontro de Júlio e Sarangerel, analise a narração e a presença da câmera."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Identifique o foco narrativo e seu efeito."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A câmera no reencontro tem o mesmo sentido das formas de vigilância que os personagens sofreram na juventude?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Ponto de vista em O planalto e a estepe No trecho do romance de Pepetela que apresenta o encontro de Júlio e Sarangerel, analise a narração e a presença da câmera. Identifique o foco narrativo e seu efeito. A câmera no reencontro tem o mesmo sentido das formas de vigilância que os personagens sofreram na juventude?",
+      "answer": "Júlio narra em primeira pessoa. O leitor acompanha sua ansiedade e as reações físicas que ele descreve, mas recebe os sentimentos de Sarangerel por meio de sua interpretação parcial. A câmera está associada à segurança da residência. Na juventude, a vigilância era também familiar e ideológica: informantes observavam a relação e as escolhas dos dois. O objeto presente evoca o passado sem repetir a mesma finalidade.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmMTM5ZTM1OTk1OWM4MmQxNGU5NzhkNTFmY2JkZGQ4NmM4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==",
+      "page": 3,
+      "metadata": {
+        "topic": "Ponto de vista em O planalto e a estepe",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2014,
+        "sourcePage": 3,
+        "answerSourcePage": 4,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/146/Fase/2/Atividade/8096",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmMTM5ZTM1OTk1OWM4MmQxNGU5NzhkNTFmY2JkZGQ4NmM4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=4",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "comparação ou inferência",
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Ponto de vista em O planalto e a estepe",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Júlio narra em primeira pessoa. O leitor acompanha sua ansiedade e as reações físicas que ele descreve, mas recebe os sentimentos de Sarangerel por meio de sua interpretação parcial."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A câmera está associada à segurança da residência. Na juventude, a vigilância era também familiar e ideológica: informantes observavam a relação e as escolhas dos dois. O objeto presente evoca o passado sem repetir a mesma finalidade."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmMTM5ZTM1OTk1OWM4MmQxNGU5NzhkNTFmY2JkZGQ4NmM4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=4",
+        "sourcePage": 4
+      }
+    },
+    {
+      "sourceKey": "uel-2014-segunda-fase-lingua-portuguesa--3",
+      "examSourceKey": "uel-2014-segunda-fase-lingua-portuguesa",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No poema Boa-Noite, explique como reticências, exclamações e interjeições participam de uma expressão romântica. Indique passagens que sustentem a leitura."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Pontuação e sentimentalismo em Castro Alves No poema Boa-Noite, explique como reticências, exclamações e interjeições participam de uma expressão romântica. Indique passagens que sustentem a leitura.",
+      "answer": "As interrupções por reticências sugerem hesitação e prolongam o instante da separação. A exclamação do vocativo “Mulher do meu amor!” intensifica o apelo à amada. Interjeições interrompem a descrição com a reação imediata do eu lírico. A pontuação faz ouvir uma voz subjetiva e apaixonada, em lugar de uma despedida narrada com distanciamento.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmMTM5ZTM1OTk1OWM4MmQxNGU5NzhkNTFmY2JkZGQ4NmM4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==",
+      "page": 5,
+      "metadata": {
+        "topic": "Pontuação e sentimentalismo em Castro Alves",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2014,
+        "sourcePage": 5,
+        "answerSourcePage": 6,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/146/Fase/2/Atividade/8096",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmMTM5ZTM1OTk1OWM4MmQxNGU5NzhkNTFmY2JkZGQ4NmM4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=6",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Pontuação e sentimentalismo em Castro Alves",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As interrupções por reticências sugerem hesitação e prolongam o instante da separação. A exclamação do vocativo “Mulher do meu amor!” intensifica o apelo à amada. Interjeições interrompem a descrição com a reação imediata do eu lírico. A pontuação faz ouvir uma voz subjetiva e apaixonada, em lugar de uma despedida narrada com distanciamento."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmMTM5ZTM1OTk1OWM4MmQxNGU5NzhkNTFmY2JkZGQ4NmM4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=6",
+        "sourcePage": 6
+      }
+    },
+    {
+      "sourceKey": "uel-2014-segunda-fase-lingua-portuguesa--4",
+      "examSourceKey": "uel-2014-segunda-fase-lingua-portuguesa",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na notícia do caderno, a polícia informa que há agentes feridos; depois se refere a manifestantes que continuam jogando pedras e bloqueando uma entrada."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Distinga a classe e a função das duas ocorrências de que."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Explique como muda o alcance da oração que identifica os manifestantes quando se acrescenta uma vírgula antes de que."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Conjunção, pronome relativo e vírgula Na notícia do caderno, a polícia informa que há agentes feridos; depois se refere a manifestantes que continuam jogando pedras e bloqueando uma entrada. Distinga a classe e a função das duas ocorrências de que. Explique como muda o alcance da oração que identifica os manifestantes quando se acrescenta uma vírgula antes de que.",
+      "answer": "Na primeira ocorrência, que é conjunção integrante: introduz o conteúdo informado, uma oração objetiva direta, sem substituir um nome. Na segunda, é pronome relativo, retoma manifestantes e funciona como sujeito de continuam na oração adjetiva. Sem a vírgula, a oração restringe: identifica, entre os manifestantes, o grupo que continuava aquelas ações e que a polícia queria dispersar. Com a vírgula, a oração é explicativa e acrescenta essa característica ao conjunto dos manifestantes já referido. A mudança de pontuação altera o alcance da afirmação.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmMTM5ZTM1OTk1OWM4MmQxNGU5NzhkNTFmY2JkZGQ4NmM4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==",
+      "page": 7,
+      "metadata": {
+        "topic": "Conjunção, pronome relativo e vírgula",
+        "originalNumber": 4,
+        "institution": "UEL",
+        "edition": 2014,
+        "sourcePage": 7,
+        "answerSourcePage": 8,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/146/Fase/2/Atividade/8096",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmMTM5ZTM1OTk1OWM4MmQxNGU5NzhkNTFmY2JkZGQ4NmM4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=8",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Conjunção, pronome relativo e vírgula",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Na primeira ocorrência, que é conjunção integrante: introduz o conteúdo informado, uma oração objetiva direta, sem substituir um nome. Na segunda, é pronome relativo, retoma manifestantes e funciona como sujeito de continuam na oração adjetiva."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Sem a vírgula, a oração restringe: identifica, entre os manifestantes, o grupo que continuava aquelas ações e que a polícia queria dispersar. Com a vírgula, a oração é explicativa e acrescenta essa característica ao conjunto dos manifestantes já referido. A mudança de pontuação altera o alcance da afirmação."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmMTM5ZTM1OTk1OWM4MmQxNGU5NzhkNTFmY2JkZGQ4NmM4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=8",
+        "sourcePage": 8
+      }
+    }
+  ]
+}

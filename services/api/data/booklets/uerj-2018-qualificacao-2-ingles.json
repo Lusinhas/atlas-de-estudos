@@ -1,0 +1,275 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2018-qualificacao-2-ingles",
+    "institutionSlug": "uerj",
+    "year": 2018,
+    "phase": "1ª fase",
+    "booklet": "2º Exame de Qualificação · Inglês",
+    "title": "UERJ · 2018 · 2º Exame de Qualificação · Inglês",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_2eq_prova.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_2eq_gabarito.pdf",
+    "questionCount": 2,
+    "metadata": {
+      "language": "ingles",
+      "qualificationExam": 2,
+      "totalOriginal": 60,
+      "originalQuestionCount": 60,
+      "questionCount": 1,
+      "includedNumbers": [
+        33,
+        57
+      ],
+      "sectionSize": 5,
+      "languageRange": [
+        26,
+        30
+      ],
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069"
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2018-qualificacao-2-33",
+      "examSourceKey": "uerj-2018-qualificacao-2-ingles",
+      "number": 33,
+      "code": "33",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A imagem a seguir ilustra um prisma triangular regular. Sua aresta da base mede b e sua aresta lateral mede h."
+        },
+        {
+          "type": "figure",
+          "layout": "wide",
+          "asset": {
+            "key": "media/7e7b5095f7f7c9428b1f9ca4.webp",
+            "alt": "Prisma triangular ABCDEF com P na aresta AD. A secção triangular BCP está destacada e as medidas b e h indicam arestas da base e lateral."
+          }
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Esse prisma é seccionado por um plano BCP, de modo que o volume da pirâmide ABCP seja exatamente \\(\\frac{1}{9}\\) do volume total do prisma."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Logo, a medida de AP é igual a:"
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(\\frac{h}{9}\\)"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(\\frac{h}{3}\\)"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(\\frac{2h}{3}\\)"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(\\frac{5h}{6}\\)"
+            }
+          ]
+        }
+      ],
+      "answer": "B",
+      "searchText": "A imagem a seguir ilustra um prisma triangular regular. Sua aresta da base mede b e sua aresta lateral mede h.  Esse prisma é seccionado por um plano BCP, de modo que o volume da pirâmide ABCP seja exatamente \\(\\frac{1}{9}\\) do volume total do prisma. Logo, a medida de AP é igual a:",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_2eq_prova.pdf",
+      "page": 21,
+      "metadata": {
+        "edition": 2018,
+        "institution": "UERJ",
+        "qualificationExam": 2,
+        "originalNumber": 33,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_2eq_gabarito.pdf",
+        "difficultyReview": {
+          "percentCorrect": 36.75,
+          "sourcePage": 46,
+          "sourceSha256": "5b8019cf4ab1bb3425f0614c2cd6c121d478300f391db6a8e1755d879940ae09",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/30.pdf",
+          "basis": "official",
+          "label": "medio"
+        },
+        "transcription": {
+          "status": "pending"
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Tome o triângulo ABC como base da pirâmide e denote sua área por S. Essa também é a área de uma base triangular do prisma, cujo volume é S vezes h. Por ser regular, o prisma é reto. O segmento AP, que segue uma aresta lateral, é perpendicular ao plano ABC e mede a altura da pirâmide."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O volume da pirâmide vale S vezes AP dividido por 3. Igualando esse volume a um nono de S vezes h e dividindo os dois lados por S, obtemos AP/3 = h/9. Portanto, AP = h/3, alternativa B."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ · Gabarito oficial",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_2eq_gabarito.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2018-qualificacao-2-57",
+      "examSourceKey": "uerj-2018-qualificacao-2-ingles",
+      "number": 57,
+      "code": "57",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "objetiva",
+      "page": 33,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_2eq_prova.pdf",
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Nas representações acima do território do Reino Unido, em três latitudes diferentes, foi utilizada a projeção cartográfica de:",
+      "metadata": {
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "parts": [],
+        "why": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A mesma superfície real é desenhada maior na latitude da Groenlândia e menor perto do Equador. O tamanho aparente muda conforme a latitude."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na projeção cilíndrica conforme de Mercator, a ampliação das áreas cresce com o afastamento do Equador. A distorção observada corresponde a essa projeção."
+          }
+        ],
+        "sourcePage": 1,
+        "sourceProvider": "DSEA / UERJ · gabarito do exame",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2018_2eq_gabarito.pdf"
+      },
+      "context": [
+        {
+          "type": "figure",
+          "asset": {
+            "key": "media/d3d12804d1b8eae54421f330.webp",
+            "alt": "Representações coloridas do contorno do Reino Unido na latitude da Groenlândia, em sua localização real e perto do Equador, acompanhadas de legenda."
+          },
+          "layout": "wide"
+        },
+        {
+          "type": "source",
+          "text": "Adaptado de slightlywarped.com."
+        }
+      ],
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Nas representações acima do território do Reino Unido, em três latitudes diferentes, foi utilizada a projeção cartográfica de:"
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Peters"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Lambert"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Mercator"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Robinson"
+            }
+          ]
+        }
+      ],
+      "answer": "C"
+    }
+  ]
+}

@@ -1,0 +1,1495 @@
+{
+  "exam": {
+    "title": "UEL · 2024 · 1ª fase",
+    "year": 2024,
+    "phase": "1ª fase",
+    "booklet": "Conhecimentos Gerais · Conhecimentos Gerais · Tipo 1",
+    "kind": "vestibular",
+    "sourceKey": "treino-ext--uel-2024-1-fase",
+    "institutionSlug": "uel",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmZiMGMyMmY3YmNhNGUxOGUwMjExOTBlMDVlYjRkODAxOTExYmNkZWI5NDJjYjJjODliNDEwY2ViOTIyNDZhZTI%3D#page=17",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmJkYWI0Yzk3ODUyYjg1OGYzMmViOTQ1ZGU0MGVlNGM1YmJlNjRlYWRmODU0MGI2NWM1YmE1OTdkODY4ZTM1Nzk5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ%3D%3D#page=1",
+    "metadata": {
+      "group": "treino",
+      "external": true,
+      "pageCount": 1,
+      "includedNumbers": [9, 13, 16, 27, 35, 39, 46, 50, 51, 52, 59]
+    },
+    "questionCount": 11
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2024-1a-fase-tipo1--9",
+      "examSourceKey": "treino-ext--uel-2024-1-fase",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O tema da unidade é também tratado pelas Ciências Sociais em teorias sobre identidades. Essas teorias buscam explicar como os indivíduos incorporam e reproduzem a cultura nos níveis micro e macrossociológico, a partir da relação entre indivíduo e sociedade. Uma das abordagens foi elaborada por Stuart Hall, a partir da distinção entre os sujeitos iluminista, sociológico e pós-moderno."
+        },
+        {
+          "type": "paragraph",
+          "role": "question",
+          "text": "Com base nos conhecimentos sobre a produção de Stuart Hall acerca da identidade, assinale a alternativa correta."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O sujeito pós-moderno expressa o enfraquecimento da costura entre o indivíduo e a sociedade, o que produz identidades fragmentadas, descentradas, fruto de mudanças estruturais e culturais."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O sujeito sociológico é fluido, assume identidades diferentes em momentos diversos, e rompe aqueles elos existentes no sujeito pós-moderno, que é coerente e unificado."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O sujeito iluminista é dependente das teias e do contexto de interação onde se situa, sendo, portanto, criação de uma construção relacional atravessada pela cultura e pelas hierarquias sociais."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A identidade é uma expressão da essência dos sujeitos, e, quando essa essência entra em contradição com as transformações da sociedade pós-moderna, produz-se a crise da identidade."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A modernidade criou identidades fluidas, portanto diversas, que romperam a costura que atava o sujeito à estrutura, criando, assim, sujeitos descentrados, imprevisíveis, contingentes e egocentrados."
+            }
+          ]
+        }
+      ],
+      "answer": "A",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmZiMGMyMmY3YmNhNGUxOGUwMjExOTBlMDVlYjRkODAxOTExYmNkZWI5NDJjYjJjODliNDEwY2ViOTIyNDZhZTI%3D",
+      "page": 5,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "O tema da unidade é também tratado pelas Ciências Sociais em teorias sobre identidades. Essas teorias buscam explicar como os indivíduos incorporam e reproduzem a cultura nos níveis micro e macrossociológico, a partir da relação entre indivíduo e sociedade. Uma das abordagens foi elaborada por Stuart Hall, a partir da distinção entre os sujeitos iluminista, sociológico e pós-moderno. Com base nos conhecimentos sobre a produção de Stuart Hall acerca da identidade, assinale a alternativa correta.",
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": "O sujeito pós-moderno em Stuart Hall",
+        "parts": [],
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Hall distingue três maneiras de pensar a identidade. No sujeito iluminista aparece a ideia de um núcleo individual estável. No sociológico, a identidade se forma na relação entre esse núcleo e o mundo social. No pós-moderno, diferentes pertencimentos deixam de se ajustar numa identidade estável e podem até entrar em conflito."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A alternativa A associa essa fragmentação às transformações sociais e culturais. Ela não atribui aos indivíduos uma essência imutável nem troca o sujeito sociológico pelo pós-moderno."
+          }
+        ],
+        "why": null,
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmJkYWI0Yzk3ODUyYjg1OGYzMmViOTQ1ZGU0MGVlNGM1YmJlNjRlYWRmODU0MGI2NWM1YmE1OTdkODY4ZTM1Nzk5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ%3D%3D",
+        "sourceProvider": "COPS / UEL · gabarito definitivo do Tipo 1",
+        "sourcePage": 1
+      },
+      "metadata": {
+        "originalNumber": 9,
+        "difficultySource": "Estimativa editorial do Atlas",
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      }
+    },
+    {
+      "sourceKey": "uel-2024-1a-fase-tipo1--13",
+      "examSourceKey": "treino-ext--uel-2024-1-fase",
+      "number": 13,
+      "code": "13",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "kind": "objetiva",
+      "page": 11,
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmFhYzBlMGM5OTQzYzU1YzUwMmZiNDRmZDZmMTU0OTczYTM0ZTRjYzg3ODE4MjI1Y2E4MGM3YzVlZDUxZGRhZDNlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Leia o texto a seguir. O Teorema de Pitágoras e a Razão Áurea são utilizados para analisar um Triângulo de Kepler, polígono nomeado em honra ao matemático e astrônomo alemão Johannes Kepler (1571-1630). Entretanto, o próprio Kepler atribui esta criação a um professor chamado Magirus. Além disso, sabe-se que este conceito foi recriado inúmeras vezes e, de modo independente, por diversos matemáticos que sucederam Kepler. Adaptado de: Herz-Fischler, Roger (2000). [i]The Shape of the Great Pyramid[/i]. Waterloo, Ontario: Wilfrid Laurier University Press Um Triângulo de Kepler é definido como um triângulo retângulo tal que seus lados estejam em progressão geométrica de razão \\(q>1\\). Seja \\(T\\) um Triângulo de Kepler escaleno de modo que seu menor lado tenha medida unitária. Sabendo que \\(\\varphi\\in\\mathbb R\\) é a única solução positiva da equação polinomial \\(x^2=1+x\\), assinale a alternativa que apresenta, corretamente, a área de \\(T\\) em função de \\(\\varphi\\).",
+      "metadata": {
+        "originalNumber": 13,
+        "sourcePage": 11,
+        "answerSourcePage": 1,
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil"
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "parts": [],
+        "why": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os lados são \\(1,q,q^2\\). Pela ordem crescente, \\(q^2\\) é a hipotenusa. Por Pitágoras, \\(q^4=1+q^2\\). Portanto \\(q^2\\) é a raiz positiva de \\(x^2=1+x\\), ou seja, \\(q^2=\\varphi\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os catetos medem 1 e \\(q=\\sqrt{\\varphi}\\). A área é metade do produto dos catetos, \\(\\sqrt{\\varphi}/2\\). Alternativa E."
+          }
+        ],
+        "sourcePage": 1,
+        "sourceProvider": "COPS / UEL · gabarito definitivo",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmJkYWI0Yzk3ODUyYjg1OGYzMmViOTQ1ZGU0MGVlNGM1YmJlNjRlYWRmODU0MGI2NWM1YmE1OTdkODY4ZTM1Nzk5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ=="
+      },
+      "context": null,
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Leia o texto a seguir."
+        },
+        {
+          "type": "quote",
+          "text": "O Teorema de Pitágoras e a Razão Áurea são utilizados para analisar um Triângulo de Kepler, polígono nomeado em honra ao matemático e astrônomo alemão Johannes Kepler (1571-1630). Entretanto, o próprio Kepler atribui esta criação a um professor chamado Magirus. Além disso, sabe-se que este conceito foi recriado inúmeras vezes e, de modo independente, por diversos matemáticos que sucederam Kepler."
+        },
+        {
+          "type": "source",
+          "text": "Adaptado de: Herz-Fischler, Roger (2000). [i]The Shape of the Great Pyramid[/i]. Waterloo, Ontario: Wilfrid Laurier University Press"
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um Triângulo de Kepler é definido como um triângulo retângulo tal que seus lados estejam em progressão geométrica de razão \\(q>1\\). Seja \\(T\\) um Triângulo de Kepler escaleno de modo que seu menor lado tenha medida unitária."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Sabendo que \\(\\varphi\\in\\mathbb R\\) é a única solução positiva da equação polinomial \\(x^2=1+x\\), assinale a alternativa que apresenta, corretamente, a área de \\(T\\) em função de \\(\\varphi\\)."
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(\\frac12\\varphi\\)"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(\\varphi^2\\)"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(\\frac12\\sqrt[4]{\\varphi}\\)"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(\\frac12\\sqrt{\\varphi}\\)"
+            }
+          ]
+        }
+      ],
+      "answer": "E"
+    },
+    {
+      "sourceKey": "uel-2024-1a-fase-tipo1--16",
+      "examSourceKey": "treino-ext--uel-2024-1-fase",
+      "number": 16,
+      "code": "16",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um problema filosófico relacionado à Inteligência Artificial diz respeito à possibilidade de que máquinas, tais como robôs humanoides, possam ter consciência, tal qual um humano. Esse problema está, por sua vez, relacionado com a distinção entre o corpo e a mente, ou entre o material e o mental, que foi amplamente discutido por Descartes e Hobbes, dois representantes do debate."
+        },
+        {
+          "type": "paragraph",
+          "role": "question",
+          "text": "Sobre as relações entre corpo e mente na Filosofia Moderna, assinale a alternativa correta."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Tanto para Descartes quanto para Hobbes toda a realidade é constituída de uma única e mesma substância, a matéria, cuja propriedade fundamental é a extensão."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Descartes foi defensor do dualismo, ou seja, a existência de duas substâncias: a mental e a material, enquanto Hobbes defendeu uma posição monista, segundo a qual tudo o que existe é matéria."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Descartes e Hobbes foram, ambos, defensores do dualismo de substâncias, teoria que afirma que toda a realidade é composta das substâncias mental e material."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Enquanto Descartes defendia que a matéria era a única substância efetivamente existente, para Hobbes tanto mente quanto matéria fazem parte da realidade."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Descartes e Hobbes defendiam a interação entre a mente e a matéria, sendo que a propriedade fundamental da primeira é o pensamento, e a da segunda, a extensão."
+            }
+          ]
+        }
+      ],
+      "answer": "B",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmZiMGMyMmY3YmNhNGUxOGUwMjExOTBlMDVlYjRkODAxOTExYmNkZWI5NDJjYjJjODliNDEwY2ViOTIyNDZhZTI%3D",
+      "page": 8,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Um problema filosófico relacionado à Inteligência Artificial diz respeito à possibilidade de que máquinas, tais como robôs humanoides, possam ter consciência, tal qual um humano. Esse problema está, por sua vez, relacionado com a distinção entre o corpo e a mente, ou entre o material e o mental, que foi amplamente discutido por Descartes e Hobbes, dois representantes do debate. Sobre as relações entre corpo e mente na Filosofia Moderna, assinale a alternativa correta.",
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": "Dois modos de explicar a mente",
+        "parts": [],
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para Descartes, o pensamento e a extensão caracterizam substâncias distintas. Imaginar um mecanismo corporal, portanto, não basta para explicar o que é pensar na concepção cartesiana."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Hobbes considera material toda a realidade. Até os fenômenos mentais devem ser compreendidos a partir de corpos e movimentos. A oposição entre o dualismo cartesiano e o monismo materialista de Hobbes identifica a alternativa B."
+          }
+        ],
+        "why": null,
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmJkYWI0Yzk3ODUyYjg1OGYzMmViOTQ1ZGU0MGVlNGM1YmJlNjRlYWRmODU0MGI2NWM1YmE1OTdkODY4ZTM1Nzk5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ%3D%3D",
+        "sourceProvider": "COPS / UEL · gabarito definitivo do Tipo 1",
+        "sourcePage": 1
+      },
+      "metadata": {
+        "originalNumber": 16,
+        "difficultySource": "Estimativa editorial do Atlas",
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      }
+    },
+    {
+      "sourceKey": "uel-2024-1a-fase-tipo1--27",
+      "examSourceKey": "treino-ext--uel-2024-1-fase",
+      "number": 27,
+      "code": "27",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Os movimentos realizados pelos músculos esqueléticos envolvem adaptações celulares, que lhes possibilitam sair do repouso para o exercício de forma rápida. Esse movimento rápido ocasiona variações abruptas na utilização de adenosina trifosfato (ATP). As quatro fontes de energia para a realização desse trabalho nas células musculares são reserva de fosfocreatina, reserva de ATP, fermentação lática e respiração aeróbica."
+        },
+        {
+          "type": "paragraph",
+          "role": "question",
+          "text": "Sobre a utilização da energia na forma de ATP pelas células musculares esqueléticas, assinale a alternativa correta."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A maior quantidade de energia produzida nas células do músculo esquelético é obtida por respiração anaeróbica, envolvendo a utilização de ácido lático para a produção de ATP."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O acúmulo de ácido lático na célula muscular é indicativo de maior suprimento de oxigênio e, consequentemente, de ATP disponível."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Nas células do músculo esquelético, o suprimento imediato de energia para a manutenção da contração muscular, quando há escassez de oxigênio, é dado por via anaeróbica como a glicólise."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A fadiga muscular é resultante da disponibilidade de oxigênio e de grande quantidade de ATP, como consequência do acúmulo de fosfocreatina."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Em células musculares, a maior quantidade de energia produzida é obtida no ciclo de Krebs ou ciclo do ácido cítrico, que ocorre no citosol das células."
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmZiMGMyMmY3YmNhNGUxOGUwMjExOTBlMDVlYjRkODAxOTExYmNkZWI5NDJjYjJjODliNDEwY2ViOTIyNDZhZTI%3D",
+      "page": 12,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Os movimentos realizados pelos músculos esqueléticos envolvem adaptações celulares, que lhes possibilitam sair do repouso para o exercício de forma rápida. Esse movimento rápido ocasiona variações abruptas na utilização de adenosina trifosfato (ATP). As quatro fontes de energia para a realização desse trabalho nas células musculares são reserva de fosfocreatina, reserva de ATP, fermentação lática e respiração aeróbica. Sobre a utilização da energia na forma de ATP pelas células musculares esqueléticas, assinale a alternativa correta.",
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": "ATP durante a contração muscular",
+        "parts": [],
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma contração muscular exige ATP. Em esforço intenso que supera momentaneamente a capacidade de fornecer energia por via aeróbica, a glicólise no citosol pode continuar produzindo ATP por fosforilação em nível de substrato. A formação de lactato a partir de piruvato ajuda a regenerar o NAD⁺ necessário para a glicólise prosseguir. Isso sustenta C."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As reservas de ATP e fosfocreatina também contribuem no início do esforço. A produção de lactato não indica maior oferta de oxigênio. O ciclo de Krebs ocorre na matriz mitocondrial, e a maior parte do ATP da respiração aeróbica provém da fosforilação oxidativa."
+          }
+        ],
+        "why": null,
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmJkYWI0Yzk3ODUyYjg1OGYzMmViOTQ1ZGU0MGVlNGM1YmJlNjRlYWRmODU0MGI2NWM1YmE1OTdkODY4ZTM1Nzk5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ%3D%3D",
+        "sourceProvider": "COPS / UEL · gabarito definitivo do Tipo 1",
+        "sourcePage": 1
+      },
+      "metadata": {
+        "originalNumber": 27,
+        "difficultySource": "Estimativa editorial do Atlas",
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      }
+    },
+    {
+      "sourceKey": "uel-2024-1a-fase-tipo1--35",
+      "examSourceKey": "treino-ext--uel-2024-1-fase",
+      "number": 35,
+      "code": "35",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Leia o texto a seguir."
+        },
+        {
+          "type": "quote",
+          "text": "Os níveis globais de democracia caíram em 2022 para patamares mais baixos do que em 1986 e o número de Estados comandados por ditaduras se tornou maior do que o de democracias plenas pela primeira vez desde 1995, segundo relatório anual sobre democracia feito pelo instituto sueco V-Dem, ligado à Universidade de Gotemburgo. A pesquisa é considerada uma referência na medição dos níveis de regimes políticos em nível mundial e os divide em quatro vertentes: democracias liberais, democracias eleitorais, autocracias eleitorais e ditaduras. Para classificar mais de 180 países nesses critérios, o instituto avalia itens como liberdade de imprensa, independência entre os poderes, repressão policial e integridade do sistema eleitoral, entre outros. Segundo o relatório, o número de democracias plenas no mundo caiu de 44 em 2009 para 32 em 2022. Já o número de ditaduras, que em 2012 estava em 22, seu número mais baixo, subiu para 33. As ditaduras incluem países como Nicarágua, China e Coreia do Norte.",
+          "attribution": "Adaptado de: www.dgabc.com.br"
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Com base nos conhecimentos sobre Democracia e regimes não democráticos, considere as afirmativas a seguir."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "I",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A democracia eleitoral amplia e aprofunda os princípios da democracia liberal, tornando-se um referencial político para a superação da crise no sistema representativo."
+                }
+              ]
+            },
+            {
+              "label": "II",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A democracia deliberativa apresenta características que permitem a ela ser implementada em larga escala, constituindo uma alternativa viável à democracia representativa."
+                }
+              ]
+            },
+            {
+              "label": "III",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Autocracias eleitorais apresentam mecanismos de legitimação política definidos por regras democráticas de sucessão do poder."
+                }
+              ]
+            },
+            {
+              "label": "IV",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Ditaduras como a China impactam no equilíbrio da balança global de poder, criando dependência econômica e afetando os índices globais de liberdade e direitos humanos."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "role": "question",
+          "text": "Assinale a alternativa correta."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Somente as afirmativas I e II são corretas."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Somente as afirmativas I e IV são corretas."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Somente as afirmativas III e IV são corretas."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Somente as afirmativas I, II e III são corretas."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Somente as afirmativas II, III e IV são corretas."
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmZiMGMyMmY3YmNhNGUxOGUwMjExOTBlMDVlYjRkODAxOTExYmNkZWI5NDJjYjJjODliNDEwY2ViOTIyNDZhZTI%3D",
+      "page": 15,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Leia o texto a seguir. Os níveis globais de democracia caíram em 2022 para patamares mais baixos do que em 1986 e o número de Estados comandados por ditaduras se tornou maior do que o de democracias plenas pela primeira vez desde 1995, segundo relatório anual sobre democracia feito pelo instituto sueco V-Dem, ligado à Universidade de Gotemburgo. A pesquisa é considerada uma referência na medição dos níveis de regimes políticos em nível mundial e os divide em quatro vertentes: democracias liberais, democracias eleitorais, autocracias eleitorais e ditaduras. Para classificar mais de 180 países nesses critérios, o instituto avalia itens como liberdade de imprensa, independência entre os poderes, repressão policial e integridade do sistema eleitoral, entre outros. Segundo o relatório, o número de democracias plenas no mundo caiu de 44 em 2009 para 32 em 2022. Já o número de ditaduras, que em 2012 estava em 22, seu número mais baixo, subiu para 33. As ditaduras incluem países como Nicarágua, China e Coreia do Norte. Com base nos conhecimentos sobre Democracia e regimes não democráticos, considere as afirmativas a seguir.  Assinale a alternativa correta.",
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": "Eleições e garantias democráticas",
+        "parts": [],
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Realizar eleições e garantir liberdades civis e limites ao poder são dimensões que podem variar separadamente. A afirmativa I inverte a relação entre democracia eleitoral e liberal. A II ignora as dificuldades de assegurar deliberação direta em grande escala."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em uma autocracia eleitoral, o governo pode recorrer a regras e ritos eleitorais para reivindicar legitimidade, mesmo quando o jogo político é desigual (III). Regimes autoritários de grande peso internacional também alteram relações econômicas e a distribuição de poder e influenciam condições de exercício de direitos (IV). A combinação III e IV corresponde a C."
+          }
+        ],
+        "why": null,
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmJkYWI0Yzk3ODUyYjg1OGYzMmViOTQ1ZGU0MGVlNGM1YmJlNjRlYWRmODU0MGI2NWM1YmE1OTdkODY4ZTM1Nzk5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ%3D%3D",
+        "sourceProvider": "COPS / UEL · gabarito definitivo do Tipo 1",
+        "sourcePage": 1
+      },
+      "metadata": {
+        "originalNumber": 35,
+        "difficultySource": "Estimativa editorial do Atlas",
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil"
+        }
+      }
+    },
+    {
+      "sourceKey": "uel-2024-1a-fase-tipo1--39",
+      "examSourceKey": "treino-ext--uel-2024-1-fase",
+      "number": 39,
+      "code": "39",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Assim como seu mestre Platão, a visão é valorizada por Aristóteles. Sobre o tema, leia o texto a seguir."
+        },
+        {
+          "type": "quote",
+          "text": "Todos os homens, por natureza, tendem ao saber. Sinal disso é o amor pelas sensações. De fato, eles amam as sensações por si mesmas, independentemente da sua utilidade e amam, acima de todas, a sensação da visão. [...] E o motivo está no fato de que a visão nos proporciona mais conhecimentos do que todas as outras sensações e nos torna manifestas numerosas diferenças entre as coisas. Os animais são naturalmente dotados de sensação; mas em alguns, da sensação não nasce a memória, ao passo que em outros nasce. [...] Nos homens a experiência deriva da memória. De fato, muitas recordações do mesmo objeto chegam a constituir uma experiência única. [...] Com efeito, os homens adquirem ciência e arte por meio da experiência.",
+          "attribution": "Adaptado de: ARISTÓTELES. Metafísica. Trad. Marcelo Perine da tradução italiana de Giovanni Reale. Loyola: São Paulo, 2002. p.3-4. Volume II."
+        },
+        {
+          "type": "paragraph",
+          "role": "question",
+          "text": "Sobre o processo de conhecimento em Aristóteles, assinale a alternativa correta."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "É possível adquirir a memória antes da experiência e da sensação."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A ciência e a arte são conhecimentos particulares e a experiência é conhecimento dos universais."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "É a partir da sensação que desenvolvemos memória e experiência."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A visão é o sentido mais desvalorizado por ser o mais prazeroso."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Os animais são dotados de capacidade para desenvolver experiência derivada da sensação."
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmZiMGMyMmY3YmNhNGUxOGUwMjExOTBlMDVlYjRkODAxOTExYmNkZWI5NDJjYjJjODliNDEwY2ViOTIyNDZhZTI%3D",
+      "page": 16,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Assim como seu mestre Platão, a visão é valorizada por Aristóteles. Sobre o tema, leia o texto a seguir. Todos os homens, por natureza, tendem ao saber. Sinal disso é o amor pelas sensações. De fato, eles amam as sensações por si mesmas, independentemente da sua utilidade e amam, acima de todas, a sensação da visão. [...] E o motivo está no fato de que a visão nos proporciona mais conhecimentos do que todas as outras sensações e nos torna manifestas numerosas diferenças entre as coisas. Os animais são naturalmente dotados de sensação; mas em alguns, da sensação não nasce a memória, ao passo que em outros nasce. [...] Nos homens a experiência deriva da memória. De fato, muitas recordações do mesmo objeto chegam a constituir uma experiência única. [...] Com efeito, os homens adquirem ciência e arte por meio da experiência. Sobre o processo de conhecimento em Aristóteles, assinale a alternativa correta.",
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": "Da percepção de um caso à experiência",
+        "parts": [],
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para Aristóteles, o primeiro contato com o mundo ocorre pela sensação. Quando uma percepção se conserva, ela pode tornar-se memória. Várias lembranças de situações semelhantes formam uma experiência. A ordem apresentada no texto, portanto, sustenta C."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A experiência permite reconhecer o que costuma ocorrer em casos particulares. A ciência e a arte avançam ao identificar relações gerais ou causas. Trocar o particular pelo universal ou colocar a memória antes da sensação inverte esse percurso."
+          }
+        ],
+        "why": null,
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmJkYWI0Yzk3ODUyYjg1OGYzMmViOTQ1ZGU0MGVlNGM1YmJlNjRlYWRmODU0MGI2NWM1YmE1OTdkODY4ZTM1Nzk5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ%3D%3D",
+        "sourceProvider": "COPS / UEL · gabarito definitivo do Tipo 1",
+        "sourcePage": 1
+      },
+      "metadata": {
+        "originalNumber": 39,
+        "difficultySource": "Estimativa editorial do Atlas",
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      }
+    },
+    {
+      "sourceKey": "uel-2024-1a-fase-tipo1--46",
+      "examSourceKey": "treino-ext--uel-2024-1-fase",
+      "number": 46,
+      "code": "46",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Leia o texto a seguir."
+        },
+        {
+          "type": "quote",
+          "text": "Segue, pois, esta sã e salutar forma de vida: concede ao corpo apenas o que for suficiente para um bom estado de saúde. É necessário tratá-lo com severidade para que não desobedeça à mente: a comida deve acalmar a fome, o beber, a sede, as roupas devem proteger do frio, a casa, ser abrigo contra o mau tempo. Não importa se foi construída com taipa ou com mármore importado: saiba que um teto de palha abriga o homem tão bem quanto o de ouro. Despreza tudo o que um trabalho supérfluo estabelece como enfeite e requinte; pensa que nada é extraordinário a não ser a alma e que, para uma alma grande, nada é grande.",
+          "attribution": "SÊNECA, Lúcio Aneu. Da solidão dos filósofos. In Aprendendo a viver. Cartas a Lucílio. Trad. Lúcia Sá Rebello e Ellen Itanajara Neves Vranas. Porto Alegre, RS: L&PM, 2011. p. 18."
+        },
+        {
+          "type": "paragraph",
+          "role": "question",
+          "text": "Com base no texto e nos conhecimentos sobre Sêneca, filósofo da Roma imperial, assinale a alternativa correta."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Uma vida de prazeres corporais e de acúmulo de bens é o ideal do sábio estoico."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A alma é imortal e pura, mas o corpo precisa ser martirizado, já que é origem de todo mal humano."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A saúde do corpo e da alma depende da fortuna, sem a qual os seres humanos não chegam à virtude."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O equilíbrio da alma e a saúde física são inspirados no cuidado de si socrático."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O bem humano consiste em uma vida de ativa participação política e sucesso."
+            }
+          ]
+        }
+      ],
+      "answer": "D",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmZiMGMyMmY3YmNhNGUxOGUwMjExOTBlMDVlYjRkODAxOTExYmNkZWI5NDJjYjJjODliNDEwY2ViOTIyNDZhZTI%3D",
+      "page": 19,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Leia o texto a seguir. Segue, pois, esta sã e salutar forma de vida: concede ao corpo apenas o que for suficiente para um bom estado de saúde. É necessário tratá-lo com severidade para que não desobedeça à mente: a comida deve acalmar a fome, o beber, a sede, as roupas devem proteger do frio, a casa, ser abrigo contra o mau tempo. Não importa se foi construída com taipa ou com mármore importado: saiba que um teto de palha abriga o homem tão bem quanto o de ouro. Despreza tudo o que um trabalho supérfluo estabelece como enfeite e requinte; pensa que nada é extraordinário a não ser a alma e que, para uma alma grande, nada é grande. Com base no texto e nos conhecimentos sobre Sêneca, filósofo da Roma imperial, assinale a alternativa correta.",
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": "O cuidado de si e o lugar dos bens materiais",
+        "parts": [],
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os exemplos da alimentação, das roupas e da casa têm uma função comum. O corpo precisa de cuidado para viver bem, mas o luxo não acrescenta valor moral a esse cuidado. Uma casa simples pode oferecer o mesmo abrigo que uma suntuosa."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A disciplina dos desejos preserva a autonomia da alma e atende ao necessário para a saúde do corpo. Esse exercício de exame e condução da própria vida aproxima Sêneca do cuidado de si associado a Sócrates. Alternativa D."
+          }
+        ],
+        "why": null,
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmJkYWI0Yzk3ODUyYjg1OGYzMmViOTQ1ZGU0MGVlNGM1YmJlNjRlYWRmODU0MGI2NWM1YmE1OTdkODY4ZTM1Nzk5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ%3D%3D",
+        "sourceProvider": "COPS / UEL · gabarito definitivo do Tipo 1",
+        "sourcePage": 2
+      },
+      "metadata": {
+        "originalNumber": 46,
+        "difficultySource": "Estimativa editorial do Atlas",
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      }
+    },
+    {
+      "sourceKey": "uel-2024-1a-fase-tipo1--50",
+      "examSourceKey": "treino-ext--uel-2024-1-fase",
+      "number": 50,
+      "code": "50",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "objetiva",
+      "page": 35,
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmFhYzBlMGM5OTQzYzU1YzUwMmZiNDRmZDZmMTU0OTczYTM0ZTRjYzg3ODE4MjI1Y2E4MGM3YzVlZDUxZGRhZDNlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Leia o texto a seguir. (...) o contratualismo compreende todas aquelas teorias políticas que veem a origem da sociedade e o fundamento do poder político (chamado, quando em quando, potestas, imperium, Governo, soberania, Estado) num contrato, isto é, num acordo tácito ou expresso entre a maioria dos indivíduos, acordo que assinalaria o fim do estado natural e o início do estado social e político. BOBBIO, N. et al. Dicionário de Política. Brasília: Ed. UnB, 1998. 2 v., p. 272. Com base no texto e nos conhecimentos sobre o Contrato Social em Hobbes, Locke e Rousseau, assinale a alternativa correta.",
+      "metadata": {
+        "originalNumber": 50,
+        "sourcePage": 35,
+        "answerSourcePage": 2,
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "parts": [],
+        "why": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para Locke, os direitos à vida, à liberdade e à propriedade precedem o governo. Os indivíduos consentem na formação de uma sociedade política para que leis e uma autoridade comum protejam seus direitos. A alternativa C descreve esse argumento."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em Hobbes, os indivíduos pactuam entre si e autorizam o soberano. Em Rousseau, a soberania permanece com o povo e a vontade geral visa ao interesse comum. Essas diferenças afastam as alternativas que confundem as três teorias."
+          }
+        ],
+        "sourcePage": 2,
+        "sourceProvider": "COPS / UEL · gabarito definitivo",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmJkYWI0Yzk3ODUyYjg1OGYzMmViOTQ1ZGU0MGVlNGM1YmJlNjRlYWRmODU0MGI2NWM1YmE1OTdkODY4ZTM1Nzk5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ=="
+      },
+      "context": null,
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Leia o texto a seguir."
+        },
+        {
+          "type": "quote",
+          "text": "(...) o contratualismo compreende todas aquelas teorias políticas que veem a origem da sociedade e o fundamento do poder político (chamado, quando em quando, potestas, imperium, Governo, soberania, Estado) num contrato, isto é, num acordo tácito ou expresso entre a maioria dos indivíduos, acordo que assinalaria o fim do estado natural e o início do estado social e político."
+        },
+        {
+          "type": "source",
+          "text": "BOBBIO, N. et al. Dicionário de Política. Brasília: Ed. UnB, 1998. 2 v., p. 272."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Com base no texto e nos conhecimentos sobre o Contrato Social em Hobbes, Locke e Rousseau, assinale a alternativa correta."
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Hobbes concebe um contrato social no qual a sociedade antecede o surgimento do Estado e nela os súditos realizam um pacto com o soberano, renunciando à liberdade natural."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Rousseau compreende que o contrato social institui um corpo político soberano composto por representantes que detêm a vontade geral e a autoridade sobre o povo para a elaboração das leis."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Locke concebe o contrato social como um pacto de consentimento em que os indivíduos concordam livremente em formar a sociedade civil, com o objetivo de preservar e consolidar os direitos naturais."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Hobbes e Locke apresentam as mesmas justificativas para o contrato social, identificando o estado de natureza como sendo um estágio pré-social e pré-político caracterizado pela insegurança e pela violência."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Rousseau entende que, por meio do contrato social, a deliberação pública pode ser constituída pela soma das vontades individuais, garantindo legitimidade à vontade geral e às decisões políticas."
+            }
+          ]
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "sourceKey": "uel-2024-1a-fase-tipo1--51",
+      "examSourceKey": "treino-ext--uel-2024-1-fase",
+      "number": 51,
+      "code": "51",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Leia o texto a seguir."
+        },
+        {
+          "type": "quote",
+          "text": "O primeiro que, tendo cercado um terreno, se lembrou de dizer: Isto é meu, e encontrou pessoas bastante simples para acreditá-lo, foi o verdadeiro fundador da sociedade civil. Quantos crimes, guerras, assassinatos, misérias e horrores não teria poupado ao gênero humano aquele que, arrancando as estacas ou tapando o fosso, tivesse gritado aos seus semelhantes: “Não escutais esse impostor; estareis perdidos se esquecerdes que os frutos são de todos, e a terra de ninguém!",
+          "attribution": "ROSSEAU, Jean-Jacques. Discurso sobre a origem e os fundamentos da desigualdade entre os homens. IN: MARÇAL, Jairo. Antologia de textos filosóficos. Curitiba: SEED, 2009, p. 592."
+        },
+        {
+          "type": "paragraph",
+          "role": "question",
+          "text": "Com base no texto e nos conhecimentos sobre o tema da desigualdade em Rousseau, assinale a alternativa correta."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A desigualdade é uma situação social que não pode ser evitada, uma vez que é uma característica natural da humanidade."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A propriedade privada é um direito natural, uma vez que esta situação já existia entre os homens que viviam em estado de natureza, sem desigualdade."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Os homens são maus por natureza e essa condição faz com que surjam as desigualdades, que culminam em todo tipo de violência de uns contra os outros."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A propriedade privada gera prosperidade coletiva para a humanidade e as desigualdades que porventura possa gerar são relativamente superficiais."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A desigualdade entre os homens nasceu junto com o surgimento da propriedade privada, algo que era inexistente no estado de natureza."
+            }
+          ]
+        }
+      ],
+      "answer": "E",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmZiMGMyMmY3YmNhNGUxOGUwMjExOTBlMDVlYjRkODAxOTExYmNkZWI5NDJjYjJjODliNDEwY2ViOTIyNDZhZTI%3D",
+      "page": 21,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Leia o texto a seguir. O primeiro que, tendo cercado um terreno, se lembrou de dizer: Isto é meu, e encontrou pessoas bastante simples para acreditá-lo, foi o verdadeiro fundador da sociedade civil. Quantos crimes, guerras, assassinatos, misérias e horrores não teria poupado ao gênero humano aquele que, arrancando as estacas ou tapando o fosso, tivesse gritado aos seus semelhantes: “Não escutais esse impostor; estareis perdidos se esquecerdes que os frutos são de todos, e a terra de ninguém! Com base no texto e nos conhecimentos sobre o tema da desigualdade em Rousseau, assinale a alternativa correta.",
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": "O cercamento e a desigualdade social",
+        "parts": [],
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O gesto decisivo na passagem é dizer que um terreno pertence a alguém e obter o reconhecimento dos demais. O cercamento, por si só, só se torna propriedade quando outros aceitam a pretensão de posse exclusiva."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Rousseau distingue as diferenças naturais entre indivíduos da desigualdade moral ou política que se consolida com instituições e convenções. A desigualdade social criticada no excerto nasce desse processo histórico de apropriação, como indica E."
+          }
+        ],
+        "why": null,
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmJkYWI0Yzk3ODUyYjg1OGYzMmViOTQ1ZGU0MGVlNGM1YmJlNjRlYWRmODU0MGI2NWM1YmE1OTdkODY4ZTM1Nzk5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ%3D%3D",
+        "sourceProvider": "COPS / UEL · gabarito definitivo do Tipo 1",
+        "sourcePage": 2
+      },
+      "metadata": {
+        "originalNumber": 51,
+        "difficultySource": "Estimativa editorial do Atlas",
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      }
+    },
+    {
+      "sourceKey": "uel-2024-1a-fase-tipo1--52",
+      "examSourceKey": "treino-ext--uel-2024-1-fase",
+      "number": 52,
+      "code": "52",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O relatório do Painel Intergovernamental de Mudanças Climáticas (IPCC na sigla em inglês) publicado em 2022 traçou um cenário preocupante: as mudanças climáticas já afetam todas as partes do mundo, e impactos muito mais severos podem ocorrer se não forem reduzidas as emissões de gases do efeito estufa pela metade ainda nesta década e se não implementar imediatamente as medidas de adaptação. O infográfico a seguir apresenta dados sobre os riscos associados ao aumento das temperaturas."
+        },
+        {
+          "type": "figure",
+          "layout": "wide",
+          "asset": {
+            "key": "media/7779e0552296cbca2d273b8f.webp",
+            "alt": "Infográfico com riscos para sete indicadores nos cenários de 1,5, 2 e 3 graus de aquecimento, suas unidades e as comparações entre cenários."
+          }
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Adaptado de: www.wribrasil.org.br"
+        },
+        {
+          "type": "paragraph",
+          "role": "question",
+          "text": "Com base no infográfico e nos conhecimentos sobre mudanças climáticas, assinale a alternativa correta."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Na comparação dos riscos em relação ao aumento da temperatura de 1,5◦C com 3◦C, haverá um percentual 158% maior para a segurança alimentar, relativo ao custo com adaptação e danos residuais para as principais culturas."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Na comparação dos riscos em relação ao aumento da temperatura de 1,5◦C com 2,0◦C, a porcentagem máxima de espécies em risco de extinção em florestas e paisagens apresenta um acréscimo de 4%."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O aquecimento global persistirá por séculos e continuará causando mudanças a longo prazo no sistema climático, como aumento dos níveis dos oceanos e impactos associados."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Com o aumento de 2◦C, o calor extremo pode atingir até 58◦C, e até 1,15 milhão de pessoas em zonas áridas expostas a estresse hídrico serão atingidas por secas mais intensas."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Provocado pela poluição de metais pesados liberados a partir da queima de combustíveis fósseis, o buraco na camada de ozônio contribui para acelerar as mudanças climáticas."
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmZiMGMyMmY3YmNhNGUxOGUwMjExOTBlMDVlYjRkODAxOTExYmNkZWI5NDJjYjJjODliNDEwY2ViOTIyNDZhZTI%3D",
+      "page": 21,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "O relatório do Painel Intergovernamental de Mudanças Climáticas (IPCC na sigla em inglês) publicado em 2022 traçou um cenário preocupante: as mudanças climáticas já afetam todas as partes do mundo, e impactos muito mais severos podem ocorrer se não forem reduzidas as emissões de gases do efeito estufa pela metade ainda nesta década e se não implementar imediatamente as medidas de adaptação. O infográfico a seguir apresenta dados sobre os riscos associados ao aumento das temperaturas.  Adaptado de: www.wribrasil.org.br Com base no infográfico e nos conhecimentos sobre mudanças climáticas, assinale a alternativa correta.",
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": "Leia a escala dos riscos climáticos",
+        "parts": [],
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O infográfico compara cenários de aquecimento. Na linha do nível do mar, o intervalo estimado sobe de 0,28–0,55 m, com 1,5 °C de aquecimento, para 0,44–0,76 m, com 3 °C. O oceano aquece e o gelo continental pode perder massa em escalas de tempo longas. Esses efeitos ajudam a explicar a persistência de mudanças como a elevação do nível do mar, indicada em C."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As unidades do quadro também importam. Passar de 14% para 18% das espécies em risco representa quatro pontos percentuais, e não um aumento relativo de 4%. Na linha das secas, o total no cenário de 2 °C é expresso em bilhões de pessoas, não em milhões."
+          }
+        ],
+        "why": null,
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmJkYWI0Yzk3ODUyYjg1OGYzMmViOTQ1ZGU0MGVlNGM1YmJlNjRlYWRmODU0MGI2NWM1YmE1OTdkODY4ZTM1Nzk5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ%3D%3D",
+        "sourceProvider": "COPS / UEL · gabarito definitivo do Tipo 1",
+        "sourcePage": 2
+      },
+      "metadata": {
+        "originalNumber": 52,
+        "difficultySource": "Estimativa editorial do Atlas",
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      }
+    },
+    {
+      "sourceKey": "uel-2024-1a-fase-tipo1--59",
+      "examSourceKey": "treino-ext--uel-2024-1-fase",
+      "number": 59,
+      "code": "59",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "objetiva",
+      "page": 42,
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmFhYzBlMGM5OTQzYzU1YzUwMmZiNDRmZDZmMTU0OTczYTM0ZTRjYzg3ODE4MjI1Y2E4MGM3YzVlZDUxZGRhZDNlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "A criação e o desenvolvimento de máquinas possibilitou expandir o conhecimento sobre o universo e aprender mais sobre sua origem, composições químicas, formação de sistemas solares e a possibilidade de vida extraterrestre.  https://www.bbc.com NASA/JPL-Caltech/MSSS. Autorretrato do Curiosity em Okoruso, 11 de maio de 2016. Recorte em tons de cinza reproduzido na prova. A chegada da sonda MRO ([i]Mars Reconnaissance Orbiter[/i]) à órbita marciana e o robô Curiosity, lançados pela Nasa, confirmaram a presença de metano e água em Marte, cuja atmosfera é formada por cerca de 96% de \\(\\mathrm{CO}_2\\) gasoso. Considere que as reações químicas I e II, a seguir, ocorrem a 298 K e 1,0 atm:   Dados:  Assinale a alternativa que apresenta, corretamente, a variação de entalpia padrão molar \\((\\Delta H^\\circ\\mathrm{r})\\), em \\(\\mathrm{kJ\\,mol^{-1}}\\), da reação II, a 298 K e 1,0 atm.",
+      "metadata": {
+        "originalNumber": 59,
+        "sourcePage": 42,
+        "answerSourcePage": 2,
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "parts": [],
+        "why": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A reação I decompõe um mol de \\(\\mathrm{CO_2}\\) em seus elementos. Para obter a entalpia de formação desse mol, invertemos a reação e o sinal, obtendo \\(-393{,}5\\;\\mathrm{kJ\\,mol^{-1}}\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na reação II, os produtos somam \\(-393{,}5+2(-242{,}0)=-877{,}5\\;\\mathrm{kJ\\,mol^{-1}}\\). O metano contribui com \\(-74{,}5\\) e o oxigênio com zero nos reagentes. Subtraindo, \\(\\Delta H^\\circ=-877{,}5-(-74{,}5)=-803{,}0\\;\\mathrm{kJ\\,mol^{-1}}\\). Alternativa A."
+          }
+        ],
+        "sourceProvider": "COPS / UEL · gabarito definitivo",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmJkYWI0Yzk3ODUyYjg1OGYzMmViOTQ1ZGU0MGVlNGM1YmJlNjRlYWRmODU0MGI2NWM1YmE1OTdkODY4ZTM1Nzk5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ=="
+      },
+      "context": null,
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A criação e o desenvolvimento de máquinas possibilitou expandir o conhecimento sobre o universo e aprender mais sobre sua origem, composições químicas, formação de sistemas solares e a possibilidade de vida extraterrestre."
+        },
+        {
+          "type": "figure",
+          "asset": {
+            "key": "media/c2e189a414469312927f15f6.webp",
+            "alt": "O robô Curiosity sobre o terreno rochoso de Marte, com as rodas, o braço e a torre de instrumentos visíveis."
+          },
+          "layout": "wide",
+          "label": "Robô Curiosity em Marte."
+        },
+        {
+          "type": "source",
+          "text": "https://www.bbc.com",
+          "url": "https://www.bbc.com"
+        },
+        {
+          "type": "source",
+          "text": "NASA/JPL-Caltech/MSSS. Autorretrato do Curiosity em Okoruso, 11 de maio de 2016. Recorte em tons de cinza reproduzido na prova.",
+          "url": "https://science.nasa.gov/photojournal/curiosity-self-portrait-at-okoruso-drill-hole/"
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A chegada da sonda MRO ([i]Mars Reconnaissance Orbiter[/i]) à órbita marciana e o robô Curiosity, lançados pela Nasa, confirmaram a presença de metano e água em Marte, cuja atmosfera é formada por cerca de 96% de \\(\\mathrm{CO}_2\\) gasoso."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere que as reações químicas I e II, a seguir, ocorrem a 298 K e 1,0 atm:"
+        },
+        {
+          "type": "formula",
+          "display": true,
+          "tex": "\\mathrm{CO_2(g)}\\to \\mathrm{C(grafite)}+\\mathrm{O_2(g)}\\qquad\\Delta H^\\circ\\mathrm{r}=393{,}5\\ \\mathrm{kJ\\,mol^{-1}}\\qquad \\mathrm{(I)}"
+        },
+        {
+          "type": "formula",
+          "display": true,
+          "tex": "\\mathrm{CH_4(g)}+2\\mathrm{O_2(g)}\\to\\mathrm{CO_2(g)}+2\\mathrm{H_2O(g)}\\qquad\\mathrm{(II)}"
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dados:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Substância",
+            "\\(\\Delta H^\\circ\\mathrm{f}\\;(\\mathrm{kJ\\,mol^{-1}})\\)"
+          ],
+          "rows": [
+            ["\\(\\mathrm{C(grafite)}\\)", "0,0"],
+            ["\\(\\mathrm{O_2(g)}\\)", "0,0"],
+            ["\\(\\mathrm{H_2O(g)}\\)", "−242,0"],
+            ["\\(\\mathrm{CH_4(g)}\\)", "−74,5"]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Assinale a alternativa que apresenta, corretamente, a variação de entalpia padrão molar \\((\\Delta H^\\circ\\mathrm{r})\\), em \\(\\mathrm{kJ\\,mol^{-1}}\\), da reação II, a 298 K e 1,0 atm."
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "−803,0"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "+561,0"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "−603,5"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "−710,0"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "+913,5"
+            }
+          ]
+        }
+      ],
+      "answer": "A"
+    }
+  ]
+}

@@ -1,0 +1,1923 @@
+{
+  "entries": {
+    "sociologia-01e2584788024f6c": {
+      "sourceKey": "unesp-2016-1-fase-meio-de-ano-conhecimentos-gerais-versao-1-objetiva--38",
+      "focus": "Separe a regra externa do sentido que a pessoa lhe atribui.",
+      "support": "Numa fábrica, os proprietários decidem o destino do lucro. Os empregados recebem salário, cumprem horários coletivos e atribuem sentidos diferentes ao próprio trabalho. Marx, Durkheim e Weber permitem investigar aspectos distintos desse caso. Ao estudar o trabalho, Marx investiga a relação entre controle da produção e riqueza. Durkheim estuda as regras coletivas. Weber procura entender os sentidos que as pessoas dão às suas ações.",
+      "prompt": "Que pergunta sobre o horário da fábrica poderia ser investigada pela perspectiva de Durkheim?\n\nQue pergunta sobre o mesmo horário poderia ser investigada pela perspectiva de Weber?",
+      "method": "Separe a regra externa do sentido que a pessoa lhe atribui.",
+      "steps": [
+        "Durkheim permite perguntar como uma regra coletiva se impõe a cada empregado.",
+        "Weber permite investigar por que uma pessoa acredita que ser pontual expressa compromisso, interesse ou dever."
+      ],
+      "answer": "Uma pergunta trata da força da norma e a outra do sentido da ação.",
+      "board": "Unesp",
+      "year": 2016,
+      "number": 38
+    },
+    "sociologia-028a226f94fea0f9": {
+      "sourceKey": "famerp-2012-2-fase-unicamp-comvest-2-dia-historia-geografia-ingles-discursiva--10",
+      "focus": "Observe as condições de acesso ao serviço.",
+      "support": "Uma lei garante educação pública. Em dois bairros, as crianças têm o mesmo direito formal, mas apenas um possui escola com vagas suficientes e transporte acessível.",
+      "prompt": "O que explica a diferença entre ter o direito e conseguir exercê-lo?",
+      "method": "Observe as condições de acesso ao serviço.",
+      "steps": [
+        "A lei reconhece o direito de ambos os grupos.",
+        "Vaga e transporte permitem transformar esse direito em frequência escolar."
+      ],
+      "answer": "A oferta efetiva de escola e transporte diferencia a experiência do direito.",
+      "board": "FAMERP",
+      "year": 2012,
+      "number": 10
+    },
+    "sociologia-02c4f6582155f1be": {
+      "sourceKey": "uem-2022-verao-especifica-sociologia--44",
+      "focus": "Descentramento e crítica das práticas",
+      "support": "Um pesquisador chama uma modalidade de troca de “presente mal calculado” porque o objeto devolvido não tem o mesmo preço. Os participantes dizem que as trocas renovam alianças entre famílias.",
+      "prompt": "Um membro afirma que a regra de troca o prejudica. Levar o contexto a sério obriga o pesquisador a desconsiderar a crítica?",
+      "method": "Descreva uma regra com categorias dos participantes antes de avaliá-la.",
+      "steps": [
+        "Os próprios grupos contêm posições e disputas internas.",
+        "Relativizar a medida externa não impede examinar quem pode recusar uma obrigação e quem arca com seu custo."
+      ],
+      "answer": "Inclua a crítica do participante como dado. Compreensão contextual e investigação das desigualdades são compatíveis.",
+      "board": "UEM",
+      "year": 2022,
+      "number": 44
+    },
+    "sociologia-02e066edf1d304be": {
+      "sourceKey": "prova-unicamp-2022-vestibular-indigena-conhecimentos-gerais--50",
+      "focus": "Controle da jornada por plataformas",
+      "support": "Em um exemplo inspirado no trabalho por aplicativo, uma motorista fica conectada por dez horas e transporta passageiros em seis. Recebe R$ 180 e gasta R$ 60 com combustível e desgaste do carro.",
+      "prompt": "Qual é a remuneração líquida por hora conectada e por hora em viagem? Explique por que ambos os indicadores podem aparecer num debate.",
+      "method": "Compare o tempo disponível para serviço com o tempo efetivamente remunerado.",
+      "steps": [
+        "A receita líquida é R$ 120. Dividida pelas dez horas conectadas, dá R$ 12 por hora.",
+        "Se a divisão considerar apenas as seis horas em viagem, o valor sobe a R$ 20. A espera não remunerada continua ocupando tempo."
+      ],
+      "answer": "Os valores são R$ 12 e R$ 20. O denominador precisa acompanhar qualquer comparação de rendimentos.",
+      "board": "Unicamp",
+      "year": 2022,
+      "number": 50
+    },
+    "sociologia-04389d3bcddf3c38": {
+      "sourceKey": "unesp-2015-1-fase-vestibular-regular-conhecimentos-gerais-versao-1-objetiva--56",
+      "focus": "Observe a referência usada por cada pessoa.",
+      "support": "Um visitante considera estranha uma cerimônia porque ela difere das festas de sua comunidade. Uma segunda pessoa procura ouvir os participantes antes de discutir o significado e os efeitos da prática.",
+      "prompt": "Qual atitude usa o costume do próprio grupo como medida para julgar outro?",
+      "method": "Observe a referência usada por cada pessoa.",
+      "steps": [
+        "O visitante parte exclusivamente das festas de sua comunidade.",
+        "A segunda pessoa investiga o significado local antes de avaliar."
+      ],
+      "answer": "A primeira atitude é etnocêntrica.",
+      "board": "Unesp",
+      "year": 2015,
+      "number": 56
+    },
+    "sociologia-0a09e6ad55ccba06": {
+      "sourceKey": "ufpr-2020-primeira-fase-ingles--78",
+      "focus": "Estranhamento e descrição cultural",
+      "support": "Uma observadora registra que jovens de uma comunidade em Samoa raramente respondem de imediato diante de visitantes. Ela interpreta a pausa como falta de conhecimento.",
+      "prompt": "Que nova observação permitiria confrontar essa interpretação sem tomar o costume da visitante como padrão?",
+      "method": "Compare o sentido local de uma prática com a interpretação trazida pelo observador.",
+      "steps": [
+        "Verifique se os mesmos jovens respondem de modo diferente em uma conversa entre pares.",
+        "Pergunte aos participantes que valor atribuem à pausa. Ela pode indicar respeito ao turno de fala."
+      ],
+      "answer": "Combine observação em outros contextos e interpretações locais, em vez de transformar a demora em medida de inteligência.",
+      "board": "UFPR",
+      "year": 2020,
+      "number": 78
+    },
+    "sociologia-0c192bcd73c6c166": {
+      "sourceKey": "uel-2025-segunda-fase-sociologia--2",
+      "focus": "Divisão do trabalho e interdependência",
+      "support": "Numa cooperativa, uma trabalhadora prepara a matéria-prima, outra regula a máquina e outra verifica as dimensões das peças. Cada uma depende da anterior para concluir seu turno.",
+      "prompt": "Que perguntas distinguirão controle do trabalho, solidariedade e organização racional nessa cooperativa?",
+      "method": "Compare o vínculo produzido pela especialização com seu resultado econômico.",
+      "steps": [
+        "Uma abordagem marxiana pergunta quem controla os meios e o excedente; uma durkheimiana pergunta o que mantém o grupo integrado.",
+        "Uma investigação weberiana pode observar regras, competências e autoridade dos cargos."
+      ],
+      "answer": "Os três enfoques podem examinar o mesmo turno com indicadores diferentes: apropriação, interdependência e administração.",
+      "board": "UEL",
+      "year": 2025,
+      "number": 2
+    },
+    "sociologia-10da85de03e1dc57": {
+      "sourceKey": "unifesp-2010-prova-complementar-2-dia-conhecimentos-especificos-em-humanidades-discursiva--15",
+      "focus": "Procure a decisão anterior à votação.",
+      "support": "Trabalhadores querem negociar reajuste salarial. Em determinado período, dirigentes são afastados e reuniões sindicais são limitadas. Num segundo cenário, os trabalhadores conseguem reunir-se e votar propostas.",
+      "prompt": "Quem ganha poder sobre a negociação se só um interventor puder escolher quais propostas serão discutidas?",
+      "method": "Procure a decisão anterior à votação.",
+      "steps": [
+        "O interventor controla as alternativas que entram na pauta.",
+        "Mesmo que haja votação, propostas excluídas não podem vencer."
+      ],
+      "answer": "O interventor ganha poder ao controlar a pauta.",
+      "board": "Unifesp",
+      "year": 2010,
+      "number": 15
+    },
+    "sociologia-113c3314a551ace7": {
+      "sourceKey": "famerp-2018-etapa-unica-1-dia-conhecimentos-gerais-objetiva--28",
+      "focus": "Compare o custo social de dizer a mesma coisa nas duas situações.",
+      "support": "Quando autoridades locais conhecem uma escolha, a pressão que exercem pode influenciar o que as pessoas declaram. Uma pesquisa pergunta aos moradores se contestariam uma ordem injusta. Numa rodada, um superior hierárquico faz a pergunta em público. Na outra, os participantes respondem individualmente e de forma anônima.",
+      "prompt": "Por que a posição do entrevistador pode alterar a resposta dada em público?",
+      "method": "Compare o custo social de dizer a mesma coisa nas duas situações.",
+      "steps": [
+        "Diante de um superior, o participante pode temer julgamento ou consequência no trabalho.",
+        "Esse receio pode levá-lo a declarar mais concordância do que sente."
+      ],
+      "answer": "A hierarquia pode influenciar a apresentação pública da resposta.",
+      "board": "FAMERP",
+      "year": 2018,
+      "number": 28
+    },
+    "sociologia-1241c941440cbe0b": {
+      "sourceKey": "unesp-2018-1-fase-meio-de-ano-conhecimentos-gerais-objetiva--56",
+      "focus": "Compare promoções com o tamanho de cada grupo.",
+      "support": "Uma organização estuda a desigualdade nas promoções. No grupo A, 8 de 40 pessoas foram promovidas. No grupo B, 6 de 20 foram promovidas. Os dois grupos incluem pessoas de cargos e antiguidade diferentes.",
+      "prompt": "Qual grupo teve taxa de promoção maior?",
+      "method": "Compare promoções com o tamanho de cada grupo.",
+      "steps": [
+        "Em A, 8 divididos por 40 dão 20%.",
+        "Em B, 6 divididos por 20 dão 30%. Contar só oito e seis inverteria a impressão."
+      ],
+      "answer": "B teve a maior taxa, de 30%.",
+      "board": "Unesp",
+      "year": 2018,
+      "number": 56
+    },
+    "sociologia-138d9900292376ab": {
+      "sourceKey": "unesp-2018-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--57",
+      "focus": "Compare a força da norma nos dois casos.",
+      "support": "Uma equipe seguia critérios coletivos de promoção. Após mudanças rápidas, os chefes passam a premiar comportamentos incompatíveis entre si e os empregados já não sabem quais expectativas orientarão sua avaliação.\n\nEm outra equipe, todos conhecem os critérios de promoção e os reconhecem como válidos. Mesmo assim, um funcionário descumpre uma regra.",
+      "prompt": "Esse descumprimento isolado mostra a mesma perda de referências coletivas que ocorreu na primeira equipe?",
+      "method": "Compare a força da norma nos dois casos.",
+      "steps": [
+        "Uma infração individual pode ocorrer mesmo quando a regra continua clara.",
+        "No primeiro caso, as próprias regras deixaram de orientar o grupo de modo estável."
+      ],
+      "answer": "A infração de uma pessoa não basta para demonstrar anomia.",
+      "board": "Unesp",
+      "year": 2018,
+      "number": 57
+    },
+    "sociologia-16287471d040934e": {
+      "sourceKey": "uem-2017-inverno-prova-3-sociologia--16",
+      "focus": "Sanções informais e apresentação de si",
+      "support": "Uma aprendiz conta que todos usam calçados iguais na oficina. A regra não aparece nos documentos; quem usa outro modelo é alvo de brincadeiras. Ela relata a situação uma vez diante do chefe e outra em conversa reservada.",
+      "prompt": "As duas descrições da aprendiz divergem. Qual comparação ajudaria a estudar o efeito da presença do chefe?",
+      "method": "Identifique a audiência e o custo social da resposta.",
+      "steps": [
+        "Faça a mesma pergunta em formatos reservados e públicos, preservando a confidencialidade e evitando expor trabalhadores.",
+        "Se o padrão de respostas mudar de modo sistemático com a audiência, ganha força a hipótese de gestão da impressão."
+      ],
+      "answer": "Mantenha pergunta e grupo comparáveis e varie a situação da entrevista. A divergência isolada não prova mentira.",
+      "board": "UEM",
+      "year": 2017,
+      "number": 16
+    },
+    "sociologia-166baab67c4e73ff": {
+      "sourceKey": "famema-2013-etapa-unica-puc-sp-unificado-de-verao-prova-objetiva-objetiva--38",
+      "focus": "Índice de dissimilaridade e distribuição residencial",
+      "support": "Uma adaptação do estudo de segregação urbana usa dois bairros. No Norte vivem 90 pessoas do grupo A e 30 do B. No Sul vivem 10 de A e 70 de B. O índice D é metade da soma, pelos bairros, das diferenças absolutas entre as proporções municipais de A e de B ali residentes.",
+      "prompt": "Qual é o valor de D para a distribuição observada?",
+      "method": "Compare frações de cada grupo dentro de seus respectivos totais municipais.",
+      "steps": [
+        "No Norte, as frações municipais são 0,9 e 0,3; no Sul, 0,1 e 0,7.",
+        "Some as diferenças absolutas, 0,6 e 0,6, e divida por dois."
+      ],
+      "answer": "D = 0,60.",
+      "board": "FAMEMA",
+      "year": 2013,
+      "number": 38
+    },
+    "sociologia-177863a66aa7d700": {
+      "sourceKey": "unesp-2014-2-fase-vestibular-regular-conhecimentos-especificos-dia-1-discursiva--11",
+      "focus": "Compare o objetivo anunciado com o que fez a nota diminuir.",
+      "support": "Uma turma debate o respeito a formas de falar. Na correção de uma apresentação oral de História, uma estudante explica corretamente os acontecimentos, mas perde pontos unicamente por usar uma variedade regional. Pronúncia não fazia parte do objetivo anunciado.",
+      "prompt": "O que a prova acaba premiando além do conteúdo de História?",
+      "method": "Compare o objetivo anunciado com o que fez a nota diminuir.",
+      "steps": [
+        "A estudante demonstrou conhecer os acontecimentos.",
+        "Ao descontar a pronúncia, a avaliação favorece familiaridade com uma variedade linguística prestigiada."
+      ],
+      "answer": "Ela passa a premiar um repertório linguístico valorizado socialmente.",
+      "board": "Unesp",
+      "year": 2014,
+      "number": 11
+    },
+    "sociologia-19243c146d20f957": {
+      "sourceKey": "unesp-2026-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--60",
+      "focus": "Auditar decisões digitais sem confundir acerto global e equidade",
+      "support": "Um classificador de imagens produz 10 falsos alertas em 1.000 pessoas do grupo A e 10 em 100 pessoas do grupo B, todas sem a condição procurada. O caso adapta o tema do racismo algorítmico.",
+      "prompt": "Se funcionários passarem a rever apenas casos sinalizados pelo sistema, que viés surgirá na avaliação futura?",
+      "method": "Reconstrua os denominadores e a origem dos registros utilizados.",
+      "steps": [
+        "Os casos sinalizados receberão verificação, e muitos casos não sinalizados ficarão sem uma conclusão independente.",
+        "Usar esses retornos como única base de aprendizagem reforça a seleção efetuada pelo próprio sistema."
+      ],
+      "answer": "Inclua revisão amostral de casos não sinalizados e uma referência independente; de outro modo, os erros omitidos permanecem invisíveis.",
+      "board": "Unesp",
+      "year": 2026,
+      "number": 60
+    },
+    "sociologia-1a4082970456b8d8": {
+      "sourceKey": "prova-unicamp-2025-1a-fase-caderno-q-z--33",
+      "focus": "Investigar participação e definição da pauta",
+      "support": "Numa assembleia inspirada nos debates da Constituinte, qualquer morador pode discursar por dois minutos, mas só três representantes podem colocar uma proposta em votação.",
+      "prompt": "Um relatório informa que todos puderam falar. Isso demonstra que os grupos teve­ram igual influência sobre o resultado?",
+      "method": "Compare o direito de estar presente com o poder de incluir uma proposta.",
+      "steps": [
+        "A fala permite apresentar demandas, enquanto a inclusão na pauta é um poder anterior à contagem dos votos.",
+        "Verifique quais demandas viraram propostas e se grupos distintos precisaram passar pelos mesmos filtros."
+      ],
+      "answer": "A influência exige investigar quem define a agenda e quais demandas chegaram a ser deliberadas.",
+      "board": "Unicamp",
+      "year": 2025,
+      "number": 33
+    },
+    "sociologia-1c801f31ec7d334d": {
+      "sourceKey": "unesp-2025-1-fase-meio-de-ano-conhecimentos-gerais-objetiva--59",
+      "focus": "Observe que compromissos ocupam o tempo restante.",
+      "support": "Dois adultos cumprem oito horas de trabalho pago por dia. Um realiza ainda quatro horas de cuidado doméstico e o outro realiza uma. Esse cuidado não recebe salário.",
+      "prompt": "Uma reunião obrigatória após a jornada paga impõe exatamente a mesma dificuldade aos dois adultos?",
+      "method": "Observe que compromissos ocupam o tempo restante.",
+      "steps": [
+        "O horário da regra é igual para ambos.",
+        "A pessoa com quatro horas de cuidados dispõe de menos tempo livre e pode ter maior dificuldade para participar."
+      ],
+      "answer": "A mesma exigência pode pesar mais sobre quem assume mais cuidados.",
+      "board": "Unesp",
+      "year": 2025,
+      "number": 59
+    },
+    "sociologia-1f1236fd555ac42e": {
+      "sourceKey": "unesp-2026-2-fase-meio-de-ano-conhecimentos-especificos-dia-1-discursiva--3",
+      "focus": "Observe o que a contagem de dinheiro consegue captar.",
+      "support": "Um texto brasileiro do início do século XX atribuía aos homens obter renda e às mulheres cuidar da casa. Ele apresentava essa divisão como modelo de família. Uma estudante decide comparar o modelo com o cotidiano de famílias da época.\n\nImagine uma casa em que uma pessoa recebe o salário que sustenta a família e a outra realiza todo o cuidado doméstico.",
+      "prompt": "Que trabalho ficaria invisível se o pesquisador registrasse apenas os rendimentos dessa casa?",
+      "method": "Observe o que a contagem de dinheiro consegue captar.",
+      "steps": [
+        "Rendimentos registram trabalho remunerado.",
+        "Limpar, preparar refeições e cuidar de outras pessoas consomem tempo mesmo quando não há salário."
+      ],
+      "answer": "Desapareceria o trabalho doméstico e de cuidado não remunerado.",
+      "board": "Unesp",
+      "year": 2026,
+      "number": 3
+    },
+    "sociologia-26d43dc1dfcad66d": {
+      "sourceKey": "uem-2020-verao-prova-2-sociologia--37",
+      "focus": "Examinar a burocracia pelas decisões concretas",
+      "support": "Em um posto público, todas as solicitações recebem protocolo. A chefia pode mudar sua ordem sem registrar a justificativa. Duas solicitações idênticas recebem prazos muito diferentes.",
+      "prompt": "A existência do protocolo basta para concluir que o tratamento foi impessoal?",
+      "method": "Distinga cargo, regra escrita e margem de decisão.",
+      "steps": [
+        "O número documenta a entrada, mas não revela o critério que determinou o prazo.",
+        "Conhecer o histórico das mudanças e suas justificativas permite distinguir urgências previstas de interferências pessoais."
+      ],
+      "answer": "Não. Compare o percurso das solicitações e as exceções adotadas, além das regras formais.",
+      "board": "UEM",
+      "year": 2020,
+      "number": 37
+    },
+    "sociologia-29ddd7860bac92c3": {
+      "sourceKey": "unesp-2023-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--85",
+      "focus": "Mude o denominador conforme o grupo a que a pergunta se refere.",
+      "support": "Numa pesquisa hipotética com 200 empregados, 80 pediram aumento. Entre os que pediram, 20 receberam. A pesquisadora compara os resultados com outra empresa.",
+      "prompt": "Entre os empregados que pediram aumento, qual porcentagem o recebeu?\n\nEntre todos os empregados da empresa, qual porcentagem o recebeu?",
+      "method": "Mude o denominador conforme o grupo a que a pergunta se refere.",
+      "steps": [
+        "Entre quem pediu, 20 em 80 correspondem a 25%.",
+        "Entre todos os empregados, 20 em 200 correspondem a 10%."
+      ],
+      "answer": "As taxas são 25% e 10%, respectivamente.",
+      "board": "Unesp",
+      "year": 2023,
+      "number": 85
+    },
+    "sociologia-2a96be140d594e64": {
+      "sourceKey": "unesp-2027-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--56",
+      "focus": "Laços sociais e circulação de uma mobilização",
+      "support": "Uma associação divulga uma reunião contra discriminação. Um único contato entre a associação e um coletivo de estudantes leva o aviso a pessoas que ainda não seguiam a página.",
+      "prompt": "Uma pesquisa mede apoio à reunião contando apenas compartilhamentos. Que conclusão precisa ser limitada?",
+      "method": "Identifique o caminho pelo qual informação ou apoio alcança outro grupo.",
+      "steps": [
+        "A rede registra uma ação visível. Quem concorda mas não compartilha desaparece da medida; um perfil pode compartilhar várias vezes.",
+        "Também é possível compartilhar para criticar a proposta. A circulação não revela automaticamente o sentido da adesão."
+      ],
+      "answer": "O número mede atividade registrada. Investigue alcance, motivo e participação por meios complementares.",
+      "board": "Unesp",
+      "year": 2027,
+      "number": 56
+    },
+    "sociologia-2cb1e044c79ad545": {
+      "sourceKey": "prova-unicamp-2025-1a-fase-caderno-q-z--33",
+      "focus": "Investigar participação e definição da pauta",
+      "support": "Numa assembleia inspirada nos debates da Constituinte, qualquer morador pode discursar por dois minutos, mas só três representantes podem colocar uma proposta em votação.",
+      "prompt": "Uma associação vence uma votação após mudar a formulação de “falta de cuidado” para “ausência de vagas em creches”. O que o novo enunciado acrescenta?",
+      "method": "Compare o direito de estar presente com o poder de incluir uma proposta.",
+      "steps": [
+        "O primeiro nome sugere falha individual. O segundo identifica um serviço mensurável e um agente que pode ampliá-lo.",
+        "A nova formulação permite reunir pessoas com experiências semelhantes em torno de uma reivindicação pública."
+      ],
+      "answer": "Muda o enquadramento do problema e torna mais clara a proposta de ação coletiva.",
+      "board": "Unicamp",
+      "year": 2025,
+      "number": 33
+    },
+    "sociologia-3317af62d39517b7": {
+      "sourceKey": "prova-unicamp-2026-1a-fase-caderno-q-x--22",
+      "focus": "Posição social e comparação de trajetórias",
+      "support": "Um levantamento registra ocupação de pais e filhos. No mesmo período, a cidade abriu muitos cargos técnicos e fechou parte das vagas agrícolas.",
+      "prompt": "Mais filhos em ocupações técnicas prova que as chances relativas entre classes de origem se igualaram?",
+      "method": "Separe o registro do cargo ocupado das condições de alcançá-lo.",
+      "steps": [
+        "A oferta de posições mudou para o conjunto da população.",
+        "Compare as probabilidades condicionais de chegar aos cargos para filhos de cada classe de origem, além do total de mudanças."
+      ],
+      "answer": "A mobilidade observada pode resultar da transformação da estrutura ocupacional mesmo com desigualdade persistente.",
+      "board": "Unicamp",
+      "year": 2026,
+      "number": 22
+    },
+    "sociologia-34e887bf955f6dce": {
+      "sourceKey": "uel-2025-segunda-fase-sociologia--2",
+      "focus": "Divisão do trabalho e interdependência",
+      "support": "Numa cooperativa, uma trabalhadora prepara a matéria-prima, outra regula a máquina e outra verifica as dimensões das peças. Cada uma depende da anterior para concluir seu turno.",
+      "prompt": "Se a produtividade não aumentar, fica refutada a hipótese de solidariedade orgânica?",
+      "method": "Compare o vínculo produzido pela especialização com seu resultado econômico.",
+      "steps": [
+        "O conceito durkheimiano se refere à coesão produzida pela interdependência entre funções diferentes.",
+        "A quantidade de peças é outro indicador. A especialização pode aumentar a dependência mútua sem elevar a produção total."
+      ],
+      "answer": "Não. Para testar a hipótese, examine como as tarefas complementares vinculam os integrantes.",
+      "board": "UEL",
+      "year": 2025,
+      "number": 2
+    },
+    "sociologia-360d0b727b6adea7": {
+      "sourceKey": "uem-2017-inverno-prova-3-sociologia--17",
+      "focus": "Circulação digital e vínculos territoriais",
+      "support": "Uma pesquisa sobre circulação de notícias alcança muitos moradores de dois bairros. Num terceiro, o acesso à rede é irregular e os convites circulam principalmente de boca em boca.",
+      "prompt": "Uma mensagem chega primeiro ao bairro menos conectado por meio de uma líder que trabalha no centro. Que hipótese isso sugere?",
+      "method": "Compare conexões em rede com condições locais de acesso.",
+      "steps": [
+        "O trajeto diário liga círculos que a contagem de seguidores trata como separados.",
+        "Para testar a hipótese, reconstitua o caminho do aviso e a ordem das chegadas em mais de um evento."
+      ],
+      "answer": "Uma ligação territorial e profissional pode funcionar como ponte entre redes.",
+      "board": "UEM",
+      "year": 2017,
+      "number": 17
+    },
+    "sociologia-39c71c474b816901": {
+      "sourceKey": "uem-2022-verao-especifica-sociologia--50",
+      "focus": "Sentido da ação e situação de interação",
+      "support": "Na saída de um trem, três pessoas param diante da porta. Uma espera um amigo, outra atende a uma instrução e a terceira apenas amarra o cadarço.",
+      "prompt": "A fotografia das três pessoas permite classificar todas as condutas como a mesma ação social em Weber?",
+      "method": "Distinga a conduta visível da expectativa dirigida aos outros.",
+      "steps": [
+        "As posições corporais coincidem, mas orientar a conduta pela expectativa sobre outra pessoa não é o mesmo que resolver um problema físico do sapato.",
+        "A interpretação do sentido precisa de contexto, depoimentos ou outras observações."
+      ],
+      "answer": "A fotografia não basta. Verifique a orientação da ação para o comportamento alheio.",
+      "board": "UEM",
+      "year": 2022,
+      "number": 50
+    },
+    "sociologia-3bfb160f652ce42a": {
+      "sourceKey": "uem-2020-verao-prova-2-sociologia--37",
+      "focus": "Examinar a burocracia pelas decisões concretas",
+      "support": "Em um posto público, todas as solicitações recebem protocolo. A chefia pode mudar sua ordem sem registrar a justificativa. Duas solicitações idênticas recebem prazos muito diferentes.",
+      "prompt": "O posto se compromete a encerrar mais processos por semana e passa a registrar pedidos incompletos como resolvidos. Qual indicador contradiz uma melhora real?",
+      "method": "Distinga cargo, regra escrita e margem de decisão.",
+      "steps": [
+        "A quantidade de encerramentos sobe por causa da regra de registro.",
+        "Um aumento de solicitações reabertas ou de pessoas que ainda aguardam o serviço apontaria divergência entre o indicador e o objetivo."
+      ],
+      "answer": "Acompanhe reabertura e entrega efetiva. O total de encerramentos sozinho deixou de medir atendimento.",
+      "board": "UEM",
+      "year": 2020,
+      "number": 37
+    },
+    "sociologia-425c14dc14f91134": {
+      "sourceKey": "famema-2013-etapa-unica-puc-sp-unificado-de-verao-prova-objetiva-objetiva--38",
+      "focus": "Medir a distribuição residencial",
+      "support": "Em um exemplo didático de segregação urbana, os bairros Norte e Sul abrigam, respectivamente, 80 e 20 moradores do grupo A e 20 e 80 do grupo B. Ambos os grupos têm 100 moradores. O índice D é metade da soma das diferenças absolutas entre as participações dos bairros nos dois grupos.",
+      "prompt": "Calcule D e diga por que ele não é a porcentagem de pessoas pobres da cidade.",
+      "method": "Converta cada bairro em proporção do total de cada grupo e compare as proporções.",
+      "steps": [
+        "No Norte, a diferença entre as participações é 0,80 − 0,20 = 0,60. No Sul, o valor absoluto da diferença também é 0,60.",
+        "A metade da soma é 0,60. O índice compara distribuições espaciais; a tabela não informa renda."
+      ],
+      "answer": "D = 0,60. O número mede dissimilaridade entre distribuições, sem estabelecer a composição econômica da população.",
+      "board": "FAMEMA",
+      "year": 2013,
+      "number": 38
+    },
+    "sociologia-45c8bd58410b6ed0": {
+      "sourceKey": "unesp-2026-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--60",
+      "focus": "Taxas condicionais e comparação de decisões",
+      "support": "Uma adaptação da questão sobre classificação automatizada considera promoções decididas por um sistema. Na função inicial, A teve 18 promoções em 90 candidaturas e B teve 1 em 10. Na função sênior, A teve 8 em 10 e B teve 63 em 90. Os grupos possuem cem candidaturas cada.",
+      "prompt": "Por que o resultado agregado favorece B apesar das duas comparações por função?",
+      "method": "Calcule a taxa em cada estrato antes de comparar o agregado.",
+      "steps": [
+        "O total de A é 26 em 100; o de B, 64 em 100.",
+        "B concentra candidaturas na função que tem maior taxa para ambos."
+      ],
+      "answer": "Os grupos têm composição diferente por função, o que inverte a comparação agregada.",
+      "board": "Unesp",
+      "year": 2026,
+      "number": 60
+    },
+    "sociologia-4a9162fb89fdc450": {
+      "sourceKey": "unesp-2014-1-fase-vestibular-regular-conhecimentos-gerais-versao-1-objetiva--57",
+      "focus": "Considere os recursos, a história e os significados locais.",
+      "support": "Um observador compara modos diferentes de preparar comida em dois povos. Sem ouvir as comunidades, classifica um modo como sinal de «menor capacidade» porque se afasta do costume de sua família.",
+      "prompt": "Que pergunta permitiria investigar a prática no contexto em que ocorre?",
+      "method": "Considere os recursos, a história e os significados locais.",
+      "steps": [
+        "Os ingredientes disponíveis e os modos de compartilhar comida podem variar.",
+        "Ouvir os participantes ajuda a entender as escolhas sem impor previamente uma hierarquia."
+      ],
+      "answer": "Que recursos e significados locais orientam esse preparo?",
+      "board": "Unesp",
+      "year": 2014,
+      "number": 57
+    },
+    "sociologia-4b75e6945dd89e6e": {
+      "sourceKey": "uem-2017-inverno-prova-3-sociologia--16",
+      "focus": "Sanções informais e apresentação de si",
+      "support": "Uma aprendiz conta que todos usam calçados iguais na oficina. A regra não aparece nos documentos; quem usa outro modelo é alvo de brincadeiras. Ela relata a situação uma vez diante do chefe e outra em conversa reservada.",
+      "prompt": "O fato da regra não aparecer no manual basta para concluir que cada pessoa escolhe livremente?",
+      "method": "Identifique a audiência e o custo social da resposta.",
+      "steps": [
+        "As brincadeiras funcionam como sanção informal. Antecipá-las pode orientar a escolha antes de qualquer punição formal.",
+        "O depoimento permite levantar essa hipótese, que pode ser comparada às observações de outros turnos."
+      ],
+      "answer": "Não. A conformidade pode decorrer de expectativas coletivas sustentadas pelos colegas.",
+      "board": "UEM",
+      "year": 2017,
+      "number": 16
+    },
+    "sociologia-4f2b076895666316": {
+      "sourceKey": "unesp-2012-1-fase-meio-de-ano-conhecimentos-gerais-objetiva--53",
+      "focus": "Distinguir acesso à moradia de um indicador espacial",
+      "support": "Um cadastro habitacional registra dois distritos. Oitenta de cem famílias do grupo A e cinquenta de cem do grupo B estão no distrito 1. No distrito 2 estão as famílias restantes. Moradias sem endereço formal não foram visitadas.",
+      "prompt": "A regularização fornece endereço às moradias excluídas e o índice muda. Isso demonstra que famílias foram removidas?",
+      "method": "Compare as unidades de análise, os registros disponíveis e quem fica fora deles.",
+      "steps": [
+        "A mudança pode ter ocorrido pela entrada de registros já existentes no território.",
+        "Cruze a nova lista com observações de residência anteriores, respeitando a privacidade, para separar mudança de cobertura de deslocamento."
+      ],
+      "answer": "Não. Compare o universo observado antes de interpretar uma variação como remoção.",
+      "board": "Unesp",
+      "year": 2012,
+      "number": 53
+    },
+    "sociologia-50afbf9176512d27": {
+      "sourceKey": "uem-2024-inverno-matematica--24",
+      "focus": "Separar desvio observado, rótulo e registro",
+      "support": "Dois bairros relatam frequências semelhantes de uma infração em uma pesquisa anônima. Um recebeu quatro vezes mais horas de fiscalização e acumulou três vezes mais registros oficiais.",
+      "prompt": "Uma infração igual passa a ser chamada de “brincadeira” num bairro e “desordem” no outro. Como testar a hipótese de rotulação?",
+      "method": "Examine como a fiscalização seleciona os casos que viram dados.",
+      "steps": [
+        "Prepare descrições equivalentes da conduta e varie somente as informações socialmente associadas aos envolvidos.",
+        "Compare o rótulo e a decisão aplicados por observadores em condições semelhantes."
+      ],
+      "answer": "Uma diferença sistemática com conduta constante apoiaria a hipótese de que a classificação depende da identidade atribuída.",
+      "board": "UEM",
+      "year": 2024,
+      "number": 24
+    },
+    "sociologia-55c8880e6198eaed": {
+      "sourceKey": "prova-fuvest-2027-1a-fase-caderno-v1--11",
+      "focus": "Comparar jornada formal e tempo de vida",
+      "support": "Em uma discussão sobre a escala 6×1, duas pessoas têm jornada remunerada de 42 horas semanais. Clara dedica outras 24 horas a cuidados em casa. Daniel dedica 8. Considere períodos sem sobreposição.",
+      "prompt": "Qual diferença desaparece quando se compara somente a jornada paga?",
+      "method": "Some horas pagas e obrigações não pagas sem confundi-las.",
+      "steps": [
+        "A jornada total de trabalho é de 66 horas para Clara e 50 para Daniel.",
+        "As horas de cuidado geram uma diferença de 16 horas, embora os contratos pagos sejam iguais."
+      ],
+      "answer": "A jornada paga oculta uma desigualdade de 16 horas de trabalho total por semana.",
+      "board": "Fuvest",
+      "year": 2027,
+      "number": 11
+    },
+    "sociologia-5697f6b9b4a9c8c7": {
+      "sourceKey": "unesp-2014-1-fase-vestibular-regular-conhecimentos-gerais-versao-1-objetiva--56",
+      "focus": "Imagine o empregado tentando cumprir ambas as expectativas.",
+      "support": "Numa fábrica, uma placa exige pontualidade. Um empregado cumpre o horário porque sua comunidade associa disciplina a dever moral. Após uma reorganização, dois supervisores passam a exigir simultaneamente rapidez e longas conferências em cada peça.",
+      "prompt": "Que efeito a contradição entre as novas ordens pode ter sobre a força orientadora das regras?",
+      "method": "Imagine o empregado tentando cumprir ambas as expectativas.",
+      "steps": [
+        "Conferir longamente cada peça dificulta acelerar sem limite.",
+        "Quando as exigências se contradizem de modo persistente, o grupo perde uma referência estável para agir."
+      ],
+      "answer": "As regras podem deixar de orientar claramente a conduta coletiva.",
+      "board": "Unesp",
+      "year": 2014,
+      "number": 56
+    },
+    "sociologia-577d30020241b3ed": {
+      "sourceKey": "unesp-2025-2-fase-meio-de-ano-conhecimentos-especificos-dia-1-discursiva--6",
+      "focus": "Compare o título da moradia com as condições do entorno.",
+      "support": "Um bairro com posse regularizada fica longe das redes de transporte e saneamento. Outro possui serviços próximos, mas parte dos moradores ainda não tem segurança jurídica para permanecer no imóvel.",
+      "prompt": "Que aspecto do direito à moradia continua em questão mesmo no bairro já regularizado?",
+      "method": "Compare o título da moradia com as condições do entorno.",
+      "steps": [
+        "A regularização fortalece a segurança de permanência.",
+        "O bairro ainda carece de serviços necessários à vida cotidiana."
+      ],
+      "answer": "Infraestrutura e acesso a serviços continuam pendentes.",
+      "board": "Unesp",
+      "year": 2025,
+      "number": 6
+    },
+    "sociologia-5b785578c15d8664": {
+      "sourceKey": "uem-2023-inverno-matematica--30",
+      "focus": "Anomia e regulação coletiva",
+      "support": "Uma fábrica troca o critério de promoção três vezes em seis meses. Trabalhadores de setores diferentes já não sabem quais comportamentos serão recompensados.",
+      "prompt": "Que observação favoreceria uma leitura durkheimiana de enfraquecimento da regulação?",
+      "method": "Diferencie ausência de regras, conflito entre normas e recusa individual.",
+      "steps": [
+        "Relatos convergentes em vários setores indicariam uma alteração coletiva das expectativas.",
+        "É preciso verificar se as mudanças ocorreram antes da desorientação. Um único trabalhador insatisfeito não basta."
+      ],
+      "answer": "Busque perda compartilhada de referências após as mudanças e compare com setores de regras estáveis.",
+      "board": "UEM",
+      "year": 2023,
+      "number": 30
+    },
+    "sociologia-61cd2ec93f5c1340": {
+      "sourceKey": "unesp-2026-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--60",
+      "focus": "Taxas condicionais e comparação de decisões",
+      "support": "Uma adaptação da questão sobre classificação automatizada considera promoções decididas por um sistema. Na função inicial, A teve 18 promoções em 90 candidaturas e B teve 1 em 10. Na função sênior, A teve 8 em 10 e B teve 63 em 90. Os grupos possuem cem candidaturas cada.",
+      "prompt": "Equalizar a participação em cada função em 50% para ambos produziria quais taxas padronizadas?",
+      "method": "Calcule a taxa em cada estrato antes de comparar o agregado.",
+      "steps": [
+        "Dê peso igual às duas taxas de A, 20% e 80%.",
+        "Faça o mesmo com as taxas de B, 10% e 70%."
+      ],
+      "answer": "A taxa padronizada é 50% para A e 40% para B.",
+      "board": "Unesp",
+      "year": 2026,
+      "number": 60
+    },
+    "sociologia-696bc723190ecd5b": {
+      "sourceKey": "prova-unicamp-2024-1a-fase-caderno-q-y--49",
+      "focus": "Distinguir mobilização de mero alcance",
+      "support": "Uma campanha antirracista tem vinte mil visualizações, recolhe quatrocentas assinaturas e obtém uma audiência com o conselho municipal. A decisão final continua em aberto.",
+      "prompt": "Se a maioria dos novos participantes chegou por quatro lideranças de bairro, o que ocorreria ao excluir essas ligações do mapa?",
+      "method": "Procure laços organizativos e efeitos sobre decisões públicas.",
+      "steps": [
+        "A análise perderia conexões entre a campanha e redes locais que podem explicar sua difusão.",
+        "Contar somente os perfis mais vistos pode confundir visibilidade central com capacidade de mobilizar em redes distintas."
+      ],
+      "answer": "Inclua os caminhos de recrutamento e compare o papel de pontes locais com o dos perfis de grande alcance.",
+      "board": "Unicamp",
+      "year": 2024,
+      "number": 49
+    },
+    "sociologia-6c0b1151e571a89c": {
+      "sourceKey": "prova-unicamp-2024-2a-fase-2o-dia-humanas-e-artes--7",
+      "focus": "Reconhecer trabalho produtivo pouco visível",
+      "support": "Em um quintal produtivo, a colheita alimenta a família, parte é vendida na feira e outra parte é trocada por sementes. O cadastro atribui toda a produção ao nome de quem assinou a nota de venda.",
+      "prompt": "Que trabalho pode desaparecer do cadastro mesmo quando o peso vendido está correto?",
+      "method": "Defina a unidade de observação e quem tem poder para tomar decisões.",
+      "steps": [
+        "Cultivo, seleção de sementes e preparação para o autoconsumo podem ter sido realizados por outras pessoas, sem emissão de nota.",
+        "Vendas e trabalho são unidades diferentes. Para medir o trabalho, é preciso identificar tarefas, pessoas e tempos."
+      ],
+      "answer": "O cadastro comercial pode ocultar trabalho familiar e de cuidado; complemente-o com registros de uso do tempo e destino da colheita.",
+      "board": "Unicamp",
+      "year": 2024,
+      "number": 7
+    },
+    "sociologia-748d671c1abb387d": {
+      "sourceKey": "unesp-2027-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--56",
+      "focus": "Laços sociais e circulação de uma mobilização",
+      "support": "Uma associação divulga uma reunião contra discriminação. Um único contato entre a associação e um coletivo de estudantes leva o aviso a pessoas que ainda não seguiam a página.",
+      "prompt": "Por que o contato pode ser importante ainda que publique poucas mensagens?",
+      "method": "Identifique o caminho pelo qual informação ou apoio alcança outro grupo.",
+      "steps": [
+        "Muitos contatos de uma mesma rede recebem as mesmas informações.",
+        "Uma ligação entre grupos pouco conectados pode levar uma notícia nova a outra parte da rede."
+      ],
+      "answer": "O valor da ligação depende da posição que ocupa, e não apenas de sua frequência.",
+      "board": "Unesp",
+      "year": 2027,
+      "number": 56
+    },
+    "sociologia-7b58786500b1bc71": {
+      "sourceKey": "prova-fuvest-2027-1a-fase-caderno-v1--11",
+      "focus": "Comparar jornada formal e tempo de vida",
+      "support": "Em uma discussão sobre a escala 6×1, duas pessoas têm jornada remunerada de 42 horas semanais. Clara dedica outras 24 horas a cuidados em casa. Daniel dedica 8. Considere períodos sem sobreposição.",
+      "prompt": "Como um diário de uso do tempo poderia mudar a estimativa se houver cuidado simultâneo ao trabalho pago?",
+      "method": "Some horas pagas e obrigações não pagas sem confundi-las.",
+      "steps": [
+        "Contar integralmente as duas atividades duplicaria a duração cronológica do período simultâneo.",
+        "O diário deve distinguir atividade principal, supervisão simultânea e intensidade do cuidado, conforme a pergunta investigada."
+      ],
+      "answer": "Registre a simultaneidade explicitamente. Some durações sem sobreposição para tempo total e analise a carga simultânea à parte.",
+      "board": "Fuvest",
+      "year": 2027,
+      "number": 11
+    },
+    "sociologia-7b8d302c1042083c": {
+      "sourceKey": "prova-unicamp-2024-1a-fase-caderno-q-y--48",
+      "focus": "Papéis sociais e mudança de audiência",
+      "support": "Em uma associação, recém-chegados aprendem a oferecer o lugar aos mais velhos vendo os colegas. Em casa, alguns dizem que não adotariam essa regra no ônibus.",
+      "prompt": "Que indício diferencia uma expectativa social localizada de uma preferência pessoal invariável?",
+      "method": "Observe a diferença entre reconhecer uma obrigação e decidir individualmente.",
+      "steps": [
+        "A conduta muda conforme o ambiente e é aprendida pela observação dos colegas.",
+        "Comparar situações com a mesma pessoa ajuda a separar a influência do contexto de uma suposta inclinação permanente."
+      ],
+      "answer": "A variação entre associação e ônibus, combinada aos sinais dos colegas, sustenta a hipótese de socialização.",
+      "board": "Unicamp",
+      "year": 2024,
+      "number": 48
+    },
+    "sociologia-81522c8b91ee0715": {
+      "sourceKey": "prova-unicamp-2024-1a-fase-caderno-q-y--49",
+      "focus": "Distinguir mobilização de mero alcance",
+      "support": "Uma campanha antirracista tem vinte mil visualizações, recolhe quatrocentas assinaturas e obtém uma audiência com o conselho municipal. A decisão final continua em aberto.",
+      "prompt": "Quais dados demonstram circulação, quais sugerem adesão e quais demonstrariam mudança institucional?",
+      "method": "Procure laços organizativos e efeitos sobre decisões públicas.",
+      "steps": [
+        "Visualizações indicam exposição potencial; assinaturas registram uma forma de manifestação de apoio.",
+        "A audiência comprova acesso à pauta. Uma alteração em norma, orçamento ou prática administrativa comprovaria outro resultado."
+      ],
+      "answer": "Distinga alcance, adesão e deliberação. Nenhum desses três registros prova, sozinho, a implementação de uma política.",
+      "board": "Unicamp",
+      "year": 2024,
+      "number": 49
+    },
+    "sociologia-8c1efcc689507f48": {
+      "sourceKey": "prova-unicamp-2026-1a-fase-caderno-q-x--22",
+      "focus": "Posição social e comparação de trajetórias",
+      "support": "Um levantamento registra ocupação de pais e filhos. No mesmo período, a cidade abriu muitos cargos técnicos e fechou parte das vagas agrícolas.",
+      "prompt": "Se quase todos os entrevistados foram localizados em uma associação de técnicos, qual estimativa tende a falhar?",
+      "method": "Separe o registro do cargo ocupado das condições de alcançá-lo.",
+      "steps": [
+        "A seleção contém um excesso de pessoas que já chegaram ao resultado investigado.",
+        "Ficam ausentes muitas trajetórias que permaneceram na agricultura ou seguiram outros destinos."
+      ],
+      "answer": "Essa amostra não estima a mobilidade da cidade. É preciso incluir pessoas nos diferentes destinos ocupacionais.",
+      "board": "Unicamp",
+      "year": 2026,
+      "number": 22
+    },
+    "sociologia-926e847acb3009a1": {
+      "sourceKey": "prova-fuvest-2026-1a-fase-caderno-v1--9",
+      "focus": "Acesso ao ensino e socialização",
+      "support": "A partir da crítica de Nísia Floresta à educação desigual, imagine duas escolas com o mesmo regulamento de matrícula. Apenas uma oferece horário compatível com o trabalho doméstico das alunas.",
+      "prompt": "Que informações faltam para saber se o mesmo regulamento produziu acesso semelhante?",
+      "method": "Separe a regra declarada das condições de participação.",
+      "steps": [
+        "O regulamento descreve quem pode solicitar uma vaga. As matrículas e a frequência indicam quem efetivamente consegue participar.",
+        "É necessário considerar os horários e as responsabilidades das famílias para interpretar as diferenças entre escolas."
+      ],
+      "answer": "Compare procura, matrícula e permanência por grupo e horário, além do texto da regra.",
+      "board": "Fuvest",
+      "year": 2026,
+      "number": 9
+    },
+    "sociologia-9500bc44dafba11e": {
+      "sourceKey": "uem-2017-inverno-prova-3-sociologia--17",
+      "focus": "Circulação digital e vínculos territoriais",
+      "support": "Uma pesquisa sobre circulação de notícias alcança muitos moradores de dois bairros. Num terceiro, o acesso à rede é irregular e os convites circulam principalmente de boca em boca.",
+      "prompt": "Se o terceiro bairro aparece pouco nos dados digitais, é possível concluir que ali há poucos vínculos sociais?",
+      "method": "Compare conexões em rede com condições locais de acesso.",
+      "steps": [
+        "O registro depende da infraestrutura e da prática de uso da plataforma.",
+        "Os vínculos presenciais podem permanecer ativos e não deixar as mesmas marcas digitais."
+      ],
+      "answer": "Não. Complemente o registro de plataforma com observação ou entrevistas locais.",
+      "board": "UEM",
+      "year": 2017,
+      "number": 17
+    },
+    "sociologia-951cb3e92b752114": {
+      "sourceKey": "unesp-2026-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--60",
+      "focus": "Auditar decisões digitais sem confundir acerto global e equidade",
+      "support": "Um classificador de imagens produz 10 falsos alertas em 1.000 pessoas do grupo A e 10 em 100 pessoas do grupo B, todas sem a condição procurada. O caso adapta o tema do racismo algorítmico.",
+      "prompt": "A igualdade no número de falsos alertas demonstra igualdade de tratamento?",
+      "method": "Reconstrua os denominadores e a origem dos registros utilizados.",
+      "steps": [
+        "A taxa de falso positivo entre os casos negativos é de 1% no grupo A e 10% no grupo B.",
+        "O total igual oculta denominadores diferentes. É necessário verificar como foram definidos os grupos e a referência de comparação."
+      ],
+      "answer": "Não. No conjunto descrito, a taxa do grupo B é dez vezes a do grupo A.",
+      "board": "Unesp",
+      "year": 2026,
+      "number": 60
+    },
+    "sociologia-9c766f866d08c041": {
+      "sourceKey": "ufpr-2020-primeira-fase-ingles--78",
+      "focus": "Estranhamento e descrição cultural",
+      "support": "Uma observadora registra que jovens de uma comunidade em Samoa raramente respondem de imediato diante de visitantes. Ela interpreta a pausa como falta de conhecimento.",
+      "prompt": "Consultar apenas a liderança mais disponível resolveria o problema de interpretação?",
+      "method": "Compare o sentido local de uma prática com a interpretação trazida pelo observador.",
+      "steps": [
+        "Uma liderança pode explicar uma norma, mas não representa necessariamente diferenças de idade, gênero e situação.",
+        "Ouvir participantes em posições diversas permite identificar controvérsia interna e efeitos da presença da visitante."
+      ],
+      "answer": "A entrevista é uma fonte situada. Amplie o conjunto de interlocutores e compare-o com as práticas observadas.",
+      "board": "UFPR",
+      "year": 2020,
+      "number": 78
+    },
+    "sociologia-9d5ec147f3ae947e": {
+      "sourceKey": "famema-2013-etapa-unica-puc-sp-unificado-de-verao-prova-objetiva-objetiva--38",
+      "focus": "Índice de dissimilaridade e distribuição residencial",
+      "support": "Uma adaptação do estudo de segregação urbana usa dois bairros. No Norte vivem 90 pessoas do grupo A e 30 do B. No Sul vivem 10 de A e 70 de B. O índice D é metade da soma, pelos bairros, das diferenças absolutas entre as proporções municipais de A e de B ali residentes.",
+      "prompt": "Se os dois bairros forem fundidos em uma unidade única para o cálculo, que resultado aparece?",
+      "method": "Compare frações de cada grupo dentro de seus respectivos totais municipais.",
+      "steps": [
+        "Todos os integrantes de A e todos de B passam a estar na mesma unidade.",
+        "A diferença entre 1 e 1 é zero."
+      ],
+      "answer": "D passa a zero nessa escala, embora ninguém tenha mudado de residência.",
+      "board": "FAMEMA",
+      "year": 2013,
+      "number": 38
+    },
+    "sociologia-9f44e5bdebcf057c": {
+      "sourceKey": "uem-2022-verao-especifica-sociologia--42",
+      "focus": "Interpretar segregação sem individualizar o risco",
+      "support": "Dois bairros têm o mesmo número de moradores. Em um, 70% pertencem ao grupo A; no outro, 30%. Os demais pertencem ao grupo B. A comissão pretende usar os números para investigar exclusão social.",
+      "prompt": "Nessas condições, qual D resulta da comparação? Que informação ainda falta para atribuir a diferença à discriminação no mercado de aluguel?",
+      "method": "Compare contagens agregadas com evidências sobre processos de exclusão.",
+      "steps": [
+        "Como os bairros têm o mesmo tamanho, cada grupo totaliza o mesmo número. As distribuições de A e B são 70/30 e 30/70; metade de 0,40 + 0,40 é 0,40.",
+        "O índice localiza uma diferença. Para investigar discriminação, compare respostas de locadores a candidaturas equivalentes e examine o histórico de acesso."
+      ],
+      "answer": "D = 0,40. O valor não escolhe sozinho a causa entre discriminação, preços, história urbana ou outros fatores.",
+      "board": "UEM",
+      "year": 2022,
+      "number": 42
+    },
+    "sociologia-a0fbe09dd1c5645c": {
+      "sourceKey": "prova-santa-casa-2021-1dia-gerais--35",
+      "focus": "Comparar censos sem confundir mudança real e mudança de classificação",
+      "support": "Dois censos de uma cidade usam distritos diferentes. No primeiro, leste e oeste contêm 60% e 40% dos moradores de A e 40% e 60% dos moradores de B. No segundo, aparece um novo distrito central.",
+      "prompt": "Qual o valor inicial de D? Como preparar uma comparação de séries antes de recalculá-lo?",
+      "method": "Faça os cálculos com a mesma geografia e as mesmas definições de grupo.",
+      "steps": [
+        "As diferenças absolutas de 0,20 e 0,20 dão D = 0,20.",
+        "É necessário reconstruir unidades espaciais equivalentes com setores menores ou usar a antiga divisão nos dois anos."
+      ],
+      "answer": "O inicial é 0,20. Compare limites compatíveis e os mesmos critérios de grupo antes de concluir que a segregação aumentou.",
+      "board": "Santa Casa",
+      "year": 2021,
+      "number": 35
+    },
+    "sociologia-a3fcdaf4bef0018d": {
+      "sourceKey": "prova-unicamp-2022-vestibular-indigena-conhecimentos-gerais--39",
+      "focus": "Seleção educacional e acesso desigual",
+      "support": "Num processo de ingresso, Ana e Júlio obtêm a mesma pontuação. Ana cursou todo o ensino médio em tempo integral; Júlio trabalhou durante o dia e estudou à noite. A banca desconhece a trajetória dos dois.",
+      "prompt": "É possível deduzir, pelas duas notas iguais, que o tempo disponível para estudar também foi igual?",
+      "method": "Distinga nota, oportunidade de preparação e critério de seleção.",
+      "steps": [
+        "A nota registra desempenho em uma prova, mas pode resultar de trajetórias e preparações diferentes.",
+        "Horários de estudo e de trabalho precisam ser medidos independentemente para que sejam comparados."
+      ],
+      "answer": "Não. Resultados iguais não tornam iguais as oportunidades anteriores.",
+      "board": "Unicamp",
+      "year": 2022,
+      "number": 39
+    },
+    "sociologia-a442123ca73770e4": {
+      "sourceKey": "prova-unicamp-2022-vestibular-indigena-conhecimentos-gerais--39",
+      "focus": "Seleção educacional e acesso desigual",
+      "support": "Num processo de ingresso, Ana e Júlio obtêm a mesma pontuação. Ana cursou todo o ensino médio em tempo integral; Júlio trabalhou durante o dia e estudou à noite. A banca desconhece a trajetória dos dois.",
+      "prompt": "Uma questão da seleção premia a familiaridade com visitas a museus. Como testar se também mede capital cultural?",
+      "method": "Distinga nota, oportunidade de preparação e critério de seleção.",
+      "steps": [
+        "Compare o desempenho de candidatos com formação escolar semelhante, mas com diferentes oportunidades de familiarização com o repertório exigido.",
+        "Não basta atribuir a diferença a uma suposta aptidão individual se o acesso ao repertório é socialmente distribuído."
+      ],
+      "answer": "Investigue a relação entre repertório adquirido fora da escola e desempenho nesse item, controlando comparações pertinentes.",
+      "board": "Unicamp",
+      "year": 2022,
+      "number": 39
+    },
+    "sociologia-b5c6ea7c0cd28b06": {
+      "sourceKey": "prova-unicamp-2024-1a-fase-caderno-q-y--48",
+      "focus": "Papéis sociais e mudança de audiência",
+      "support": "Em uma associação, recém-chegados aprendem a oferecer o lugar aos mais velhos vendo os colegas. Em casa, alguns dizem que não adotariam essa regra no ônibus.",
+      "prompt": "Uma visitante descreve o costume como prova de que os idosos controlam todas as decisões. O que falta verificar?",
+      "method": "Observe a diferença entre reconhecer uma obrigação e decidir individualmente.",
+      "steps": [
+        "Receber um assento e decidir a pauta da organização são formas diferentes de posição social.",
+        "Observe quem pode propor, votar e fazer cumprir decisões antes de atribuir poder geral aos idosos."
+      ],
+      "answer": "O costume mostra uma forma de deferência. Não mede, sozinho, autoridade política na associação.",
+      "board": "Unicamp",
+      "year": 2024,
+      "number": 48
+    },
+    "sociologia-b80123ee770941b1": {
+      "sourceKey": "uem-2022-verao-especifica-sociologia--44",
+      "focus": "Descentramento e crítica das práticas",
+      "support": "Um pesquisador chama uma modalidade de troca de “presente mal calculado” porque o objeto devolvido não tem o mesmo preço. Os participantes dizem que as trocas renovam alianças entre famílias.",
+      "prompt": "Que diferença há entre comparar preços e interpretar alianças?",
+      "method": "Descreva uma regra com categorias dos participantes antes de avaliá-la.",
+      "steps": [
+        "Preços de mercado permitem uma comparação monetária, mas não demonstram qual obrigação orienta os participantes.",
+        "Se o vínculo entre famílias é central, importa acompanhar reciprocidades que se acumulam em ocasiões diferentes."
+      ],
+      "answer": "Registre a sequência e o sentido das trocas antes de classificá-las como falhas.",
+      "board": "UEM",
+      "year": 2022,
+      "number": 44
+    },
+    "sociologia-baa3ca70574f88c6": {
+      "sourceKey": "prova-unicamp-2024-2a-fase-2o-dia-humanas-e-artes--7",
+      "focus": "Reconhecer trabalho produtivo pouco visível",
+      "support": "Em um quintal produtivo, a colheita alimenta a família, parte é vendida na feira e outra parte é trocada por sementes. O cadastro atribui toda a produção ao nome de quem assinou a nota de venda.",
+      "prompt": "Quatro famílias combinam um rodízio para usar um poço. Que consequência teria excluir das decisões quem efetivamente rega os quintais?",
+      "method": "Defina a unidade de observação e quem tem poder para tomar decisões.",
+      "steps": [
+        "O grupo que define o calendário perderia informação sobre horários, necessidade hídrica e avarias.",
+        "Os usuários continuariam sujeitos às regras, mas teriam menor capacidade de apontar problemas e reconhecer sua legitimidade."
+      ],
+      "answer": "Inclua os usuários na definição do rodízio e atribua responsabilidades de manutenção verificáveis.",
+      "board": "Unicamp",
+      "year": 2024,
+      "number": 7
+    },
+    "sociologia-bc940c6c5c35c0c1": {
+      "sourceKey": "prova-unicamp-2024-1a-fase-caderno-q-y--50",
+      "focus": "Interseções entre desigualdades",
+      "support": "Em uma pesquisa inspirada em Collins e Bilge, duas equipes querem estudar reconhecimento profissional de mulheres negras. Uma decide entrevistar apenas ocupantes de cargos de direção.",
+      "prompt": "Que dimensão do problema fica invisível ao entrevistar somente dirigentes?",
+      "method": "Compare combinações de posição social sem transformar uma média em destino individual.",
+      "steps": [
+        "A amostra ajuda a conhecer experiências de quem chegou à direção.",
+        "Ela não explica as barreiras das candidatas que não foram promovidas ou que sequer puderam concorrer."
+      ],
+      "answer": "Inclua diferentes etapas da trajetória e compare condições de entrada, promoção e permanência.",
+      "board": "Unicamp",
+      "year": 2024,
+      "number": 50
+    },
+    "sociologia-bca50699d0c15251": {
+      "sourceKey": "prova-unicamp-2026-1a-fase-caderno-q-x--18",
+      "focus": "Coordenar o uso de um recurso compartilhado",
+      "support": "A partir do problema do uso compartilhado das águas do Indo, imagine duas associações agrícolas que utilizam um mesmo canal. A jusante chega menos água, mesmo em semanas sem alteração do calendário autorizado.",
+      "prompt": "Se um só grupo configurar os medidores e selecionar as queixas que serão ouvidas, por que a economia de água pode não bastar para legitimar o acordo?",
+      "method": "Acompanhe as dependências entre usuários situados a montante e a jusante.",
+      "steps": [
+        "A melhora de vazão é um resultado físico. A capacidade de fiscalizar e de influir sobre decisões é distribuída entre pessoas.",
+        "Excluir usuários de regras e recursos de contestação gera assimetria independentemente da vazão média."
+      ],
+      "answer": "Adote verificação compartilhada, critérios públicos e um procedimento para conflitos.",
+      "board": "Unicamp",
+      "year": 2026,
+      "number": 18
+    },
+    "sociologia-c8429ffd68b94cbe": {
+      "sourceKey": "unesp-2025-2-fase-meio-de-ano-conhecimentos-especificos-dia-1-discursiva--6",
+      "focus": "Localize as dimensões distintas da moradia.",
+      "support": "Um bairro com posse regularizada fica longe das redes de transporte e saneamento. Outro possui serviços próximos, mas parte dos moradores ainda não tem segurança jurídica para permanecer no imóvel.",
+      "prompt": "Por que um único indicador, como a distância até o ônibus, seria insuficiente para classificar os dois bairros?",
+      "method": "Localize as dimensões distintas da moradia.",
+      "steps": [
+        "Distância até o transporte informa acessibilidade.",
+        "Ela não mostra a segurança da posse, que também diferencia os bairros."
+      ],
+      "answer": "É preciso acompanhar acessibilidade, infraestrutura e situação da posse.",
+      "board": "Unesp",
+      "year": 2025,
+      "number": 6
+    },
+    "sociologia-cdbb71187a5ad3fa": {
+      "sourceKey": "prova-unicamp-2024-1a-fase-caderno-q-y--50",
+      "focus": "Interseções entre desigualdades",
+      "support": "Em uma pesquisa inspirada em Collins e Bilge, duas equipes querem estudar reconhecimento profissional de mulheres negras. Uma decide entrevistar apenas ocupantes de cargos de direção.",
+      "prompt": "Uma entrevistada evita relatar discriminação quando sua chefia acompanha a conversa. Qual melhoria no desenho ajuda a interpretar a resposta?",
+      "method": "Compare combinações de posição social sem transformar uma média em destino individual.",
+      "steps": [
+        "A relação hierárquica pode tornar custoso criticar o ambiente de trabalho.",
+        "Uma situação reservada, consentida e com proteção da identidade reduz a pressão, embora não garanta franqueza absoluta."
+      ],
+      "answer": "Mude as condições de escuta e compare padrões. O silêncio diante da chefia não demonstra ausência de discriminação.",
+      "board": "Unicamp",
+      "year": 2024,
+      "number": 50
+    },
+    "sociologia-cfd5de9941d073c0": {
+      "sourceKey": "prova-fuvest-2026-1a-fase-caderno-v1--9",
+      "focus": "Acesso ao ensino e socialização",
+      "support": "A partir da crítica de Nísia Floresta à educação desigual, imagine duas escolas com o mesmo regulamento de matrícula. Apenas uma oferece horário compatível com o trabalho doméstico das alunas.",
+      "prompt": "Ao entrevistar somente quem concluiu o curso, que parte da experiência escolar tende a desaparecer?",
+      "method": "Separe a regra declarada das condições de participação.",
+      "steps": [
+        "As concluintes venceram obstáculos de entrada e permanência.",
+        "Pessoas impedidas de se matricular ou levadas a desistir podem ter experiências diferentes e não aparecem na amostra."
+      ],
+      "answer": "Inclua desistentes e potenciais candidatas. Os depoimentos das concluintes não representam automaticamente todas as alunas.",
+      "board": "Fuvest",
+      "year": 2026,
+      "number": 9
+    },
+    "sociologia-d4170852ad775f44": {
+      "sourceKey": "famema-2013-etapa-unica-puc-sp-unificado-de-verao-prova-objetiva-objetiva--38",
+      "focus": "Medir a distribuição residencial",
+      "support": "Em um exemplo didático de segregação urbana, os bairros Norte e Sul abrigam, respectivamente, 80 e 20 moradores do grupo A e 20 e 80 do grupo B. Ambos os grupos têm 100 moradores. O índice D é metade da soma das diferenças absolutas entre as participações dos bairros nos dois grupos.",
+      "prompt": "Uma prefeitura reúne Norte e Sul num único setor e recalcula D. O que ocorreu com os moradores e com a medida?",
+      "method": "Converta cada bairro em proporção do total de cada grupo e compare as proporções.",
+      "steps": [
+        "No setor único, cada grupo tem 100% de seus moradores. A diferença entre as participações é zero.",
+        "Ninguém se mudou; o agrupamento eliminou a possibilidade de observar diferenças internas."
+      ],
+      "answer": "D cai para zero pela nova unidade espacial. A alteração do índice não demonstra integração residencial efetiva.",
+      "board": "FAMEMA",
+      "year": 2013,
+      "number": 38
+    },
+    "sociologia-d913c410f59dca62": {
+      "sourceKey": "ufpr-2022-fase-unica-ingles--58",
+      "focus": "Identificar trabalho de cuidado invisível na jornada",
+      "support": "Uma trabalhadora doméstica recebe por oito horas diárias. Em um dia registra ainda três horas de deslocamento e duas de cuidado não remunerado dentro de casa, sem sobreposição.",
+      "prompt": "Que totais devem aparecer se a pergunta for sobre trabalho e, separadamente, sobre tempo comprometido?",
+      "method": "Reconstrua deslocamentos, espera e tarefas antes de comparar contratos.",
+      "steps": [
+        "Somam-se oito horas pagas e duas de cuidado para dez horas de trabalho.",
+        "Ao acrescentar três horas de deslocamento, obtêm-se treze horas comprometidas. Viagem e cuidado têm naturezas diferentes."
+      ],
+      "answer": "Relate dez horas de trabalho e treze horas comprometidas; não apresente a viagem como tempo pago.",
+      "board": "UFPR",
+      "year": 2022,
+      "number": 58
+    },
+    "sociologia-dc59d921faf99e68": {
+      "sourceKey": "uem-2022-verao-especifica-sociologia--50",
+      "focus": "Sentido da ação e situação de interação",
+      "support": "Na saída de um trem, três pessoas param diante da porta. Uma espera um amigo, outra atende a uma instrução e a terceira apenas amarra o cadarço.",
+      "prompt": "Se as três disserem depois “foi por educação”, por que observar também outras viagens?",
+      "method": "Distinga a conduta visível da expectativa dirigida aos outros.",
+      "steps": [
+        "Uma resposta retrospectiva pode corresponder a uma convenção do que se costuma dizer.",
+        "Comparar ocasiões, instruções e reações permite examinar se a mesma explicação se aplica regularmente."
+      ],
+      "answer": "Use o relato como evidência de sentido, confrontando-o com as circunstâncias observáveis.",
+      "board": "UEM",
+      "year": 2022,
+      "number": 50
+    },
+    "sociologia-dd7e45999d7e77b9": {
+      "sourceKey": "ufpr-2022-fase-unica-ingles--58",
+      "focus": "Identificar trabalho de cuidado invisível na jornada",
+      "support": "Uma trabalhadora doméstica recebe por oito horas diárias. Em um dia registra ainda três horas de deslocamento e duas de cuidado não remunerado dentro de casa, sem sobreposição.",
+      "prompt": "Uma pesquisa telefônica só liga no início da noite. Quem pode faltar e como verificar isso?",
+      "method": "Reconstrua deslocamentos, espera e tarefas antes de comparar contratos.",
+      "steps": [
+        "Quem está no trajeto de volta ou cuidando de familiares pode estar menos disponível.",
+        "Registre as tentativas sem resposta e varie horários e meios de contato para comparar a composição das amostras."
+      ],
+      "answer": "A disponibilidade para atender pode estar relacionada à jornada estudada e enviesar o total estimado.",
+      "board": "UFPR",
+      "year": 2022,
+      "number": 58
+    },
+    "sociologia-e273811b7d2623ee": {
+      "sourceKey": "uem-2022-verao-especifica-sociologia--42",
+      "focus": "Interpretar segregação sem individualizar o risco",
+      "support": "Dois bairros têm o mesmo número de moradores. Em um, 70% pertencem ao grupo A; no outro, 30%. Os demais pertencem ao grupo B. A comissão pretende usar os números para investigar exclusão social.",
+      "prompt": "Uma triagem passa a usar o bairro como substituto do pertencimento ao grupo. Que erro pode produzir, mesmo com associação estatística?",
+      "method": "Compare contagens agregadas com evidências sobre processos de exclusão.",
+      "steps": [
+        "Há integrantes de ambos os grupos nos dois bairros. Um atributo da área não determina individualmente quem ali mora.",
+        "Também é preciso avaliar se usar o bairro replica desigualdades históricas em uma decisão de acesso."
+      ],
+      "answer": "A regra pode classificar erroneamente pessoas dos dois grupos e reproduzir discriminação territorial.",
+      "board": "UEM",
+      "year": 2022,
+      "number": 42
+    },
+    "sociologia-e739ab4e5a6dd0ef": {
+      "sourceKey": "unesp-2025-2-fase-meio-de-ano-conhecimentos-especificos-dia-1-discursiva--6",
+      "focus": "Separar distribuição e exposição cotidiana",
+      "support": "Em três bairros, o grupo A distribui 50 de seus habitantes como 25, 15 e 10. O grupo B distribui 200 como 100, 60 e 40. A questão de origem discute a segregação socioespacial.",
+      "prompt": "Os totais tão diferentes obrigam o índice de dissimilaridade a ser alto? Calcule as participações.",
+      "method": "Teste o que muda ao variar o total de moradores sem mudar sua distribuição relativa.",
+      "steps": [
+        "Para A, as participações são 50%, 30% e 20%. Para B, as participações também são 50%, 30% e 20%.",
+        "Somar as diferenças absolutas e dividir por dois dá zero, independentemente de B ser quatro vezes maior."
+      ],
+      "answer": "D = 0: as distribuições relativas coincidem. Contagens desiguais por bairro não bastam para demonstrar segregação.",
+      "board": "Unesp",
+      "year": 2025,
+      "number": 6
+    },
+    "sociologia-eec82f9fba42fe30": {
+      "sourceKey": "prova-unicamp-2026-1a-fase-caderno-q-x--18",
+      "focus": "Coordenar o uso de um recurso compartilhado",
+      "support": "A partir do problema do uso compartilhado das águas do Indo, imagine duas associações agrícolas que utilizam um mesmo canal. A jusante chega menos água, mesmo em semanas sem alteração do calendário autorizado.",
+      "prompt": "Que registros separam captação excedente de perda no trajeto antes de aplicar sanção?",
+      "method": "Acompanhe as dependências entre usuários situados a montante e a jusante.",
+      "steps": [
+        "O volume no ponto final mostra a redução, mas não localiza sua causa.",
+        "Medir vazões em trechos sucessivos, confrontar as retiradas registradas e verificar vazamentos permite distinguir as hipóteses."
+      ],
+      "answer": "Monitore captações e trajetos de modo comparável e ofereça aos dois grupos acesso aos dados e contestação.",
+      "board": "Unicamp",
+      "year": 2026,
+      "number": 18
+    },
+    "sociologia-f0f59fd64d102cb1": {
+      "sourceKey": "prova-santa-casa-2021-1dia-gerais--35",
+      "focus": "Comparar censos sem confundir mudança real e mudança de classificação",
+      "support": "Dois censos de uma cidade usam distritos diferentes. No primeiro, leste e oeste contêm 60% e 40% dos moradores de A e 40% e 60% dos moradores de B. No segundo, aparece um novo distrito central.",
+      "prompt": "Um relatório divulga somente os índices finais, sem mapas nem tabelas por distrito. Duas cidades com o mesmo D têm necessariamente o mesmo padrão espacial?",
+      "method": "Faça os cálculos com a mesma geografia e as mesmas definições de grupo.",
+      "steps": [
+        "A soma em valores absolutos não conserva a posição geográfica das diferenças.",
+        "Bairros semelhantes podem estar contíguos em uma cidade e separados na outra, mesmo mantendo os mesmos totais."
+      ],
+      "answer": "Não. O mapa e as distribuições locais são necessários para avaliar concentração contígua, distância e acesso a serviços.",
+      "board": "Santa Casa",
+      "year": 2021,
+      "number": 35
+    },
+    "sociologia-f19911d24dfc5801": {
+      "sourceKey": "prova-unicamp-2022-vestibular-indigena-conhecimentos-gerais--50",
+      "focus": "Controle da jornada por plataformas",
+      "support": "Em um exemplo inspirado no trabalho por aplicativo, uma motorista fica conectada por dez horas e transporta passageiros em seis. Recebe R$ 180 e gasta R$ 60 com combustível e desgaste do carro.",
+      "prompt": "A motorista pode escolher quando se conectar, mas perde prioridade se rejeitar chamadas. Que conclusão sobre autonomia precisa ser revista?",
+      "method": "Compare o tempo disponível para serviço com o tempo efetivamente remunerado.",
+      "steps": [
+        "Escolher o início da jornada não significa definir a distribuição das corridas ou o preço.",
+        "Uma regra de prioridade influencia escolhas mesmo sem um supervisor no automóvel."
+      ],
+      "answer": "Há margem de escolha combinada com controle por regras da plataforma. Investigue como recusas afetam acesso ao trabalho.",
+      "board": "Unicamp",
+      "year": 2022,
+      "number": 50
+    },
+    "sociologia-f1e740672f4a9545": {
+      "sourceKey": "unesp-2012-1-fase-meio-de-ano-conhecimentos-gerais-objetiva--53",
+      "focus": "Distinguir acesso à moradia de um indicador espacial",
+      "support": "Um cadastro habitacional registra dois distritos. Oitenta de cem famílias do grupo A e cinquenta de cem do grupo B estão no distrito 1. No distrito 2 estão as famílias restantes. Moradias sem endereço formal não foram visitadas.",
+      "prompt": "Qual é o índice D nas famílias cadastradas e por que o valor não deve ser atribuído automaticamente à cidade inteira?",
+      "method": "Compare as unidades de análise, os registros disponíveis e quem fica fora deles.",
+      "steps": [
+        "As diferenças entre as proporções são 0,30 e 0,30. A metade da soma dá 0,30.",
+        "A cobertura parcial pode excluir desigualmente os grupos e os distritos. Não se conhece a distribuição das famílias ausentes."
+      ],
+      "answer": "D = 0,30 entre as cadastradas. É preciso buscar as famílias não observadas para estimar o índice da cidade.",
+      "board": "Unesp",
+      "year": 2012,
+      "number": 53
+    },
+    "sociologia-f6ed191304752970": {
+      "sourceKey": "unesp-2025-2-fase-meio-de-ano-conhecimentos-especificos-dia-1-discursiva--6",
+      "focus": "Separar distribuição e exposição cotidiana",
+      "support": "Em três bairros, o grupo A distribui 50 de seus habitantes como 25, 15 e 10. O grupo B distribui 200 como 100, 60 e 40. A questão de origem discute a segregação socioespacial.",
+      "prompt": "Com D igual a zero, está demonstrado que os dois grupos frequentam as mesmas escolas?",
+      "method": "Teste o que muda ao variar o total de moradores sem mudar sua distribuição relativa.",
+      "steps": [
+        "Os dados localizam a residência dos moradores. Não descrevem matrícula, deslocamento nem contato entre alunos.",
+        "É possível ter distribuições residenciais iguais e escolas distintas por turno, seleção ou custo."
+      ],
+      "answer": "Não. Compare matrículas e áreas de atendimento para responder à pergunta sobre convivência escolar.",
+      "board": "Unesp",
+      "year": 2025,
+      "number": 6
+    },
+    "sociologia-f726a3d86457b013": {
+      "sourceKey": "uem-2023-inverno-matematica--30",
+      "focus": "Anomia e regulação coletiva",
+      "support": "Uma fábrica troca o critério de promoção três vezes em seis meses. Trabalhadores de setores diferentes já não sabem quais comportamentos serão recompensados.",
+      "prompt": "Se os critérios forem claros para todos, mas distribuírem aumentos de forma muito desigual, a anomia continua sendo a melhor explicação?",
+      "method": "Diferencie ausência de regras, conflito entre normas e recusa individual.",
+      "steps": [
+        "Uma regra pode regular eficazmente e ainda produzir desigualdade.",
+        "Nesse segundo caso, a disputa central recai sobre a distribuição de poder e recompensa, não sobre a ausência de referência."
+      ],
+      "answer": "A clareza enfraquece a hipótese de anomia. Investigue o conflito distributivo.",
+      "board": "UEM",
+      "year": 2023,
+      "number": 30
+    },
+    "sociologia-fdd18b4720240337": {
+      "sourceKey": "uem-2024-inverno-matematica--24",
+      "focus": "Separar desvio observado, rótulo e registro",
+      "support": "Dois bairros relatam frequências semelhantes de uma infração em uma pesquisa anônima. Um recebeu quatro vezes mais horas de fiscalização e acumulou três vezes mais registros oficiais.",
+      "prompt": "O cadastro demonstra maior ocorrência real no bairro mais fiscalizado? Que comparação é mais informativa?",
+      "method": "Examine como a fiscalização seleciona os casos que viram dados.",
+      "steps": [
+        "O registro depende de ocorrência, oportunidade de observação e decisão de formalizar o caso.",
+        "Calcule registros por hora de fiscalização e confronte o resultado com a pesquisa, considerando as limitações de ambos."
+      ],
+      "answer": "Não se conclui a incidência real só pelo cadastro. A diferença de vigilância afeta o número de casos observados.",
+      "board": "UEM",
+      "year": 2024,
+      "number": 24
+    },
+    "sociologia--quem-controla-o-ritmo-da-linha-de-producao-67a5028d22ac24": {
+      "sourceKey": "unesp-2012-2-fase-vestibular-regular-conhecimentos-especificos-dia-1-discursiva--2",
+      "board": "Unesp",
+      "year": 2012,
+      "number": 2,
+      "focus": "Cronometragem e prescrição",
+      "support": "Para analisar como mudanças técnicas alteram o controle sobre o trabalho, compare duas oficinas. Uma mede o tempo de oito operárias, escolhe uma sequência e torna obrigatório usá-la. Uma segunda oficina mede o tempo apenas para combinar o horário do ônibus.",
+      "prompt": "Qual uso do relógio oferece evidência mais direta de administração científica?",
+      "method": "Separe registro do tempo e prescrição de um método de execução.",
+      "steps": [
+        "Na primeira oficina, as medidas servem para definir uma sequência padronizada.",
+        "Na segunda, o horário organiza deslocamento e não prescreve movimentos da produção."
+      ],
+      "answer": "A primeira situação exemplifica o uso gerencial do estudo de tempos para controlar a execução."
+    },
+    "sociologia--quem-controla-o-ritmo-da-linha-de-producao-818bda2737fa47": {
+      "sourceKey": "unesp-2021-1-fase-vestibular-regular-conhecimentos-gerais-area-de-biologicas-objetiva--36",
+      "board": "Unesp",
+      "year": 2021,
+      "number": 36,
+      "focus": "Divisão em operações",
+      "support": "A produção de alfinetes é dividida entre cortar, apontar e embalar. Um aprendiz só conhece sua etapa. Alguém conclui que precisa necessariamente haver uma esteira móvel.",
+      "prompt": "A conclusão se segue da especialização descrita?",
+      "method": "Identifique o que a divisão em operações demonstra e o que exigiria outro indício.",
+      "steps": [
+        "Atribuir funções separadas demonstra divisão do trabalho.",
+        "Uma esteira exige um mecanismo que faça peças circular entre os postos."
+      ],
+      "answer": "A especialização pode existir em bancadas fixas. O transporte mecânico tem de ser documentado à parte."
+    },
+    "sociologia--quem-controla-o-ritmo-da-linha-de-producao-12af9c428016ec": {
+      "sourceKey": "unesp-2016-1-fase-vestibular-regular-conhecimentos-gerais-versao-1-objetiva--36",
+      "board": "Unesp",
+      "year": 2016,
+      "number": 36,
+      "focus": "Fragmentação e saber do trabalhador",
+      "support": "Antes de reorganizar a oficina, uma artesã fabricava a peça inteira e escolhia a ordem das ferramentas. Depois passou a repetir uma operação definida pela direção.",
+      "prompt": "Qual mudança afeta a autonomia sobre o método mesmo sem alteração de salário?",
+      "method": "Compare a posição da trabalhadora nas decisões sobre o processo.",
+      "steps": [
+        "Antes ela articulava o conjunto das operações.",
+        "Depois a concepção da sequência mudou de mãos e restou a execução de uma fração."
+      ],
+      "answer": "Diminuiu seu controle sobre a escolha de como produzir. O salário, sozinho, não mede essa alteração."
+    },
+    "sociologia--quem-controla-o-ritmo-da-linha-de-producao-a00274a13acfb6": {
+      "sourceKey": "unesp-2017-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--44",
+      "board": "Unesp",
+      "year": 2017,
+      "number": 44,
+      "focus": "Trabalhador na linha de montagem",
+      "support": "Uma charge mostra a peça passando por seis postos. Num cenário didático, só o quarto posto pode processar menos de vinte unidades por hora.",
+      "prompt": "Acelerar apenas o primeiro posto acima de trinta unidades por hora garante mais de vinte produtos acabados?",
+      "method": "Siga o fluxo até a operação de menor capacidade.",
+      "steps": [
+        "O quarto posto continua limitando a saída da linha.",
+        "Antes dele podem se acumular peças sem aumentar o total acabado."
+      ],
+      "answer": "Não. É preciso superar ou reorganizar a restrição do quarto posto para alcançar essa meta."
+    },
+    "sociologia--quem-controla-o-ritmo-da-linha-de-producao-edcf4d6eadf8c4": {
+      "sourceKey": "famema-2022-etapa-unica-prova-ii-conhecimentos-gerais-fgv-tipo-1-branca-objetiva--22",
+      "board": "FAMEMA",
+      "year": 2022,
+      "number": 22,
+      "focus": "Produção padronizada e demanda variada",
+      "support": "Uma fábrica passa de longas séries de um único modelo para lotes menores definidos pelos pedidos. A direção preserva fichas de tempo obrigatório nos dois sistemas.",
+      "prompt": "A mudança de tamanho dos lotes elimina automaticamente o controle gerencial do ritmo?",
+      "method": "Separe escala da série e modo de controlar a tarefa.",
+      "steps": [
+        "O tamanho dos lotes mudou com a demanda.",
+        "A prescrição dos tempos continua explícita nas fichas."
+      ],
+      "answer": "Não. A empresa pode flexibilizar o produto e conservar padronização em operações específicas."
+    },
+    "sociologia--quem-controla-o-ritmo-da-linha-de-producao-db78e972f2bad7": {
+      "sourceKey": "unesp-2017-2-fase-meio-de-ano-conhecimentos-especificos-dia-1-discursiva--8",
+      "board": "Unesp",
+      "year": 2017,
+      "number": 8,
+      "focus": "Sede e chão de fábrica",
+      "support": "A montagem muda da metrópole para uma cidade do interior, mas os engenheiros da sede continuam definindo movimentos, metas e tempos praticados na unidade.",
+      "prompt": "Qual poder se deslocou com a fábrica e qual permaneceu concentrado?",
+      "method": "Distinga localização dos postos de execução e localização das decisões.",
+      "steps": [
+        "A montagem é realizada no interior.",
+        "A definição de métodos e metas continua na sede metropolitana."
+      ],
+      "answer": "Houve desconcentração da execução, sem transferência equivalente da concepção gerencial."
+    },
+    "sociologia--quem-controla-o-ritmo-da-linha-de-producao-f992000bcfff49": {
+      "sourceKey": "uel-2025-segunda-fase-sociologia--2",
+      "board": "UEL",
+      "year": 2025,
+      "number": 2,
+      "focus": "Interdependência dos postos",
+      "support": "Um posto prepara o molde, outro prepara o enchimento e um terceiro fecha o produto. Um atraso no preparo do molde interrompe a produção dos demais.",
+      "prompt": "Por que explicar a parada como falta de empenho de cada pessoa isoladamente é inadequado?",
+      "method": "Identifique dependências entre tarefas complementares.",
+      "steps": [
+        "O segundo posto necessita do molde e o terceiro depende do resultado anterior.",
+        "Mesmo trabalhadores prontos podem ficar sem material."
+      ],
+      "answer": "A divisão do trabalho cria interdependência. Para explicar o ritmo, examine como a linha coordena os postos."
+    },
+    "sociologia--quem-controla-o-ritmo-da-linha-de-producao-281af11ce4062d": {
+      "sourceKey": "uel-2019-primeira-fase-tipo-1--57",
+      "board": "UEL",
+      "year": 2019,
+      "number": 57,
+      "focus": "Padronização e emprego",
+      "support": "Uma fábrica produz a mesma quantidade com trinta horas de trabalho em vez de quarenta, depois de mudar o método e o maquinário.",
+      "prompt": "Isso prova que dez pessoas perderam seus empregos?",
+      "method": "Distinga horas usadas, número de pessoas empregadas e jornada.",
+      "steps": [
+        "A informação mede redução de dez horas necessárias para aquele lote.",
+        "A equipe pode ter mantido empregos e sido deslocada, reduzido jornadas ou ampliado produção."
+      ],
+      "answer": "Não. O destino do emprego precisa ser verificado pelos contratos, pelas jornadas e pela produção total."
+    },
+    "sociologia--quem-controla-o-ritmo-da-linha-de-producao-e5e25833cdfb04": {
+      "sourceKey": "prova-fuvest-2027-1a-fase-caderno-v1--11",
+      "board": "Fuvest",
+      "year": 2027,
+      "number": 11,
+      "focus": "Horas da linha e horas-pessoa",
+      "support": "Uma linha faz 240 peças num turno de seis horas com quatro pessoas. Após reorganização, produz 300 nas mesmas seis horas com cinco pessoas.",
+      "prompt": "A produtividade da linha e a produtividade por hora-pessoa avançaram juntas?",
+      "method": "Calcule os indicadores com seus respectivos denominadores.",
+      "steps": [
+        "A linha passou de 40 para 50 peças por hora.",
+        "Por hora-pessoa os valores foram 240/24 e 300/30."
+      ],
+      "answer": "A produção da linha cresceu 25%. Nos dois turnos houve dez peças por hora-pessoa."
+    },
+    "sociologia--quem-controla-o-ritmo-da-linha-de-producao-12e5e8eb30ca95": {
+      "sourceKey": "prova-unicamp-2022-vestibular-indigena-conhecimentos-gerais--49",
+      "board": "Unicamp",
+      "year": 2022,
+      "number": 49,
+      "focus": "Mudança técnica e distribuição dos ganhos",
+      "support": "Uma fábrica mede 15% mais peças por hora após instalar um sistema automático. Outro relatório descreve novas pausas cortadas para cumprir metas.",
+      "prompt": "Como avaliar se o ganho produtivo melhorou a situação dos trabalhadores?",
+      "method": "Relacione o resultado material aos mecanismos de organização e às condições de trabalho.",
+      "steps": [
+        "Mais peças por hora indicam mudança de produtividade.",
+        "Pausas, salários, esforço e segurança precisam de registros próprios e podem mudar de maneiras diferentes."
+      ],
+      "answer": "Compare esses indicadores antes e depois. O crescimento da produção não decide por si quem se apropriou dos ganhos."
+    },
+    "sociologia--gestao-por-aplicativos-e-controle-do-trabalho-3e0d39ed99cec2": {
+      "sourceKey": "prova-unicamp-2022-vestibular-indigena-conhecimentos-gerais--50",
+      "board": "Unicamp",
+      "year": 2022,
+      "number": 50,
+      "focus": "Despesas transferidas ao trabalhador",
+      "support": "Uma motorista recebe R$ 220 durante oito horas conectada e paga R$ 64 de combustível e R$ 20 de manutenção atribuída ao turno.",
+      "prompt": "Qual a diferença entre receita bruta por hora e rendimento após esses custos por hora conectada?",
+      "method": "Conserve o mesmo tempo de disponibilidade nos dois cálculos.",
+      "steps": [
+        "A receita bruta por hora é 220/8, ou R$ 27,50.",
+        "Restam R$ 136 depois de R$ 84 de custos; 136/8 corresponde a R$ 17."
+      ],
+      "answer": "A diferença é R$ 10,50 por hora. Ela decorre dos custos considerados, que são suportados pela motorista."
+    },
+    "sociologia--gestao-por-aplicativos-e-controle-do-trabalho-0be90bed5f6815": {
+      "sourceKey": "unesp-2024-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--59",
+      "board": "Unesp",
+      "year": 2024,
+      "number": 59,
+      "focus": "Disponibilidade sob demanda",
+      "support": "Uma plataforma mostra dez pedidos simultâneos ao meio-dia e nenhum durante a hora seguinte. O entregador permaneceu disponível nos dois intervalos.",
+      "prompt": "Uma média baseada apenas em horas de entrega descreve toda a disponibilidade oferecida?",
+      "method": "Localize o período excluído do denominador.",
+      "steps": [
+        "O segundo intervalo não gerou tarefa remunerada.",
+        "A pessoa ainda reservou esse tempo para receber ofertas."
+      ],
+      "answer": "A média por hora ativa informa produção durante entregas. Para estimar o rendimento do tempo disponibilizado, inclua também a espera."
+    },
+    "sociologia--gestao-por-aplicativos-e-controle-do-trabalho-963b08a86a6b4e": {
+      "sourceKey": "prova-fuvest-2026-1a-fase-caderno-v1--15",
+      "board": "Fuvest",
+      "year": 2026,
+      "number": 15,
+      "focus": "Regra anunciada e escolha efetiva",
+      "support": "Uma plataforma diz que cada pessoa decide se aceita um serviço. Seu regulamento também informa que três recusas seguidas suspendem novas ofertas por uma hora.",
+      "prompt": "Em que sentido a possibilidade de recusa é limitada mesmo sem proibição formal?",
+      "method": "Identifique o direito nominal e a consequência da decisão.",
+      "steps": [
+        "A pessoa pode tocar em “recusar”.",
+        "A suspensão futura cria custo econômico para exercer essa opção."
+      ],
+      "answer": "A escolha existe, mas a regra de prioridade condiciona o custo de recusar trabalho."
+    },
+    "sociologia--gestao-por-aplicativos-e-controle-do-trabalho-36a6958c392eec": {
+      "sourceKey": "prova-fuvest-2026-1a-fase-caderno-v1--16",
+      "board": "Fuvest",
+      "year": 2026,
+      "number": 16,
+      "focus": "Trabalho solicitado no momento da demanda",
+      "support": "Uma empresa convoca colaboradores só quando há pedidos. A escala ilustrativa passa de trinta vagas à noite para cinco de manhã, sem garantir horas mínimas.",
+      "prompt": "Qual parte da oscilação da demanda recai sobre quem espera ser chamado?",
+      "method": "Acompanhe o que acontece à remuneração quando há poucas solicitações.",
+      "steps": [
+        "Há menos tarefas remuneradas pela manhã.",
+        "O tempo de espera e a incerteza de renda não desaparecem para quem se manteve disponível."
+      ],
+      "answer": "O modelo desloca parte do risco da baixa demanda para os trabalhadores, cujo volume de tarefas varia."
+    },
+    "sociologia--gestao-por-aplicativos-e-controle-do-trabalho-1e68e542d91137": {
+      "sourceKey": "unesp-2026-1-fase-meio-de-ano-conhecimentos-gerais-objetiva--45",
+      "board": "Unesp",
+      "year": 2026,
+      "number": 45,
+      "focus": "Direitos e trajetória do rendimento",
+      "support": "Duas pessoas recebem o mesmo valor bruto por dia. Uma dispõe de equipamento e combustível pagos pela contratante; a outra arca com ambos e pode ser desligada por nota.",
+      "prompt": "O valor diário basta para afirmar que têm condições equivalentes?",
+      "method": "Compare quem suporta despesas e quem controla o acesso a novas tarefas.",
+      "steps": [
+        "A igualdade bruta não desconta custos diferentes.",
+        "A regra de nota acrescenta uma condição para manter acesso à atividade."
+      ],
+      "answer": "As condições não podem ser equiparadas apenas pela receita. É preciso considerar custos, regras e possibilidades de contestação."
+    },
+    "sociologia--gestao-por-aplicativos-e-controle-do-trabalho-3b779142bfe7be": {
+      "sourceKey": "unesp-2026-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--60",
+      "board": "Unesp",
+      "year": 2026,
+      "number": 60,
+      "focus": "Notas e erro desigual",
+      "support": "Um classificador marca como atraso duas de 100 entregas de um grupo e duas de 20 de outro. Os registros mostram que, nesse turno, todas as 120 entregas ocorreram no prazo.",
+      "prompt": "Quais taxas de falso alerta aparecem e por que convém investigá-las antes de bloquear pessoas?",
+      "method": "Use o total de entregas de cada grupo como base no cenário em que as entregas comparadas foram pontuais.",
+      "steps": [
+        "Duas em cem correspondem a 2%.",
+        "Duas em vinte correspondem a 10%; repetir o número absoluto esconde a diferença na taxa."
+      ],
+      "answer": "As taxas são 2% e 10% por entrega do grupo. É preciso conferir horários, critérios e consequências dos alertas antes de atribuir causa à diferença."
+    },
+    "sociologia--gestao-por-aplicativos-e-controle-do-trabalho-21462776ac6b3c": {
+      "sourceKey": "uem-2017-inverno-prova-3-sociologia--17",
+      "board": "UEM",
+      "year": 2017,
+      "number": 17,
+      "focus": "Atividade digital e território",
+      "support": "Um aplicativo anuncia cobertura de toda a cidade. No bairro Norte chegam quarenta pedidos por dia; no Sul, quatro, e o sinal cai em diversas ruas.",
+      "prompt": "A instalação do aplicativo garante a mesma possibilidade de trabalho nos dois bairros?",
+      "method": "Localize a infraestrutura e a distribuição territorial da demanda.",
+      "steps": [
+        "A presença do programa não elimina diferenças de conexão.",
+        "Ofertas dependem também de restaurantes, clientes, horários e regras da plataforma."
+      ],
+      "answer": "Avalie pedidos efetivamente disponíveis e qualidade de acesso em cada área antes de comparar oportunidades."
+    },
+    "sociologia--gestao-por-aplicativos-e-controle-do-trabalho-162da1e4669f3e": {
+      "sourceKey": "prova-unicamp-2023-2a-fase-2o-dia-humanas-e-artes--20",
+      "board": "Unicamp",
+      "year": 2023,
+      "number": 20,
+      "focus": "Visibilidade e vigilância",
+      "support": "Uma trabalhadora vê a nota média que recebeu, mas não sabe por que deixou de receber pedidos. A plataforma registra posição, tempo de entrega e respostas a ofertas.",
+      "prompt": "Que assimetria existe entre observar e ser observado nesse caso?",
+      "method": "Compare quais informações cada agente vê e quais decisões pode revisar.",
+      "steps": [
+        "A plataforma observa múltiplos dados sobre a execução individual.",
+        "A pessoa recebe apenas um resumo e não conhece a regra específica de distribuição."
+      ],
+      "answer": "O sistema de observação é assimétrico. Examinar os critérios e o canal de recurso ajudaria a avaliar o poder de controle."
+    },
+    "sociologia--gestao-por-aplicativos-e-controle-do-trabalho-bae3b77e95754a": {
+      "sourceKey": "prova-fuvest-2027-1a-fase-caderno-v1--11",
+      "board": "Fuvest",
+      "year": 2027,
+      "number": 11,
+      "focus": "Comparação de jornadas",
+      "support": "Um entregador trabalha seis dias. Em cada um fica conectado sete horas, mas só quatro são registradas como serviço. A divulgação usa “24 horas semanais”.",
+      "prompt": "Que trabalho de comparação resta ao pesquisador antes de comparar essa jornada a um contrato de 40 horas?",
+      "method": "Identifique qual tempo entra em cada medida.",
+      "steps": [
+        "Quatro horas ativas durante seis dias somam 24 horas.",
+        "Sete horas de disponibilidade em seis dias somam 42 horas."
+      ],
+      "answer": "Deve-se explicitar se a comparação é entre horas em tarefa, horas à disposição ou horas contratadas. A escolha muda a conclusão."
+    },
+    "sociologia--gestao-por-aplicativos-e-controle-do-trabalho-046dd2914c1bf8": {
+      "sourceKey": "uem-2020-verao-prova-2-sociologia--37",
+      "board": "UEM",
+      "year": 2020,
+      "number": 37,
+      "focus": "Decisão automatizada e contestação",
+      "support": "Uma plataforma bloqueia duas contas por atraso. Uma pessoa recebe motivos e pode enviar os registros de sua entrega; a outra encontra apenas uma mensagem automática definitiva.",
+      "prompt": "Como as rotinas de recurso alteram o poder de contestar mesmo com a mesma sanção inicial?",
+      "method": "Separe a decisão inicial dos procedimentos para revisá-la.",
+      "steps": [
+        "A primeira pessoa conhece a alegação e tem meio de apresentar evidência contrária.",
+        "A segunda não recebe os motivos e não tem canal equivalente."
+      ],
+      "answer": "As oportunidades de contestação são diferentes. Verifique também prazo, independência e resultado efetivo da revisão."
+    }
+  },
+  "lessons": {
+    "sociologia--pessoas-grupos-e-regras-no-dia-a-dia": [
+      "sociologia-7b8d302c1042083c",
+      "sociologia-16287471d040934e",
+      "sociologia-5b785578c15d8664",
+      "sociologia-39c71c474b816901",
+      "sociologia-0a09e6ad55ccba06",
+      "sociologia-b5c6ea7c0cd28b06",
+      "sociologia-4b75e6945dd89e6e",
+      "sociologia-dc59d921faf99e68",
+      "sociologia-34e887bf955f6dce",
+      "sociologia-926e847acb3009a1"
+    ],
+    "sociologia--da-experiencia-individual-a-pergunta-sociologica": [
+      "sociologia-0a09e6ad55ccba06",
+      "sociologia-39c71c474b816901",
+      "sociologia-34e887bf955f6dce",
+      "sociologia-16287471d040934e",
+      "sociologia-3317af62d39517b7",
+      "sociologia-4b75e6945dd89e6e",
+      "sociologia-55c8880e6198eaed",
+      "sociologia-5b785578c15d8664",
+      "sociologia-748d671c1abb387d",
+      "sociologia-7b8d302c1042083c"
+    ],
+    "sociologia--durkheim-e-as-regras-que-perdem-sua-forca": [
+      "sociologia-5b785578c15d8664",
+      "sociologia-0c192bcd73c6c166",
+      "sociologia-4b75e6945dd89e6e",
+      "sociologia-7b8d302c1042083c",
+      "sociologia-39c71c474b816901",
+      "sociologia-f726a3d86457b013",
+      "sociologia-34e887bf955f6dce",
+      "sociologia-b5c6ea7c0cd28b06",
+      "sociologia-138d9900292376ab",
+      "sociologia-5697f6b9b4a9c8c7"
+    ],
+    "sociologia--quem-foi-ouvido-e-de-quem-se-quer-falar": [
+      "sociologia-360d0b727b6adea7",
+      "sociologia-0a09e6ad55ccba06",
+      "sociologia-3317af62d39517b7",
+      "sociologia-2a96be140d594e64",
+      "sociologia-3bfb160f652ce42a",
+      "sociologia-9500bc44dafba11e",
+      "sociologia-9c766f866d08c041",
+      "sociologia-8c1efcc689507f48",
+      "sociologia-748d671c1abb387d",
+      "sociologia-16287471d040934e"
+    ],
+    "sociologia--o-que-entrevistas-e-questionarios-conseguem-dizer": [
+      "sociologia-0a09e6ad55ccba06",
+      "sociologia-360d0b727b6adea7",
+      "sociologia-39c71c474b816901",
+      "sociologia-16287471d040934e",
+      "sociologia-02c4f6582155f1be",
+      "sociologia-9c766f866d08c041",
+      "sociologia-9500bc44dafba11e",
+      "sociologia-dc59d921faf99e68",
+      "sociologia-4b75e6945dd89e6e",
+      "sociologia-b80123ee770941b1"
+    ],
+    "sub--sociologia--por-que-a-pessoa-entrevistada-muda-a-resposta": [
+      "sociologia-16287471d040934e",
+      "sociologia-7b8d302c1042083c",
+      "sociologia-0a09e6ad55ccba06",
+      "sociologia-39c71c474b816901",
+      "sociologia-50afbf9176512d27",
+      "sociologia-4b75e6945dd89e6e",
+      "sociologia-9c766f866d08c041",
+      "sociologia-dc59d921faf99e68",
+      "sociologia-2a96be140d594e64",
+      "sociologia-696bc723190ecd5b"
+    ],
+    "unidade--sociologia--investigar-a-vida-social": [
+      "sociologia-01e2584788024f6c",
+      "sociologia-02c4f6582155f1be",
+      "sociologia-02e066edf1d304be",
+      "sociologia-0a09e6ad55ccba06",
+      "sociologia-0c192bcd73c6c166",
+      "sociologia-113c3314a551ace7",
+      "sociologia-138d9900292376ab",
+      "sociologia-16287471d040934e",
+      "sociologia-177863a66aa7d700",
+      "sociologia-19243c146d20f957"
+    ],
+    "sociologia--aprender-regras-que-ninguem-escreveu": [
+      "sociologia-7b8d302c1042083c",
+      "sociologia-16287471d040934e",
+      "sociologia-926e847acb3009a1",
+      "sociologia-5b785578c15d8664",
+      "sociologia-02c4f6582155f1be",
+      "sociologia-b5c6ea7c0cd28b06",
+      "sociologia-4b75e6945dd89e6e",
+      "sociologia-f726a3d86457b013",
+      "sociologia-b80123ee770941b1",
+      "sociologia-0a09e6ad55ccba06"
+    ],
+    "sociologia--goffman-e-o-trabalho-invisivel-de-uma-interacao": [
+      "sociologia-7b8d302c1042083c",
+      "sociologia-16287471d040934e",
+      "sociologia-39c71c474b816901",
+      "sociologia-0a09e6ad55ccba06",
+      "sociologia-b80123ee770941b1",
+      "sociologia-b5c6ea7c0cd28b06",
+      "sociologia-4b75e6945dd89e6e",
+      "sociologia-dc59d921faf99e68",
+      "sociologia-9c766f866d08c041",
+      "sociologia-50afbf9176512d27"
+    ],
+    "sociologia--etnocentrismo-contexto-e-critica": [
+      "sociologia-02c4f6582155f1be",
+      "sociologia-0a09e6ad55ccba06",
+      "sociologia-7b8d302c1042083c",
+      "sociologia-9500bc44dafba11e",
+      "sociologia-dc59d921faf99e68",
+      "sociologia-b80123ee770941b1",
+      "sociologia-9c766f866d08c041",
+      "sociologia-b5c6ea7c0cd28b06",
+      "sociologia-04389d3bcddf3c38",
+      "sociologia-4a9162fb89fdc450"
+    ],
+    "sociologia--bourdieu-e-o-que-uma-prova-aprende-a-reconhecer": [
+      "sociologia-a3fcdaf4bef0018d",
+      "sociologia-926e847acb3009a1",
+      "sociologia-3317af62d39517b7",
+      "sociologia-bc940c6c5c35c0c1",
+      "sociologia-6c0b1151e571a89c",
+      "sociologia-a442123ca73770e4",
+      "sociologia-cfd5de9941d073c0",
+      "sociologia-8c1efcc689507f48",
+      "sociologia-cdbb71187a5ad3fa",
+      "sociologia-177863a66aa7d700"
+    ],
+    "sub--sociologia--uma-mesma-norma-pode-pesar-mais-sobre-um-grupo": [
+      "sociologia-bc940c6c5c35c0c1",
+      "sociologia-a3fcdaf4bef0018d",
+      "sociologia-26d43dc1dfcad66d",
+      "sociologia-50afbf9176512d27",
+      "sociologia-926e847acb3009a1",
+      "sociologia-cdbb71187a5ad3fa",
+      "sociologia-a442123ca73770e4",
+      "sociologia-fdd18b4720240337",
+      "sociologia-cfd5de9941d073c0",
+      "sociologia-02c4f6582155f1be"
+    ],
+    "unidade--sociologia--instituicoes-e-cultura": [
+      "sociologia-02c4f6582155f1be",
+      "sociologia-02e066edf1d304be",
+      "sociologia-04389d3bcddf3c38",
+      "sociologia-0a09e6ad55ccba06",
+      "sociologia-16287471d040934e",
+      "sociologia-177863a66aa7d700",
+      "sociologia-19243c146d20f957",
+      "sociologia-1c801f31ec7d334d",
+      "sociologia-1f1236fd555ac42e",
+      "sociologia-26d43dc1dfcad66d"
+    ],
+    "sociologia--por-que-taxas-de-promocao-mudam-quando-separamos-cargos": [
+      "sociologia-45c8bd58410b6ed0",
+      "sociologia-bc940c6c5c35c0c1",
+      "sociologia-3317af62d39517b7",
+      "sociologia-a3fcdaf4bef0018d",
+      "sociologia-a0fbe09dd1c5645c",
+      "sociologia-61cd2ec93f5c1340",
+      "sociologia-cdbb71187a5ad3fa",
+      "sociologia-8c1efcc689507f48",
+      "sociologia-a442123ca73770e4",
+      "sociologia-f0f59fd64d102cb1"
+    ],
+    "sociologia--raca-genero-e-condicoes-de-comparacao": [
+      "sociologia-bc940c6c5c35c0c1",
+      "sociologia-45c8bd58410b6ed0",
+      "sociologia-a3fcdaf4bef0018d",
+      "sociologia-926e847acb3009a1",
+      "sociologia-3317af62d39517b7",
+      "sociologia-cdbb71187a5ad3fa",
+      "sociologia-61cd2ec93f5c1340",
+      "sociologia-a442123ca73770e4",
+      "sociologia-cfd5de9941d073c0",
+      "sociologia-8c1efcc689507f48"
+    ],
+    "unidade--sociologia--trabalho-e-desigualdades": [
+      "sociologia-02e066edf1d304be",
+      "sociologia-55c8880e6198eaed",
+      "sociologia-0c192bcd73c6c166",
+      "sociologia-1241c941440cbe0b",
+      "sociologia-166baab67c4e73ff",
+      "sociologia-1c801f31ec7d334d",
+      "sociologia-1f1236fd555ac42e",
+      "sociologia-29ddd7860bac92c3",
+      "sociologia-3317af62d39517b7",
+      "sociologia-45c8bd58410b6ed0"
+    ],
+    "unidade--sociologia--poder-e-participacao": [
+      "sociologia-1a4082970456b8d8",
+      "sociologia-81522c8b91ee0715",
+      "sociologia-d4170852ad775f44",
+      "sociologia-eec82f9fba42fe30",
+      "sociologia-f1e740672f4a9545",
+      "sociologia-028a226f94fea0f9",
+      "sociologia-02c4f6582155f1be",
+      "sociologia-02e066edf1d304be",
+      "sociologia-0c192bcd73c6c166",
+      "sociologia-10da85de03e1dc57"
+    ],
+    "sociologia--desenhar-uma-investigacao-que-possa-ser-contrariada": [
+      "sociologia-19243c146d20f957",
+      "sociologia-50afbf9176512d27",
+      "sociologia-360d0b727b6adea7",
+      "sociologia-39c71c474b816901",
+      "sociologia-16287471d040934e",
+      "sociologia-951cb3e92b752114",
+      "sociologia-fdd18b4720240337",
+      "sociologia-9500bc44dafba11e",
+      "sociologia-dc59d921faf99e68",
+      "sociologia-02c4f6582155f1be"
+    ],
+    "sociologia--racismo-algoritmico-e-desigualdades-nas-decisoes-digitais": [
+      "sociologia-19243c146d20f957",
+      "sociologia-50afbf9176512d27",
+      "sociologia-9f44e5bdebcf057c",
+      "sociologia-bc940c6c5c35c0c1",
+      "sociologia-a3fcdaf4bef0018d",
+      "sociologia-45c8bd58410b6ed0",
+      "sociologia-fdd18b4720240337",
+      "sociologia-e273811b7d2623ee",
+      "sociologia-cdbb71187a5ad3fa",
+      "sociologia-a442123ca73770e4"
+    ],
+    "unidade--sociologia--tecnologia-e-esfera-publica": [
+      "sociologia-0a09e6ad55ccba06",
+      "sociologia-19243c146d20f957",
+      "sociologia-2a96be140d594e64",
+      "sociologia-360d0b727b6adea7",
+      "sociologia-696bc723190ecd5b",
+      "sociologia-02c4f6582155f1be",
+      "sociologia-02e066edf1d304be",
+      "sociologia-0c192bcd73c6c166",
+      "sociologia-16287471d040934e",
+      "sociologia-1a4082970456b8d8"
+    ],
+    "sociologia--durkheim-marx-e-weber-diante-da-mesma-fabrica": [
+      "sociologia-0c192bcd73c6c166",
+      "sociologia-39c71c474b816901",
+      "sociologia-02e066edf1d304be",
+      "sociologia-5b785578c15d8664",
+      "sociologia-55c8880e6198eaed",
+      "sociologia-34e887bf955f6dce",
+      "sociologia-f19911d24dfc5801",
+      "sociologia-f726a3d86457b013",
+      "sociologia-26d43dc1dfcad66d",
+      "sociologia-6c0b1151e571a89c"
+    ],
+    "ampliacao--redes-pontes-lacos-fracos-e-emprego": [
+      "sociologia-2a96be140d594e64",
+      "sociologia-360d0b727b6adea7",
+      "sociologia-696bc723190ecd5b",
+      "sociologia-26d43dc1dfcad66d",
+      "sociologia-1a4082970456b8d8",
+      "sociologia-748d671c1abb387d",
+      "sociologia-9500bc44dafba11e",
+      "sociologia-81522c8b91ee0715",
+      "sociologia-3bfb160f652ce42a",
+      "sociologia-2cb1e044c79ad545"
+    ],
+    "sociologia--quem-controla-o-ritmo-da-linha-de-producao": [
+      "sociologia--quem-controla-o-ritmo-da-linha-de-producao-67a5028d22ac24",
+      "sociologia--quem-controla-o-ritmo-da-linha-de-producao-818bda2737fa47",
+      "sociologia--quem-controla-o-ritmo-da-linha-de-producao-12af9c428016ec",
+      "sociologia--quem-controla-o-ritmo-da-linha-de-producao-a00274a13acfb6",
+      "sociologia--quem-controla-o-ritmo-da-linha-de-producao-edcf4d6eadf8c4",
+      "sociologia--quem-controla-o-ritmo-da-linha-de-producao-db78e972f2bad7",
+      "sociologia--quem-controla-o-ritmo-da-linha-de-producao-f992000bcfff49",
+      "sociologia--quem-controla-o-ritmo-da-linha-de-producao-281af11ce4062d",
+      "sociologia--quem-controla-o-ritmo-da-linha-de-producao-e5e25833cdfb04",
+      "sociologia--quem-controla-o-ritmo-da-linha-de-producao-12e5e8eb30ca95"
+    ],
+    "sociologia--cuidado-nao-remunerado-e-a-duracao-real-da-jornada": [
+      "sociologia-55c8880e6198eaed",
+      "sociologia-6c0b1151e571a89c",
+      "sociologia-d913c410f59dca62",
+      "sociologia-02e066edf1d304be",
+      "sociologia-926e847acb3009a1",
+      "sociologia-7b58786500b1bc71",
+      "sociologia-baa3ca70574f88c6",
+      "sociologia-dd7e45999d7e77b9",
+      "sociologia-f19911d24dfc5801",
+      "sociologia-cfd5de9941d073c0"
+    ],
+    "sociologia--mobilidade-social-em-uma-sociedade-que-muda-de-forma": [
+      "sociologia-3317af62d39517b7",
+      "sociologia-a3fcdaf4bef0018d",
+      "sociologia-bc940c6c5c35c0c1",
+      "sociologia-a0fbe09dd1c5645c",
+      "sociologia-8c1efcc689507f48",
+      "sociologia-a442123ca73770e4",
+      "sociologia-f0f59fd64d102cb1",
+      "sociologia-02e066edf1d304be",
+      "sociologia-6c0b1151e571a89c",
+      "sociologia-f1e740672f4a9545"
+    ],
+    "sub--sociologia--o-que-muda-quando-muda-a-unidade-de-comparacao": [
+      "sociologia-166baab67c4e73ff",
+      "sociologia-a0fbe09dd1c5645c",
+      "sociologia-3317af62d39517b7",
+      "sociologia-bc940c6c5c35c0c1",
+      "sociologia-9f44e5bdebcf057c",
+      "sociologia-425c14dc14f91134",
+      "sociologia-f0f59fd64d102cb1",
+      "sociologia-8c1efcc689507f48",
+      "sociologia-e273811b7d2623ee",
+      "sociologia-9d5ec147f3ae947e"
+    ],
+    "ampliacao--desigualdade-acesso-e-exploracao": [
+      "sociologia-02e066edf1d304be",
+      "sociologia-0c192bcd73c6c166",
+      "sociologia-55c8880e6198eaed",
+      "sociologia-6c0b1151e571a89c",
+      "sociologia-9f44e5bdebcf057c",
+      "sociologia-f19911d24dfc5801",
+      "sociologia-34e887bf955f6dce",
+      "sociologia-7b58786500b1bc71",
+      "sociologia-baa3ca70574f88c6",
+      "sociologia-3317af62d39517b7"
+    ],
+    "sociologia--autoridade-obediencia-e-burocracia": [
+      "sociologia-26d43dc1dfcad66d",
+      "sociologia-1a4082970456b8d8",
+      "sociologia-5b785578c15d8664",
+      "sociologia-0c192bcd73c6c166",
+      "sociologia-3bfb160f652ce42a",
+      "sociologia-2cb1e044c79ad545",
+      "sociologia-f726a3d86457b013",
+      "sociologia-34e887bf955f6dce",
+      "sociologia-02e066edf1d304be",
+      "sociologia-19243c146d20f957"
+    ],
+    "sociologia--direitos-no-papel-e-na-experiencia": [
+      "sociologia-26d43dc1dfcad66d",
+      "sociologia-1a4082970456b8d8",
+      "sociologia-4f2b076895666316",
+      "sociologia-a3fcdaf4bef0018d",
+      "sociologia-926e847acb3009a1",
+      "sociologia-3bfb160f652ce42a",
+      "sociologia-2cb1e044c79ad545",
+      "sociologia-f1e740672f4a9545",
+      "sociologia-02c4f6582155f1be",
+      "sociologia-55c8880e6198eaed"
+    ],
+    "sociologia--direito-a-moradia-e-regularizacao-fundiaria": [
+      "sociologia-4f2b076895666316",
+      "sociologia-425c14dc14f91134",
+      "sociologia-577d30020241b3ed",
+      "sociologia-1a4082970456b8d8",
+      "sociologia-26d43dc1dfcad66d",
+      "sociologia-f1e740672f4a9545",
+      "sociologia-d4170852ad775f44",
+      "sociologia-c8429ffd68b94cbe",
+      "sociologia-e739ab4e5a6dd0ef",
+      "sociologia-f6ed191304752970"
+    ],
+    "sociologia--como-uma-reclamacao-se-torna-movimento": [
+      "sociologia-696bc723190ecd5b",
+      "sociologia-1a4082970456b8d8",
+      "sociologia-2a96be140d594e64",
+      "sociologia-360d0b727b6adea7",
+      "sociologia-26d43dc1dfcad66d",
+      "sociologia-81522c8b91ee0715",
+      "sociologia-2cb1e044c79ad545",
+      "sociologia-748d671c1abb387d",
+      "sociologia-9500bc44dafba11e",
+      "sociologia-3bfb160f652ce42a"
+    ],
+    "sociologia--como-uma-causa-ganha-nome-proposta-e-adesao": [
+      "sociologia-696bc723190ecd5b",
+      "sociologia-2a96be140d594e64",
+      "sociologia-1a4082970456b8d8",
+      "sociologia-360d0b727b6adea7",
+      "sociologia-26d43dc1dfcad66d",
+      "sociologia-81522c8b91ee0715",
+      "sociologia-748d671c1abb387d",
+      "sociologia-2cb1e044c79ad545",
+      "sociologia-3bfb160f652ce42a",
+      "sociologia-19243c146d20f957"
+    ],
+    "sub--sociologia--quem-controla-a-pauta-de-uma-assembleia": [
+      "sociologia-1a4082970456b8d8",
+      "sociologia-26d43dc1dfcad66d",
+      "sociologia-2a96be140d594e64",
+      "sociologia-696bc723190ecd5b",
+      "sociologia-bca50699d0c15251",
+      "sociologia-2cb1e044c79ad545",
+      "sociologia-3bfb160f652ce42a",
+      "sociologia-748d671c1abb387d",
+      "sociologia-81522c8b91ee0715",
+      "sociologia-eec82f9fba42fe30"
+    ],
+    "ampliacao--foucault-poder-disciplinar-vigilancia-e-normalizacao": [
+      "sociologia-50afbf9176512d27",
+      "sociologia-19243c146d20f957",
+      "sociologia-02e066edf1d304be",
+      "sociologia-16287471d040934e",
+      "sociologia-26d43dc1dfcad66d",
+      "sociologia-fdd18b4720240337",
+      "sociologia-951cb3e92b752114",
+      "sociologia-f19911d24dfc5801",
+      "sociologia-4b75e6945dd89e6e",
+      "sociologia-3bfb160f652ce42a"
+    ],
+    "ampliacao--governo-dos-comuns-regras-e-monitoramento": [
+      "sociologia-bca50699d0c15251",
+      "sociologia-26d43dc1dfcad66d",
+      "sociologia-1a4082970456b8d8",
+      "sociologia-0c192bcd73c6c166",
+      "sociologia-b80123ee770941b1",
+      "sociologia-eec82f9fba42fe30",
+      "sociologia-3bfb160f652ce42a",
+      "sociologia-2cb1e044c79ad545",
+      "sociologia-34e887bf955f6dce",
+      "sociologia-4f2b076895666316"
+    ],
+    "sociologia--o-que-uma-rede-social-faz-parecer-consenso": [
+      "sociologia-2a96be140d594e64",
+      "sociologia-360d0b727b6adea7",
+      "sociologia-19243c146d20f957",
+      "sociologia-696bc723190ecd5b",
+      "sociologia-50afbf9176512d27",
+      "sociologia-748d671c1abb387d",
+      "sociologia-9500bc44dafba11e",
+      "sociologia-951cb3e92b752114",
+      "sociologia-81522c8b91ee0715",
+      "sociologia-1a4082970456b8d8"
+    ],
+    "sub--sociologia--quando-o-indicador-acaba-substituindo-o-objetivo": [
+      "sociologia-19243c146d20f957",
+      "sociologia-50afbf9176512d27",
+      "sociologia-02e066edf1d304be",
+      "sociologia-26d43dc1dfcad66d",
+      "sociologia-5b785578c15d8664",
+      "sociologia-45c8bd58410b6ed0",
+      "sociologia-fdd18b4720240337",
+      "sociologia-f19911d24dfc5801",
+      "sociologia-3bfb160f652ce42a",
+      "sociologia-f726a3d86457b013"
+    ],
+    "ampliacao--racismo-pos-abolicao": [
+      "sociologia-9f44e5bdebcf057c",
+      "sociologia-50afbf9176512d27",
+      "sociologia-696bc723190ecd5b",
+      "sociologia-bc940c6c5c35c0c1",
+      "sociologia-a0fbe09dd1c5645c",
+      "sociologia-e273811b7d2623ee",
+      "sociologia-fdd18b4720240337",
+      "sociologia-81522c8b91ee0715",
+      "sociologia-cdbb71187a5ad3fa",
+      "sociologia-f0f59fd64d102cb1"
+    ],
+    "ampliacao--becker-rotulacao-desvio-registro": [
+      "sociologia-50afbf9176512d27",
+      "sociologia-4b75e6945dd89e6e",
+      "sociologia-e273811b7d2623ee",
+      "sociologia-b5c6ea7c0cd28b06",
+      "sociologia-19243c146d20f957",
+      "sociologia-fdd18b4720240337",
+      "sociologia-951cb3e92b752114",
+      "sociologia-26d43dc1dfcad66d",
+      "sociologia-f6ed191304752970",
+      "sociologia-3bfb160f652ce42a"
+    ],
+    "ampliacao--segregacao-residencial-indice-dissimilaridade": [
+      "sociologia-166baab67c4e73ff",
+      "sociologia-e739ab4e5a6dd0ef",
+      "sociologia-4f2b076895666316",
+      "sociologia-a0fbe09dd1c5645c",
+      "sociologia-9f44e5bdebcf057c",
+      "sociologia-425c14dc14f91134",
+      "sociologia-f6ed191304752970",
+      "sociologia-f1e740672f4a9545",
+      "sociologia-f0f59fd64d102cb1",
+      "sociologia-e273811b7d2623ee"
+    ],
+    "sociologia--gestao-por-aplicativos-e-controle-do-trabalho": [
+      "sociologia--gestao-por-aplicativos-e-controle-do-trabalho-3e0d39ed99cec2",
+      "sociologia--gestao-por-aplicativos-e-controle-do-trabalho-0be90bed5f6815",
+      "sociologia--gestao-por-aplicativos-e-controle-do-trabalho-963b08a86a6b4e",
+      "sociologia--gestao-por-aplicativos-e-controle-do-trabalho-36a6958c392eec",
+      "sociologia--gestao-por-aplicativos-e-controle-do-trabalho-1e68e542d91137",
+      "sociologia--gestao-por-aplicativos-e-controle-do-trabalho-3b779142bfe7be",
+      "sociologia--gestao-por-aplicativos-e-controle-do-trabalho-21462776ac6b3c",
+      "sociologia--gestao-por-aplicativos-e-controle-do-trabalho-162da1e4669f3e",
+      "sociologia--gestao-por-aplicativos-e-controle-do-trabalho-bae3b77e95754a",
+      "sociologia--gestao-por-aplicativos-e-controle-do-trabalho-046dd2914c1bf8"
+    ]
+  }
+}

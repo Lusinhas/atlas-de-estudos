@@ -1,0 +1,536 @@
+{
+  "exam": {
+    "sourceKey": "ufpr-2022-fase-unica-italiano",
+    "institutionSlug": "ufpr",
+    "year": 2022,
+    "phase": "Fase única",
+    "booklet": "Conhecimentos gerais · Italiano",
+    "title": "UFPR · 2022 · Conhecimentos gerais · Italiano",
+    "kind": "vestibular",
+    "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+    "answerUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+    "questionCount": 4,
+    "metadata": {
+      "language": "italiano",
+      "totalOriginal": 60,
+      "originalQuestionCount": 60,
+      "includedNumbers": [1, 2, 3, 4],
+      "questionCount": 4,
+      "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2022",
+      "relatedExamSourceKey": "ufpr-2022-fase-unica-ingles",
+      "alternativeTo": "ingles",
+      "sectionSize": 4,
+      "nativeCoverage": "4 posições próprias das 60 questões objetivas."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "ufpr-2022-fase-unica-italiano--1",
+      "examSourceKey": "ufpr-2022-fase-unica-italiano",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "italiano",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "In che modo il testo sul turismo e la realtà virtuale costruisce la propria argomentazione?"
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "O texto-base e a marcação original estão no caderno do NC/UFPR, página 7."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Paragona i concetti perché sarebbero identici."
+            }
+          ],
+          "position": 0
+        },
+        {
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Li mette in relazione, sottolineandone i punti di contatto."
+            }
+          ],
+          "position": 1
+        },
+        {
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Li contrappone perché sarebbero in conflitto."
+            }
+          ],
+          "position": 2
+        },
+        {
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Separa l’esperienza virtuale da ogni viaggio."
+            }
+          ],
+          "position": 3
+        },
+        {
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Li mette sullo stesso piano malgrado la loro presunta discrepanza."
+            }
+          ],
+          "position": 4
+        }
+      ],
+      "answer": "B",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+      "page": 7,
+      "metadata": {
+        "originalNumber": 1,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2022",
+        "answerSourcePage": 7,
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+        "wording": "Adaptação autoral conferida contra o caderno de conhecimentos gerais do NC/UFPR.",
+        "language": "italiano",
+        "sourceTextRequired": true,
+        "sourceTextPage": "7",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "In che modo il testo sul turismo e la realtà virtuale costruisce la propria argomentazione?",
+      "solution": {
+        "title": "Resolução do Atlas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O autor aproxima formas de experiência sem tratá-las como sinônimas. O meio virtual pode modificar ou complementar o modo de conhecer um destino turístico. Essa relação é mais específica do que uma simples oposição ou uma identidade total."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "NC/UFPR · prova e gabarito",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+        "sourcePage": 7
+      }
+    },
+    {
+      "sourceKey": "ufpr-2022-fase-unica-italiano--2",
+      "examSourceKey": "ufpr-2022-fase-unica-italiano",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "italiano",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quali affermazioni corrispondono al testo? (1) Gli ambienti possono essere ordinati per grado di immersione. (2) La realtà aumentata aggiunge informazioni al mondo percepito. (3) Il brano approfondisce nel dettaglio il coinvolgimento totale in un mondo interamente artificiale."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "O texto-base e a marcação original estão no caderno do NC/UFPR, página 7."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Solo 1."
+            }
+          ],
+          "position": 0
+        },
+        {
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Solo 3."
+            }
+          ],
+          "position": 1
+        },
+        {
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Solo 1 e 2."
+            }
+          ],
+          "position": 2
+        },
+        {
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Solo 2 e 3."
+            }
+          ],
+          "position": 3
+        },
+        {
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Tutte."
+            }
+          ],
+          "position": 4
+        }
+      ],
+      "answer": "C",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+      "page": 7,
+      "metadata": {
+        "originalNumber": 2,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2022",
+        "answerSourcePage": 7,
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+        "wording": "Adaptação autoral conferida contra o caderno de conhecimentos gerais do NC/UFPR.",
+        "language": "italiano",
+        "sourceTextRequired": true,
+        "sourceTextPage": "7",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Quali affermazioni corrispondono al testo? (1) Gli ambienti possono essere ordinati per grado di immersione. (2) La realtà aumentata aggiunge informazioni al mondo percepito. (3) Il brano approfondisce nel dettaglio il coinvolgimento totale in un mondo interamente artificiale.",
+      "solution": {
+        "title": "Resolução do Atlas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A primeira proposição retoma o contínuo de ambientes e a segunda define o acréscimo de informação ao ambiente real. A terceira diz que o excerto aprofunda a imersão total. Ele a identifica como o extremo da escala, mas o trecho fornecido passa à relação entre turismo e tecnologia sem desenvolver essa experiência. O gabarito aceita 1 e 2."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "NC/UFPR · prova e gabarito",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+        "sourcePage": 7
+      }
+    },
+    {
+      "sourceKey": "ufpr-2022-fase-unica-italiano--3",
+      "examSourceKey": "ufpr-2022-fase-unica-italiano",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "italiano",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Come descrive l’autore il turismo contemporaneo?"
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "O texto-base e a marcação original estão no caderno do NC/UFPR, página 7."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "È influenzato solo da tendenze di scarso rilievo."
+            }
+          ],
+          "position": 0
+        },
+        {
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Applica l’economia condivisa solo alle mete meno note."
+            }
+          ],
+          "position": 1
+        },
+        {
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Concentra i flussi esclusivamente sugli itinerari tradizionali."
+            }
+          ],
+          "position": 2
+        },
+        {
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Sta vivendo un cambiamento economico importante."
+            }
+          ],
+          "position": 3
+        },
+        {
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Rinuncia alla tecnologia per aiutare i viaggiatori."
+            }
+          ],
+          "position": 4
+        }
+      ],
+      "answer": "D",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+      "page": 7,
+      "metadata": {
+        "originalNumber": 3,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2022",
+        "answerSourcePage": 7,
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+        "wording": "Adaptação autoral conferida contra o caderno de conhecimentos gerais do NC/UFPR.",
+        "language": "italiano",
+        "sourceTextRequired": true,
+        "sourceTextPage": "7",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Come descrive l’autore il turismo contemporaneo?",
+      "solution": {
+        "title": "Resolução do Atlas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A passagem situa o turismo em transformação econômica e tecnológica. A digitalização pode modificar destinos e formas de consumo, mas o texto não a limita a destinos pouco conhecidos nem afirma que o setor abandona a tecnologia."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "NC/UFPR · prova e gabarito",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+        "sourcePage": 7
+      }
+    },
+    {
+      "sourceKey": "ufpr-2022-fase-unica-italiano--4",
+      "examSourceKey": "ufpr-2022-fase-unica-italiano",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "italiano",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual è lo scopo complessivo del testo?"
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "O texto-base e a marcação original estão no caderno do NC/UFPR, página 7."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Discutere i vantaggi dell’incontro tra realtà virtuale e turismo."
+            }
+          ],
+          "position": 0
+        },
+        {
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Annunciare il successo del turismo e la fine delle realtà virtuali."
+            }
+          ],
+          "position": 1
+        },
+        {
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Spiegare perché occultare le esperienze virtuali favorisce il turismo."
+            }
+          ],
+          "position": 2
+        },
+        {
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Ridurre il turismo a uno sfruttamento del virtuale."
+            }
+          ],
+          "position": 3
+        },
+        {
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Mostrare che il virtuale scoraggia necessariamente i viaggi."
+            }
+          ],
+          "position": 4
+        }
+      ],
+      "answer": "A",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+      "page": 7,
+      "metadata": {
+        "originalNumber": 4,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/Concurso?concurso=PS2022",
+        "answerSourcePage": 7,
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+        "wording": "Adaptação autoral conferida contra o caderno de conhecimentos gerais do NC/UFPR.",
+        "language": "italiano",
+        "sourceTextRequired": true,
+        "sourceTextPage": "7",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Qual è lo scopo complessivo del testo?",
+      "solution": {
+        "title": "Resolução do Atlas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As definições de realidade aumentada, mista e virtual preparam a discussão de aplicações e benefícios para o turismo. Não há anúncio do desaparecimento da tecnologia ou de uma incompatibilidade necessária com a experiência de viajar."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "NC/UFPR · prova e gabarito",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2022/provas/Geral.pdf",
+        "sourcePage": 7
+      }
+    }
+  ]
+}

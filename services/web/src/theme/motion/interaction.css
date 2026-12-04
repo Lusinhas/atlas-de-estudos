@@ -1,0 +1,76 @@
+@media (prefers-reduced-motion: no-preference) {
+  :where(
+    a,
+    button,
+    summary,
+    input,
+    textarea,
+    select,
+    .choice,
+    .disclosure,
+    .boardDot,
+    .pagerPages > a,
+    .filterTitle
+  ) {
+    transition:
+      color 160ms ease,
+      background-color 180ms ease,
+      border-color 180ms ease,
+      text-decoration-color 160ms ease,
+      box-shadow 180ms var(--ease);
+  }
+}
+@media (hover: hover) {
+  .button.primary:not(:disabled):hover {
+    background-color: var(--primary-hover, #203eaf);
+  }
+  .button.light:not(:disabled):hover {
+    background-color: #ecf3ff;
+  }
+  .field :is(select, input, textarea):hover {
+    border-color: #617fab;
+  }
+  .disclosure:not([open]) > summary:hover {
+    background-color: #e3edfc;
+  }
+}
+.field :is(select, input, textarea):focus-visible {
+  border-color: #456bc0;
+  outline: 2px solid #aac4f1;
+  outline-offset: 1px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .poster {
+    transition:
+      transform 180ms var(--ease),
+      box-shadow 180ms var(--ease),
+      color 160ms ease,
+      background-color 160ms ease,
+      border-color 160ms ease;
+  }
+  @media (hover: hover) {
+    .poster:hover {
+      transform: rotate(0.7deg) translateY(-3px);
+    }
+  }
+}
+
+.busyLabel {
+  display: inline-grid;
+  min-inline-size: 0;
+  max-inline-size: 100%;
+}
+.busyLabel > span {
+  grid-area: 1 / 1;
+  align-self: center;
+  justify-self: center;
+}
+.busyLabel > [aria-hidden="true"] {
+  opacity: 0;
+  visibility: hidden;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .busyLabel > span {
+    transition: opacity 150ms ease;
+  }
+}

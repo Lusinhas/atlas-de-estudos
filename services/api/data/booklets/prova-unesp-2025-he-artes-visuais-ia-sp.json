@@ -1,0 +1,194 @@
+{
+  "exam": {
+    "sourceKey": "prova-unesp-2025-he-artes-visuais-ia-sp",
+    "institutionSlug": "unesp",
+    "year": 2025,
+    "phase": "Habilidades específicas",
+    "booklet": "Artes Visuais · IA/São Paulo",
+    "kind": "vestibular",
+    "title": "Unesp · 2025 · Habilidades específicas · Artes Visuais · IA/São Paulo",
+    "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/vestibular/vnsp2404_015_artesvisuais-2024.pdf",
+    "answerUrl": null,
+    "questionCount": 2,
+    "metadata": {
+      "group": "cadernos",
+      "bookId": "unesp-2025-he-artes-visuais-ia-sp",
+      "label": "Habilidades específicas · Artes Visuais · IA/São Paulo",
+      "wholeOnly": false,
+      "totalOriginal": 2,
+      "questionCount": 2,
+      "applicationDate": "2024-12-11",
+      "course": "Bacharelado e Licenciatura em Artes Visuais",
+      "campus": "Instituto de Artes, São Paulo",
+      "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/provas-anteriores/",
+      "sourceIndexUrl": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/provas-anteriores/",
+      "officialDocument": "Caderno 015 de Artes Visuais",
+      "sourceSha256": "dc8217d0a9b99a05448732f8f46054d4efadba212125d2ad045189bc432374b2",
+      "pageCount": 8,
+      "coverage": "Todas as questões deste caderno; obras, imagens, excertos e matrizes visuais identificados por página no PDF.",
+      "answerProvenance": "Resoluções e exemplos de trabalho elaborados pelo Atlas, sem simular espelho de correção da banca."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "prova-unesp-2025-he-artes-visuais-ia-sp--1",
+      "examSourceKey": "prova-unesp-2025-he-artes-visuais-ia-sp",
+      "number": 1,
+      "code": "01",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Associe as cinco reproduções aos artistas listados como A–E, na ordem vertical das imagens."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A lista traz A: Waltercio Caldas; B: Cildo Meireles; C: Regina Silveira; D: Nelson Leirner; E: Nazaré Pacheco (grafia do caderno). Consulte a página 3 do PDF."
+        }
+      ],
+      "choices": [],
+      "answer": "E, D, B, A, C.",
+      "page": 3,
+      "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/vestibular/vnsp2404_015_artesvisuais-2024.pdf",
+      "metadata": {
+        "institution": "Unesp",
+        "examBoard": "Vunesp",
+        "applicationDate": "2024-12-11",
+        "edition": 2025,
+        "campus": "Instituto de Artes, São Paulo",
+        "originalNumber": "01",
+        "sourcePage": 3,
+        "printedPage": 3,
+        "topic": "Material, escala e autoria na arte brasileira",
+        "openResponse": false,
+        "sourceMaterialRequired": true,
+        "wording": "Comando original descrito em redação editorial. Numeração e materiais da prova preservados.",
+        "answerProvenance": "Associação ou identificação editorial baseada na página de prova; sem chave oficial publicada.",
+        "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/provas-anteriores/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Material, escala e autoria na arte brasileira Associe as cinco reproduções aos artistas listados como A–E, na ordem vertical das imagens.",
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A primeira aproxima pequenas peças cortantes e um elemento delicado, procedimento associado a Nazareth Pacheco. A segunda faz a cadeira aparecer no interior do tronco: remete à relação entre matéria e forma de Nelson Leirner."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O cubo diminuto sobre a mão corresponde a Cruzeiro do Sul, de Cildo Meireles. O dado envolvido por gelo é o trabalho de Waltercio Caldas. A última imagem altera a perspectiva e a projeção gráfica de um objeto, como nas investigações de Regina Silveira."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Material, escala e autoria na arte brasileira",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unesp-2025-he-artes-visuais-ia-sp--2",
+      "examSourceKey": "prova-unesp-2025-he-artes-visuais-ia-sp",
+      "number": 2,
+      "code": "02",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Desenhe um objeto comum situado em uma circunstância incomum, conforme a proposta prática da banca."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [],
+      "answer": "Produção gráfica aberta.",
+      "page": 4,
+      "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/vestibular/vnsp2404_015_artesvisuais-2024.pdf",
+      "metadata": {
+        "institution": "Unesp",
+        "examBoard": "Vunesp",
+        "applicationDate": "2024-12-11",
+        "edition": 2025,
+        "campus": "Instituto de Artes, São Paulo",
+        "originalNumber": "02",
+        "sourcePage": 4,
+        "printedPage": 4,
+        "topic": "Deslocamento de um objeto cotidiano",
+        "openResponse": true,
+        "sourceMaterialRequired": false,
+        "wording": "Comando original descrito em redação editorial. Numeração e materiais da prova preservados.",
+        "answerProvenance": "Proposta autoral de resposta a questão aberta.",
+        "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/provas-anteriores/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Deslocamento de um objeto cotidiano Desenhe um objeto comum situado em uma circunstância incomum, conforme a proposta prática da banca.",
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Imagine um pregador de roupa grande o bastante para manter abertas duas fachadas de uma rua. Desenhe com precisão os seus dois braços e a mola para que continue reconhecível."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Marque uma pessoa pequena junto à mola e faça a sombra do pregador atravessar a calçada: a escala e o contato com o espaço tornam o deslocamento visível, sem depender de legenda."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Deslocamento de um objeto cotidiano",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

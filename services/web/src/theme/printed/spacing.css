@@ -1,0 +1,80 @@
+:is(.exercisePage, .promptReading, .modelPaper)
+  .material
+  :is(
+    .paragraph,
+    .citation,
+    h2,
+    h3,
+    h4,
+    li,
+    td,
+    th,
+    figcaption,
+    .callout p,
+    blockquote p
+  ),
+:is(.exercisePage, .promptReading) .assessmentTheme p,
+.exercisePage :is(.solutionWhy, .writtenKey .keyValue) {
+  white-space: pre-wrap;
+  tab-size: 2;
+  overflow-wrap: anywhere;
+}
+
+:is(.lineLocator, .passageLocator) {
+  margin-inline-end: 0.42em;
+  color: #465e80;
+  font: 650 0.8em / 1.4 var(--text);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.passageLocator {
+  display: block;
+  margin-block: 0.5em 0.12em;
+}
+.lineLocator {
+  display: inline-block;
+}
+
+.material .figurePreview {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: start;
+  width: fit-content;
+  max-width: 100%;
+  gap: 0.22rem;
+  margin-inline: auto;
+  color: #365e89;
+  text-decoration: none;
+  cursor: zoom-in;
+}
+.material .figurePreview > img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: min(100%, 30rem);
+  max-height: 22rem;
+  object-fit: contain;
+}
+.figurePreview > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  min-height: 1.5rem;
+  font: 600 0.8rem / 1.4 var(--text);
+}
+.figurePreview .newTab {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.figurePreview:focus-visible {
+  outline: 2px solid #41699e;
+  outline-offset: 3px;
+}
+@media print {
+  .figurePreview > span {
+    display: none;
+  }
+}

@@ -1,0 +1,1107 @@
+{
+  "exam": {
+    "sourceKey": "ufpr-2016-segunda-fase-matematica",
+    "institutionSlug": "ufpr",
+    "year": 2016,
+    "phase": "2ª fase",
+    "booklet": "Matemática",
+    "title": "UFPR 2016 · 2ª fase · Matemática",
+    "kind": "vestibular",
+    "sourceUrl": "https://quantaaulas.com/estudar/ufpr/",
+    "answerUrl": null,
+    "questionCount": 10,
+    "metadata": {
+      "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/VestibularesAnteriores",
+      "questionCount": 10,
+      "originalSourceUrl": "https://www.nc.ufpr.br/concursos_institucionais/ufpr/ps2016/provas2fase/matematica.pdf",
+      "verifiedMirrorUrl": "https://quantaaulas.com/estudar/ufpr/",
+      "coverage": "Caderno completo de Matemática. As figuras necessárias estão descritas no enunciado.",
+      "mirrorFormat": "Reproduções do caderno disponibilizadas por questão; cada registro contém o endereço individual.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "ufpr-2016-segunda-fase-matematica--1",
+      "examSourceKey": "ufpr-2016-segunda-fase-matematica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para estimar √a, com a > 0, comece em x₀ > 0 e itere xₙ₊₁ = (xₙ² + a)/(2xₙ). Tome a = 5 e x₀ = 2."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule x₁ e x₂."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Verifique se |x₂² − 5| < 10⁻³."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Aproximando uma raiz quadrada Para estimar √a, com a > 0, comece em x₀ > 0 e itere xₙ₊₁ = (xₙ² + a)/(2xₙ). Tome a = 5 e x₀ = 2. Calcule x₁ e x₂. Verifique se |x₂² − 5| < 10⁻³.",
+      "answer": "a) x₁ = 9/4, x₂ = 161/72. b) O erro quadrático pedido é 1/5.184 < 0,001.",
+      "sourceUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2016-2fase-prova-matematica-mat-q001/",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 1,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/VestibularesAnteriores",
+        "originalSourceUrl": "https://www.nc.ufpr.br/concursos_institucionais/ufpr/ps2016/provas2fase/matematica.pdf",
+        "verifiedMirrorUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2016-2fase-prova-matematica-mat-q001/",
+        "wording": "Adaptação do Atlas a partir do caderno do NC/UFPR.",
+        "answerProvenance": "Cálculo independente do Atlas.",
+        "answerUrl": null,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Aproximando uma raiz quadrada",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A primeira atualização dá (4 + 5)/4 = 9/4. A segunda dá (81/16 + 5)/(9/2) = 161/72."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Temos 161² = 25.921 e 5·72² = 25.920. A diferença pedida é 1/72², inferior a um milésimo."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2016-segunda-fase-matematica--2",
+      "examSourceKey": "ufpr-2016-segunda-fase-matematica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para n entradas, o tempo de processamento, em milissegundos, é T(n) = n³ + 5n + 6."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Qual o maior número inteiro de entradas que cabem em um segundo?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O tempo total é o produto dos tempos de dois blocos. Se o primeiro leva P(n) = n + 1, qual o polinômio do segundo?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Tempo de execução de um programa Para n entradas, o tempo de processamento, em milissegundos, é T(n) = n³ + 5n + 6. Qual o maior número inteiro de entradas que cabem em um segundo? O tempo total é o produto dos tempos de dois blocos. Se o primeiro leva P(n) = n + 1, qual o polinômio do segundo?",
+      "answer": "a) No máximo 9 entradas. b) Q(n) = n² − n + 6.",
+      "sourceUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2016-2fase-prova-matematica-mat-q002/",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 2,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/VestibularesAnteriores",
+        "originalSourceUrl": "https://www.nc.ufpr.br/concursos_institucionais/ufpr/ps2016/provas2fase/matematica.pdf",
+        "verifiedMirrorUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2016-2fase-prova-matematica-mat-q002/",
+        "wording": "Adaptação do Atlas a partir do caderno do NC/UFPR.",
+        "answerProvenance": "Cálculo independente do Atlas.",
+        "answerUrl": null,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Tempo de execução de um programa",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "T(9) = 780 ms, enquanto T(10) = 1.056 ms. A expressão cresce com n ≥ 0; o máximo permitido é 9."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Dividindo T por n + 1 resulta n² − n + 6. A multiplicação restitui n³ + 5n + 6."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2016-segunda-fase-matematica--3",
+      "examSourceKey": "ufpr-2016-segunda-fase-matematica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dois lados de um triângulo medem 2 cm cada e formam um ângulo θ, com 0 < θ < 180°."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Qual a área para θ = 45°?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Qual ângulo θ maximiza a área? Explique."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Área de um triângulo isósceles Dois lados de um triângulo medem 2 cm cada e formam um ângulo θ, com 0 < θ < 180°. Qual a área para θ = 45°? Qual ângulo θ maximiza a área? Explique.",
+      "answer": "a) √2 cm². b) 90°.",
+      "sourceUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2016-2fase-prova-matematica-mat-q003/",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 3,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/VestibularesAnteriores",
+        "originalSourceUrl": "https://www.nc.ufpr.br/concursos_institucionais/ufpr/ps2016/provas2fase/matematica.pdf",
+        "verifiedMirrorUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2016-2fase-prova-matematica-mat-q003/",
+        "wording": "Adaptação do Atlas a partir do caderno do NC/UFPR.",
+        "answerProvenance": "Cálculo independente do Atlas.",
+        "answerUrl": null,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "dificil",
+          "criteria": [
+            "modelagem com restrições",
+            "cálculo ou transformação",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Área de um triângulo isósceles",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Usando um desses lados como base, a altura é 2 sen θ. A área fica 2 sen θ cm², que em 45° vale √2."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O único fator variável é sen θ. Seu máximo no intervalo é 1, atingido em 90°."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2016-segunda-fase-matematica--4",
+      "examSourceKey": "ufpr-2016-segunda-fase-matematica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere a circunferência x² + y² − 4x − 6y − 12 = 0 e a reta y = 2x + 1."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Determine o centro e o raio."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Encontre os pontos comuns à reta e à circunferência."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Interseções da reta com o círculo Considere a circunferência x² + y² − 4x − 6y − 12 = 0 e a reta y = 2x + 1. Determine o centro e o raio. Encontre os pontos comuns à reta e à circunferência.",
+      "answer": "a) Centro (2, 3), raio 5. b) (−1, −1) e (17/5, 39/5).",
+      "sourceUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2016-2fase-prova-matematica-mat-q004/",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 4,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/VestibularesAnteriores",
+        "originalSourceUrl": "https://www.nc.ufpr.br/concursos_institucionais/ufpr/ps2016/provas2fase/matematica.pdf",
+        "verifiedMirrorUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2016-2fase-prova-matematica-mat-q004/",
+        "wording": "Adaptação do Atlas a partir do caderno do NC/UFPR.",
+        "answerProvenance": "Cálculo independente do Atlas.",
+        "answerUrl": null,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Interseções da reta com o círculo",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Completando quadrados, obtém-se (x − 2)² + (y − 3)² = 25."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Substitua y = 2x + 1 na equação do círculo. Fica 5x² − 12x − 17 = (x + 1)(5x − 17) = 0. A reta fornece as respectivas ordenadas −1 e 39/5."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2016-segunda-fase-matematica--5",
+      "examSourceKey": "ufpr-2016-segunda-fase-matematica",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Nas semeaduras de 3, 4 e 5 sacos de sementes, colheram-se respectivamente 70, 85 e 80 sacas de cereal por hectare. Suponha que N(t) = at² + bt + c descreva a relação."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Determine os coeficientes."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Para qual quantidade de sementes a colheita prevista é máxima?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Máximo de uma produção quadrática Nas semeaduras de 3, 4 e 5 sacos de sementes, colheram-se respectivamente 70, 85 e 80 sacas de cereal por hectare. Suponha que N(t) = at² + bt + c descreva a relação. Determine os coeficientes. Para qual quantidade de sementes a colheita prevista é máxima?",
+      "answer": "a) a = −10, b = 85 e c = −95. b) t = 4,25.",
+      "sourceUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2016-2fase-prova-matematica-mat-q005/",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 5,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/VestibularesAnteriores",
+        "originalSourceUrl": "https://www.nc.ufpr.br/concursos_institucionais/ufpr/ps2016/provas2fase/matematica.pdf",
+        "verifiedMirrorUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2016-2fase-prova-matematica-mat-q005/",
+        "wording": "Adaptação do Atlas a partir do caderno do NC/UFPR.",
+        "answerProvenance": "Cálculo independente do Atlas.",
+        "answerUrl": null,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Máximo de uma produção quadrática",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "As diferenças consecutivas são 15 e −5. A segunda diferença −20 é 2a, logo a = −10. De N(4) − N(3) = 7a + b = 15 segue b = 85. De N(3) = 70 vem c = −95."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A parábola abre para baixo. Sua abscissa no vértice é −85/(−20) = 4,25 sacos."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2016-segunda-fase-matematica--6",
+      "examSourceKey": "ufpr-2016-segunda-fase-matematica",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em um modelo, x unidades produzidas custam c(x) = √(0,25x + 1,5) reais."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Qual produção corresponde a um custo de dez reais?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O modelo é considerado adequado se 3 ≤ c(x) ≤ 12. Para quais produções isso ocorre?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Intervalo de validade de um custo Em um modelo, x unidades produzidas custam c(x) = √(0,25x + 1,5) reais. Qual produção corresponde a um custo de dez reais? O modelo é considerado adequado se 3 ≤ c(x) ≤ 12. Para quais produções isso ocorre?",
+      "answer": "a) 394 unidades. b) 30 ≤ x ≤ 570.",
+      "sourceUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2016-2fase-prova-matematica-mat-q006/",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 6,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/VestibularesAnteriores",
+        "originalSourceUrl": "https://www.nc.ufpr.br/concursos_institucionais/ufpr/ps2016/provas2fase/matematica.pdf",
+        "verifiedMirrorUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2016-2fase-prova-matematica-mat-q006/",
+        "wording": "Adaptação do Atlas a partir do caderno do NC/UFPR.",
+        "answerProvenance": "Cálculo independente do Atlas.",
+        "answerUrl": null,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Intervalo de validade de um custo",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Elevar a igualdade ao quadrado dá 0,25x + 1,5 = 100. Então x = 394."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Como os extremos são não negativos, eleve ao quadrado: 9 ≤ 0,25x + 1,5 ≤ 144. Isolando x, obtém-se o intervalo; para unidades inteiras, considere os inteiros nele."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2016-segunda-fase-matematica--7",
+      "examSourceKey": "ufpr-2016-segunda-fase-matematica",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma armação reta de 240 cm desce do topo de um poste até o chão, formando um triângulo retângulo. Sua projeção horizontal é dividida pelas bases dos postes, do lado mais alto ao mais baixo, em trechos de 75, 60 e 45 cm. Os comprimentos correspondentes na armação são x, y e z."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Determine a altura do poste da extremidade mais alta."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Determine x, y e z."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Postes sob uma estrutura inclinada Uma armação reta de 240 cm desce do topo de um poste até o chão, formando um triângulo retângulo. Sua projeção horizontal é dividida pelas bases dos postes, do lado mais alto ao mais baixo, em trechos de 75, 60 e 45 cm. Os comprimentos correspondentes na armação são x, y e z. Determine a altura do poste da extremidade mais alta. Determine x, y e z.",
+      "answer": "a) 60√7 cm. b) x = 100, y = 80, z = 60 cm.",
+      "sourceUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2016-2fase-prova-matematica-mat-q007/",
+      "page": 6,
+      "metadata": {
+        "originalNumber": 7,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/VestibularesAnteriores",
+        "originalSourceUrl": "https://www.nc.ufpr.br/concursos_institucionais/ufpr/ps2016/provas2fase/matematica.pdf",
+        "verifiedMirrorUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2016-2fase-prova-matematica-mat-q007/",
+        "wording": "Adaptação do Atlas a partir do caderno do NC/UFPR.",
+        "answerProvenance": "Cálculo independente do Atlas.",
+        "answerUrl": null,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Postes sob uma estrutura inclinada",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A base completa mede 180 cm. A altura é √(240² − 180²) = 60√7 cm."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O quociente entre comprimento inclinado e projeção horizontal é constante e vale 240/180 = 4/3. Multiplique cada trecho horizontal por esse fator."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2016-segunda-fase-matematica--8",
+      "examSourceKey": "ufpr-2016-segunda-fase-matematica",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um cone circular reto está inscrito em uma esfera de raio 2 cm. O vértice fica no ponto superior e o centro da base está x cm abaixo do centro da esfera, incluindo a posição central x = 0."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule o volume para x = 1."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Para qual x o volume da esfera é quatro vezes o do cone?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Cone inscrito em uma esfera Um cone circular reto está inscrito em uma esfera de raio 2 cm. O vértice fica no ponto superior e o centro da base está x cm abaixo do centro da esfera, incluindo a posição central x = 0. Calcule o volume para x = 1. Para qual x o volume da esfera é quatro vezes o do cone?",
+      "answer": "a) 3π cm³. b) x = 0 ou √5 − 1 cm; se a base ficar estritamente abaixo do centro, apenas √5 − 1 cm.",
+      "sourceUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2016-2fase-prova-matematica-mat-q008/",
+      "page": 6,
+      "metadata": {
+        "originalNumber": 8,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/VestibularesAnteriores",
+        "originalSourceUrl": "https://www.nc.ufpr.br/concursos_institucionais/ufpr/ps2016/provas2fase/matematica.pdf",
+        "verifiedMirrorUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2016-2fase-prova-matematica-mat-q008/",
+        "wording": "Adaptação do Atlas a partir do caderno do NC/UFPR.",
+        "answerProvenance": "Cálculo independente do Atlas.",
+        "answerUrl": null,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Cone inscrito em uma esfera",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A altura vale 2 + x e o quadrado do raio da base vale 4 − x². Para x = 1, V = π·3·3/3 = 3π cm³."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A esfera tem volume 32π/3. Assim (4 − x²)(2 + x) = 8, que equivale a x(4 − 2x − x²) = 0. No intervalo geométrico 0 ≤ x ≤ 2 ficam zero e −1 + √5."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2016-segunda-fase-matematica--9",
+      "examSourceKey": "ufpr-2016-segunda-fase-matematica",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma transformação é representada pela matriz S de linhas (0, 0, 1), (α, 1, 1) e (−1, −1, −α), com α real."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Quando o determinante é zero?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Determine S⁻¹ para α = 0."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Determinante e transformação inversa Uma transformação é representada pela matriz S de linhas (0, 0, 1), (α, 1, 1) e (−1, −1, −α), com α real. Quando o determinante é zero? Determine S⁻¹ para α = 0.",
+      "answer": "a) α = 1. b) Matriz de linhas (1, −1, −1), (−1, 1, 0) e (1, 0, 0).",
+      "sourceUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2016-2fase-prova-matematica-mat-q009/",
+      "page": 7,
+      "metadata": {
+        "originalNumber": 9,
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/VestibularesAnteriores",
+        "originalSourceUrl": "https://www.nc.ufpr.br/concursos_institucionais/ufpr/ps2016/provas2fase/matematica.pdf",
+        "verifiedMirrorUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2016-2fase-prova-matematica-mat-q009/",
+        "wording": "Adaptação do Atlas a partir do caderno do NC/UFPR.",
+        "answerProvenance": "Cálculo independente do Atlas.",
+        "answerUrl": null,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "dificil",
+          "criteria": [
+            "integração de conceitos avançados",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Determinante e transformação inversa",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Expanda pela primeira linha: det S = α(−1) − 1(−1) = 1 − α."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A matriz envia (u, v, w) a (w, v + w, −u − v) = (a, b, c). Recupere w = a, v = b − a e u = a − b − c. Os coeficientes dessas expressões formam as linhas da inversa."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2016-segunda-fase-matematica--10",
+      "examSourceKey": "ufpr-2016-segunda-fase-matematica",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Duas pessoas disputam cinco rodadas de par ou ímpar. Para calcular as probabilidades, considere rodadas independentes com as duas paridades igualmente prováveis."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Qual a chance de ocorrerem no máximo dois resultados pares?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se a primeira rodada deu par, qual a chance de o total chegar exatamente a três pares?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Resultados de cinco rodadas Duas pessoas disputam cinco rodadas de par ou ímpar. Para calcular as probabilidades, considere rodadas independentes com as duas paridades igualmente prováveis. Qual a chance de ocorrerem no máximo dois resultados pares? Se a primeira rodada deu par, qual a chance de o total chegar exatamente a três pares?",
+      "answer": "a) 1/2. b) 3/8.",
+      "sourceUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2016-2fase-prova-matematica-mat-q010/",
+      "page": 7,
+      "metadata": {
+        "originalNumber": 10,
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/PortalNC/VestibularesAnteriores",
+        "originalSourceUrl": "https://www.nc.ufpr.br/concursos_institucionais/ufpr/ps2016/provas2fase/matematica.pdf",
+        "verifiedMirrorUrl": "https://quantaaulas.com/estudar/ufpr/ufpr-2016-2fase-prova-matematica-mat-q010/",
+        "wording": "Adaptação do Atlas a partir do caderno do NC/UFPR.",
+        "answerProvenance": "Cálculo independente do Atlas.",
+        "answerUrl": null,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Resultados de cinco rodadas",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Há 2⁵ = 32 sequências equiprováveis. Com zero, um ou dois pares, são 1 + 5 + 10 = 16."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Precisam ocorrer mais dois pares nas quatro rodadas restantes. Há C(4,2) = 6 possibilidades em 16, resultando em 3/8."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,721 @@
+{
+  "exam": {
+    "sourceKey": "escola-naval-2023-provas-escritas-2023-cpaen-2odia-portugues-fisica-amarela",
+    "institutionSlug": "escola-naval",
+    "year": 2023,
+    "phase": "Provas escritas",
+    "booklet": "2023-CPAEN 2ºDIA_Portugues-Fisica_AMARELA",
+    "title": "Escola Naval 2023 · Provas escritas · 2023-CPAEN 2ºDIA_Portugues-Fisica_AMARELA",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.marinha.mil.br/sspm/sites/www.marinha.mil.br.sspm/files/provas/2023-CPAEN.zip",
+    "answerUrl": null,
+    "metadata": {
+      "sourceIndexUrl": "https://www.marinha.mil.br/sspm/escola-naval/a-en-provag",
+      "archiveMember": "2023-CPAEN 2ºDIA_Portugues-Fisica_AMARELA.pdf",
+      "yearType": "concurso",
+      "includedNumbers": [9, 10, 11, 16, 17]
+    },
+    "questionCount": 5
+  },
+  "questions": [
+    {
+      "sourceKey": "escola-naval-2023-provas-escritas-2023-cpaen-2odia-portugues-fisica-amarela--9",
+      "examSourceKey": "escola-naval-2023-provas-escritas-2023-cpaen-2odia-portugues-fisica-amarela",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um oscilador harmônico simples formado por sistema massa-mola, apoiado sobre uma superfície horizontal sem atrito, tem sua amplitude de oscilação limitada a A, devido à máxima compressão possível em uma mola (situação em que a mola fica com comprimento \\(L_{\\rm min}\\), ou seja, sem espaço entre os seus enrolamentos). Dada esta limitação, a aceleração de um bloco de massa m acoplado a uma mola uma constante elástica \\(k_1\\) possui valor máximo igual a \\(a_{\\text{máx}}\\). Entretanto, deseja-se aumentar esse valor da aceleração máxima do mesmo bloco. Uma das possibilidades é acoplar, em paralelo com a primeira, uma outra mola de constante elástica igual a \\(k_2\\) e que mantenha a mesma amplitude de oscilação A. Numa situação hipotética que se deseja, no mínimo, quintuplicar o valor de \\(a_{\\text{máx}}\\), a razão \\(k_2/k_1\\) deverá ser, no mínimo igual a:"
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "3"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "4"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "5"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "24"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "25"
+            }
+          ]
+        }
+      ],
+      "answer": "B",
+      "sourceUrl": "https://www.marinha.mil.br/sspm/sites/www.marinha.mil.br.sspm/files/provas/2023-CPAEN.zip",
+      "page": 5,
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "kind": "editorial",
+        "title": "Relacione a aceleração máxima à rigidez das molas",
+        "author": "Atlas de Estudos",
+        "parts": [],
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na extremidade da oscilação, o deslocamento tem módulo \\(A\\), e a força elástica atinge o módulo máximo \\(kA\\). Para o mesmo bloco, a aceleração máxima inicial é \\(k_1A/m\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em paralelo, as duas molas sofrem o mesmo deslocamento e suas forças se somam. A rigidez equivalente é \\(k_1+k_2\\). Como a massa e a amplitude permanecem iguais, o fator de aumento da aceleração é"
+          },
+          {
+            "type": "formula",
+            "display": true,
+            "tex": "\\frac{a_{\\rm nova}}{a_{\\rm inicial}}=\\frac{(k_1+k_2)A/m}{k_1A/m}=1+\\frac{k_2}{k_1}."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para atingir pelo menos cinco vezes o valor inicial, precisamos de \\(1+k_2/k_1\\ge5\\). A razão mínima é 4, alternativa B."
+          }
+        ],
+        "why": null,
+        "sourceProvider": "SSPM · gabarito definitivo",
+        "sourceUrl": "https://pijudjmhdebhnnnzbifl.supabase.co/storage/v1/object/public/materiais/provas/escola-naval/eumilitar-escola-naval-2023.pdf",
+        "sourcePage": 43
+      },
+      "metadata": {
+        "originalNumber": 9,
+        "sourcePage": 5,
+        "difficultySource": "Estimativa editorial do Atlas",
+        "originalAnswer": "B",
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "searchText": "Um oscilador harmônico simples formado por sistema massa-mola, apoiado sobre uma superfície horizontal sem atrito, tem sua amplitude de oscilação limitada a A, devido à máxima compressão possível em uma mola (situação em que a mola fica com comprimento \\(L_{\\rm min}\\), ou seja, sem espaço entre os seus enrolamentos). Dada esta limitação, a aceleração de um bloco de massa m acoplado a uma mola uma constante elástica \\(k_1\\) possui valor máximo igual a \\(a_{\\text{máx}}\\). Entretanto, deseja-se aumentar esse valor da aceleração máxima do mesmo bloco. Uma das possibilidades é acoplar, em paralelo com a primeira, uma outra mola de constante elástica igual a \\(k_2\\) e que mantenha a mesma amplitude de oscilação A. Numa situação hipotética que se deseja, no mínimo, quintuplicar o valor de \\(a_{\\text{máx}}\\), a razão \\(k_2/k_1\\) deverá ser, no mínimo igual a:"
+    },
+    {
+      "sourceKey": "escola-naval-2023-provas-escritas-2023-cpaen-2odia-portugues-fisica-amarela--10",
+      "examSourceKey": "escola-naval-2023-provas-escritas-2023-cpaen-2odia-portugues-fisica-amarela",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Examine a figura abaixo."
+        },
+        {
+          "type": "figure",
+          "layout": "wide",
+          "asset": {
+            "key": "media/a97a44c462ebcca57cf7d6b3.webp",
+            "alt": "Espira de raio R, de centro C. Um fio perpendicular ao papel tangencia a espira, e as correntes I1 e I2 estão indicadas."
+          }
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na figura acima, estão representados um fio retilíneo muito longo, perpendicular ao plano do papel, percorrido por uma corrente \\(I_1\\) e uma espira circular de raio R no plano do papel percorrida pela corrente \\(I_2\\). Os sentidos das correntes estão indicados na figura acima, ou seja, \\(I_1\\) é dirigida para dentro do papel e \\(I_2\\) está no sentido anti-horário. As duas correntes criam um vetor campo magnético resultante \\(B_R\\) no centro C da espira. Calcule o valor da razão \\(I_1/I_2\\) para que o módulo de \\(B_R\\) em C seja o dobro do módulo do vetor campo magnético criado pela corrente \\(I_2\\) em C, e assinale a opção correta."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(\\sqrt3\\pi\\)"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(\\pi\\)"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(\\frac\\pi2\\)"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(\\frac1\\pi\\)"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(\\frac1{2\\pi}\\)"
+            }
+          ]
+        }
+      ],
+      "answer": "A",
+      "sourceUrl": "https://www.marinha.mil.br/sspm/sites/www.marinha.mil.br.sspm/files/provas/2023-CPAEN.zip",
+      "page": 6,
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "kind": "editorial",
+        "title": "Some campos magnéticos perpendiculares",
+        "author": "Atlas de Estudos",
+        "parts": [],
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O centro C está à distância \\(R\\) do fio longo. Ali, o campo do fio está no plano da folha, enquanto o campo da espira é perpendicular à folha. Seus módulos são, respectivamente,"
+          },
+          {
+            "type": "formula",
+            "display": true,
+            "tex": "B_1=\\frac{\\mu_0 I_1}{2\\pi R},\\qquad B_2=\\frac{\\mu_0 I_2}{2R}."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Como os campos são perpendiculares, \\(B_R^2=B_1^2+B_2^2\\). A condição \\(B_R=2B_2\\) fornece \\(B_1^2=3B_2^2\\), isto é, \\(B_1/B_2=\\sqrt3\\)."
+          },
+          {
+            "type": "formula",
+            "display": true,
+            "tex": "\\frac{I_1}{\\pi I_2}=\\sqrt3\\quad\\Longrightarrow\\quad\\frac{I_1}{I_2}=\\pi\\sqrt3."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O fator \\(\\pi\\) vem da expressão do campo do fio retilíneo. Alternativa A."
+          }
+        ],
+        "why": null,
+        "sourceProvider": "SSPM · gabarito definitivo",
+        "sourceUrl": "https://pijudjmhdebhnnnzbifl.supabase.co/storage/v1/object/public/materiais/provas/escola-naval/eumilitar-escola-naval-2023.pdf",
+        "sourcePage": 43
+      },
+      "metadata": {
+        "originalNumber": 10,
+        "sourcePage": 6,
+        "difficultySource": "Estimativa editorial do Atlas",
+        "originalAnswer": "A",
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil"
+        }
+      },
+      "searchText": "Examine a figura abaixo.  Na figura acima, estão representados um fio retilíneo muito longo, perpendicular ao plano do papel, percorrido por uma corrente \\(I_1\\) e uma espira circular de raio R no plano do papel percorrida pela corrente \\(I_2\\). Os sentidos das correntes estão indicados na figura acima, ou seja, \\(I_1\\) é dirigida para dentro do papel e \\(I_2\\) está no sentido anti-horário. As duas correntes criam um vetor campo magnético resultante \\(B_R\\) no centro C da espira. Calcule o valor da razão \\(I_1/I_2\\) para que o módulo de \\(B_R\\) em C seja o dobro do módulo do vetor campo magnético criado pela corrente \\(I_2\\) em C, e assinale a opção correta."
+    },
+    {
+      "sourceKey": "escola-naval-2023-provas-escritas-2023-cpaen-2odia-portugues-fisica-amarela--11",
+      "examSourceKey": "escola-naval-2023-provas-escritas-2023-cpaen-2odia-portugues-fisica-amarela",
+      "number": 11,
+      "code": "11",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Examine a figura abaixo."
+        },
+        {
+          "type": "figure",
+          "layout": "wide",
+          "asset": {
+            "key": "media/006992036ad310694357b6d1.webp",
+            "alt": "Capacitor em paralelo com dois ramos de fontes e resistores. Uma chave pode interromper o ramo superior."
+          }
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A figura acima apresenta um circuito com um capacitor C, duas fontes ideais \\(\\varepsilon_1\\) e \\(\\varepsilon_2\\), dois resistores \\(R_1\\) e \\(R_2\\) e uma chave S. Considere que, inicialmente, a chave S permaneceu aberta por um longo tempo de forma que o capacitor adquiriu uma carga \\(q_0\\). Se a chave S for fechada e assim permanecer também por um longo tempo, a variação percentual da carga no capacitor em relação à carga inicial \\(q_0\\) é de:"
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dados: \\(C=20\\,\\mu\\mathrm F\\); \\(\\varepsilon_1=4{,}0\\,\\mathrm V\\); \\(\\varepsilon_2=5{,}0\\,\\mathrm V\\); \\(R_1=0{,}30\\,\\Omega\\) e \\(R_2=0{,}20\\,\\Omega\\)"
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "10%"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "8%"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "-8%"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "-10%"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "-12%"
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "sourceUrl": "https://www.marinha.mil.br/sspm/sites/www.marinha.mil.br.sspm/files/provas/2023-CPAEN.zip",
+      "page": 6,
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "kind": "editorial",
+        "title": "Compare a carga do capacitor antes e depois do fechamento",
+        "author": "Atlas de Estudos",
+        "parts": [],
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Com a chave aberta e depois de passar o transitório, não há corrente no ramo da fonte de 5 V. O capacitor fica com tensão \\(V_0=5\\,\\mathrm V\\), e sua carga vale \\(q_0=CV_0\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Com a chave fechada, em regime permanente as duas fontes se opõem ao percorrer a malha externa. O módulo da corrente nessa malha é"
+          },
+          {
+            "type": "formula",
+            "display": true,
+            "tex": "I=\\frac{\\varepsilon_2-\\varepsilon_1}{R_1+R_2}=\\frac{5-4}{0{,}30+0{,}20}=2\\,\\mathrm A."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O resistor do ramo da fonte de 5 V apresenta queda de \\(2\\cdot0{,}20=0{,}40\\,\\mathrm V\\). A tensão final no capacitor é, portanto, \\(V_f=4{,}60\\,\\mathrm V\\). Como \\(C\\) não muda, a carga sofre a mesma variação percentual que a tensão."
+          },
+          {
+            "type": "formula",
+            "display": true,
+            "tex": "\\frac{q_f-q_0}{q_0}\\cdot100\\%=\\frac{4{,}60-5{,}00}{5{,}00}\\cdot100\\%=-8\\%."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A carga diminui 8%, alternativa C."
+          }
+        ],
+        "why": null,
+        "sourceProvider": "SSPM · gabarito definitivo",
+        "sourceUrl": "https://pijudjmhdebhnnnzbifl.supabase.co/storage/v1/object/public/materiais/provas/escola-naval/eumilitar-escola-naval-2023.pdf",
+        "sourcePage": 43
+      },
+      "metadata": {
+        "originalNumber": 11,
+        "sourcePage": 6,
+        "difficultySource": "Estimativa editorial do Atlas",
+        "originalAnswer": "C",
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "searchText": "Examine a figura abaixo.  A figura acima apresenta um circuito com um capacitor C, duas fontes ideais \\(\\varepsilon_1\\) e \\(\\varepsilon_2\\), dois resistores \\(R_1\\) e \\(R_2\\) e uma chave S. Considere que, inicialmente, a chave S permaneceu aberta por um longo tempo de forma que o capacitor adquiriu uma carga \\(q_0\\). Se a chave S for fechada e assim permanecer também por um longo tempo, a variação percentual da carga no capacitor em relação à carga inicial \\(q_0\\) é de: Dados: \\(C=20\\,\\mu\\mathrm F\\); \\(\\varepsilon_1=4{,}0\\,\\mathrm V\\); \\(\\varepsilon_2=5{,}0\\,\\mathrm V\\); \\(R_1=0{,}30\\,\\Omega\\) e \\(R_2=0{,}20\\,\\Omega\\)"
+    },
+    {
+      "sourceKey": "escola-naval-2023-provas-escritas-2023-cpaen-2odia-portugues-fisica-amarela--16",
+      "examSourceKey": "escola-naval-2023-provas-escritas-2023-cpaen-2odia-portugues-fisica-amarela",
+      "number": 16,
+      "code": "16",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Examine a figura abaixo."
+        },
+        {
+          "type": "figure",
+          "layout": "wide",
+          "asset": {
+            "key": "media/c67f9c43ea62d704d327cab9.webp",
+            "alt": "Espira retangular com fonte no lado esquerdo e metade de sua área imersa em campo magnético orientado para dentro do papel."
+          }
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A figura acima apresenta uma espira condutora retangular de lados \\(a=2{,}0\\,\\mathrm m\\) e \\(b=3{,}0\\,\\mathrm m\\) e resistência \\(R=1{,}0\\,\\Omega\\), conectada a uma fonte ideal com uma força eletromotriz dada por \\(\\varepsilon_{\\rm fonte}=2{,}0\\,\\mathrm V\\). Metade da espira encontra-se em uma região onde existe um campo magnético uniforme \\(\\vec B\\), perpendicular ao plano da espira, e dirigido para dentro do papel. O módulo do campo magnético é dado por \\(B(t)=0{,}40+1{,}2t\\), com B em teslas e t em segundos. Em t = 10 s, qual é o valor da intensidade, em ampères, e o sentido da corrente elétrica na espira, respectivamente?"
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1,6 ; horário"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1,6 ; anti-horário"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2,0 ; horário"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "3,6 ; horário"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "3,6 ; anti-horário"
+            }
+          ]
+        }
+      ],
+      "answer": "B",
+      "sourceUrl": "https://www.marinha.mil.br/sspm/sites/www.marinha.mil.br.sspm/files/provas/2023-CPAEN.zip",
+      "page": 9,
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "kind": "editorial",
+        "title": "Compare a força eletromotriz induzida com a da fonte",
+        "author": "Atlas de Estudos",
+        "parts": [],
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A área exposta ao campo é metade da área do retângulo, \\(ab/2=3\\,\\mathrm m^2\\). A taxa de aumento do campo vale \\(1{,}2\\,\\mathrm{T/s}\\), inclusive em \\(t=10\\,\\mathrm s\\). Pela lei de Faraday, a força eletromotriz induzida tem módulo"
+          },
+          {
+            "type": "formula",
+            "display": true,
+            "tex": "|\\varepsilon_{\\rm ind}|=\\frac{ab}{2}\\left|\\frac{dB}{dt}\\right|=3\\cdot1{,}2=3{,}6\\,\\mathrm V."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O fluxo para dentro do papel está aumentando. A corrente induzida gera campo para fora, portanto tende a circular no sentido anti-horário. A fonte de 2,0 V, pela polaridade desenhada, atua no sentido horário."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Como a indução é mais forte, o sentido final é anti-horário. O módulo da corrente é \\((3{,}6-2{,}0)/1{,}0=1{,}6\\,\\mathrm A\\), alternativa B."
+          }
+        ],
+        "why": null,
+        "sourceProvider": "SSPM · gabarito definitivo",
+        "sourceUrl": "https://pijudjmhdebhnnnzbifl.supabase.co/storage/v1/object/public/materiais/provas/escola-naval/eumilitar-escola-naval-2023.pdf",
+        "sourcePage": 43
+      },
+      "metadata": {
+        "originalNumber": 16,
+        "sourcePage": 9,
+        "difficultySource": "Estimativa editorial do Atlas",
+        "originalAnswer": "B",
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "searchText": "Examine a figura abaixo.  A figura acima apresenta uma espira condutora retangular de lados \\(a=2{,}0\\,\\mathrm m\\) e \\(b=3{,}0\\,\\mathrm m\\) e resistência \\(R=1{,}0\\,\\Omega\\), conectada a uma fonte ideal com uma força eletromotriz dada por \\(\\varepsilon_{\\rm fonte}=2{,}0\\,\\mathrm V\\). Metade da espira encontra-se em uma região onde existe um campo magnético uniforme \\(\\vec B\\), perpendicular ao plano da espira, e dirigido para dentro do papel. O módulo do campo magnético é dado por \\(B(t)=0{,}40+1{,}2t\\), com B em teslas e t em segundos. Em t = 10 s, qual é o valor da intensidade, em ampères, e o sentido da corrente elétrica na espira, respectivamente?"
+    },
+    {
+      "sourceKey": "escola-naval-2023-provas-escritas-2023-cpaen-2odia-portugues-fisica-amarela--17",
+      "examSourceKey": "escola-naval-2023-provas-escritas-2023-cpaen-2odia-portugues-fisica-amarela",
+      "number": 17,
+      "code": "17",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Sabe-se que os elevadores contam com sistemas de contrapesos, para que seja possível erguer cargas elevadas com motores menos potentes. Um estudante foi desafiado a construir um protótipo de elevador, contando com um motor de potência máxima igual a P, um conjunto de massas que totalizam um valor igual a M para compor o sistema de contrapesos, uma caixa de massa m para representar o elevador, além de fios e polias ideais. Sendo g a aceleração da gravidade, despreze a resistência do ar e assinale a opção que apresenta o limite de massa \\(m^*\\) (tal que \\(m+m^*>M\\)) que poderá ser erguida pelo elevador a uma velocidade constante igual a v."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(M+\\dfrac{P}{gv}\\)"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(M-\\dfrac{P}{gv}\\)"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(\\dfrac{P}{gv}-m\\)"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(\\dfrac{P}{gv}-(M-m)\\)"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(\\dfrac{P}{gv}+(M-m)\\)"
+            }
+          ]
+        }
+      ],
+      "answer": "E",
+      "sourceUrl": "https://www.marinha.mil.br/sspm/sites/www.marinha.mil.br.sspm/files/provas/2023-CPAEN.zip",
+      "page": 9,
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "kind": "editorial",
+        "title": "Use a potência para obter a massa disponível para a carga",
+        "author": "Atlas de Estudos",
+        "parts": [],
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Quando a caixa e a carga sobem uma altura \\(h\\), elas ganham energia potencial \\((m+m^*)gh\\). No mesmo intervalo, o contrapeso desce \\(h\\) e libera \\(Mgh\\). A velocidade constante conserva a energia cinética."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O motor fornece apenas o aumento líquido de energia potencial. Dividindo pelo tempo \\(\\Delta t\\) do deslocamento e usando \\(v=h/\\Delta t\\), obtemos"
+          },
+          {
+            "type": "formula",
+            "display": true,
+            "tex": "P=(m+m^*-M)gv."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para a carga limite, use toda a potência disponível e isole sua massa."
+          },
+          {
+            "type": "formula",
+            "display": true,
+            "tex": "m^*=\\frac{P}{gv}+M-m."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A caixa já consome parte da capacidade de elevação, e o contrapeso a amplia. A expressão corresponde à alternativa E."
+          }
+        ],
+        "why": null,
+        "sourceProvider": "SSPM · gabarito definitivo",
+        "sourceUrl": "https://pijudjmhdebhnnnzbifl.supabase.co/storage/v1/object/public/materiais/provas/escola-naval/eumilitar-escola-naval-2023.pdf",
+        "sourcePage": 43
+      },
+      "metadata": {
+        "originalNumber": 17,
+        "sourcePage": 9,
+        "difficultySource": "Estimativa editorial do Atlas",
+        "originalAnswer": "E",
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "searchText": "Sabe-se que os elevadores contam com sistemas de contrapesos, para que seja possível erguer cargas elevadas com motores menos potentes. Um estudante foi desafiado a construir um protótipo de elevador, contando com um motor de potência máxima igual a P, um conjunto de massas que totalizam um valor igual a M para compor o sistema de contrapesos, uma caixa de massa m para representar o elevador, além de fios e polias ideais. Sendo g a aceleração da gravidade, despreze a resistência do ar e assinale a opção que apresenta o limite de massa \\(m^*\\) (tal que \\(m+m^*>M\\)) que poderá ser erguida pelo elevador a uma velocidade constante igual a v."
+    }
+  ]
+}

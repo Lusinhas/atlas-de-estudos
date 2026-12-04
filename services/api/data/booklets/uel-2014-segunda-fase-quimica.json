@@ -1,0 +1,461 @@
+{
+  "exam": {
+    "sourceKey": "uel-2014-segunda-fase-quimica",
+    "institutionSlug": "uel",
+    "year": 2014,
+    "phase": "2ª fase",
+    "booklet": "Química",
+    "title": "UEL · 2014 · 2ª fase · Química",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjkxMTIxNzk3MzM0MWFmMDU5YjdjN2ViZWU3ZTdmMjk2YTJlMGMwYmJkZWFjMjE3NmQxYzk3MWZkZTBjYjE5ZjYzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjkxMTIxNzk3MzM0MWFmMDU5YjdjN2ViZWU3ZTdmMjk2YTJlMGMwYmJkZWFjMjE3NmQxYzk3MWZkZTBjYjE5ZjYzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==",
+    "questionCount": 4,
+    "metadata": {
+      "totalOriginal": 4,
+      "questionCount": 4,
+      "includedNumbers": [1, 2, 3, 4],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/146/Fase/2/Atividade/8096",
+      "sourceSha256": "476f9ca6356b7a42df23952a07c3367d9949ac50d497403adaaedf3939f30de8",
+      "nativeCoverage": "Bloco disciplinar completo, com 4 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2014-segunda-fase-quimica--1",
+      "examSourceKey": "uel-2014-segunda-fase-quimica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Num problema de gases ideais, um volume fixo de 4,480 L contém 0,10 mol de H₂ e 0,20 mol de O₂ a 0 °C. Para o balanço final, considere a formação estequiométrica de água e sua retirada da fase gasosa. Use R = 0,082 L·atm/(mol·K)."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule a pressão total inicial."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule a pressão final à mesma temperatura, justificando quais gases restam."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Pressão e reagente limitante Num problema de gases ideais, um volume fixo de 4,480 L contém 0,10 mol de H₂ e 0,20 mol de O₂ a 0 °C. Para o balanço final, considere a formação estequiométrica de água e sua retirada da fase gasosa. Use R = 0,082 L·atm/(mol·K). Calcule a pressão total inicial. Calcule a pressão final à mesma temperatura, justificando quais gases restam.",
+      "answer": "Antes da transformação, n = 0,30 mol. Assim P = nRT/V = 0,30 × 0,082 × 273 / 4,480 ≈ 1,50 atm. Pela proporção 2 H₂ : 1 O₂, os 0,10 mol de hidrogênio correspondem a 0,05 mol de O₂. Restam 0,15 mol de O₂ na fase gasosa, metade da quantidade total inicial; a pressão cai para 0,75 atm.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjkxMTIxNzk3MzM0MWFmMDU5YjdjN2ViZWU3ZTdmMjk2YTJlMGMwYmJkZWFjMjE3NmQxYzk3MWZkZTBjYjE5ZjYzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==",
+      "page": 1,
+      "metadata": {
+        "topic": "Pressão e reagente limitante",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2014,
+        "sourcePage": 1,
+        "answerSourcePage": 2,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/146/Fase/2/Atividade/8096",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjkxMTIxNzk3MzM0MWFmMDU5YjdjN2ViZWU3ZTdmMjk2YTJlMGMwYmJkZWFjMjE3NmQxYzk3MWZkZTBjYjE5ZjYzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==#page=2",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Pressão e reagente limitante",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Antes da transformação, n = 0,30 mol. Assim P = nRT/V = 0,30 × 0,082 × 273 / 4,480 ≈ 1,50 atm."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Pela proporção 2 H₂ : 1 O₂, os 0,10 mol de hidrogênio correspondem a 0,05 mol de O₂. Restam 0,15 mol de O₂ na fase gasosa, metade da quantidade total inicial; a pressão cai para 0,75 atm."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjkxMTIxNzk3MzM0MWFmMDU5YjdjN2ViZWU3ZTdmMjk2YTJlMGMwYmJkZWFjMjE3NmQxYzk3MWZkZTBjYjE5ZjYzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==#page=2",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "uel-2014-segunda-fase-quimica--2",
+      "examSourceKey": "uel-2014-segunda-fase-quimica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere as espécies reagentes A e B do modelo cinético da prova. Nos ensaios ([A], [B], velocidade), a tabela informa (2,1,4), (2,2,8), (3,6,8) e (6,6,16). Para o segundo item, um mol de A corresponde a um mol do produto de massa molar 34 g/mol."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Determine as ordens parciais e a ordem global indicadas pelas comparações experimentais; teste a consistência da tabela."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se a taxa de consumo de A é 10 mol/s, qual a taxa mássica de formação desse produto?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Ordens parciais e proporção estequiométrica Considere as espécies reagentes A e B do modelo cinético da prova. Nos ensaios ([A], [B], velocidade), a tabela informa (2,1,4), (2,2,8), (3,6,8) e (6,6,16). Para o segundo item, um mol de A corresponde a um mol do produto de massa molar 34 g/mol. Determine as ordens parciais e a ordem global indicadas pelas comparações experimentais; teste a consistência da tabela. Se a taxa de consumo de A é 10 mol/s, qual a taxa mássica de formação desse produto?",
+      "answer": "Nos ensaios 1–2, dobrar B dobra v; em 3–4, dobrar A dobra v. A indicação do espelho é v = k[A][B], ordem global 2. Há porém uma inconsistência: a primeira dupla exige k = 2 e a segunda exige k = 4/9. Mantidas as mesmas condições, não existe um k único que ajuste as quatro linhas. Como os coeficientes molares são iguais, a taxa molar de formação é 10 mol/s. Multiplicando por 34 g/mol, obtêm-se 340 g/s.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjkxMTIxNzk3MzM0MWFmMDU5YjdjN2ViZWU3ZTdmMjk2YTJlMGMwYmJkZWFjMjE3NmQxYzk3MWZkZTBjYjE5ZjYzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==",
+      "page": 3,
+      "metadata": {
+        "topic": "Ordens parciais e proporção estequiométrica",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2014,
+        "sourcePage": 3,
+        "answerSourcePage": 4,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/146/Fase/2/Atividade/8096",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjkxMTIxNzk3MzM0MWFmMDU5YjdjN2ViZWU3ZTdmMjk2YTJlMGMwYmJkZWFjMjE3NmQxYzk3MWZkZTBjYjE5ZjYzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==#page=4",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "cálculo ou transformação",
+            "comparação ou inferência",
+            "leitura de evidência visual",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Ordens parciais e proporção estequiométrica",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Nos ensaios 1–2, dobrar B dobra v; em 3–4, dobrar A dobra v. A indicação do espelho é v = k[A][B], ordem global 2. Há porém uma inconsistência: a primeira dupla exige k = 2 e a segunda exige k = 4/9. Mantidas as mesmas condições, não existe um k único que ajuste as quatro linhas."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Como os coeficientes molares são iguais, a taxa molar de formação é 10 mol/s. Multiplicando por 34 g/mol, obtêm-se 340 g/s."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjkxMTIxNzk3MzM0MWFmMDU5YjdjN2ViZWU3ZTdmMjk2YTJlMGMwYmJkZWFjMjE3NmQxYzk3MWZkZTBjYjE5ZjYzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==#page=4",
+        "sourcePage": 4
+      }
+    },
+    {
+      "sourceKey": "uel-2014-segunda-fase-quimica--3",
+      "examSourceKey": "uel-2014-segunda-fase-quimica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A escala de octanagem toma como referências o heptano e o 2,2,4-trimetilpentano, também chamado isoctano."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Escreva as fórmulas estruturais condensadas desses dois hidrocarbonetos."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Balanceie a equação de combustão completa de cada um."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Estruturas e combustão de hidrocarbonetos A escala de octanagem toma como referências o heptano e o 2,2,4-trimetilpentano, também chamado isoctano. Escreva as fórmulas estruturais condensadas desses dois hidrocarbonetos. Balanceie a equação de combustão completa de cada um.",
+      "answer": "Heptano: CH₃(CH₂)₅CH₃. Isoctano: CH₃–C(CH₃)₂–CH₂–CH(CH₃)–CH₃. A segunda cadeia tem oito carbonos ao contar as ramificações. Heptano: C₇H₁₆ + 11 O₂ → 7 CO₂ + 8 H₂O. Isoctano: 2 C₈H₁₈ + 25 O₂ → 16 CO₂ + 18 H₂O. Carbono e hidrogênio fixam os produtos, e a contagem dos oxigênios fecha cada equação.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjkxMTIxNzk3MzM0MWFmMDU5YjdjN2ViZWU3ZTdmMjk2YTJlMGMwYmJkZWFjMjE3NmQxYzk3MWZkZTBjYjE5ZjYzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==",
+      "page": 5,
+      "metadata": {
+        "topic": "Estruturas e combustão de hidrocarbonetos",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2014,
+        "sourcePage": 5,
+        "answerSourcePage": 6,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/146/Fase/2/Atividade/8096",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjkxMTIxNzk3MzM0MWFmMDU5YjdjN2ViZWU3ZTdmMjk2YTJlMGMwYmJkZWFjMjE3NmQxYzk3MWZkZTBjYjE5ZjYzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==#page=6",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Estruturas e combustão de hidrocarbonetos",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Heptano: CH₃(CH₂)₅CH₃. Isoctano: CH₃–C(CH₃)₂–CH₂–CH(CH₃)–CH₃. A segunda cadeia tem oito carbonos ao contar as ramificações."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Heptano: C₇H₁₆ + 11 O₂ → 7 CO₂ + 8 H₂O. Isoctano: 2 C₈H₁₈ + 25 O₂ → 16 CO₂ + 18 H₂O. Carbono e hidrogênio fixam os produtos, e a contagem dos oxigênios fecha cada equação."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjkxMTIxNzk3MzM0MWFmMDU5YjdjN2ViZWU3ZTdmMjk2YTJlMGMwYmJkZWFjMjE3NmQxYzk3MWZkZTBjYjE5ZjYzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==#page=6",
+        "sourcePage": 6
+      }
+    },
+    {
+      "sourceKey": "uel-2014-segunda-fase-quimica--4",
+      "examSourceKey": "uel-2014-segunda-fase-quimica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma amostra de 10,00 mL contém Na₂CO₃ como único componente básico e consome 15,00 mL de HCl 0,10 mol/L até a neutralização total, acompanhada por alaranjado de metila."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Escreva a equação global da titulação."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule a concentração de Na₂CO₃ na amostra."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Titulação do carbonato em antiácido Uma amostra de 10,00 mL contém Na₂CO₃ como único componente básico e consome 15,00 mL de HCl 0,10 mol/L até a neutralização total, acompanhada por alaranjado de metila. Escreva a equação global da titulação. Calcule a concentração de Na₂CO₃ na amostra.",
+      "answer": "Na₂CO₃ + 2 HCl → 2 NaCl + CO₂ + H₂O. Cada carbonato recebe dois prótons até a formação de ácido carbônico, que dá água e CO₂. O ácido fornece 0,01500 × 0,10 = 0,00150 mol de HCl. A amostra tinha metade disso, 0,000750 mol de carbonato. Dividir por 0,01000 L dá 0,075 mol/L.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjkxMTIxNzk3MzM0MWFmMDU5YjdjN2ViZWU3ZTdmMjk2YTJlMGMwYmJkZWFjMjE3NmQxYzk3MWZkZTBjYjE5ZjYzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==",
+      "page": 7,
+      "metadata": {
+        "topic": "Titulação do carbonato em antiácido",
+        "originalNumber": 4,
+        "institution": "UEL",
+        "edition": 2014,
+        "sourcePage": 7,
+        "answerSourcePage": 8,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/146/Fase/2/Atividade/8096",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjkxMTIxNzk3MzM0MWFmMDU5YjdjN2ViZWU3ZTdmMjk2YTJlMGMwYmJkZWFjMjE3NmQxYzk3MWZkZTBjYjE5ZjYzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==#page=8",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Titulação do carbonato em antiácido",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Na₂CO₃ + 2 HCl → 2 NaCl + CO₂ + H₂O. Cada carbonato recebe dois prótons até a formação de ácido carbônico, que dá água e CO₂."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O ácido fornece 0,01500 × 0,10 = 0,00150 mol de HCl. A amostra tinha metade disso, 0,000750 mol de carbonato. Dividir por 0,01000 L dá 0,075 mol/L."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjkxMTIxNzk3MzM0MWFmMDU5YjdjN2ViZWU3ZTdmMjk2YTJlMGMwYmJkZWFjMjE3NmQxYzk3MWZkZTBjYjE5ZjYzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==#page=8",
+        "sourcePage": 8
+      }
+    }
+  ]
+}

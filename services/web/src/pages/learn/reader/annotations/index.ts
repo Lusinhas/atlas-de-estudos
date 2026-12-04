@@ -1,0 +1,1 @@
+export { LessonMaterial } from "./material";

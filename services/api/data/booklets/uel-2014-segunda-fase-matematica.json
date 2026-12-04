@@ -1,0 +1,377 @@
+{
+  "exam": {
+    "sourceKey": "uel-2014-segunda-fase-matematica",
+    "institutionSlug": "uel",
+    "year": 2014,
+    "phase": "2ª fase",
+    "booklet": "Matemática",
+    "title": "UEL 2014 · 2ª fase · Matemática",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMDc5NjdlMjEyMDkwMTVjMWJlZWQwYzEwYjBiYTI3ODA4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMDc5NjdlMjEyMDkwMTVjMWJlZWQwYzEwYjBiYTI3ODA4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+    "questionCount": 4,
+    "metadata": {
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/146/Fase/2/Atividade/8096",
+      "questionCount": 4,
+      "coverage": "Todas as questões e subitens do caderno específico publicado pela banca.",
+      "totalOriginal": 4
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2014-segunda-fase-matematica--1",
+      "examSourceKey": "uel-2014-segunda-fase-matematica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Modele um caule como uma sequência de segmentos. Na etapa 1 há apenas um segmento claro. Na passagem para cada etapa seguinte, todo segmento claro se divide em dois claros separados por um novo segmento escuro. Os escuros existentes permanecem."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Escreva e justifique uma expressão para o total de segmentos ao término da etapa n."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule separadamente as quantidades de segmentos claros e escuros ao terminar a etapa 15."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Contagem em um padrão de crescimento Modele um caule como uma sequência de segmentos. Na etapa 1 há apenas um segmento claro. Na passagem para cada etapa seguinte, todo segmento claro se divide em dois claros separados por um novo segmento escuro. Os escuros existentes permanecem. Escreva e justifique uma expressão para o total de segmentos ao término da etapa n. Calcule separadamente as quantidades de segmentos claros e escuros ao terminar a etapa 15.",
+      "answer": "a) 2ⁿ − 1. b) 16.384 claros e 16.383 escuros.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMDc5NjdlMjEyMDkwMTVjMWJlZWQwYzEwYjBiYTI3ODA4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+      "page": 1,
+      "metadata": {
+        "originalNumber": 1,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/146/Fase/2/Atividade/8096",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMDc5NjdlMjEyMDkwMTVjMWJlZWQwYzEwYjBiYTI3ODA4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+        "answerPage": 2,
+        "wording": "Redação própria do Atlas a partir dos dados da prova.",
+        "answerProvenance": "Solução do Atlas conferida com a resposta oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "dificil",
+          "criteria": [
+            "modelagem com restrições",
+            "cálculo ou transformação",
+            "comparação ou inferência",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Contagem em um padrão de crescimento",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Os claros dobram a cada etapa, totalizando 2ⁿ⁻¹. Ao longo do caule há um escuro em cada intervalo entre claros consecutivos, perfazendo 2ⁿ⁻¹ − 1 escuros. Somar os dois grupos dá 2ⁿ − 1."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Na etapa 15 há 2¹⁴ = 16.384 claros. Os intervalos entre eles são 16.384 − 1 = 16.383."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMDc5NjdlMjEyMDkwMTVjMWJlZWQwYzEwYjBiYTI3ODA4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "uel-2014-segunda-fase-matematica--2",
+      "examSourceKey": "uel-2014-segunda-fase-matematica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em uma padaria, a produção diária por profissional é indicada na ordem pão francês, baguete e pão de batata. Os perfis A, B e C produzem, respectivamente, (30, 100, 20), (30, 70, 20) e (90, 30, 100) unidades. Quantos profissionais de cada perfil devem trabalhar para atingir exatamente (420, 770, 360) unidades em um dia? Mostre o cálculo."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Sistema linear na produção de pães Em uma padaria, a produção diária por profissional é indicada na ordem pão francês, baguete e pão de batata. Os perfis A, B e C produzem, respectivamente, (30, 100, 20), (30, 70, 20) e (90, 30, 100) unidades. Quantos profissionais de cada perfil devem trabalhar para atingir exatamente (420, 770, 360) unidades em um dia? Mostre o cálculo.",
+      "answer": "5 do perfil A, 3 do perfil B e 2 do perfil C.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMDc5NjdlMjEyMDkwMTVjMWJlZWQwYzEwYjBiYTI3ODA4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 2,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/146/Fase/2/Atividade/8096",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMDc5NjdlMjEyMDkwMTVjMWJlZWQwYzEwYjBiYTI3ODA4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+        "answerPage": 4,
+        "wording": "Redação própria do Atlas a partir dos dados da prova.",
+        "answerProvenance": "Solução do Atlas conferida com a resposta oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Sistema linear na produção de pães",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Chame as quantidades de a, b e c. Dividir a equação dos pães franceses por 30 e a dos pães de batata por 20 dá a + b + 3c = 14 e a + b + 5c = 18. A diferença das duas equações dá 2c = 4."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Com c = 2, restam a + b = 8 e 100a + 70b = 710, pois os dois profissionais C fazem 60 baguetes. Substitua b por 8 − a: 30a = 150. Assim, a = 5 e b = 3."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMDc5NjdlMjEyMDkwMTVjMWJlZWQwYzEwYjBiYTI3ODA4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+        "sourcePage": 4
+      }
+    },
+    {
+      "sourceKey": "uel-2014-segunda-fase-matematica--3",
+      "examSourceKey": "uel-2014-segunda-fase-matematica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um recipiente cônico circular reto tem altura interna de 48 cm e raio de 36 cm na abertura. Com o vértice para baixo, deseja-se marcar na parede o nível que corresponde à metade do volume. Desprezando a espessura da parede, calcule a distância do vértice à marca, medida ao longo de uma geratriz."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Escala de volume em um cone Um recipiente cônico circular reto tem altura interna de 48 cm e raio de 36 cm na abertura. Com o vértice para baixo, deseja-se marcar na parede o nível que corresponde à metade do volume. Desprezando a espessura da parede, calcule a distância do vértice à marca, medida ao longo de uma geratriz.",
+      "answer": "30∛4 cm, aproximadamente 47,62 cm.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMDc5NjdlMjEyMDkwMTVjMWJlZWQwYzEwYjBiYTI3ODA4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 3,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/146/Fase/2/Atividade/8096",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMDc5NjdlMjEyMDkwMTVjMWJlZWQwYzEwYjBiYTI3ODA4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+        "answerPage": 6,
+        "wording": "Redação própria do Atlas a partir dos dados da prova.",
+        "answerProvenance": "Solução do Atlas conferida com a resposta oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Escala de volume em um cone",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Do vértice à borda, a geratriz mede √(36² + 48²) = 60 cm. A superfície horizontal do líquido faz do volume ocupado um cone semelhante ao recipiente."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Se d é a distância ao longo da parede até a marca, a razão entre os volumes é (d/60)³. De (d/60)³ = 1/2 resulta d = 60/∛2 = 30∛4 cm."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMDc5NjdlMjEyMDkwMTVjMWJlZWQwYzEwYjBiYTI3ODA4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+        "sourcePage": 6
+      }
+    },
+    {
+      "sourceKey": "uel-2014-segunda-fase-matematica--4",
+      "examSourceKey": "uel-2014-segunda-fase-matematica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "As visualizações diárias de um vídeo começam em 7x, 21x e 63x, mantendo a mesma razão ao longo dos dias."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Determine x sabendo que os cinco primeiros dias somaram 12.705 visualizações."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Em qual dia a contagem diária atingiu exatamente 2.066.715? Justifique."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Visualizações em progressão geométrica As visualizações diárias de um vídeo começam em 7x, 21x e 63x, mantendo a mesma razão ao longo dos dias. Determine x sabendo que os cinco primeiros dias somaram 12.705 visualizações. Em qual dia a contagem diária atingiu exatamente 2.066.715? Justifique.",
+      "answer": "a) x = 15. b) No décimo dia.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMDc5NjdlMjEyMDkwMTVjMWJlZWQwYzEwYjBiYTI3ODA4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+      "page": 7,
+      "metadata": {
+        "originalNumber": 4,
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/146/Fase/2/Atividade/8096",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMDc5NjdlMjEyMDkwMTVjMWJlZWQwYzEwYjBiYTI3ODA4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+        "answerPage": 8,
+        "wording": "Redação própria do Atlas a partir dos dados da prova.",
+        "answerProvenance": "Solução do Atlas conferida com a resposta oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Visualizações em progressão geométrica",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Os fatores do primeiro ao quinto dia são 1, 3, 9, 27 e 81. A soma, 121, multiplica 7x. Logo 847x = 12.705, ou x = 15."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O primeiro dia teve 105 visualizações. A contagem procurada corresponde a 2.066.715/105 = 19.683 = 3⁹ vezes a inicial. Após nove multiplicações por 3, chega-se ao dia 10."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMDc5NjdlMjEyMDkwMTVjMWJlZWQwYzEwYjBiYTI3ODA4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+        "sourcePage": 8
+      }
+    }
+  ]
+}

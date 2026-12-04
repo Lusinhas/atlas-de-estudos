@@ -1,0 +1,280 @@
+{
+  "exam": {
+    "sourceKey": "prova-fuvest-2026-competencias-especificas-artes-cenicas-prova-escrita",
+    "institutionSlug": "fuvest",
+    "year": 2026,
+    "phase": "Competências específicas",
+    "booklet": "Artes Cênicas · prova escrita",
+    "kind": "vestibular",
+    "title": "Fuvest · 2026 · Competências específicas · Artes Cênicas · prova escrita",
+    "sourceUrl": "https://www.fuvest.br/wp-content/uploads/fuvest2026_prova_artes-cenicas.pdf",
+    "answerUrl": null,
+    "questionCount": 4,
+    "metadata": {
+      "group": "cadernos",
+      "bookId": "2026-competencias-especificas-artes-cenicas-prova-escrita",
+      "label": "Competências específicas · Artes Cênicas · prova escrita",
+      "aliases": [],
+      "wholeOnly": false,
+      "sourceLabel": "Fuvest · caderno aplicado",
+      "pageCount": 12,
+      "totalOriginal": 4,
+      "coverage": "Todas as propostas deste documento específico. As opções de escolha e a numeração impressa estão indicadas em cada atividade.",
+      "sourceIndexUrl": "https://www.fuvest.br/acervo-vestibular-2026/",
+      "questionCount": 4
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "prova-fuvest-2026-competencias-especificas-artes-cenicas-prova-escrita--1",
+      "examSourceKey": "prova-fuvest-2026-competencias-especificas-artes-cenicas-prova-escrita",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "À luz da história do teatro brasileiro discutida por Cafezeiro e Gadelha, relacione a atividade de grupos amadores e estudantis na primeira metade do século XX a formas de encenação que se desenvolveram depois. Use exemplos."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "A cena amadora e a renovação teatral À luz da história do teatro brasileiro discutida por Cafezeiro e Gadelha, relacione a atividade de grupos amadores e estudantis na primeira metade do século XX a formas de encenação que se desenvolveram depois. Use exemplos.",
+      "answer": null,
+      "sourceUrl": "https://www.fuvest.br/wp-content/uploads/fuvest2026_prova_artes-cenicas.pdf",
+      "page": 2,
+      "metadata": {
+        "sourceIndexUrl": "https://www.fuvest.br/acervo-vestibular-2026/",
+        "originalLabel": "1",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "dificil",
+          "criteria": [
+            "composição artística com critérios",
+            "comparação ou inferência"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A cena amadora e a renovação teatral",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O Teatro do Estudante do Brasil, ligado a Paschoal Carlos Magno, articulou jovens em torno de repertório e formação, incluindo a experiência com Shakespeare. Os Comediantes levaram à cena Vestido de noiva em 1943 com direção de Ziembinski. Os planos de realidade, memória e alucinação exigem que atuação, luz, espaço e ritmo produzam a narrativa em conjunto. A experiência de grupo ajuda a explicar por que a encenação, e não apenas o desempenho isolado da estrela, ganha força como criação artística."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-fuvest-2026-competencias-especificas-artes-cenicas-prova-escrita--2",
+      "examSourceKey": "prova-fuvest-2026-competencias-especificas-artes-cenicas-prova-escrita",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A partir de Antonio Januzelli, discuta o laboratório dramático na formação do artista-pesquisador. Apresente objetivos, importância e dificuldades."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Experimentar para aprender a atuar A partir de Antonio Januzelli, discuta o laboratório dramático na formação do artista-pesquisador. Apresente objetivos, importância e dificuldades.",
+      "answer": null,
+      "sourceUrl": "https://www.fuvest.br/wp-content/uploads/fuvest2026_prova_artes-cenicas.pdf",
+      "page": 4,
+      "metadata": {
+        "sourceIndexUrl": "https://www.fuvest.br/acervo-vestibular-2026/",
+        "originalLabel": "2",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Experimentar para aprender a atuar",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O laboratório cria condições para investigar uma hipótese de atuação por sucessivas experiências. Por exemplo, a mesma entrada de uma personagem pode ser realizada três vezes, alterando apenas a distância do parceiro. Registrar como isso muda a voz e a escuta transforma impressão subjetiva em material de análise. O desafio é reservar tempo e atenção ao processo, resistindo tanto à pressão por um espetáculo imediato quanto à repetição de exercícios sem uma pergunta de pesquisa."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-fuvest-2026-competencias-especificas-artes-cenicas-prova-escrita--3",
+      "examSourceKey": "prova-fuvest-2026-competencias-especificas-artes-cenicas-prova-escrita",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Explique a função do efeito de distanciamento em Brecht e suas consequências para o trabalho do ator e para a relação da plateia com a personagem."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "O estranhamento e o espectador Explique a função do efeito de distanciamento em Brecht e suas consequências para o trabalho do ator e para a relação da plateia com a personagem.",
+      "answer": null,
+      "sourceUrl": "https://www.fuvest.br/wp-content/uploads/fuvest2026_prova_artes-cenicas.pdf",
+      "page": 6,
+      "metadata": {
+        "sourceIndexUrl": "https://www.fuvest.br/acervo-vestibular-2026/",
+        "originalLabel": "3",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "O estranhamento e o espectador",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O ator apresenta uma conduta e permite que o público a examine como escolha histórica. Ao interpretar um comerciante que aumenta o preço da comida, pode interromper a ação, anunciar o novo preço à plateia e então retomar o diálogo. A interrupção deixa visível a decisão econômica que a cena poderia naturalizar. O público ainda pode sentir indignação ou simpatia, mas também ganha elementos para perguntar por que a personagem agiu assim e que alternativa havia."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-fuvest-2026-competencias-especificas-artes-cenicas-prova-escrita--4",
+      "examSourceKey": "prova-fuvest-2026-competencias-especificas-artes-cenicas-prova-escrita",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na leitura de Maria Lúcia Pupo sobre teatros públicos de Paris, explique o que significa alimentar o desejo de teatro e como esse objetivo se relaciona com a formação de públicos na cidade."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Formar públicos para o teatro Na leitura de Maria Lúcia Pupo sobre teatros públicos de Paris, explique o que significa alimentar o desejo de teatro e como esse objetivo se relaciona com a formação de públicos na cidade.",
+      "answer": null,
+      "sourceUrl": "https://www.fuvest.br/wp-content/uploads/fuvest2026_prova_artes-cenicas.pdf",
+      "page": 8,
+      "metadata": {
+        "sourceIndexUrl": "https://www.fuvest.br/acervo-vestibular-2026/",
+        "originalLabel": "4",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Formar públicos para o teatro",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A distribuição de ingressos resolve apenas uma parte do acesso. O espectador também precisa de ocasiões para experimentar a linguagem e construir uma relação própria com ela. Oficinas, encontros com artistas e projetos continuados entre teatro e escola podem fazer uma primeira ida à sala desdobrar-se em novas perguntas e visitas. A mediação perde força quando se limita a fornecer a interpretação correta do espetáculo. Ganha força quando o participante pode formular e confrontar suas leituras."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

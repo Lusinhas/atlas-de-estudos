@@ -1,0 +1,143 @@
+{
+  "exam": {
+    "sourceKey": "uem-2019-verao-prova-2-filosofia",
+    "institutionSlug": "uem",
+    "year": 2019,
+    "phase": "Prova 2",
+    "booklet": "Prova 2 - Filosofia · Gabarito 1",
+    "title": "Vestibular de Verão 2019 · Prova 2 - Filosofia · Gabarito 1",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uem.br/provas/ve19/P2G1-FIL.pdf",
+    "answerUrl": "https://www.vestibular.uem.br/provas/ve19/gabdef.pdf",
+    "questionCount": 1,
+    "metadata": {
+      "totalOriginal": 15,
+      "originalQuestionCount": 15,
+      "originalFormat": "Somatória",
+      "officialKeyVersion": "Gabarito Definitivo",
+      "sourceIndexUrl": "https://cvu.uem.br/provas-gabaritos.html",
+      "sourceSha256": "baa80852f2f22d632f68004f02a6e6e9dcb9f5eb9454316780779df9389d279f",
+      "includedNumbers": [
+        21
+      ]
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uem-2019-verao-prova-2-filosofia--21",
+      "examSourceKey": "uem-2019-verao-prova-2-filosofia",
+      "number": 21,
+      "code": "21",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "page": 2,
+      "sourceUrl": "https://www.vestibular.uem.br/provas/ve19/P2G1-FIL.pdf",
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "O filósofo contemporâneo Peter Singer argumenta que cada indivíduo no mundo tem responsabilidade ética diante do sofrimento pela fome dos demais indivíduos. A omissão e a falta de ações efetivas na distribuição das riquezas por parte dos governos, das empresas, dos indivíduos fazem que aqueles que vivem nos países mais pobres sofram com a miséria, a doença, a morte. Para ele, permitir que alguém morra não é intrinsecamente diferente de matar alguém. As diferenças entre essas atitudes são meramente externas e não nos eximem da responsabilidade ética diante do sofrimento dos demais indivíduos. Acerca dos conceitos de justiça distributiva e da responsabilidade social no pensamento contemporâneo, assinale o que for correto. Segundo a visão liberal clássica, a preocupação com as consequências éticas das atividades econômicas seria um obstáculo à eficiência dos negócios. A economia não poderia, portanto, ser gerida com base em virtudes morais. De acordo com Peter Singer, o mundo é capaz de produzir alimento suficiente para todos os seus habitantes, porém populações sofrem de fome e de desnutrição devido à má distribuição dos recursos. As posturas éticas adotadas pelas empresas em suas atividades econômicas são baseadas nas decisões morais livres de seus dirigentes. O indivíduo tem a responsabilidade ética de calcular as consequências de suas ações e de suas omissões antes de tomar quaisquer decisões. Uma das diferenças externas entre “matar” e “deixar morrer” é o fato de que é mais difícil obedecer ao princípio ético de que sempre devemos salvar todas as vidas possíveis do que obedecer ao princípio de que nunca devemos matar pessoas.",
+      "metadata": {
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "parts": [],
+        "why": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A banca inclui 01 como exposição do contraste, atribuído à visão liberal clássica descrita, entre eficiência econômica e condução dos negócios por virtudes morais. A fome, para Singer, não decorre necessariamente de insuficiência física de alimentos, mas da distribuição desigual de recursos (02). A obrigação de salvar todas as vidas possíveis é mais exigente do que a proibição de matar (16)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O 04 reduz as práticas empresariais às decisões livres dos dirigentes e ignora condicionamentos institucionais. O 08 torna obrigatória uma contabilidade prévia para toda e qualquer decisão, exigência mais forte do que reconhecer responsabilidade por ações e omissões."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A soma das proposições indicadas na grade definitiva é 01 + 02 + 16 = 19."
+          }
+        ],
+        "sourceProvider": "CVU/UEM · Gabarito Definitivo",
+        "sourceUrl": "https://www.vestibular.uem.br/provas/ve19/gabdef.pdf",
+        "sourcePage": 4
+      },
+      "context": null,
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "question",
+          "text": "O filósofo contemporâneo Peter Singer argumenta que cada indivíduo no mundo tem responsabilidade ética diante do sofrimento pela fome dos demais indivíduos. A omissão e a falta de ações efetivas na distribuição das riquezas por parte dos governos, das empresas, dos indivíduos fazem que aqueles que vivem nos países mais pobres sofram com a miséria, a doença, a morte. Para ele, permitir que alguém morra não é intrinsecamente diferente de matar alguém. As diferenças entre essas atitudes são meramente externas e não nos eximem da responsabilidade ética diante do sofrimento dos demais indivíduos. Acerca dos conceitos de justiça distributiva e da responsabilidade social no pensamento contemporâneo, assinale o que for correto."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Segundo a visão liberal clássica, a preocupação com as consequências éticas das atividades econômicas seria um obstáculo à eficiência dos negócios. A economia não poderia, portanto, ser gerida com base em virtudes morais."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "De acordo com Peter Singer, o mundo é capaz de produzir alimento suficiente para todos os seus habitantes, porém populações sofrem de fome e de desnutrição devido à má distribuição dos recursos."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "As posturas éticas adotadas pelas empresas em suas atividades econômicas são baseadas nas decisões morais livres de seus dirigentes."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O indivíduo tem a responsabilidade ética de calcular as consequências de suas ações e de suas omissões antes de tomar quaisquer decisões."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Uma das diferenças externas entre “matar” e “deixar morrer” é o fato de que é mais difícil obedecer ao princípio ético de que sempre devemos salvar todas as vidas possíveis do que obedecer ao princípio de que nunca devemos matar pessoas."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "choices": [],
+      "answer": "19 (01 + 02 + 16)."
+    }
+  ]
+}

@@ -1,0 +1,5066 @@
+{
+  "exam": {
+    "sourceKey": "ime-2012-primeira-fase-prova-objetiva",
+    "institutionSlug": "ime",
+    "year": 2012,
+    "phase": "1ª fase",
+    "booklet": "Prova objetiva",
+    "title": "IME 2011/2012 · 1ª fase · Prova objetiva",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/ProvaObjetiva_CA_CFG_2011_2012.pdf",
+    "answerUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Resultados/2011-2012/Gabarito_Definitivo_Prova_Objetiva_CA_CFG_2011_2012.pdf",
+    "applicationYear": 2011,
+    "questionCount": 40,
+    "metadata": {
+      "originalQuestionCount": 40,
+      "totalOriginal": 40,
+      "includedNumbers": [
+        1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22,
+        23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40
+      ],
+      "pendingNumbers": [],
+      "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+      "sourceSha256": "1e2f2940dbb5babeef6db4ad6d1959cd8204e3798512886ba9f40e542452c277",
+      "answerSha256": "5781d4f94e4fa62f9245caf7f2d57ed69f4a364aebc222bb78c2733d8d7e544c",
+      "coverage": "40 das 40 questões na numeração do caderno de referência."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "ime-2012-primeira-fase-prova-objetiva--1",
+      "examSourceKey": "ime-2012-primeira-fase-prova-objetiva",
+      "number": 1,
+      "code": "1",
+      "kind": "objetiva",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A prova toma a, b e c como as três arestas positivas de um paralelepípedo e, simultaneamente, as três raízes de 6x³−5x²+2x−3. Seria possível obter uma diagonal real nessas condições?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1/6 m"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1/3 m"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1/2 m"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2/3 m"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1 m"
+            }
+          ]
+        }
+      ],
+      "answer": null,
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/ProvaObjetiva_CA_CFG_2011_2012.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 1,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "answerUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Resultados/2011-2012/Gabarito_Definitivo_Prova_Objetiva_CA_CFG_2011_2012.pdf",
+        "sourcePage": 3,
+        "answerProvenance": "Gabarito oficial do IME.",
+        "wording": "Comando e alternativas adaptados do caderno do IME.",
+        "annulled": true,
+        "officialStatus": "anulada",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "c5bc4d7ea0dcf24fc3ec41be05fe83f42b58a3cb14803bead68dbcbe12eb532c",
+            "anchor": "As relações de Viète dão formalmente a²+b²+c²=(5/6)²−2/3=1/36. Mas"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "A prova toma a, b e c como as três arestas positivas de um paralelepípedo e, simultaneamente, as três raízes de 6x³−5x²+2x−3. Seria possível obter uma diagonal real nessas condições?",
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As relações de Viète dão formalmente a²+b²+c²=(5/6)²−2/3=1/36. Mas a derivada 18x²−10x+2 é sempre positiva: o polinômio possui somente uma raiz real. As outras duas não podem ser arestas. A questão foi anulada."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2012-primeira-fase-prova-objetiva--2",
+      "examSourceKey": "ime-2012-primeira-fase-prova-objetiva",
+      "number": 2,
+      "code": "2",
+      "kind": "objetiva",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A, B e C são matrizes inversíveis 3 × 3. det C=4−x, det B⁻¹=−1/3 e (CAᵀ)ᵀ é semelhante a B. As linhas de A são (0,0,1), (3,x,0) e (1,0,0). Que valores x pode assumir?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "−1 e 3"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1 e −3"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2 e 3"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1 e 3"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "−2 e −3"
+            }
+          ]
+        }
+      ],
+      "answer": "D",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/ProvaObjetiva_CA_CFG_2011_2012.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 2,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "answerUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Resultados/2011-2012/Gabarito_Definitivo_Prova_Objetiva_CA_CFG_2011_2012.pdf",
+        "sourcePage": 3,
+        "answerProvenance": "Gabarito oficial do IME.",
+        "wording": "Comando e alternativas adaptados do caderno do IME.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "90dd927268d2a95b20f1581e1c3181a4d195edc1b28a8985be5a0cf8456adcdb",
+            "anchor": "Semelhança e transposição preservam determinantes. det A ="
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "A, B e C são matrizes inversíveis 3 × 3. det C=4−x, det B⁻¹=−1/3 e (CAᵀ)ᵀ é semelhante a B. As linhas de A são (0,0,1), (3,x,0) e (1,0,0). Que valores x pode assumir?",
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Semelhança e transposição preservam determinantes. det A = −x e det B = −3, então (4−x)(−x)=−3. A equação x²−4x+3=0 tem raízes 1 e 3, ambas compatíveis com a invertibilidade."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2012-primeira-fase-prova-objetiva--3",
+      "examSourceKey": "ime-2012-primeira-fase-prova-objetiva",
+      "number": 3,
+      "code": "3",
+      "kind": "objetiva",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "P₀P₁ tem 1 cm, o segmento seguinte tem 2 cm, e assim por diante. Cada novo segmento termina em Pₙ e é perpendicular a P₀Pₙ₋₁. Determine P₀P₂₄."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "48 cm"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "60 cm"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "70 cm"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "80 cm"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "90 cm"
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/ProvaObjetiva_CA_CFG_2011_2012.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 3,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "answerUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Resultados/2011-2012/Gabarito_Definitivo_Prova_Objetiva_CA_CFG_2011_2012.pdf",
+        "sourcePage": 3,
+        "answerProvenance": "Gabarito oficial do IME.",
+        "wording": "Comando e alternativas adaptados do caderno do IME.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "916f812c9a4cc1c9efa9787968fcd46492bd2206d1f46e764927e1b748a12bd7",
+            "anchor": "Cada passo acrescenta n² ao quadrado da distância"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "P₀P₁ tem 1 cm, o segmento seguinte tem 2 cm, e assim por diante. Cada novo segmento termina em Pₙ e é perpendicular a P₀Pₙ₋₁. Determine P₀P₂₄.",
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Cada passo acrescenta n² ao quadrado da distância até P₀ pelo teorema de Pitágoras. Ao final, a soma é 1²+⋯+24²=24·25·49/6=4900. A distância é 70 cm."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2012-primeira-fase-prova-objetiva--4",
+      "examSourceKey": "ime-2012-primeira-fase-prova-objetiva",
+      "number": 4,
+      "code": "4",
+      "kind": "objetiva",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "arcsen x + arcsen y + arcsen z = 3π/2 para x,y,z reais no intervalo [−1,1]. Quanto vale x¹⁰⁰+y¹⁰⁰+z¹⁰⁰−9/(x¹⁰¹+y¹⁰¹+z¹⁰¹)?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "−2"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "−1"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "0"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2"
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/ProvaObjetiva_CA_CFG_2011_2012.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 4,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "answerUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Resultados/2011-2012/Gabarito_Definitivo_Prova_Objetiva_CA_CFG_2011_2012.pdf",
+        "sourcePage": 4,
+        "answerProvenance": "Gabarito oficial do IME.",
+        "wording": "Comando e alternativas adaptados do caderno do IME.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "6a2e0cee4894cf1dae38378cad6f122ba81f5b969f11152b1652234ea5bcd2a9",
+            "anchor": "Cada arco seno principal vale no máximo π/2."
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "arcsen x + arcsen y + arcsen z = 3π/2 para x,y,z reais no intervalo [−1,1]. Quanto vale x¹⁰⁰+y¹⁰⁰+z¹⁰⁰−9/(x¹⁰¹+y¹⁰¹+z¹⁰¹)?",
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Cada arco seno principal vale no máximo π/2. Para a soma atingir 3π/2, os três devem atingir esse máximo: x=y=z=1. A expressão vale 3−9/3=0."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2012-primeira-fase-prova-objetiva--5",
+      "examSourceKey": "ime-2012-primeira-fase-prova-objetiva",
+      "number": 5,
+      "code": "5",
+      "kind": "objetiva",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Há 12 vagas em fila e oito estão ocupadas, incluindo a da aeronave de um piloto, que está em posição interior. Se as demais ocupações são uniformes, qual é a probabilidade de ambas as vagas adjacentes ao piloto estarem vazias?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1/55"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2/55"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "3/55"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "4/55"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "6/55"
+            }
+          ]
+        }
+      ],
+      "answer": "E",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/ProvaObjetiva_CA_CFG_2011_2012.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 5,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "answerUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Resultados/2011-2012/Gabarito_Definitivo_Prova_Objetiva_CA_CFG_2011_2012.pdf",
+        "sourcePage": 4,
+        "answerProvenance": "Gabarito oficial do IME.",
+        "wording": "Comando e alternativas adaptados do caderno do IME.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "366c8dcbc3b9de116147c696d8483855284b62f1f37c56278f09a3bef89ad0bd",
+            "anchor": "Há quatro vagas vazias entre as outras onze."
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Há 12 vagas em fila e oito estão ocupadas, incluindo a da aeronave de um piloto, que está em posição interior. Se as demais ocupações são uniformes, qual é a probabilidade de ambas as vagas adjacentes ao piloto estarem vazias?",
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Há quatro vagas vazias entre as outras onze. Para as duas posições vizinhas, a chance de a primeira estar vazia é 4/11 e a chance condicional para a segunda é 3/10. O produto é 6/55."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2012-primeira-fase-prova-objetiva--6",
+      "examSourceKey": "ime-2012-primeira-fase-prova-objetiva",
+      "number": 6,
+      "code": "6",
+      "kind": "objetiva",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Sendo w uma das raízes cúbicas não reais da unidade, em que intervalo pertence (1−w)⁶?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Até −30 inclusive"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Maior que −30 e até −10"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Maior que −10 e até 10"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Maior que 10 e até 30"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Acima de 30"
+            }
+          ]
+        }
+      ],
+      "answer": "B",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/ProvaObjetiva_CA_CFG_2011_2012.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 6,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "answerUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Resultados/2011-2012/Gabarito_Definitivo_Prova_Objetiva_CA_CFG_2011_2012.pdf",
+        "sourcePage": 4,
+        "answerProvenance": "Gabarito oficial do IME.",
+        "wording": "Comando e alternativas adaptados do caderno do IME.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "7107a718dd7bab589b80289fdf14089525d0d93118959801407b991400d1a000",
+            "anchor": "w=−1/2 ± i√3/2. O número 1−w tem módulo"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Sendo w uma das raízes cúbicas não reais da unidade, em que intervalo pertence (1−w)⁶?",
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "w=−1/2 ± i√3/2. O número 1−w tem módulo √3 e argumento ±π/6. Ao elevar à sexta potência obtém-se módulo 27 e argumento ±π, isto é, −27."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2012-primeira-fase-prova-objetiva--7",
+      "examSourceKey": "ime-2012-primeira-fase-prova-objetiva",
+      "number": 7,
+      "code": "7",
+      "kind": "objetiva",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Numa pirâmide regular de base dodecagonal, a aresta da base mede a e o ângulo entre uma face lateral e a base é 15°. Que expressão do volume corresponde às opções do caderno?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "a³(2+√3)/2"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "a³√[(√3−2)/(2+√3)]/2"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "a³(2+√3)"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "a³√[(√3−2)/(2+√3)]"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "a³/(2+√3)"
+            }
+          ]
+        }
+      ],
+      "answer": "A",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/ProvaObjetiva_CA_CFG_2011_2012.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 7,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "answerUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Resultados/2011-2012/Gabarito_Definitivo_Prova_Objetiva_CA_CFG_2011_2012.pdf",
+        "sourcePage": 4,
+        "answerProvenance": "Gabarito oficial do IME.",
+        "wording": "Comando e alternativas adaptados do caderno do IME.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "b7f648704ca76b1e5781cdbd5cdcb809c0c04ebac9bf9d2f500f526c99de4a57",
+            "anchor": "O apótema da base é u=(a/2)cot 15°. A"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Numa pirâmide regular de base dodecagonal, a aresta da base mede a e o ângulo entre uma face lateral e a base é 15°. Que expressão do volume corresponde às opções do caderno?",
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O apótema da base é u=(a/2)cot 15°. A altura da pirâmide é u tan 15°=a/2. A base tem área 12au/2; o volume é (a³/2)cot 15° = a³(2+√3)/2. Essa é a primeira opção, pois (2+√3)(2−√3)=1."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2012-primeira-fase-prova-objetiva--8",
+      "examSourceKey": "ime-2012-primeira-fase-prova-objetiva",
+      "number": 8,
+      "code": "8",
+      "kind": "objetiva",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dois triângulos equiláteros congruentes de lado m se sobrepõem no losango FHCG da figura. Sua área é metade da parte restante do triângulo ABC. Que elipse, com eixos FC e GH, tem essa configuração?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Consulte a figura ou o sistema no original do IME, página 5 do PDF.",
+          "page": 5,
+          "provider": "IME",
+          "url": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/ProvaObjetiva_CA_CFG_2011_2012.pdf#page=5"
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "48x²+36y²=√2 m²"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "8x²+16y²=√3 m²"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "16x²+48y²=3m²"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "8x²+24y²=m²"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "16x²−24y²=3m²"
+            }
+          ]
+        }
+      ],
+      "answer": "D",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/ProvaObjetiva_CA_CFG_2011_2012.pdf",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 8,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "answerUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Resultados/2011-2012/Gabarito_Definitivo_Prova_Objetiva_CA_CFG_2011_2012.pdf",
+        "sourcePage": 5,
+        "answerProvenance": "Gabarito oficial do IME.",
+        "wording": "Comando e alternativas adaptados do caderno do IME.",
+        "sourceSupportPages": [5],
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "9a40dd4d843e4d73ce770c679f1a98022ef68ab5cd5ce779b33f06f97dcc8f37",
+            "anchor": "O losango vale um terço da área de"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Dois triângulos equiláteros congruentes de lado m se sobrepõem no losango FHCG da figura. Sua área é metade da parte restante do triângulo ABC. Que elipse, com eixos FC e GH, tem essa configuração?",
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O losango vale um terço da área de ABC, portanto √3 m²/12. Denote por u e v as meias-diagonais horizontal e vertical. A inclinação dos lados dá v=u/√3; sua área é 2uv. Resulta u²=m²/8 e v²=m²/24. Dividindo x² e y² por esses valores, obtém-se a equação D."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2012-primeira-fase-prova-objetiva--9",
+      "examSourceKey": "ime-2012-primeira-fase-prova-objetiva",
+      "number": 9,
+      "code": "9",
+      "kind": "objetiva",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Calcule sen 70° cos 50° + sen 260° cos 280°."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "√3"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "√3/2"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "√3/3"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "√3/4"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "√3/5"
+            }
+          ]
+        }
+      ],
+      "answer": "D",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/ProvaObjetiva_CA_CFG_2011_2012.pdf",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 9,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "answerUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Resultados/2011-2012/Gabarito_Definitivo_Prova_Objetiva_CA_CFG_2011_2012.pdf",
+        "sourcePage": 5,
+        "answerProvenance": "Gabarito oficial do IME.",
+        "wording": "Comando e alternativas adaptados do caderno do IME.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "1dbf098989ff890d3d558a92e6df78a8677b1adc15dbce57ec17d5dd9a7e7bdd",
+            "anchor": "Pela transformação de produto em soma, o primeiro"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Calcule sen 70° cos 50° + sen 260° cos 280°.",
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Pela transformação de produto em soma, o primeiro termo é (sen 120°+sen 20°)/2. O segundo é (sen 540°+sen(−20°))/2. Os termos em sen 20° se anulam e resta √3/4."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2012-primeira-fase-prova-objetiva--10",
+      "examSourceKey": "ime-2012-primeira-fase-prova-objetiva",
+      "number": 10,
+      "code": "10",
+      "kind": "objetiva",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que equação representa a tangente à elipse x²+4y²=100 no ponto (8,3)?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2x+3y−25=0"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "x+y−11=0"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "3x−2y−18=0"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "x+2y−14=0"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "3x+2y−30=0"
+            }
+          ]
+        }
+      ],
+      "answer": "A",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/ProvaObjetiva_CA_CFG_2011_2012.pdf",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 10,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "answerUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Resultados/2011-2012/Gabarito_Definitivo_Prova_Objetiva_CA_CFG_2011_2012.pdf",
+        "sourcePage": 5,
+        "answerProvenance": "Gabarito oficial do IME.",
+        "wording": "Comando e alternativas adaptados do caderno do IME.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "465414f1c6c2dba36382d9b0443d085af790acd40af3ecd225746273896d6e07",
+            "anchor": "O gradiente em (8,3) é (16,24), normal à"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Que equação representa a tangente à elipse x²+4y²=100 no ponto (8,3)?",
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O gradiente em (8,3) é (16,24), normal à tangente. Logo 16(x−8)+24(y−3)=0. Simplifique por 8 para obter 2x+3y−25=0."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2012-primeira-fase-prova-objetiva--11",
+      "examSourceKey": "ime-2012-primeira-fase-prova-objetiva",
+      "number": 11,
+      "code": "11",
+      "kind": "objetiva",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Se a equação 5x³−3x²−60x+36=0 tem uma solução positiva √n com n natural, em que intervalo se encontra n?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1 ≤ n < 5"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "6 ≤ n < 10"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "10 ≤ n < 15"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "15 ≤ n < 20"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "20 ≤ n < 30"
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/ProvaObjetiva_CA_CFG_2011_2012.pdf",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 11,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "answerUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Resultados/2011-2012/Gabarito_Definitivo_Prova_Objetiva_CA_CFG_2011_2012.pdf",
+        "sourcePage": 5,
+        "answerProvenance": "Gabarito oficial do IME.",
+        "wording": "Comando e alternativas adaptados do caderno do IME.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "5d68346e3885dae0fa1342454da777e35fba140203c0162df991b37776d69488",
+            "anchor": "Fatore por agrupamento: (5x−3)(x²−12)=0. A raiz da forma"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Se a equação 5x³−3x²−60x+36=0 tem uma solução positiva √n com n natural, em que intervalo se encontra n?",
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Fatore por agrupamento: (5x−3)(x²−12)=0. A raiz da forma indicada é √12 e n=12."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2012-primeira-fase-prova-objetiva--12",
+      "examSourceKey": "ime-2012-primeira-fase-prova-objetiva",
+      "number": 12,
+      "code": "12",
+      "kind": "objetiva",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Se x=log₁₀2 e y=log₁₀3, escreva log₅18 em função de x e y."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "(x+2y)/(1−x)"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "(x+y)/(1−x)"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "(2x+y)/(1+x)"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "(x+2y)/(1+x)"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "(3x+2y)/(1−x)"
+            }
+          ]
+        }
+      ],
+      "answer": "A",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/ProvaObjetiva_CA_CFG_2011_2012.pdf",
+      "page": 6,
+      "metadata": {
+        "originalNumber": 12,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "answerUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Resultados/2011-2012/Gabarito_Definitivo_Prova_Objetiva_CA_CFG_2011_2012.pdf",
+        "sourcePage": 6,
+        "answerProvenance": "Gabarito oficial do IME.",
+        "wording": "Comando e alternativas adaptados do caderno do IME.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "de4625b1a7c0f78ec8c923e8990039bd3454899ff73085859313a2198b427db4",
+            "anchor": "Na mudança de base, o numerador é log₁₀(2·3²)=x+2y."
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Se x=log₁₀2 e y=log₁₀3, escreva log₅18 em função de x e y.",
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na mudança de base, o numerador é log₁₀(2·3²)=x+2y. O denominador log₁₀5 é log₁₀(10/2)=1−x."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2012-primeira-fase-prova-objetiva--13",
+      "examSourceKey": "ime-2012-primeira-fase-prova-objetiva",
+      "number": 13,
+      "code": "13",
+      "kind": "objetiva",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para a,b,c distintos, considere a soma cíclica dos termos a²(x−b)(x−c)/[(a−b)(a−c)]. A que polinômio ela é igual?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "x²−(a+b+c)x+abc"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "x²+x−abc"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "x²"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "−x²"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "x²−x+abc"
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/ProvaObjetiva_CA_CFG_2011_2012.pdf",
+      "page": 6,
+      "metadata": {
+        "originalNumber": 13,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "answerUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Resultados/2011-2012/Gabarito_Definitivo_Prova_Objetiva_CA_CFG_2011_2012.pdf",
+        "sourcePage": 6,
+        "answerProvenance": "Gabarito oficial do IME.",
+        "wording": "Comando e alternativas adaptados do caderno do IME.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "762fa84e347ab9ec86725542c3ab92414ed606798c95cabb245e538835daeba9",
+            "anchor": "Quando x=a, só o primeiro termo permanece e"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Para a,b,c distintos, considere a soma cíclica dos termos a²(x−b)(x−c)/[(a−b)(a−c)]. A que polinômio ela é igual?",
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Quando x=a, só o primeiro termo permanece e vale a². O mesmo vale para b e c. A diferença entre a soma e x² tem grau no máximo 2 e três raízes distintas, logo é identicamente nula."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2012-primeira-fase-prova-objetiva--14",
+      "examSourceKey": "ime-2012-primeira-fase-prova-objetiva",
+      "number": 14,
+      "code": "14",
+      "kind": "objetiva",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em quatro disciplinas, as matrículas são 6, 5, 5 e 4. Todos os alunos cursam pelo menos três. Quantos, no mínimo, cursam as quatro?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "0"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "3"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "4"
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/ProvaObjetiva_CA_CFG_2011_2012.pdf",
+      "page": 6,
+      "metadata": {
+        "originalNumber": 14,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "answerUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Resultados/2011-2012/Gabarito_Definitivo_Prova_Objetiva_CA_CFG_2011_2012.pdf",
+        "sourcePage": 6,
+        "answerProvenance": "Gabarito oficial do IME.",
+        "wording": "Comando e alternativas adaptados do caderno do IME.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "b1de289fb4cdda1832db3315a90e9bb39d9f18a9c332ee902dd7d6dc862e9ec0",
+            "anchor": "Se N é o total, 3N≤20 e a"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Em quatro disciplinas, as matrículas são 6, 5, 5 e 4. Todos os alunos cursam pelo menos três. Quantos, no mínimo, cursam as quatro?",
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Se N é o total, 3N≤20 e a primeira disciplina tem seis alunos, logo N=6. Se k desses fazem as quatro, então 20=3(6−k)+4k e k=2. É viável: entre os quatro restantes, um falta à segunda disciplina, um à terceira e dois à quarta."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2012-primeira-fase-prova-objetiva--15",
+      "examSourceKey": "ime-2012-primeira-fase-prova-objetiva",
+      "number": 15,
+      "code": "15",
+      "kind": "objetiva",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Seja F o conjunto dos valores de n! e G um subconjunto de F sem múltiplos de 27.209. O enunciado pede o número exato de elementos de G."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "6"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "12"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "15"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "22"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "25"
+            }
+          ]
+        }
+      ],
+      "answer": null,
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/ProvaObjetiva_CA_CFG_2011_2012.pdf",
+      "page": 6,
+      "metadata": {
+        "originalNumber": 15,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "answerUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Resultados/2011-2012/Gabarito_Definitivo_Prova_Objetiva_CA_CFG_2011_2012.pdf",
+        "sourcePage": 6,
+        "answerProvenance": "Gabarito oficial do IME.",
+        "wording": "Comando e alternativas adaptados do caderno do IME.",
+        "annulled": true,
+        "officialStatus": "anulada",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "eb1d8ca38b3b9d9b72dccd48d0d04fc1181d4371ef795149dc3efa94a8f468bd",
+            "anchor": "A condição informa somente quais elementos estão proibidos."
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Seja F o conjunto dos valores de n! e G um subconjunto de F sem múltiplos de 27.209. O enunciado pede o número exato de elementos de G.",
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A condição informa somente quais elementos estão proibidos. Por exemplo, tanto o conjunto vazio quanto o conjunto que contém apenas 1 atendem ao enunciado. Seria necessário exigir que G contivesse todos os valores admissíveis para fixar seu tamanho. Item anulado no gabarito definitivo."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2012-primeira-fase-prova-objetiva--16",
+      "examSourceKey": "ime-2012-primeira-fase-prova-objetiva",
+      "number": 16,
+      "code": "16",
+      "kind": "objetiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dois blocos iguais de massa m em um plano inclinado de θ, unidos por haste, estão na iminência de descer. Só o superior tem atrito, com coeficientes estático μ e cinético μ/2. Trocando o inferior por 2m, qual aceleração terá o conjunto ao descer?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Consulte a figura ou o sistema no original do IME, página 7 do PDF.",
+          "page": 7,
+          "provider": "IME",
+          "url": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/ProvaObjetiva_CA_CFG_2011_2012.pdf#page=7"
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2g senθ/3"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "3g senθ/2"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "g senθ/2"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "g(2 senθ−cosθ)"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "g(2 senθ+cosθ)"
+            }
+          ]
+        }
+      ],
+      "answer": "A",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/ProvaObjetiva_CA_CFG_2011_2012.pdf",
+      "page": 7,
+      "metadata": {
+        "originalNumber": 16,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "answerUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Resultados/2011-2012/Gabarito_Definitivo_Prova_Objetiva_CA_CFG_2011_2012.pdf",
+        "sourcePage": 7,
+        "answerProvenance": "Gabarito oficial do IME.",
+        "wording": "Comando e alternativas adaptados do caderno do IME.",
+        "sourceSupportPages": [7],
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "cbab33cae8b97bdbee121a54b62a3af63770f754ca534ac61bbd782ca321444e",
+            "anchor": "No limiar inicial, 2mg senθ = μmg cosθ."
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Dois blocos iguais de massa m em um plano inclinado de θ, unidos por haste, estão na iminência de descer. Só o superior tem atrito, com coeficientes estático μ e cinético μ/2. Trocando o inferior por 2m, qual aceleração terá o conjunto ao descer?",
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No limiar inicial, 2mg senθ = μmg cosθ. Ao passar ao deslizamento o atrito é metade do antigo máximo, mg senθ. O peso tangencial do novo conjunto vale 3mg senθ, sobrando 2mg senθ para acelerar a massa 3m."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2012-primeira-fase-prova-objetiva--17",
+      "examSourceKey": "ime-2012-primeira-fase-prova-objetiva",
+      "number": 17,
+      "code": "17",
+      "kind": "objetiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma partícula de massa m e carga q positiva percorre com rapidez v um trilho circular de raio r. B é uniforme e pertence ao plano do trilho. O raio da partícula faz ângulo θ com B. Qual o módulo da força normal, no modelo do enunciado?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Consulte a figura ou o sistema no original do IME, página 8 do PDF.",
+          "page": 8,
+          "provider": "IME",
+          "url": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/ProvaObjetiva_CA_CFG_2011_2012.pdf#page=8"
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "qvB senθ + mv²/r"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Diferença absoluta entre qvB senθ e mv²/r"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Diferença absoluta entre qvB cosθ e mv²/r"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "v√(q²B²sen²θ+m²v²/r²)"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "v√(q²B²cos²θ+m²v²/r²)"
+            }
+          ]
+        }
+      ],
+      "answer": "E",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/ProvaObjetiva_CA_CFG_2011_2012.pdf",
+      "page": 8,
+      "metadata": {
+        "originalNumber": 17,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "answerUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Resultados/2011-2012/Gabarito_Definitivo_Prova_Objetiva_CA_CFG_2011_2012.pdf",
+        "sourcePage": 8,
+        "answerProvenance": "Gabarito oficial do IME.",
+        "wording": "Comando e alternativas adaptados do caderno do IME.",
+        "sourceSupportPages": [8],
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "a58ee8a617a579516a3b70a0f6a6d7e39f4586b795f2ad2f61c771f765355858",
+            "anchor": "A força magnética é perpendicular ao plano e"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Uma partícula de massa m e carga q positiva percorre com rapidez v um trilho circular de raio r. B é uniforme e pertence ao plano do trilho. O raio da partícula faz ângulo θ com B. Qual o módulo da força normal, no modelo do enunciado?",
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A força magnética é perpendicular ao plano e tem módulo qvB|cosθ|, pois a velocidade é tangente. A reação do trilho deve equilibrar essa componente e fornecer outra, radial, de módulo mv²/r. Por serem ortogonais, somam-se os quadrados."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2012-primeira-fase-prova-objetiva--18",
+      "examSourceKey": "ime-2012-primeira-fase-prova-objetiva",
+      "number": 18,
+      "code": "18",
+      "kind": "objetiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um espelho plano gira 90° em torno da extremidade P, e Q é um objeto pontual fixo a distância d de P. Que trajetória descreve sua imagem?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Semicircunferência"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Arco de parábola"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Arco de senoide"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Arco de espiral"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Arco de elipse não circular"
+            }
+          ]
+        }
+      ],
+      "answer": "A",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/ProvaObjetiva_CA_CFG_2011_2012.pdf",
+      "page": 8,
+      "metadata": {
+        "originalNumber": 18,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "answerUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Resultados/2011-2012/Gabarito_Definitivo_Prova_Objetiva_CA_CFG_2011_2012.pdf",
+        "sourcePage": 8,
+        "answerProvenance": "Gabarito oficial do IME.",
+        "wording": "Comando e alternativas adaptados do caderno do IME.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "09932796058ecce1d163a357ca3378a831c45200429b4741bc89f7952f8742af",
+            "anchor": "P pertence ao espelho e é invariante na"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Um espelho plano gira 90° em torno da extremidade P, e Q é um objeto pontual fixo a distância d de P. Que trajetória descreve sua imagem?",
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "P pertence ao espelho e é invariante na reflexão, então a imagem permanece a distância d de P. O raio que liga P à imagem gira pelo dobro do ângulo do espelho: 180°. A aceleração angular não altera a forma geométrica da trajetória."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2012-primeira-fase-prova-objetiva--19",
+      "examSourceKey": "ime-2012-primeira-fase-prova-objetiva",
+      "number": 19,
+      "code": "19",
+      "kind": "objetiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um cubo de 0,50 m de aresta e peso específico 22,4 kN/m³ é sustentado por AB (30°) e AC (45°). Os apoios distam horizontalmente 2,3 m. AC tem comprimento natural 0,50 m e rigidez 10 kN/m. Qual o comprimento final de AB?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Consulte a figura ou o sistema no original do IME, página 9 do PDF.",
+          "page": 9,
+          "provider": "IME",
+          "url": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/ProvaObjetiva_CA_CFG_2011_2012.pdf#page=9"
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1,0 m"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1,5 m"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2,0 m"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2,5 m"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "3,0 m"
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/ProvaObjetiva_CA_CFG_2011_2012.pdf",
+      "page": 9,
+      "metadata": {
+        "originalNumber": 19,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "answerUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Resultados/2011-2012/Gabarito_Definitivo_Prova_Objetiva_CA_CFG_2011_2012.pdf",
+        "sourcePage": 9,
+        "answerProvenance": "Gabarito oficial do IME.",
+        "wording": "Comando e alternativas adaptados do caderno do IME.",
+        "sourceSupportPages": [9],
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "a033a8db828a7368f4f1549c127e36b2ecdf1e880b3b3c4624fbca86a0e83d6b",
+            "anchor": "O peso é 2,8 kN. Resolva T_AB cos30°=T_AC"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Um cubo de 0,50 m de aresta e peso específico 22,4 kN/m³ é sustentado por AB (30°) e AC (45°). Os apoios distam horizontalmente 2,3 m. AC tem comprimento natural 0,50 m e rigidez 10 kN/m. Qual o comprimento final de AB?",
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O peso é 2,8 kN. Resolva T_AB cos30°=T_AC cos45° e T_AB sen30°+T_AC sen45°=2,8. Obtém-se T_AC ≈ 2,51 kN e AC ≈ 0,751 m. A projeção horizontal restante é aproximadamente 2,3−0,751 cos45°=1,77 m; dividindo por cos30° dá aproximadamente 2,0 m."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2012-primeira-fase-prova-objetiva--20",
+      "examSourceKey": "ime-2012-primeira-fase-prova-objetiva",
+      "number": 20,
+      "code": "20",
+      "kind": "objetiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Bolas de 2 kg a 1 m/s em +x e de 1 kg a 2 m/s, a 60° de +x, colidem e ficam unidas. No piso rugoso μ=0,10 sec²β, em que β é a direção final. Para g=10 m/s², qual a distância até parar?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "0,2 m"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "0,5 m"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "0,7 m"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "0,9 m"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1,2 m"
+            }
+          ]
+        }
+      ],
+      "answer": "B",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/ProvaObjetiva_CA_CFG_2011_2012.pdf",
+      "page": 10,
+      "metadata": {
+        "originalNumber": 20,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "answerUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Resultados/2011-2012/Gabarito_Definitivo_Prova_Objetiva_CA_CFG_2011_2012.pdf",
+        "sourcePage": 10,
+        "answerProvenance": "Gabarito oficial do IME.",
+        "wording": "Comando e alternativas adaptados do caderno do IME.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "6f01e2eabb54367993f8902c2bc50a80775c7bf56daae9b256af777699a29434",
+            "anchor": "A quantidade de movimento é (3,√3) kg·m/s. A"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Bolas de 2 kg a 1 m/s em +x e de 1 kg a 2 m/s, a 60° de +x, colidem e ficam unidas. No piso rugoso μ=0,10 sec²β, em que β é a direção final. Para g=10 m/s², qual a distância até parar?",
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A quantidade de movimento é (3,√3) kg·m/s. A velocidade do conjunto dá v²=12/9=4/3 e cos²β=9/12=3/4. A desaceleração é μg=4/3 m/s². Portanto d=v²/(2μg)=0,5 m."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2012-primeira-fase-prova-objetiva--21",
+      "examSourceKey": "ime-2012-primeira-fase-prova-objetiva",
+      "number": 21,
+      "code": "21",
+      "kind": "objetiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um capacitor de placas paralelas inicialmente no vácuo permanece ligado a uma fonte de tensão ideal. O que acontece quando se introduz um dielétrico entre as placas?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A carga nas placas aumenta."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O campo elétrico aumenta."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A diferença de potencial aumenta."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A capacitância diminui."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A energia armazenada diminui."
+            }
+          ]
+        }
+      ],
+      "answer": "A",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/ProvaObjetiva_CA_CFG_2011_2012.pdf",
+      "page": 10,
+      "metadata": {
+        "originalNumber": 21,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "answerUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Resultados/2011-2012/Gabarito_Definitivo_Prova_Objetiva_CA_CFG_2011_2012.pdf",
+        "sourcePage": 10,
+        "answerProvenance": "Gabarito oficial do IME.",
+        "wording": "Comando e alternativas adaptados do caderno do IME.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "ca839000cc0ecc0fa26076f87adbe32ac23452325bbbc9e22bb6d55fa99c9597",
+            "anchor": "O dielétrico aumenta C, e a fonte conserva"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Um capacitor de placas paralelas inicialmente no vácuo permanece ligado a uma fonte de tensão ideal. O que acontece quando se introduz um dielétrico entre as placas?",
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O dielétrico aumenta C, e a fonte conserva V. Pela relação Q=CV, mais carga flui para as placas. Com geometria fixa, o campo médio V/d não cresce e a energia CV²/2 aumenta."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2012-primeira-fase-prova-objetiva--22",
+      "examSourceKey": "ime-2012-primeira-fase-prova-objetiva",
+      "number": 22,
+      "code": "22",
+      "kind": "objetiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um fio horizontal de comprimento L e resistência R é sustentado por dois segmentos de molas sob tração T. O primeiro, de rigidez k, alonga x; o segundo tem duas molas de 2k em série. O campo B faz força magnética para cima. Quanto vale a tensão elétrica dividida pelo produto dos alongamentos dos dois segmentos?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Consulte a figura ou o sistema no original do IME, página 11 do PDF.",
+          "page": 11,
+          "provider": "IME",
+          "url": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/ProvaObjetiva_CA_CFG_2011_2012.pdf#page=11"
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "R(Mg−T)/(LBx)"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "R(Mg−2T)/(LBx²)"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "R(Mg−2T)/(4LBx²)"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "(Mg−T)/(2RLBx)"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "(Mg−2T)/(2RLBx)"
+            }
+          ]
+        }
+      ],
+      "answer": "B",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/ProvaObjetiva_CA_CFG_2011_2012.pdf",
+      "page": 11,
+      "metadata": {
+        "originalNumber": 22,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "answerUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Resultados/2011-2012/Gabarito_Definitivo_Prova_Objetiva_CA_CFG_2011_2012.pdf",
+        "sourcePage": 11,
+        "answerProvenance": "Gabarito oficial do IME.",
+        "wording": "Comando e alternativas adaptados do caderno do IME.",
+        "sourceSupportPages": [11],
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "c741b4832db0e6d47a7ebfcc73f961e19cffe677438400b334bb0c538a06ca60",
+            "anchor": "A associação em série tem rigidez equivalente k,"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Um fio horizontal de comprimento L e resistência R é sustentado por dois segmentos de molas sob tração T. O primeiro, de rigidez k, alonga x; o segundo tem duas molas de 2k em série. O campo B faz força magnética para cima. Quanto vale a tensão elétrica dividida pelo produto dos alongamentos dos dois segmentos?",
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A associação em série tem rigidez equivalente k, portanto os dois alongamentos totais valem x. O equilíbrio vertical exige ILB+2T=Mg. Multiplique I por R e divida por x²."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2012-primeira-fase-prova-objetiva--23",
+      "examSourceKey": "ime-2012-primeira-fase-prova-objetiva",
+      "number": 23,
+      "code": "23",
+      "kind": "objetiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma variável tem dimensão de potência/(área × temperatura). Vale o produto kαβ, sendo α um gradiente espacial de temperatura e β uma viscosidade dinâmica. Qual é a dimensão de k, com Θ para temperatura?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "L⁻²Θ⁻²T⁻¹"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "L²Θ⁻²T⁻²"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "L⁻²Θ⁻²T"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "L⁻²Θ⁻²T²"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "L⁻²Θ²T⁻¹"
+            }
+          ]
+        }
+      ],
+      "answer": "B",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/ProvaObjetiva_CA_CFG_2011_2012.pdf",
+      "page": 12,
+      "metadata": {
+        "originalNumber": 23,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "answerUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Resultados/2011-2012/Gabarito_Definitivo_Prova_Objetiva_CA_CFG_2011_2012.pdf",
+        "sourcePage": 12,
+        "answerProvenance": "Gabarito oficial do IME.",
+        "wording": "Comando e alternativas adaptados do caderno do IME.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "b39d1891d7e937cb5f7a32e901021c71e87bc81270d34bccb44c3dfd45031d6c",
+            "anchor": "A variável tem dimensão MT⁻³Θ⁻¹. O produto αβ"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Uma variável tem dimensão de potência/(área × temperatura). Vale o produto kαβ, sendo α um gradiente espacial de temperatura e β uma viscosidade dinâmica. Qual é a dimensão de k, com Θ para temperatura?",
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A variável tem dimensão MT⁻³Θ⁻¹. O produto αβ tem (Θ/L)(ML⁻¹T⁻¹)=MΘL⁻²T⁻¹. O quociente é L²Θ⁻²T⁻²."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2012-primeira-fase-prova-objetiva--24",
+      "examSourceKey": "ime-2012-primeira-fase-prova-objetiva",
+      "number": 24,
+      "code": "24",
+      "kind": "objetiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um capacitor de 25 µF armazena 0,0162 J conectado a uma fonte. A fonte passa a alimentar 4 Ω em série com o paralelo de 3 e 6 Ω. O resistor de 3 Ω dissipa 432 J até a altura máxima de um corpo em movimento parabólico, partindo do solo a 30°. Com g=10 m/s², qual é o alcance do corpo que retorna à mesma altura?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Consulte a figura ou o sistema no original do IME, página 12 do PDF.",
+          "page": 12,
+          "provider": "IME",
+          "url": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/ProvaObjetiva_CA_CFG_2011_2012.pdf#page=12"
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1350√3 m"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1440√3 m"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1530√3 m"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1620√3 m"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1710√3 m"
+            }
+          ]
+        }
+      ],
+      "answer": "D",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/ProvaObjetiva_CA_CFG_2011_2012.pdf",
+      "page": 12,
+      "metadata": {
+        "originalNumber": 24,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "answerUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Resultados/2011-2012/Gabarito_Definitivo_Prova_Objetiva_CA_CFG_2011_2012.pdf",
+        "sourcePage": 12,
+        "answerProvenance": "Gabarito oficial do IME.",
+        "wording": "Comando e alternativas adaptados do caderno do IME.",
+        "sourceSupportPages": [12],
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "eee49cbc61a36734a79c50144f86e39999bd15a0ee3892c00b1c3a5e17eaaca8",
+            "anchor": "A fonte tem U=√(2E/C)=36 V. O circuito apresenta"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Um capacitor de 25 µF armazena 0,0162 J conectado a uma fonte. A fonte passa a alimentar 4 Ω em série com o paralelo de 3 e 6 Ω. O resistor de 3 Ω dissipa 432 J até a altura máxima de um corpo em movimento parabólico, partindo do solo a 30°. Com g=10 m/s², qual é o alcance do corpo que retorna à mesma altura?",
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A fonte tem U=√(2E/C)=36 V. O circuito apresenta 6 Ω, com 12 V no paralelo e potência de 48 W no resistor de 3 Ω. O intervalo até o ápice é 432/48=9 s. A componente vertical inicial mede 90 m/s e a horizontal 90√3 m/s. Em 18 s, o alcance é 1620√3 m."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2012-primeira-fase-prova-objetiva--25",
+      "examSourceKey": "ime-2012-primeira-fase-prova-objetiva",
+      "number": 25,
+      "code": "25",
+      "kind": "objetiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Num telescópio refletor, o espelho plano dobra o feixe a distância a do vértice do espelho esférico, de foco fE, sendo a < fE. O foco da ocular é fL. Qual distância b do eixo até a ocular permite que a imagem intermediária esteja em seu plano focal?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Consulte a figura ou o sistema no original do IME, página 13 do PDF.",
+          "page": 13,
+          "provider": "IME",
+          "url": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/ProvaObjetiva_CA_CFG_2011_2012.pdf#page=13"
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "fL + fE − a"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "fE − fL − a"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "fL fE/a"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "a fE/fL"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "fL+a fE/fL"
+            }
+          ]
+        }
+      ],
+      "answer": "A",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/ProvaObjetiva_CA_CFG_2011_2012.pdf",
+      "page": 13,
+      "metadata": {
+        "originalNumber": 25,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "answerUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Resultados/2011-2012/Gabarito_Definitivo_Prova_Objetiva_CA_CFG_2011_2012.pdf",
+        "sourcePage": 13,
+        "answerProvenance": "Gabarito oficial do IME.",
+        "wording": "Comando e alternativas adaptados do caderno do IME.",
+        "sourceSupportPages": [13],
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "7e13f3e3028b62abaf55570af3d2d8b99d06a7eb10666fba70cec9dfad0bb74a",
+            "anchor": "A imagem de um objeto distante é formada"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Num telescópio refletor, o espelho plano dobra o feixe a distância a do vértice do espelho esférico, de foco fE, sendo a < fE. O foco da ocular é fL. Qual distância b do eixo até a ocular permite que a imagem intermediária esteja em seu plano focal?",
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A imagem de um objeto distante é formada no plano focal do espelho principal. Depois de percorrer a distância a até o espelho plano, a luz percorre mais fE−a até esse plano. A ocular fica a fL além dele, daí b=fE−a+fL."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2012-primeira-fase-prova-objetiva--26",
+      "examSourceKey": "ime-2012-primeira-fase-prova-objetiva",
+      "number": 26,
+      "code": "26",
+      "kind": "objetiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em um MCU, as componentes da velocidade são 3 cos 2t e 3 sen 2t. I. o momento linear vetorial é constante; II. a aceleração é nula se o torque em torno do centro for zero; III. o trabalho da força resultante é nulo. O que está correto?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Só II"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Só III"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I e II"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I e III"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "II e III"
+            }
+          ]
+        }
+      ],
+      "answer": "B",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/ProvaObjetiva_CA_CFG_2011_2012.pdf",
+      "page": 14,
+      "metadata": {
+        "originalNumber": 26,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "answerUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Resultados/2011-2012/Gabarito_Definitivo_Prova_Objetiva_CA_CFG_2011_2012.pdf",
+        "sourcePage": 14,
+        "answerProvenance": "Gabarito oficial do IME.",
+        "wording": "Comando e alternativas adaptados do caderno do IME.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "40f9eaaefeebdb7d6b262e439c0f5c9ee8e7d01920bf696e466d35b1e43e9506",
+            "anchor": "O módulo da velocidade é 3, mas a"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Em um MCU, as componentes da velocidade são 3 cos 2t e 3 sen 2t. I. o momento linear vetorial é constante; II. a aceleração é nula se o torque em torno do centro for zero; III. o trabalho da força resultante é nulo. O que está correto?",
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O módulo da velocidade é 3, mas a direção e o momento linear mudam. Torque nulo em relação ao centro é compatível com força centrípeta não nula. Como o módulo da velocidade é constante, a energia cinética não varia e o trabalho resultante é zero."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2012-primeira-fase-prova-objetiva--27",
+      "examSourceKey": "ime-2012-primeira-fase-prova-objetiva",
+      "number": 27,
+      "code": "27",
+      "kind": "objetiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um capacitor isolado de 16 pF a separação inicial de 10 cm tem carga 32 pC. A placa móvel de 1 kg comprime uma mola inicialmente relaxada. Na compressão máxima, a ponte resistiva da figura é ligada e R₂ de 6 Ω dissipa inicialmente 2/3 W. O enunciado pede k para g=10 m/s². Qual opção o gabarito validou?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Consulte a figura ou o sistema no original do IME, página 15 do PDF.",
+          "page": 15,
+          "provider": "IME",
+          "url": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/ProvaObjetiva_CA_CFG_2011_2012.pdf#page=15"
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "100 N/m"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "120 N/m"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "150 N/m"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "160 N/m"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "180 N/m"
+            }
+          ]
+        }
+      ],
+      "answer": null,
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/ProvaObjetiva_CA_CFG_2011_2012.pdf",
+      "page": 15,
+      "metadata": {
+        "originalNumber": 27,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "answerUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Resultados/2011-2012/Gabarito_Definitivo_Prova_Objetiva_CA_CFG_2011_2012.pdf",
+        "sourcePage": 15,
+        "answerProvenance": "Gabarito oficial do IME.",
+        "wording": "Comando e alternativas adaptados do caderno do IME.",
+        "sourceSupportPages": [15],
+        "sourceMaterialRequired": true,
+        "annulled": true,
+        "officialStatus": "anulada",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "0f71d9749496982a7d84c02ced24f9dcb902f457a61c85b9b41d2f63415a10e4",
+            "anchor": "Questão anulada. Na ponte equilibrada, o bloco superior"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Um capacitor isolado de 16 pF a separação inicial de 10 cm tem carga 32 pC. A placa móvel de 1 kg comprime uma mola inicialmente relaxada. Na compressão máxima, a ponte resistiva da figura é ligada e R₂ de 6 Ω dissipa inicialmente 2/3 W. O enunciado pede k para g=10 m/s². Qual opção o gabarito validou?",
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Questão anulada. Na ponte equilibrada, o bloco superior equivale a 2 Ω e o inferior também. A potência em R₂ exige 2 V no bloco inferior e 4 V no capacitor. Antes de fechar a chave a carga é fixa: a tensão subiu de 2 para 4 V, dobrando a separação e comprimindo 0,10 m a mola. O balanço energético, com energia elétrica da ordem de 10⁻¹¹ J, dá k praticamente 200 N/m, ausente das opções."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2012-primeira-fase-prova-objetiva--28",
+      "examSourceKey": "ime-2012-primeira-fase-prova-objetiva",
+      "number": 28,
+      "code": "28",
+      "kind": "objetiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Duas fendas a distância a recebem luz λ sob incidência oblíqua α. Para ângulos θ e α com os sentidos indicados na página 16 do PDF, qual condição determina os máximos no anteparo distante, com n inteiro?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Consulte a figura ou o sistema no original do IME, página 16 do PDF.",
+          "page": 16,
+          "provider": "IME",
+          "url": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/ProvaObjetiva_CA_CFG_2011_2012.pdf#page=16"
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "cosθ=nλ/a−cosα"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "senθ=(2n+1)λ/a−senα"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "senθ=nλ/a−senα"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "cosθ=nλ/a−senα"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "senθ=2nλ/a−cosα"
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/ProvaObjetiva_CA_CFG_2011_2012.pdf",
+      "page": 16,
+      "metadata": {
+        "originalNumber": 28,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "answerUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Resultados/2011-2012/Gabarito_Definitivo_Prova_Objetiva_CA_CFG_2011_2012.pdf",
+        "sourcePage": 16,
+        "answerProvenance": "Gabarito oficial do IME.",
+        "wording": "Comando e alternativas adaptados do caderno do IME.",
+        "sourceSupportPages": [16],
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "4ed5e89d04d36dd25a7f25440cf9b5944f2c2401bd137131fbfc243ee7084c35",
+            "anchor": "As diferenças de caminho antes e depois das"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Duas fendas a distância a recebem luz λ sob incidência oblíqua α. Para ângulos θ e α com os sentidos indicados na página 16 do PDF, qual condição determina os máximos no anteparo distante, com n inteiro?",
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As diferenças de caminho antes e depois das fendas têm, nos sentidos do desenho, soma a senα + a senθ. Para interferência construtiva essa soma é nλ. Isolando senθ chega-se à terceira opção."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2012-primeira-fase-prova-objetiva--29",
+      "examSourceKey": "ime-2012-primeira-fase-prova-objetiva",
+      "number": 29,
+      "code": "29",
+      "kind": "objetiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma órbita terrestre circular tem altitude igual a dois raios terrestres R. Em outro planeta, de massa M_T/20 e raio R/3, a energia cinética do corpo em órbita circular é um décimo da anterior. Qual a nova altitude?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "5R/6"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "R"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "7R/6"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "4R/3"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "3R/2"
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/ProvaObjetiva_CA_CFG_2011_2012.pdf",
+      "page": 16,
+      "metadata": {
+        "originalNumber": 29,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "answerUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Resultados/2011-2012/Gabarito_Definitivo_Prova_Objetiva_CA_CFG_2011_2012.pdf",
+        "sourcePage": 16,
+        "answerProvenance": "Gabarito oficial do IME.",
+        "wording": "Comando e alternativas adaptados do caderno do IME.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "f6a47e5c980663204331883903fd478c40936c5c5833b1a98d69d45c13e1076f",
+            "anchor": "Em órbita circular K=GMm/(2r), com r medido do"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Uma órbita terrestre circular tem altitude igual a dois raios terrestres R. Em outro planeta, de massa M_T/20 e raio R/3, a energia cinética do corpo em órbita circular é um décimo da anterior. Qual a nova altitude?",
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em órbita circular K=GMm/(2r), com r medido do centro. Na Terra r₁=3R. Logo K₂/K₁=(1/20)(3R/r₂)=1/10, dando r₂=3R/2. Desconte o raio R/3 do planeta e sobra 7R/6."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2012-primeira-fase-prova-objetiva--30",
+      "examSourceKey": "ime-2012-primeira-fase-prova-objetiva",
+      "number": 30,
+      "code": "30",
+      "kind": "objetiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma placa triangular de densidade três vezes a da água tem catetos L. A metade inferior da altura está submersa; o pivô P está na hipotenusa, no nível da água. Uma força elétrica vertical atrai para cima o vértice superior à esquerda. A uma distância L ela igualaria o peso. Qual d/L mantém a figura em equilíbrio?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Consulte a figura ou o sistema no original do IME, página 17 do PDF.",
+          "page": 17,
+          "provider": "IME",
+          "url": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/ProvaObjetiva_CA_CFG_2011_2012.pdf#page=17"
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "√10/6"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "3√10/5"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "√14/6"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "√14/4"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "√30/6"
+            }
+          ]
+        }
+      ],
+      "answer": "B",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/ProvaObjetiva_CA_CFG_2011_2012.pdf",
+      "page": 17,
+      "metadata": {
+        "originalNumber": 30,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "answerUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Resultados/2011-2012/Gabarito_Definitivo_Prova_Objetiva_CA_CFG_2011_2012.pdf",
+        "sourcePage": 17,
+        "answerProvenance": "Gabarito oficial do IME.",
+        "wording": "Comando e alternativas adaptados do caderno do IME.",
+        "sourceSupportPages": [17],
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "127f95dd7a405d7bd9265b4f305aecedb099e8990b182bf0c098dfe97d21ef79",
+            "anchor": "O peso Pₑ tem braço L/6; o empuxo"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Uma placa triangular de densidade três vezes a da água tem catetos L. A metade inferior da altura está submersa; o pivô P está na hipotenusa, no nível da água. Uma força elétrica vertical atrai para cima o vértice superior à esquerda. A uma distância L ela igualaria o peso. Qual d/L mantém a figura em equilíbrio?",
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O peso Pₑ tem braço L/6; o empuxo vale Pₑ/12 porque a parte submersa tem um quarto da área e a água um terço da densidade. O braço do empuxo vale L/3 e o da força elétrica, L/2. Assim F·L/2=Pₑ·L/6−(Pₑ/12)·L/3, ou F/Pₑ=5/18. Pela lei do inverso do quadrado, d/L=√(18/5)=3√10/5."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2012-primeira-fase-prova-objetiva--31",
+      "examSourceKey": "ime-2012-primeira-fase-prova-objetiva",
+      "number": 31,
+      "code": "31",
+      "kind": "objetiva",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual composto, entre os indicados, não admite o tipo de estereoisomeria decorrente das substituições da dupla ligação?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "3-metil-hex-2-eno"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Pent-2-eno"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Ácido butenodioico"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Propenal"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "But-2-eno"
+            }
+          ]
+        }
+      ],
+      "answer": "D",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/ProvaObjetiva_CA_CFG_2011_2012.pdf",
+      "page": 18,
+      "metadata": {
+        "originalNumber": 31,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "answerUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Resultados/2011-2012/Gabarito_Definitivo_Prova_Objetiva_CA_CFG_2011_2012.pdf",
+        "sourcePage": 18,
+        "answerProvenance": "Gabarito oficial do IME.",
+        "wording": "Comando e alternativas adaptados do caderno do IME.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "5d573fd7e6dd1a1b34429e6b585ade0a40e63045d2978c4d0bb3387e14fb0ebb",
+            "anchor": "Propenal tem o grupo CH₂= em uma extremidade"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Qual composto, entre os indicados, não admite o tipo de estereoisomeria decorrente das substituições da dupla ligação?",
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Propenal tem o grupo CH₂= em uma extremidade da dupla; dois substituintes desse carbono são iguais. Os demais alcenos admitem arranjos espaciais diferentes dos grupos em lados opostos ou no mesmo lado."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2012-primeira-fase-prova-objetiva--32",
+      "examSourceKey": "ime-2012-primeira-fase-prova-objetiva",
+      "number": 32,
+      "code": "32",
+      "kind": "objetiva",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual afirmação diferencia adequadamente sólidos cristalinos e amorfos?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Cristais têm transição de fusão definida; nos amorfos o amolecimento ocorre em faixa."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Apenas amorfos podem sublimar."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Ambos têm ordem cristalina de longo alcance."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Cristais são sempre feitos de átomos e amorfos de moléculas."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Cristais são sempre puros e amorfos sempre impuros."
+            }
+          ]
+        }
+      ],
+      "answer": "A",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/ProvaObjetiva_CA_CFG_2011_2012.pdf",
+      "page": 18,
+      "metadata": {
+        "originalNumber": 32,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "answerUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Resultados/2011-2012/Gabarito_Definitivo_Prova_Objetiva_CA_CFG_2011_2012.pdf",
+        "sourcePage": 18,
+        "answerProvenance": "Gabarito oficial do IME.",
+        "wording": "Comando e alternativas adaptados do caderno do IME.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "25bec3f52a7af2693af97bd91d8199d3b44c1b37753facff6c63ecc1345e6472",
+            "anchor": "A estrutura ordenada permite associar à fusão do"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Qual afirmação diferencia adequadamente sólidos cristalinos e amorfos?",
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A estrutura ordenada permite associar à fusão do cristal puro uma transição definida. Materiais amorfos podem passar por transição vítrea e amolecer gradualmente. Cristalinidade, por si só, não determina pureza nem natureza das partículas."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2012-primeira-fase-prova-objetiva--33",
+      "examSourceKey": "ime-2012-primeira-fase-prova-objetiva",
+      "number": 33,
+      "code": "33",
+      "kind": "objetiva",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "As concentrações C₁, C₂ e C₃ de três reagentes mudam respectivamente de (0,8000; 0,8333; 0,8186) em 200 s para (0,7900; 0,8264; 0,8105) em 210 s e (0,7800; 0,8196; 0,8024) em 220 s. Para constantes com o valor numérico estabelecido de 10⁻³, qual a ordem de cada coluna?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1, 2, 0"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "0, 1, 2"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "0, 2, 1"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2, 0, 1"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2, 1, 0"
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/ProvaObjetiva_CA_CFG_2011_2012.pdf",
+      "page": 19,
+      "metadata": {
+        "originalNumber": 33,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "answerUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Resultados/2011-2012/Gabarito_Definitivo_Prova_Objetiva_CA_CFG_2011_2012.pdf",
+        "sourcePage": 19,
+        "answerProvenance": "Gabarito oficial do IME.",
+        "wording": "Comando e alternativas adaptados do caderno do IME.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "820c5c71bdba68d1954b1bb81da6334982f71b583bc16af07cc1c0d41130800e",
+            "anchor": "C₁ diminui igualmente a cada intervalo de 10"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "As concentrações C₁, C₂ e C₃ de três reagentes mudam respectivamente de (0,8000; 0,8333; 0,8186) em 200 s para (0,7900; 0,8264; 0,8105) em 210 s e (0,7800; 0,8196; 0,8024) em 220 s. Para constantes com o valor numérico estabelecido de 10⁻³, qual a ordem de cada coluna?",
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "C₁ diminui igualmente a cada intervalo de 10 s: ordem zero. Para C₂, a velocidade é próxima de 0,00069 e corresponde a 10⁻³(0,8333)². Para C₃, aproximadamente 0,00081 corresponde a 10⁻³ × 0,8186. As duas últimas ordens são 2 e 1."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2012-primeira-fase-prova-objetiva--34",
+      "examSourceKey": "ime-2012-primeira-fase-prova-objetiva",
+      "number": 34,
+      "code": "34",
+      "kind": "objetiva",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Pela lei de Bragg, 2d senθ=λ. Para a célula cúbica da figura, o comprimento de onda é 154 pm e sen 13,3°=0,2300. A tabela dá raios de Si 117, Ge 123, As 125, Te 143 e Po 167 pm. Qual elemento corresponde ao espaçamento?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Consulte a figura ou o sistema no original do IME, página 20 do PDF.",
+          "page": 20,
+          "provider": "IME",
+          "url": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/ProvaObjetiva_CA_CFG_2011_2012.pdf#page=20"
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Si"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Ge"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "As"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Te"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Po"
+            }
+          ]
+        }
+      ],
+      "answer": "E",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/ProvaObjetiva_CA_CFG_2011_2012.pdf",
+      "page": 20,
+      "metadata": {
+        "originalNumber": 34,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "answerUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Resultados/2011-2012/Gabarito_Definitivo_Prova_Objetiva_CA_CFG_2011_2012.pdf",
+        "sourcePage": 20,
+        "answerProvenance": "Gabarito oficial do IME.",
+        "wording": "Comando e alternativas adaptados do caderno do IME.",
+        "sourceSupportPages": [20],
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "2255e455807b028b580d6429c43247baf2bae393e682cb2193b135d0b20d5054",
+            "anchor": "O espaçamento vale 154/(2 × 0,2300) ≈ 335"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Pela lei de Bragg, 2d senθ=λ. Para a célula cúbica da figura, o comprimento de onda é 154 pm e sen 13,3°=0,2300. A tabela dá raios de Si 117, Ge 123, As 125, Te 143 e Po 167 pm. Qual elemento corresponde ao espaçamento?",
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O espaçamento vale 154/(2 × 0,2300) ≈ 335 pm. Na célula cúbica simples representada o contato é ao longo da aresta, d=2r. Assim r ≈ 167 pm, identificando o polônio."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2012-primeira-fase-prova-objetiva--35",
+      "examSourceKey": "ime-2012-primeira-fase-prova-objetiva",
+      "number": 35,
+      "code": "35",
+      "kind": "objetiva",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Como se caracteriza um sol coloidal, com partículas dispersas em meio líquido?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Uma fase homogênea"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Sempre três ou mais fases"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Apenas uma suspensão que sedimenta mais devagar"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Uma fase que necessariamente se separa ao esperar"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Duas fases e caráter heterogêneo"
+            }
+          ]
+        }
+      ],
+      "answer": "E",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/ProvaObjetiva_CA_CFG_2011_2012.pdf",
+      "page": 20,
+      "metadata": {
+        "originalNumber": 35,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "answerUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Resultados/2011-2012/Gabarito_Definitivo_Prova_Objetiva_CA_CFG_2011_2012.pdf",
+        "sourcePage": 20,
+        "answerProvenance": "Gabarito oficial do IME.",
+        "wording": "Comando e alternativas adaptados do caderno do IME.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "c4bed8d23fa8593524fed7e5e69e2d157d4b7f1b3b2973957559bcc9ec1e7d47",
+            "anchor": "A fase dispersa e o meio dispersante são"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Como se caracteriza um sol coloidal, com partículas dispersas em meio líquido?",
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A fase dispersa e o meio dispersante são distintos. As partículas podem permanecer dispersas e dar aspecto uniforme a olho nu, sem que por isso se trate de uma solução molecular homogênea."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2012-primeira-fase-prova-objetiva--36",
+      "examSourceKey": "ime-2012-primeira-fase-prova-objetiva",
+      "number": 36,
+      "code": "36",
+      "kind": "objetiva",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No teste qualitativo da questão, um sólido dá meio básico e origina um composto gasoso binário em que um elemento representa mais de 90% da massa. Qual sólido é compatível?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Na₂CO₃"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "C₆H₅COOH"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "NaHCO₃"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "CaC₂"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "C₆H₅OH"
+            }
+          ]
+        }
+      ],
+      "answer": "D",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/ProvaObjetiva_CA_CFG_2011_2012.pdf",
+      "page": 21,
+      "metadata": {
+        "originalNumber": 36,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "answerUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Resultados/2011-2012/Gabarito_Definitivo_Prova_Objetiva_CA_CFG_2011_2012.pdf",
+        "sourcePage": 21,
+        "answerProvenance": "Gabarito oficial do IME.",
+        "wording": "Comando e alternativas adaptados do caderno do IME.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "0bddc898df7f80c1c7a470c645c05dbd15a369431b4424cfb61bc17c5a766192",
+            "anchor": "O carbeto contém a unidade C₂²⁻. O produto"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "No teste qualitativo da questão, um sólido dá meio básico e origina um composto gasoso binário em que um elemento representa mais de 90% da massa. Qual sólido é compatível?",
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O carbeto contém a unidade C₂²⁻. O produto hidrogenado correspondente é C₂H₂, com fração mássica de carbono 24/26 ≈ 92,3%. O meio apresenta caráter básico, compatível com a coloração da fenolftaleína."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2012-primeira-fase-prova-objetiva--37",
+      "examSourceKey": "ime-2012-primeira-fase-prova-objetiva",
+      "number": 37,
+      "code": "37",
+      "kind": "objetiva",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dois gases nas mesmas condições somam 24 L. Pela estequiometria da transformação do caderno, cada volume de reagente sulfurado consome 1,5 volumes de O₂ e origina um volume de produto gasoso; a água condensa. Com O₂ em excesso, restam 10 L de gases ao final. Qual era o volume do reagente sulfurado?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "14,7 L"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "9,3 L"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "12,0 L"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "5,7 L"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "15,7 L"
+            }
+          ]
+        }
+      ],
+      "answer": "B",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/ProvaObjetiva_CA_CFG_2011_2012.pdf",
+      "page": 21,
+      "metadata": {
+        "originalNumber": 37,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "answerUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Resultados/2011-2012/Gabarito_Definitivo_Prova_Objetiva_CA_CFG_2011_2012.pdf",
+        "sourcePage": 21,
+        "answerProvenance": "Gabarito oficial do IME.",
+        "wording": "Comando e alternativas adaptados do caderno do IME.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "862e78c9ac0d3f944451ef295aee0a6d7bb73939ba0797f90633e6d4b0c14f9b",
+            "anchor": "Se esse volume é x, o oxigênio inicial"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Dois gases nas mesmas condições somam 24 L. Pela estequiometria da transformação do caderno, cada volume de reagente sulfurado consome 1,5 volumes de O₂ e origina um volume de produto gasoso; a água condensa. Com O₂ em excesso, restam 10 L de gases ao final. Qual era o volume do reagente sulfurado?",
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Se esse volume é x, o oxigênio inicial ocupa 24−x. Ao final há x de produto e 24−x−1,5x de O₂ que não reagiu. A soma 24−1,5x=10 dá x≈9,3 L."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2012-primeira-fase-prova-objetiva--38",
+      "examSourceKey": "ime-2012-primeira-fase-prova-objetiva",
+      "number": 38,
+      "code": "38",
+      "kind": "objetiva",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual das substâncias não é um aminoácido capaz de participar da cadeia polipeptídica indicada?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Timina"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Glicina"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Prolina"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Asparagina"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Valina"
+            }
+          ]
+        }
+      ],
+      "answer": "A",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/ProvaObjetiva_CA_CFG_2011_2012.pdf",
+      "page": 21,
+      "metadata": {
+        "originalNumber": 38,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "answerUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Resultados/2011-2012/Gabarito_Definitivo_Prova_Objetiva_CA_CFG_2011_2012.pdf",
+        "sourcePage": 21,
+        "answerProvenance": "Gabarito oficial do IME.",
+        "wording": "Comando e alternativas adaptados do caderno do IME.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "161146ef8cd0dee669717753b0c8aedd0b343072a6eed66d10ee843c0ef8f296",
+            "anchor": "Timina é uma base nitrogenada. As outras quatro"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Qual das substâncias não é um aminoácido capaz de participar da cadeia polipeptídica indicada?",
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Timina é uma base nitrogenada. As outras quatro são aminoácidos proteicos; seus grupos amino e carboxila participam da ligação peptídica."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2012-primeira-fase-prova-objetiva--39",
+      "examSourceKey": "ime-2012-primeira-fase-prova-objetiva",
+      "number": 39,
+      "code": "39",
+      "kind": "objetiva",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em um modelo de solubilidade, [N₂] no sangue é 5,85 × 10⁻⁴ mol/L a pressão parcial de 0,78 atm. Para 6 L, que quantidade é liberada ao passar do equilíbrio a 5,0 atm para o equilíbrio a 0,78 atm?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "3,50 × 10⁻³ mol"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "7,30 × 10⁻³ mol"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1,90 × 10⁻² mol"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1,21 × 10⁻² mol"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2,25 × 10⁻² mol"
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/ProvaObjetiva_CA_CFG_2011_2012.pdf",
+      "page": 22,
+      "metadata": {
+        "originalNumber": 39,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "answerUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Resultados/2011-2012/Gabarito_Definitivo_Prova_Objetiva_CA_CFG_2011_2012.pdf",
+        "sourcePage": 22,
+        "answerProvenance": "Gabarito oficial do IME.",
+        "wording": "Comando e alternativas adaptados do caderno do IME.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "16a3917c69470a43f6c06518c4ca06b1d7e4f9d0a30d6bd5dca88b854c1c8daf",
+            "anchor": "Pela lei de Henry, o fator concentração/pressão é"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Em um modelo de solubilidade, [N₂] no sangue é 5,85 × 10⁻⁴ mol/L a pressão parcial de 0,78 atm. Para 6 L, que quantidade é liberada ao passar do equilíbrio a 5,0 atm para o equilíbrio a 0,78 atm?",
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Pela lei de Henry, o fator concentração/pressão é 7,50 × 10⁻⁴ mol/(L·atm). A diferença de pressão de 4,22 atm corresponde, em 6 L, a 7,50 × 10⁻⁴ × 4,22 × 6 ≈ 0,0190 mol."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "ime-2012-primeira-fase-prova-objetiva--40",
+      "examSourceKey": "ime-2012-primeira-fase-prova-objetiva",
+      "number": 40,
+      "code": "40",
+      "kind": "objetiva",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No equilíbrio H₂O(g)+C(s) ⇌ CO(g)+H₂(g), a direção direta absorve 31,4 kcal por mol da reação. Qual afirmação é correta?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "[C] sólido entra no denominador de K."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Adicionar CO favorece a formação de mais CO."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Elevar a temperatura favorece os produtos."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Um catalisador desloca a composição de equilíbrio."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "K não varia com a temperatura."
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "sourceUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Provas_Anteriores/provas11_12/ProvaObjetiva_CA_CFG_2011_2012.pdf",
+      "page": 22,
+      "metadata": {
+        "originalNumber": 40,
+        "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+        "answerUrl": "https://www.ime.eb.mil.br/arquivos/Admissao/Vestibular_CFG/Resultados/2011-2012/Gabarito_Definitivo_Prova_Objetiva_CA_CFG_2011_2012.pdf",
+        "sourcePage": 22,
+        "answerProvenance": "Gabarito oficial do IME.",
+        "wording": "Comando e alternativas adaptados do caderno do IME.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "edb13f6f38772cd19476097a36d6b9d30b05960e638e394934ec4f55dff7b9aa",
+            "anchor": "O calor entra como reagente na direção endotérmica."
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "No equilíbrio H₂O(g)+C(s) ⇌ CO(g)+H₂(g), a direção direta absorve 31,4 kcal por mol da reação. Qual afirmação é correta?",
+      "solution": {
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O calor entra como reagente na direção endotérmica. A elevação da temperatura favorece a transformação que o absorve. A atividade do carbono sólido puro é tomada como unitária, e o catalisador altera a cinética."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

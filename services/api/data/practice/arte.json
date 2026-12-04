@@ -1,0 +1,2391 @@
+{
+  "entries": {
+    "arte-042c4239a738c03a": {
+      "sourceKey": "unesp-2010-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--16",
+      "board": "Unesp",
+      "year": 2010,
+      "number": 16,
+      "focus": "Distância da câmera e ponto de escuta",
+      "support": "O texto de Martin Esslin sobre câmera e microfone inspira uma experiência. Um rádio toca na cozinha. No primeiro plano vemos o corredor e ouvimos a música abafada. Antes do corte para a cozinha, a música já fica nítida. No plano seguinte, a câmera continua perto do rádio, mas o som volta a ficar abafado quando a narrativa acompanha a escuta de uma criança atrás da porta.",
+      "prompt": "A câmera próxima do rádio obriga o som a permanecer nítido?",
+      "method": "Acompanhe a fonte, a intensidade e a filtragem nos diferentes espaços.",
+      "steps": [
+        "No último trecho, a imagem conserva sua posição junto ao aparelho.",
+        "A mixagem passa a privilegiar a escuta atrás da porta."
+      ],
+      "answer": "O ponto de escuta pode se separar da posição da câmera."
+    },
+    "arte-0526a153185290f4": {
+      "sourceKey": "unesp-2017-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--57",
+      "board": "Unesp",
+      "year": 2017,
+      "number": 57,
+      "focus": "Música de cena e revelação por montagem",
+      "support": "Em uma variação do problema da música no cinema discutido por Arnaldo Jabor, o primeiro plano mostra uma cadeira vazia durante uma melodia lenta. No segundo, a câmera revela uma violinista no cômodo vizinho. A personagem à porta pede que ela pare; a música cessa. Uma versão alternativa troca a cadeira por uma mala aberta.",
+      "prompt": "A revelação da violinista cria um terceiro plano por si só se a câmera chegar até ela em movimento contínuo?",
+      "method": "Use as ações vistas para explicar a origem e o efeito narrativo do som.",
+      "steps": [
+        "Um plano se define pela continuidade da tomada.",
+        "Mudar o enquadramento durante o movimento não exige corte."
+      ],
+      "answer": "A revelação pode acontecer dentro de um só plano."
+    },
+    "arte-05b19e57b24bfa04": {
+      "sourceKey": "unesp-2021-1-fase-vestibular-regular-conhecimentos-gerais-areas-de-exatas-e-humanidades-objetiva--36",
+      "board": "Unesp",
+      "year": 2021,
+      "number": 36,
+      "focus": "Duas matrizes, margem e rotação",
+      "support": "A gravura histórica de Helman inspira uma impressão didática em duas cores. Na matriz preta, uma estrela fica no canto inferior esquerdo da face entintada. A matriz azul imprime o fundo. Na prova em papel, a cruz de registro azul do lado esquerdo está 1 mm acima da preta e a do lado direito está 3 mm acima.",
+      "prompt": "Por que uma translação vertical única não consegue corrigir inteiramente o azul?",
+      "method": "Use cruzes em cantos diferentes para reconstruir a posição relativa das cores.",
+      "steps": [
+        "O desvio é de 1 mm à esquerda e de 3 mm à direita.",
+        "Uma translação deslocaria os dois cantos pela mesma distância."
+      ],
+      "answer": "Há também uma alteração angular ou deformação a investigar."
+    },
+    "arte-067263c39b11021d": {
+      "sourceKey": "unesp-2024-2-fase-meio-de-ano-linguagens-dia-2-discursiva--35",
+      "board": "Unesp",
+      "year": 2024,
+      "number": 35,
+      "focus": "Breaking, trajetórias e entrada em cânone",
+      "support": "Uma sequência de breaking criada para a aula ocupa quatro pulsos: avance nos dois primeiros, gire no terceiro, sustente uma posição no quarto. B começa a mesma frase um pulso depois de A. O DJ mantém o mesmo andamento. Em outra tomada, A avança rente ao chão, mantendo as marcas temporais.",
+      "prompt": "A passagem para um nível mais baixo alterou qual componente da frase?",
+      "method": "Anote separadamente caminho, modo de execução e relação com a batida.",
+      "steps": [
+        "A ordem e os pulsos permaneceram.",
+        "Mudou a altura do corpo em relação ao chão."
+      ],
+      "answer": "Alterou o nível espacial do movimento."
+    },
+    "arte-07e94369c16489f0": {
+      "sourceKey": "prova-enem-2011-ppl-d2-c6-padrao--112",
+      "board": "Enem",
+      "year": 2011,
+      "number": 112,
+      "focus": "Espelhamento e registro na xilogravura",
+      "support": "Inspirada nas xilogravuras de J. Borges, uma oficina cria uma matriz de madeira em relevo. Olhando a face entintada, vê-se um peixe voltado para a direita, a palavra MAR escrita normalmente e um triângulo alto à esquerda. Uma segunda matriz imprime o contorno vermelho do peixe. As duas recebem marcas de registro.",
+      "prompt": "Em uma prova, só o contorno vermelho aparece dois milímetros acima das marcas pretas previstas. Qual passagem deve ser conferida?",
+      "method": "Separe inversão por contato de deslocamento entre passagens.",
+      "steps": [
+        "O peixe preto e suas marcas estão no lugar de referência.",
+        "A diferença vertical está associada à impressão do contorno vermelho."
+      ],
+      "answer": "Confira o registro da segunda matriz."
+    },
+    "arte-09934539f89398a8": {
+      "sourceKey": "unesp-2011-2-fase-meio-de-ano-conhecimentos-especificos-dia-1-discursiva--1",
+      "board": "Unesp",
+      "year": 2011,
+      "number": 1,
+      "focus": "Iconografia da Liberdade e contexto revolucionário",
+      "support": "A questão sobre A Liberdade guiando o povo inspira a comparação de dois recortes da obra de Delacroix. No primeiro, vê-se uma figura erguendo a bandeira tricolor francesa. No segundo, vê-se somente um pedaço do tecido vermelho. A ficha do museu relaciona a pintura aos acontecimentos franceses de julho de 1830.",
+      "prompt": "Por que o primeiro recorte sustenta melhor a leitura política que o segundo?",
+      "method": "Combine atributos visuais com o contexto documentado pela ficha da obra.",
+      "steps": [
+        "O primeiro reúne o gesto de erguer e a bandeira identificável.",
+        "O segundo mostra só uma cor que também pode ocorrer em outros objetos."
+      ],
+      "answer": "O gesto e o atributo reunidos situam a figura num repertório político."
+    },
+    "arte-09efb3bc18cb8402": {
+      "sourceKey": "uel-2019-segunda-fase-arte--1",
+      "board": "UEL",
+      "year": 2019,
+      "number": 1,
+      "focus": "Ação do público no parangolé",
+      "support": "A questão da UEL relaciona o parangolé de Hélio Oiticica a outra linguagem artística. Na experiência didática, uma capa de tecido tem uma faixa azul exterior e uma inscrição no forro. A visitante veste a capa e abre os braços. Outra pessoa observa de longe e fotografa apenas a capa fechada.",
+      "prompt": "O que torna a pessoa que usa a capa participante da composição visível?",
+      "method": "Compare a veste parada à sua ativação por uma pessoa em movimento.",
+      "steps": [
+        "O movimento muda as dobras e as superfícies expostas.",
+        "A aparência do conjunto depende de sua ação corporal."
+      ],
+      "answer": "Ao mover-se, a participante produz configurações da obra."
+    },
+    "arte-0ac821496f09fdaf": {
+      "sourceKey": "unesp-2019-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--84",
+      "board": "Unesp",
+      "year": 2019,
+      "number": 84,
+      "focus": "Contorno, dobra e espaço vazio",
+      "support": "A escultura em ferro de Amilcar de Castro apresentada na prova sugere esta maquete de ateliê. Uma tira escura é recortada de uma placa e dobrada para a frente, sem se soltar. Atrás do vão, há uma parede clara. De frente, o vão lembra uma seta. Visto de lado, torna-se estreito.",
+      "prompt": "Que mudança visual produziria uma parede tão escura quanto o ferro?",
+      "method": "Siga o contorno compartilhado pela chapa e pelo espaço aberto.",
+      "steps": [
+        "O contorno da abertura depende do contraste entre a chapa e o fundo.",
+        "Se os valores tonais se aproximam, a borda se torna menos evidente."
+      ],
+      "answer": "A seta vazia tende a perder destaque."
+    },
+    "arte-0bd47328a71411ec": {
+      "sourceKey": "unesp-2010-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--19",
+      "board": "Unesp",
+      "year": 2010,
+      "number": 19,
+      "focus": "Corte, enquadramento e espaço fora de campo",
+      "support": "A discussão de Martin Esslin sobre a câmera inspira esta montagem. Plano A: por seis segundos, a câmera acompanha uma mulher até uma porta, sem interrupção. Aos quatro segundos ouvimos duas batidas. Um corte leva ao plano B, onde vemos uma mão bater de novo. Outro corte mostra a mulher recuando.",
+      "prompt": "As batidas ouvidas aos quatro segundos são acompanhadas pela imagem da mão que as produz?",
+      "method": "Marque os cortes e siga o momento em que a fonte do som se torna visível.",
+      "steps": [
+        "A mão só aparece depois do primeiro corte, aos seis segundos.",
+        "O som já foi apresentado ainda no plano A."
+      ],
+      "answer": "As primeiras batidas vêm de uma fonte fora do quadro."
+    },
+    "arte-0bdae7b218f322fd": {
+      "sourceKey": "prova-unesp-2018-he-artes-cenicas-ia-sp-grupo-3--4",
+      "board": "Unesp",
+      "year": 2018,
+      "number": 4,
+      "focus": "Distanciamento e relação com o espectador",
+      "support": "Numa cena didática inspirada na discussão de Odette Aslan sobre Brecht, uma trabalhadora aceita uma redução de salário. Antes da assinatura, a atriz sai do papel e mostra à plateia um cartaz com os preços dos alimentos. Depois repete o gesto de assinar enquanto outro ator anuncia uma alternativa de ação coletiva.",
+      "prompt": "Qual recurso altera a maneira de o público acompanhar a assinatura?",
+      "method": "Observe como a encenação torna uma decisão social discutível.",
+      "steps": [
+        "A atriz interrompe a continuidade da personagem e mostra um dado externo à conversa.",
+        "A informação orienta a atenção para as condições materiais da escolha."
+      ],
+      "answer": "A interrupção pelo cartaz convida a avaliar a decisão socialmente."
+    },
+    "arte-0c57052158d04544": {
+      "sourceKey": "prova-enem-2025-belem-2o-dia-azul--108",
+      "board": "Enem",
+      "year": 2025,
+      "number": 108,
+      "focus": "Superfície, alteração de cor e desenho preparatório",
+      "support": "A questão sobre a alteração de cor numa pintura de Van Gogh inspira o exame fictício de uma tela de estudo. Na luz comum há uma região cinza. Com luz rasante surgem sombras nas cristas de tinta. Na reflectografia infravermelha aparece uma linha escura sob uma flor. As fotografias foram alinhadas pelas bordas da tela.",
+      "prompt": "A linha detectada no infravermelho basta para afirmar que o artista mudou a posição da flor?",
+      "method": "Relacione cada observação à técnica que a produz antes de propor uma causa.",
+      "steps": [
+        "A linha pode corresponder a material que absorve infravermelho sob uma camada mais transparente nessa faixa.",
+        "É preciso comparar seu trajeto com o contorno final e investigar outras hipóteses."
+      ],
+      "answer": "Ela fornece um indício de desenho subjacente, insuficiente para comprovar sozinha uma mudança da composição."
+    },
+    "arte-0f47314fa5feb360": {
+      "sourceKey": "prova-unicamp-2011-unicamp-he-artes-visuais--6",
+      "board": "Unicamp",
+      "year": 2011,
+      "number": 6,
+      "focus": "Cor, repetição e figura-fundo",
+      "support": "A comparação de pinturas de Malevich e Volpi na prova motiva este estudo de bandeirinhas. Seis recortes vermelhos iguais formam uma fileira sobre um campo azul. Os espaços azuis entre duas pontas vermelhas lembram losangos. Uma só bandeirinha recebe um pequeno ponto branco.",
+      "prompt": "Uma legenda diz que o azul é sempre fundo por ocupar a maior área. Que observação a contradiz?",
+      "method": "Isole a borda, a cor e o intervalo para explicar a organização visual.",
+      "steps": [
+        "Quem acompanha as bordas internas pode perceber losangos azuis discretos.",
+        "A organização perceptiva muda mesmo com as áreas fixas."
+      ],
+      "answer": "Uma parte do azul pode assumir o papel de figura."
+    },
+    "arte-0f7d6cc308ca5a42": {
+      "sourceKey": "unesp-2023-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--81",
+      "board": "Unesp",
+      "year": 2023,
+      "number": 81,
+      "focus": "Altura, duração, timbre e intensidade",
+      "support": "A prova sobre as cordas do violoncelo inspira três tomadas. Na A, ouve-se uma nota de 220 Hz por dois segundos. Na B, o mesmo instrumento produz 440 Hz durante dois segundos ao mesmo nível sonoro. Na C, uma flauta toca 220 Hz por um segundo, também ao mesmo nível.",
+      "prompt": "Que diferença entre A e B decorre diretamente da frequência?",
+      "method": "Mude um parâmetro por vez antes de nomear a diferença ouvida.",
+      "steps": [
+        "A frequência passa de 220 a 440 Hz.",
+        "Incrementar a frequência torna a altura mais aguda; dobrá-la corresponde a uma oitava."
+      ],
+      "answer": "B soa uma oitava acima de A."
+    },
+    "arte-10d953ef03c96301": {
+      "sourceKey": "uem-2022-verao-especifica-arte--37",
+      "board": "UEM",
+      "year": 2022,
+      "number": 37,
+      "focus": "Documentação participativa do patrimônio",
+      "support": "Uma associação prepara um arquivo de frevo, em adaptação à questão sobre salvaguarda cultural. Há uma sombrinha antiga, vídeos de duas gerações de passistas e entrevistas com mestras. Uma das entrevistadas aceita guardar sua fala no arquivo da comunidade, mas não autoriza exibição pública.",
+      "prompt": "Que fonte permite comparar modos de executar um mesmo passo em duas gerações?",
+      "method": "Distinga conservação de objetos, acesso ao registro e transmissão de conhecimentos.",
+      "steps": [
+        "A sombrinha informa sobre o objeto, e as entrevistas registram memórias.",
+        "Os vídeos registram trajetórias e ritmos de execução."
+      ],
+      "answer": "Compare os vídeos, identificando participantes, datas e condições de filmagem."
+    },
+    "arte-115b347124939dd5": {
+      "sourceKey": "uel-2019-segunda-fase-arte--1",
+      "board": "UEL",
+      "year": 2019,
+      "number": 1,
+      "focus": "Ação do público no parangolé",
+      "support": "A questão da UEL relaciona o parangolé de Hélio Oiticica a outra linguagem artística. Na experiência didática, uma capa de tecido tem uma faixa azul exterior e uma inscrição no forro. A visitante veste a capa e abre os braços. Outra pessoa observa de longe e fotografa apenas a capa fechada.",
+      "prompt": "Como comparar duas ativações sem decidir de partida que uma é a execução correta?",
+      "method": "Compare a veste parada à sua ativação por uma pessoa em movimento.",
+      "steps": [
+        "As pessoas podem se mover de modos distintos.",
+        "Registre os movimentos e os efeitos visuais de cada ativação junto às orientações da proposta."
+      ],
+      "answer": "Compare as relações produzidas entre corpo e tecido nas duas ações."
+    },
+    "arte-127730171c21d26b": {
+      "sourceKey": "prova-unicamp-2018-unicamp-he-artes-visuais--3",
+      "board": "Unicamp",
+      "year": 2018,
+      "number": 3,
+      "focus": "Tema, acabamento e comparação entre pinturas",
+      "support": "A prova aproxima uma pintura mitológica de Cabanel e O sono, de Courbet. Em um exercício de curadoria inspirado na comparação, a ficha A anuncia “deusa nascida do mar” e a B descreve duas pessoas adormecidas em um interior. Nenhuma ficha informa preço, recepção pública ou técnica empregada.",
+      "prompt": "É possível decidir qual obra tem pinceladas mais visíveis com essas duas fichas?",
+      "method": "Compare uma característica formal por vez e delimite a interpretação.",
+      "steps": [
+        "Os dados apresentados descrevem o que é representado.",
+        "A marca do pincel pertence à superfície pictórica e precisa ser observada."
+      ],
+      "answer": "Seriam necessárias a obra ou reproduções detalhadas e comparáveis."
+    },
+    "arte-12a1aa6c6ae4ab87": {
+      "sourceKey": "unesp-2011-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--16",
+      "board": "Unesp",
+      "year": 2011,
+      "number": 16,
+      "focus": "Continuidade e variação do bumba meu boi",
+      "support": "A partir da discussão de Luiz Beltrão sobre o bumba meu boi, imagine duas apresentações de uma comunidade. A primeira usa viola e inclui uma sátira ao cobrador local. Na segunda, jovens incorporam instrumentos novos e uma referência a uma enchente recente. A sequência da morte e da volta do boi permanece nas duas.",
+      "prompt": "Que aspecto da encenação permite reconhecer continuidade entre as duas versões?",
+      "method": "Identifique o que o registro conserva e o que precisa ser transmitido na prática.",
+      "steps": [
+        "Compare a sequência de acontecimentos nas apresentações.",
+        "Instrumentos e referências locais mudam, mas o percurso do boi se mantém."
+      ],
+      "answer": "A morte e o retorno do boi constituem um núcleo compartilhado."
+    },
+    "arte-1458f9d13fd7784b": {
+      "sourceKey": "unesp-2011-1-fase-meio-de-ano-conhecimentos-gerais-objetiva--15",
+      "board": "Unesp",
+      "year": 2011,
+      "number": 15,
+      "focus": "Gestos de corrida transformados em frase de dança",
+      "support": "Na adaptação da crônica que aproxima corrida e balé, duas intérpretes percorrem a mesma diagonal em quatro pulsos. Lia desliza sem interromper os braços. Isa avança com ataques curtos e para bruscamente no quarto pulso. Na repetição, Isa parte dois pulsos depois de Lia.",
+      "prompt": "O que o desenho das duas trajetórias no chão deixaria de registrar?",
+      "method": "Compare ritmo, direção, nível e qualidade sem confundir uma dimensão com outra.",
+      "steps": [
+        "As linhas no chão seriam iguais para as duas intérpretes.",
+        "A continuidade dos braços e os ataques curtos dependem do movimento no tempo."
+      ],
+      "answer": "O esquema espacial perderia a dinâmica do gesto."
+    },
+    "arte-17422d1ab49b89c3": {
+      "sourceKey": "prova-unicamp-2022-unicamp-he-arquitetura-e-urbanismo--1",
+      "board": "Unicamp",
+      "year": 2022,
+      "number": 1,
+      "focus": "Projeções de uma pilha de cubos",
+      "support": "Na adaptação da prova de desenho ortográfico, uma base quadrada tem quatro células. Nas duas da frente há pilhas de 1 e 2 cubos, da esquerda para a direita. Atrás delas há, respectivamente, 3 e 1 cubos. As pilhas são opacas e assentam na mesma base.",
+      "prompt": "Quais alturas aparecem na silhueta frontal, olhando da borda da frente?",
+      "method": "Reconstrua as colunas de cubos por posição na planta.",
+      "steps": [
+        "A coluna da esquerda reúne pilhas de alturas 1 e 3.",
+        "Na direita há alturas 2 e 1; em cada direção conta a maior."
+      ],
+      "answer": "A silhueta frontal apresenta alturas 3 e 2."
+    },
+    "arte-1a83ac901d9efc61": {
+      "sourceKey": "unesp-2010-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--19",
+      "board": "Unesp",
+      "year": 2010,
+      "number": 19,
+      "focus": "Corte, enquadramento e espaço fora de campo",
+      "support": "A discussão de Martin Esslin sobre a câmera inspira esta montagem. Plano A: por seis segundos, a câmera acompanha uma mulher até uma porta, sem interrupção. Aos quatro segundos ouvimos duas batidas. Um corte leva ao plano B, onde vemos uma mão bater de novo. Outro corte mostra a mulher recuando.",
+      "prompt": "Quantos planos compõem a montagem, embora a câmera tenha se deslocado no primeiro?",
+      "method": "Marque os cortes e siga o momento em que a fonte do som se torna visível.",
+      "steps": [
+        "Há dois cortes explicitamente indicados.",
+        "O deslocamento inicial ocorre dentro de uma tomada contínua."
+      ],
+      "answer": "São três planos."
+    },
+    "arte-1e6dfc749915fbc0": {
+      "sourceKey": "prova-enem-2018-regular-d2-c7-padrao--102",
+      "board": "Enem",
+      "year": 2018,
+      "number": 102,
+      "focus": "Limites da fotografia técnica na conservação",
+      "support": "Inspirado na questão sobre o escurecimento do pigmento vermelhão, um laboratório examina uma tela didática. A área vermelha apresenta uma faixa escura em foto comum. Na luz rasante a faixa não projeta sombra. No infravermelho, um traço diferente atravessa a faixa e continua além dela. A data dos materiais é desconhecida.",
+      "prompt": "Que anotação deve acompanhar a conclusão provisória sobre o traço escuro?",
+      "method": "Compare hipóteses de alteração física, material e histórica sem confundir os registros.",
+      "steps": [
+        "Os dados distinguem uma marca visível e outra detectada no infravermelho.",
+        "A relação temporal entre elas ainda não foi determinada."
+      ],
+      "answer": "Registre as técnicas e a localização de cada observação e indique a incerteza de datação."
+    },
+    "arte-25d02b26b6173393": {
+      "sourceKey": "prova-enem-2018-regular-d2-c7-padrao--102",
+      "board": "Enem",
+      "year": 2018,
+      "number": 102,
+      "focus": "Limites da fotografia técnica na conservação",
+      "support": "Inspirado na questão sobre o escurecimento do pigmento vermelhão, um laboratório examina uma tela didática. A área vermelha apresenta uma faixa escura em foto comum. Na luz rasante a faixa não projeta sombra. No infravermelho, um traço diferente atravessa a faixa e continua além dela. A data dos materiais é desconhecida.",
+      "prompt": "O infravermelho atravessa igualmente todas as camadas e garante que qualquer esboço apareça?",
+      "method": "Compare hipóteses de alteração física, material e histórica sem confundir os registros.",
+      "steps": [
+        "Cada pigmento e ligante pode absorver, espalhar ou transmitir a radiação de modo diferente.",
+        "O contraste do traço também depende do material que o forma."
+      ],
+      "answer": "A ausência de traço visível no infravermelho não exclui um esboço oculto."
+    },
+    "arte-282748c10b9b0c8b": {
+      "sourceKey": "unesp-2011-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--7",
+      "board": "Unesp",
+      "year": 2011,
+      "number": 7,
+      "focus": "Pulso, acento e entrada da melodia",
+      "support": "A discussão da prova sobre arranjos de bossa nova inspira uma sequência nova. O violão mantém quatro batidas regulares por compasso, com acento na primeira. A voz entra na segunda batida do primeiro compasso, sustenta a nota por duas batidas e faz silêncio na quarta. No compasso seguinte, a voz entra na terceira.",
+      "prompt": "Que diferença entre as duas entradas vocais se percebe sem alterar o andamento?",
+      "method": "Marque primeiro as batidas igualmente espaçadas e só depois localize ataques e pausas.",
+      "steps": [
+        "A primeira entrada coincide com a batida 2.",
+        "A segunda coincide com a batida 3 sobre a mesma base de quatro."
+      ],
+      "answer": "A segunda entrada ocorre uma batida mais tarde dentro do compasso."
+    },
+    "arte-29a23abda97ecd90": {
+      "sourceKey": "unesp-2017-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--57",
+      "board": "Unesp",
+      "year": 2017,
+      "number": 57,
+      "focus": "Música de cena e revelação por montagem",
+      "support": "Em uma variação do problema da música no cinema discutido por Arnaldo Jabor, o primeiro plano mostra uma cadeira vazia durante uma melodia lenta. No segundo, a câmera revela uma violinista no cômodo vizinho. A personagem à porta pede que ela pare; a música cessa. Uma versão alternativa troca a cadeira por uma mala aberta.",
+      "prompt": "Qual interpretação nova a mala aberta permite para a mesma melodia?",
+      "method": "Use as ações vistas para explicar a origem e o efeito narrativo do som.",
+      "steps": [
+        "Uma cadeira vazia pode sugerir ausência.",
+        "Uma mala aberta introduz a possibilidade de partida, sem alterar a música."
+      ],
+      "answer": "A melodia pode passar a acompanhar a expectativa de uma despedida."
+    },
+    "arte-29bacfe2709ef3b1": {
+      "sourceKey": "unesp-2023-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--81",
+      "board": "Unesp",
+      "year": 2023,
+      "number": 81,
+      "focus": "Altura, duração, timbre e intensidade",
+      "support": "A prova sobre as cordas do violoncelo inspira três tomadas. Na A, ouve-se uma nota de 220 Hz por dois segundos. Na B, o mesmo instrumento produz 440 Hz durante dois segundos ao mesmo nível sonoro. Na C, uma flauta toca 220 Hz por um segundo, também ao mesmo nível.",
+      "prompt": "Tocar A com mais força, sem mudar frequência ou duração, produziria necessariamente a nota de B?",
+      "method": "Mude um parâmetro por vez antes de nomear a diferença ouvida.",
+      "steps": [
+        "A diferença indicada entre A e B é a frequência fundamental.",
+        "Mais energia sonora não implica dobrar a frequência."
+      ],
+      "answer": "Não. A nota pode ficar mais intensa sem subir uma oitava."
+    },
+    "arte-2b1034c8a767253f": {
+      "sourceKey": "prova-unicamp-2018-unicamp-he-artes-visuais--3",
+      "board": "Unicamp",
+      "year": 2018,
+      "number": 3,
+      "focus": "Tema, acabamento e comparação entre pinturas",
+      "support": "A prova aproxima uma pintura mitológica de Cabanel e O sono, de Courbet. Em um exercício de curadoria inspirado na comparação, a ficha A anuncia “deusa nascida do mar” e a B descreve duas pessoas adormecidas em um interior. Nenhuma ficha informa preço, recepção pública ou técnica empregada.",
+      "prompt": "Que acréscimo permitiria defender que públicos de uma época reagiram de modos distintos às pinturas?",
+      "method": "Compare uma característica formal por vez e delimite a interpretação.",
+      "steps": [
+        "Tema e acabamento não registram por si a reação de espectadores.",
+        "Consulte críticas e registros de exposição contemporâneos identificados por data."
+      ],
+      "answer": "Acrescente documentos da recepção das duas obras."
+    },
+    "arte-2c5f1e11e9823edb": {
+      "sourceKey": "unesp-2011-2-fase-meio-de-ano-conhecimentos-especificos-dia-1-discursiva--1",
+      "board": "Unesp",
+      "year": 2011,
+      "number": 1,
+      "focus": "Iconografia da Liberdade e contexto revolucionário",
+      "support": "A questão sobre A Liberdade guiando o povo inspira a comparação de dois recortes da obra de Delacroix. No primeiro, vê-se uma figura erguendo a bandeira tricolor francesa. No segundo, vê-se somente um pedaço do tecido vermelho. A ficha do museu relaciona a pintura aos acontecimentos franceses de julho de 1830.",
+      "prompt": "É possível datar a cena em 1789 apenas porque aparece a bandeira tricolor?",
+      "method": "Combine atributos visuais com o contexto documentado pela ficha da obra.",
+      "steps": [
+        "Um símbolo pode ser reutilizado em diferentes momentos.",
+        "A ficha liga a pintura à mobilização de 1830."
+      ],
+      "answer": "A bandeira remete a uma tradição revolucionária, mas não fixa sozinha a data."
+    },
+    "arte-2c8448ef05077c88": {
+      "sourceKey": "unesp-2019-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--84",
+      "board": "Unesp",
+      "year": 2019,
+      "number": 84,
+      "focus": "Contorno, dobra e espaço vazio",
+      "support": "A escultura em ferro de Amilcar de Castro apresentada na prova sugere esta maquete de ateliê. Uma tira escura é recortada de uma placa e dobrada para a frente, sem se soltar. Atrás do vão, há uma parede clara. De frente, o vão lembra uma seta. Visto de lado, torna-se estreito.",
+      "prompt": "Por que a leitura da seta fica mais difícil quando a pessoa caminha para o lado?",
+      "method": "Siga o contorno compartilhado pela chapa e pelo espaço aberto.",
+      "steps": [
+        "A projeção do vão muda com o ângulo de observação.",
+        "Uma abertura larga de frente pode parecer uma faixa estreita em vista oblíqua."
+      ],
+      "answer": "A mudança de ponto de vista altera o contorno projetado."
+    },
+    "arte-2ca998562ba19364": {
+      "sourceKey": "unesp-2021-1-fase-vestibular-regular-conhecimentos-gerais-areas-de-exatas-e-humanidades-objetiva--36",
+      "board": "Unesp",
+      "year": 2021,
+      "number": 36,
+      "focus": "Duas matrizes, margem e rotação",
+      "support": "A gravura histórica de Helman inspira uma impressão didática em duas cores. Na matriz preta, uma estrela fica no canto inferior esquerdo da face entintada. A matriz azul imprime o fundo. Na prova em papel, a cruz de registro azul do lado esquerdo está 1 mm acima da preta e a do lado direito está 3 mm acima.",
+      "prompt": "Uma cópia digital é espelhada depois de fotografar a estampa. Isso resolve o desencontro entre as cores?",
+      "method": "Use cruzes em cantos diferentes para reconstruir a posição relativa das cores.",
+      "steps": [
+        "A transformação digital inverte as duas camadas ao mesmo tempo.",
+        "A distância relativa entre as cruzes não desaparece."
+      ],
+      "answer": "O desencontro persiste, apenas passa a aparecer no sentido espelhado."
+    },
+    "arte-2ff4a5fa2379f837": {
+      "sourceKey": "unesp-2010-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--16",
+      "board": "Unesp",
+      "year": 2010,
+      "number": 16,
+      "focus": "Distância da câmera e ponto de escuta",
+      "support": "O texto de Martin Esslin sobre câmera e microfone inspira uma experiência. Um rádio toca na cozinha. No primeiro plano vemos o corredor e ouvimos a música abafada. Antes do corte para a cozinha, a música já fica nítida. No plano seguinte, a câmera continua perto do rádio, mas o som volta a ficar abafado quando a narrativa acompanha a escuta de uma criança atrás da porta.",
+      "prompt": "Qual indicação sustenta que o rádio continua sendo a fonte nos dois cômodos?",
+      "method": "Acompanhe a fonte, a intensidade e a filtragem nos diferentes espaços.",
+      "steps": [
+        "A mesma música prossegue através do corte.",
+        "O que varia é sua filtragem, compatível com a escuta de espaços diferentes."
+      ],
+      "answer": "A continuidade da música liga os dois planos a uma mesma fonte."
+    },
+    "arte-36452e736d73d86d": {
+      "sourceKey": "prova-enem-2011-ppl-d2-c6-padrao--112",
+      "board": "Enem",
+      "year": 2011,
+      "number": 112,
+      "focus": "Espelhamento e registro na xilogravura",
+      "support": "Inspirada nas xilogravuras de J. Borges, uma oficina cria uma matriz de madeira em relevo. Olhando a face entintada, vê-se um peixe voltado para a direita, a palavra MAR escrita normalmente e um triângulo alto à esquerda. Uma segunda matriz imprime o contorno vermelho do peixe. As duas recebem marcas de registro.",
+      "prompt": "Para que lado o peixe da primeira matriz olha na impressão lida de frente?",
+      "method": "Separe inversão por contato de deslocamento entre passagens.",
+      "steps": [
+        "A folha recebe a tinta por contato direto.",
+        "O sentido horizontal da face entintada se inverte na leitura da folha."
+      ],
+      "answer": "O peixe impresso olha para a esquerda."
+    },
+    "arte-3dc3fa3d51736a05": {
+      "sourceKey": "unesp-2020-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--20",
+      "board": "Unesp",
+      "year": 2020,
+      "number": 20,
+      "focus": "Perspectiva e consistência do volume",
+      "support": "A questão sobre Mirante, de Escher, inspira o desenho de uma passarela fictícia. No alto da folha, as bordas de um piso reto convergem para o mesmo ponto. Dois pilares de mesma altura aparecem com tamanhos diferentes. Na planta, um pilar está na frente da passarela e o outro atrás.",
+      "prompt": "O que uma vista frontal perde se os dois pilares estiverem exatamente alinhados com o observador?",
+      "method": "Compare o que cada projeção conserva e o que ela oculta.",
+      "steps": [
+        "As projeções podem sobrepor os pilares.",
+        "A profundidade não aparece como distância nessa vista ortográfica."
+      ],
+      "answer": "Um dos pilares pode ficar totalmente oculto."
+    },
+    "arte-41745bbb81d78f1c": {
+      "sourceKey": "prova-enem-2025-belem-2o-dia-azul--108",
+      "board": "Enem",
+      "year": 2025,
+      "number": 108,
+      "focus": "Superfície, alteração de cor e desenho preparatório",
+      "support": "A questão sobre a alteração de cor numa pintura de Van Gogh inspira o exame fictício de uma tela de estudo. Na luz comum há uma região cinza. Com luz rasante surgem sombras nas cristas de tinta. Na reflectografia infravermelha aparece uma linha escura sob uma flor. As fotografias foram alinhadas pelas bordas da tela.",
+      "prompt": "Para que alinhar as imagens pelas bordas antes de comparar a flor?",
+      "method": "Relacione cada observação à técnica que a produz antes de propor uma causa.",
+      "steps": [
+        "As técnicas oferecem informações diferentes sobre a mesma região.",
+        "Um deslocamento entre as imagens pode simular contornos desencontrados."
+      ],
+      "answer": "O alinhamento permite comparar posições correspondentes."
+    },
+    "arte-418474abd0ebc26e": {
+      "sourceKey": "prova-enem-2025-belem-2o-dia-azul--108",
+      "board": "Enem",
+      "year": 2025,
+      "number": 108,
+      "focus": "Superfície, alteração de cor e desenho preparatório",
+      "support": "A questão sobre a alteração de cor numa pintura de Van Gogh inspira o exame fictício de uma tela de estudo. Na luz comum há uma região cinza. Com luz rasante surgem sombras nas cristas de tinta. Na reflectografia infravermelha aparece uma linha escura sob uma flor. As fotografias foram alinhadas pelas bordas da tela.",
+      "prompt": "Qual imagem permite localizar cristas da pincelada e por quê?",
+      "method": "Relacione cada observação à técnica que a produz antes de propor uma causa.",
+      "steps": [
+        "Uma fonte quase paralela à superfície projeta sombras nas irregularidades.",
+        "Essas sombras ajudam a reconhecer o relevo da camada pictórica."
+      ],
+      "answer": "A imagem em luz rasante."
+    },
+    "arte-45f688ca79a7ed3f": {
+      "sourceKey": "unesp-2011-2-fase-meio-de-ano-conhecimentos-especificos-dia-1-discursiva--1",
+      "board": "Unesp",
+      "year": 2011,
+      "number": 1,
+      "focus": "Iconografia da Liberdade e contexto revolucionário",
+      "support": "A questão sobre A Liberdade guiando o povo inspira a comparação de dois recortes da obra de Delacroix. No primeiro, vê-se uma figura erguendo a bandeira tricolor francesa. No segundo, vê-se somente um pedaço do tecido vermelho. A ficha do museu relaciona a pintura aos acontecimentos franceses de julho de 1830.",
+      "prompt": "Uma exposição usa apenas o recorte vermelho para afirmar que a cor representa toda revolução. Qual é o problema?",
+      "method": "Combine atributos visuais com o contexto documentado pela ficha da obra.",
+      "steps": [
+        "A cor isolada deixa de mostrar a bandeira e o gesto.",
+        "Uma associação histórica localizada não estabelece significado universal para uma cor."
+      ],
+      "answer": "A exposição generaliza além dos indícios do recorte."
+    },
+    "arte-45f9640307cf549b": {
+      "sourceKey": "unesp-2011-1-fase-meio-de-ano-conhecimentos-gerais-objetiva--15",
+      "board": "Unesp",
+      "year": 2011,
+      "number": 15,
+      "focus": "Gestos de corrida transformados em frase de dança",
+      "support": "Na adaptação da crônica que aproxima corrida e balé, duas intérpretes percorrem a mesma diagonal em quatro pulsos. Lia desliza sem interromper os braços. Isa avança com ataques curtos e para bruscamente no quarto pulso. Na repetição, Isa parte dois pulsos depois de Lia.",
+      "prompt": "É possível manter as mesmas quatro pulsações e inverter a direção do percurso?",
+      "method": "Compare ritmo, direção, nível e qualidade sem confundir uma dimensão com outra.",
+      "steps": [
+        "Os pulsos definem a organização temporal.",
+        "A direção pode mudar independentemente da quantidade de pulsos."
+      ],
+      "answer": "Sim. A intérprete pode refazer a diagonal no sentido oposto durante os mesmos quatro pulsos."
+    },
+    "arte-47f37e515d43c295": {
+      "sourceKey": "unesp-2011-1-fase-meio-de-ano-conhecimentos-gerais-objetiva--15",
+      "board": "Unesp",
+      "year": 2011,
+      "number": 15,
+      "focus": "Gestos de corrida transformados em frase de dança",
+      "support": "Na adaptação da crônica que aproxima corrida e balé, duas intérpretes percorrem a mesma diagonal em quatro pulsos. Lia desliza sem interromper os braços. Isa avança com ataques curtos e para bruscamente no quarto pulso. Na repetição, Isa parte dois pulsos depois de Lia.",
+      "prompt": "Que mudança faria as duas voltarem a partir juntas sem modificar a velocidade dos passos?",
+      "method": "Compare ritmo, direção, nível e qualidade sem confundir uma dimensão com outra.",
+      "steps": [
+        "O atraso está no instante inicial.",
+        "A duração de cada pulso é a mesma para as duas."
+      ],
+      "answer": "Desloque o sinal de entrada de Isa dois pulsos para antes."
+    },
+    "arte-49e1adaf2373a735": {
+      "sourceKey": "unesp-2010-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--16",
+      "board": "Unesp",
+      "year": 2010,
+      "number": 16,
+      "focus": "Distância da câmera e ponto de escuta",
+      "support": "O texto de Martin Esslin sobre câmera e microfone inspira uma experiência. Um rádio toca na cozinha. No primeiro plano vemos o corredor e ouvimos a música abafada. Antes do corte para a cozinha, a música já fica nítida. No plano seguinte, a câmera continua perto do rádio, mas o som volta a ficar abafado quando a narrativa acompanha a escuta de uma criança atrás da porta.",
+      "prompt": "O que muda primeiro na passagem inicial, a imagem do lugar ou a qualidade do som?",
+      "method": "Acompanhe a fonte, a intensidade e a filtragem nos diferentes espaços.",
+      "steps": [
+        "A música se torna nítida ainda durante o plano do corredor.",
+        "A cozinha só aparece depois do corte."
+      ],
+      "answer": "O som antecipa a mudança visual de espaço."
+    },
+    "arte-4a06aa0299972dd6": {
+      "sourceKey": "unesp-2011-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--7",
+      "board": "Unesp",
+      "year": 2011,
+      "number": 7,
+      "focus": "Pulso, acento e entrada da melodia",
+      "support": "A discussão da prova sobre arranjos de bossa nova inspira uma sequência nova. O violão mantém quatro batidas regulares por compasso, com acento na primeira. A voz entra na segunda batida do primeiro compasso, sustenta a nota por duas batidas e faz silêncio na quarta. No compasso seguinte, a voz entra na terceira.",
+      "prompt": "A pausa na quarta batida interrompe o pulso do conjunto?",
+      "method": "Marque primeiro as batidas igualmente espaçadas e só depois localize ataques e pausas.",
+      "steps": [
+        "Localize a parte que faz silêncio: é a voz.",
+        "O violão mantém as quatro batidas regularmente."
+      ],
+      "answer": "O pulso continua audível no violão durante a pausa vocal."
+    },
+    "arte-4b3e7f0300c085c7": {
+      "sourceKey": "unesp-2011-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--7",
+      "board": "Unesp",
+      "year": 2011,
+      "number": 7,
+      "focus": "Pulso, acento e entrada da melodia",
+      "support": "A discussão da prova sobre arranjos de bossa nova inspira uma sequência nova. O violão mantém quatro batidas regulares por compasso, com acento na primeira. A voz entra na segunda batida do primeiro compasso, sustenta a nota por duas batidas e faz silêncio na quarta. No compasso seguinte, a voz entra na terceira.",
+      "prompt": "Como demonstrar só com palmas que acento e pulso não são sinônimos?",
+      "method": "Marque primeiro as batidas igualmente espaçadas e só depois localize ataques e pausas.",
+      "steps": [
+        "Marque todas as quatro batidas com o mesmo espaçamento.",
+        "Em cada repetição, bata mais forte apenas na primeira."
+      ],
+      "answer": "O pulso ocorre quatro vezes e o acento destaca uma delas."
+    },
+    "arte-4bfbb782e1e9a50d": {
+      "sourceKey": "unesp-2020-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--20",
+      "board": "Unesp",
+      "year": 2020,
+      "number": 20,
+      "focus": "Perspectiva e consistência do volume",
+      "support": "A questão sobre Mirante, de Escher, inspira o desenho de uma passarela fictícia. No alto da folha, as bordas de um piso reto convergem para o mesmo ponto. Dois pilares de mesma altura aparecem com tamanhos diferentes. Na planta, um pilar está na frente da passarela e o outro atrás.",
+      "prompt": "Qual pilar tende a aparecer maior em uma perspectiva linear coerente, mantidas as dimensões reais?",
+      "method": "Compare o que cada projeção conserva e o que ela oculta.",
+      "steps": [
+        "Compare a distância de cada pilar à posição do observador.",
+        "Objetos iguais projetam tamanhos menores quando estão mais distantes."
+      ],
+      "answer": "O pilar mais próximo."
+    },
+    "arte-4ca5acc0659dbfc6": {
+      "sourceKey": "unesp-2023-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--81",
+      "board": "Unesp",
+      "year": 2023,
+      "number": 81,
+      "focus": "Altura, duração, timbre e intensidade",
+      "support": "A prova sobre as cordas do violoncelo inspira três tomadas. Na A, ouve-se uma nota de 220 Hz por dois segundos. Na B, o mesmo instrumento produz 440 Hz durante dois segundos ao mesmo nível sonoro. Na C, uma flauta toca 220 Hz por um segundo, também ao mesmo nível.",
+      "prompt": "Como isolar a diferença de timbre entre A e C num teste de escuta?",
+      "method": "Mude um parâmetro por vez antes de nomear a diferença ouvida.",
+      "steps": [
+        "A duração também muda entre as gravações.",
+        "Iguale duração e nível e preserve a diferença de instrumento à mesma altura."
+      ],
+      "answer": "Compare trechos de igual duração, altura e nível tocados pelo violoncelo e pela flauta."
+    },
+    "arte-4d0958aeea2f046a": {
+      "sourceKey": "unesp-2024-2-fase-meio-de-ano-linguagens-dia-2-discursiva--35",
+      "board": "Unesp",
+      "year": 2024,
+      "number": 35,
+      "focus": "Breaking, trajetórias e entrada em cânone",
+      "support": "Uma sequência de breaking criada para a aula ocupa quatro pulsos: avance nos dois primeiros, gire no terceiro, sustente uma posição no quarto. B começa a mesma frase um pulso depois de A. O DJ mantém o mesmo andamento. Em outra tomada, A avança rente ao chão, mantendo as marcas temporais.",
+      "prompt": "O giro no terceiro pulso necessariamente desloca o corpo para a frente?",
+      "method": "Anote separadamente caminho, modo de execução e relação com a batida.",
+      "steps": [
+        "Girar descreve mudança de orientação.",
+        "A pessoa pode fazê-lo em torno do próprio eixo."
+      ],
+      "answer": "O giro pode ocorrer no mesmo lugar."
+    },
+    "arte-4f8314bda53e618d": {
+      "sourceKey": "prova-unicamp-2018-unicamp-he-artes-visuais--3",
+      "board": "Unicamp",
+      "year": 2018,
+      "number": 3,
+      "focus": "Tema, acabamento e comparação entre pinturas",
+      "support": "A prova aproxima uma pintura mitológica de Cabanel e O sono, de Courbet. Em um exercício de curadoria inspirado na comparação, a ficha A anuncia “deusa nascida do mar” e a B descreve duas pessoas adormecidas em um interior. Nenhuma ficha informa preço, recepção pública ou técnica empregada.",
+      "prompt": "Qual informação das fichas permite distinguir os temas das duas pinturas?",
+      "method": "Compare uma característica formal por vez e delimite a interpretação.",
+      "steps": [
+        "A ficha A nomeia uma figura divina.",
+        "A B descreve uma situação corporal situada num ambiente interno."
+      ],
+      "answer": "Uma remete à mitologia e a outra ao sono de pessoas em um interior."
+    },
+    "arte-5038784cebcd27f9": {
+      "sourceKey": "prova-enem-2018-ppl-d1-c13-padrao--41",
+      "board": "Enem",
+      "year": 2018,
+      "number": 41,
+      "focus": "Interação e regras de uma obra digital",
+      "support": "Em adaptação à questão sobre obras digitais abertas à ação do espectador, uma instalação projeta pontos brancos. Ao caminhar à esquerda, a visitante aumenta o espaçamento entre eles. À direita, eles se agrupam. Nenhum gesto muda a cor. Sem movimento, a última configuração permanece na parede.",
+      "prompt": "O fato de a visitante agir permite afirmar que ela escolheu todas as regras da obra?",
+      "method": "Distinga as regras definidas no programa das configurações produzidas pelo público.",
+      "steps": [
+        "O deslocamento espacial tem efeitos previamente definidos.",
+        "Nem a cor nem a relação entre gesto e imagem podem ser redefinidas por ela."
+      ],
+      "answer": "A participação ocorre dentro de possibilidades programadas."
+    },
+    "arte-50d9ca8aba60a2b5": {
+      "sourceKey": "unesp-2019-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--84",
+      "board": "Unesp",
+      "year": 2019,
+      "number": 84,
+      "focus": "Contorno, dobra e espaço vazio",
+      "support": "A escultura em ferro de Amilcar de Castro apresentada na prova sugere esta maquete de ateliê. Uma tira escura é recortada de uma placa e dobrada para a frente, sem se soltar. Atrás do vão, há uma parede clara. De frente, o vão lembra uma seta. Visto de lado, torna-se estreito.",
+      "prompt": "Como registrar, em duas fotos, que a forma clara é realmente vazada?",
+      "method": "Siga o contorno compartilhado pela chapa e pelo espaço aberto.",
+      "steps": [
+        "Escolha dois fundos de cores diferentes para a mesma posição da escultura.",
+        "Observe se a região interna acompanha a cor do fundo enquanto o ferro conserva sua cor."
+      ],
+      "answer": "O par de fotos evidencia a passagem do fundo através da abertura."
+    },
+    "arte-50f9a05b8de73afa": {
+      "sourceKey": "unesp-2010-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--19",
+      "board": "Unesp",
+      "year": 2010,
+      "number": 19,
+      "focus": "Corte, enquadramento e espaço fora de campo",
+      "support": "A discussão de Martin Esslin sobre a câmera inspira esta montagem. Plano A: por seis segundos, a câmera acompanha uma mulher até uma porta, sem interrupção. Aos quatro segundos ouvimos duas batidas. Um corte leva ao plano B, onde vemos uma mão bater de novo. Outro corte mostra a mulher recuando.",
+      "prompt": "Se o recuo aparecesse antes das primeiras batidas, a mesma interpretação seria igualmente imediata?",
+      "method": "Marque os cortes e siga o momento em que a fonte do som se torna visível.",
+      "steps": [
+        "A nova sequência retira o som antecedente à reação.",
+        "O público precisaria de outras pistas para relacionar causa e resposta."
+      ],
+      "answer": "A leitura de que as batidas provocaram aquele recuo se enfraqueceria."
+    },
+    "arte-510fba0c3bca0a0a": {
+      "sourceKey": "prova-enem-2015-ppl-d2-c13-padrao--122",
+      "board": "Enem",
+      "year": 2015,
+      "number": 122,
+      "focus": "Palavra ritmada e acompanhamento repetido",
+      "support": "Um exercício inspirado na relação entre ritmo e palavra no rap usa um ciclo instrumental de quatro pulsos. O baixo ataca em 1 e 3. Na primeira volta, o MC começa em 1 e pronuncia quatro sílabas igualmente espaçadas. Na segunda, começa em 2 e pronuncia oito sílabas no espaço antes ocupado por quatro, mantendo a base.",
+      "prompt": "Oito sílabas no mesmo intervalo comprovam que o andamento do conjunto dobrou?",
+      "method": "Compare o intervalo entre ataques da voz com os ciclos da base.",
+      "steps": [
+        "A duração do ciclo de quatro pulsos ficou constante.",
+        "Só aumentou o número de ataques verbais dentro do intervalo."
+      ],
+      "answer": "Dobrou a densidade das sílabas, sem duplicar o andamento geral."
+    },
+    "arte-538177471f8f24d5": {
+      "sourceKey": "prova-unicamp-2011-unicamp-he-artes-visuais--6",
+      "board": "Unicamp",
+      "year": 2011,
+      "number": 6,
+      "focus": "Cor, repetição e figura-fundo",
+      "support": "A comparação de pinturas de Malevich e Volpi na prova motiva este estudo de bandeirinhas. Seis recortes vermelhos iguais formam uma fileira sobre um campo azul. Os espaços azuis entre duas pontas vermelhas lembram losangos. Uma só bandeirinha recebe um pequeno ponto branco.",
+      "prompt": "Se os recortes passarem a ter a mesma cor do fundo, o que acontecerá com as duas leituras?",
+      "method": "Isole a borda, a cor e o intervalo para explicar a organização visual.",
+      "steps": [
+        "As silhuetas e os intervalos dependem da mesma diferença de cor.",
+        "Sem outra pista, a borda compartilhada deixa de ser visível."
+      ],
+      "answer": "Tanto as bandeirinhas quanto os losangos podem perder definição."
+    },
+    "arte-59933a9c68310485": {
+      "sourceKey": "unesp-2026-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--16",
+      "board": "Unesp",
+      "year": 2026,
+      "number": 16,
+      "focus": "Detalhes cotidianos e identificação iconográfica",
+      "support": "Em um estudo do autorretrato com cachorro de Gustave Courbet, uma turma prepara duas legendas. A primeira descreve uma pessoa sentada com um cão. A segunda a chama de imperador, por ocupar o centro da imagem. Na comparação da prova, outra pintura mostra Napoleão com insígnias de poder.",
+      "prompt": "Que detalhe sustenta a leitura de uma situação cotidiana no estudo de Courbet?",
+      "method": "Distinga o elemento retratado da interpretação histórica de sua presença.",
+      "steps": [
+        "Localize o animal de companhia junto à pessoa sentada.",
+        "O conjunto oferece uma relação comum que pode ser descrita diretamente."
+      ],
+      "answer": "A presença do cachorro junto à figura sentada sustenta essa leitura."
+    },
+    "arte-59a9ebff8e99fe13": {
+      "sourceKey": "unesp-2011-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--16",
+      "board": "Unesp",
+      "year": 2011,
+      "number": 16,
+      "focus": "Continuidade e variação do bumba meu boi",
+      "support": "A partir da discussão de Luiz Beltrão sobre o bumba meu boi, imagine duas apresentações de uma comunidade. A primeira usa viola e inclui uma sátira ao cobrador local. Na segunda, jovens incorporam instrumentos novos e uma referência a uma enchente recente. A sequência da morte e da volta do boi permanece nas duas.",
+      "prompt": "Se as duas apresentações ocorreram na mesma comunidade, é preciso indicar suas datas no arquivo?",
+      "method": "Identifique o que o registro conserva e o que precisa ser transmitido na prática.",
+      "steps": [
+        "Referências à enchente e ao cobrador pertencem a momentos distintos.",
+        "A data liga cada versão às circunstâncias de produção."
+      ],
+      "answer": "Sim. Datas e contexto ajudam a comparar mudanças."
+    },
+    "arte-5e2aac5d2e215436": {
+      "sourceKey": "prova-unicamp-2011-unicamp-he-artes-visuais--6",
+      "board": "Unicamp",
+      "year": 2011,
+      "number": 6,
+      "focus": "Cor, repetição e figura-fundo",
+      "support": "A comparação de pinturas de Malevich e Volpi na prova motiva este estudo de bandeirinhas. Seis recortes vermelhos iguais formam uma fileira sobre um campo azul. Os espaços azuis entre duas pontas vermelhas lembram losangos. Uma só bandeirinha recebe um pequeno ponto branco.",
+      "prompt": "Que instrução faria um observador alternar entre duas figuras sem mudar a composição?",
+      "method": "Isole a borda, a cor e o intervalo para explicar a organização visual.",
+      "steps": [
+        "Uma leitura segue a borda de cada recorte vermelho.",
+        "A segunda acompanha a forma azul entre as mesmas bordas."
+      ],
+      "answer": "Peça primeiro para contar bandeirinhas e depois para localizar os losangos azuis."
+    },
+    "arte-5e7ba3f596792e8e": {
+      "sourceKey": "unesp-2019-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--84",
+      "board": "Unesp",
+      "year": 2019,
+      "number": 84,
+      "focus": "Contorno, dobra e espaço vazio",
+      "support": "A escultura em ferro de Amilcar de Castro apresentada na prova sugere esta maquete de ateliê. Uma tira escura é recortada de uma placa e dobrada para a frente, sem se soltar. Atrás do vão, há uma parede clara. De frente, o vão lembra uma seta. Visto de lado, torna-se estreito.",
+      "prompt": "Sem acrescentar tinta, de onde vem a seta clara que se vê de frente?",
+      "method": "Siga o contorno compartilhado pela chapa e pelo espaço aberto.",
+      "steps": [
+        "O corte expõe a parede pelo vão.",
+        "Os limites do ferro desenham a borda da área clara."
+      ],
+      "answer": "A seta é o espaço vazio delimitado pela chapa."
+    },
+    "arte-5e8cba75c6ab0164": {
+      "sourceKey": "unesp-2011-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--16",
+      "board": "Unesp",
+      "year": 2011,
+      "number": 16,
+      "focus": "Continuidade e variação do bumba meu boi",
+      "support": "A partir da discussão de Luiz Beltrão sobre o bumba meu boi, imagine duas apresentações de uma comunidade. A primeira usa viola e inclui uma sátira ao cobrador local. Na segunda, jovens incorporam instrumentos novos e uma referência a uma enchente recente. A sequência da morte e da volta do boi permanece nas duas.",
+      "prompt": "Uma fotografia do boi de pano documenta suficientemente a mudança de instrumento?",
+      "method": "Identifique o que o registro conserva e o que precisa ser transmitido na prática.",
+      "steps": [
+        "A foto pode registrar forma, material e aparência do adereço.",
+        "Ela não reproduz o som nem demonstra o papel do instrumento na apresentação."
+      ],
+      "answer": "É necessário registrar a música ou colher relatos sobre o acompanhamento."
+    },
+    "arte-5e98fdf4256686b8": {
+      "sourceKey": "unesp-2011-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--16",
+      "board": "Unesp",
+      "year": 2011,
+      "number": 16,
+      "focus": "Continuidade e variação do bumba meu boi",
+      "support": "A partir da discussão de Luiz Beltrão sobre o bumba meu boi, imagine duas apresentações de uma comunidade. A primeira usa viola e inclui uma sátira ao cobrador local. Na segunda, jovens incorporam instrumentos novos e uma referência a uma enchente recente. A sequência da morte e da volta do boi permanece nas duas.",
+      "prompt": "Como registrar a nova sátira sem tratá-la como defeito de conservação?",
+      "method": "Identifique o que o registro conserva e o que precisa ser transmitido na prática.",
+      "steps": [
+        "Localize a referência local das duas versões.",
+        "Converse com participantes sobre quem a introduziu e como foi recebida."
+      ],
+      "answer": "Documente a variação como uma escolha situada dos praticantes."
+    },
+    "arte-629d9a0bc1b385c7": {
+      "sourceKey": "prova-unesp-2018-he-artes-cenicas-ia-sp-grupo-3--4",
+      "board": "Unesp",
+      "year": 2018,
+      "number": 4,
+      "focus": "Distanciamento e relação com o espectador",
+      "support": "Numa cena didática inspirada na discussão de Odette Aslan sobre Brecht, uma trabalhadora aceita uma redução de salário. Antes da assinatura, a atriz sai do papel e mostra à plateia um cartaz com os preços dos alimentos. Depois repete o gesto de assinar enquanto outro ator anuncia uma alternativa de ação coletiva.",
+      "prompt": "Um espectador se emociona com a personagem. Isso elimina a função do cartaz?",
+      "method": "Observe como a encenação torna uma decisão social discutível.",
+      "steps": [
+        "A emoção descreve uma reação do espectador.",
+        "O cartaz ainda introduz uma comparação entre salário e custo de vida."
+      ],
+      "answer": "Emoção e exame crítico podem ocorrer na mesma experiência."
+    },
+    "arte-62ea0522d19010e0": {
+      "sourceKey": "prova-unicamp-2022-unicamp-he-arquitetura-e-urbanismo--1",
+      "board": "Unicamp",
+      "year": 2022,
+      "number": 1,
+      "focus": "Projeções de uma pilha de cubos",
+      "support": "Na adaptação da prova de desenho ortográfico, uma base quadrada tem quatro células. Nas duas da frente há pilhas de 1 e 2 cubos, da esquerda para a direita. Atrás delas há, respectivamente, 3 e 1 cubos. As pilhas são opacas e assentam na mesma base.",
+      "prompt": "Se a pilha dianteira esquerda ganhar um cubo, a silhueta frontal muda?",
+      "method": "Reconstrua as colunas de cubos por posição na planta.",
+      "steps": [
+        "A pilha passaria de 1 para 2 cubos.",
+        "Atrás dela continuaria a pilha de 3, que fixa a altura máxima projetada."
+      ],
+      "answer": "A silhueta frontal fica igual apesar do cubo adicional."
+    },
+    "arte-641665d200aca26b": {
+      "sourceKey": "unesp-2011-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--7",
+      "board": "Unesp",
+      "year": 2011,
+      "number": 7,
+      "focus": "Pulso, acento e entrada da melodia",
+      "support": "A discussão da prova sobre arranjos de bossa nova inspira uma sequência nova. O violão mantém quatro batidas regulares por compasso, com acento na primeira. A voz entra na segunda batida do primeiro compasso, sustenta a nota por duas batidas e faz silêncio na quarta. No compasso seguinte, a voz entra na terceira.",
+      "prompt": "Se o violão tocar mais forte mantendo os mesmos instantes de ataque, qual parâmetro se altera?",
+      "method": "Marque primeiro as batidas igualmente espaçadas e só depois localize ataques e pausas.",
+      "steps": [
+        "O espaçamento temporal das batidas permanece igual.",
+        "O que aumenta é o nível sonoro do acompanhamento."
+      ],
+      "answer": "A intensidade aumenta, com o andamento preservado."
+    },
+    "arte-67e68c713d2b43f5": {
+      "sourceKey": "unesp-2021-1-fase-vestibular-regular-conhecimentos-gerais-areas-de-exatas-e-humanidades-objetiva--36",
+      "board": "Unesp",
+      "year": 2021,
+      "number": 36,
+      "focus": "Duas matrizes, margem e rotação",
+      "support": "A gravura histórica de Helman inspira uma impressão didática em duas cores. Na matriz preta, uma estrela fica no canto inferior esquerdo da face entintada. A matriz azul imprime o fundo. Na prova em papel, a cruz de registro azul do lado esquerdo está 1 mm acima da preta e a do lado direito está 3 mm acima.",
+      "prompt": "Que marcas permitem distinguir deslocamento uniforme de rotação entre as duas passagens?",
+      "method": "Use cruzes em cantos diferentes para reconstruir a posição relativa das cores.",
+      "steps": [
+        "Uma única cruz informa apenas o erro em um ponto.",
+        "Compare cruzes afastadas para saber se variam direção e magnitude do desvio."
+      ],
+      "answer": "Use pelo menos duas marcas separadas, idealmente em cantos opostos."
+    },
+    "arte-6a73e0be988f4076": {
+      "sourceKey": "prova-enem-2018-ppl-d1-c13-padrao--41",
+      "board": "Enem",
+      "year": 2018,
+      "number": 41,
+      "focus": "Interação e regras de uma obra digital",
+      "support": "Em adaptação à questão sobre obras digitais abertas à ação do espectador, uma instalação projeta pontos brancos. Ao caminhar à esquerda, a visitante aumenta o espaçamento entre eles. À direita, eles se agrupam. Nenhum gesto muda a cor. Sem movimento, a última configuração permanece na parede.",
+      "prompt": "Qual parâmetro o público efetivamente transforma?",
+      "method": "Distinga as regras definidas no programa das configurações produzidas pelo público.",
+      "steps": [
+        "Compare os efeitos de caminhar nos dois sentidos.",
+        "A cor permanece branca e o agrupamento varia."
+      ],
+      "answer": "A visitante modifica a distância entre os pontos."
+    },
+    "arte-6bfa5f2aa51335ec": {
+      "sourceKey": "unesp-2010-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--19",
+      "board": "Unesp",
+      "year": 2010,
+      "number": 19,
+      "focus": "Corte, enquadramento e espaço fora de campo",
+      "support": "A discussão de Martin Esslin sobre a câmera inspira esta montagem. Plano A: por seis segundos, a câmera acompanha uma mulher até uma porta, sem interrupção. Aos quatro segundos ouvimos duas batidas. Um corte leva ao plano B, onde vemos uma mão bater de novo. Outro corte mostra a mulher recuando.",
+      "prompt": "Quantos segundos a informação sonora antecipa a revelação visual da mão?",
+      "method": "Marque os cortes e siga o momento em que a fonte do som se torna visível.",
+      "steps": [
+        "As batidas começam aos quatro segundos.",
+        "A mão aparece no corte aos seis."
+      ],
+      "answer": "A antecipação dura dois segundos."
+    },
+    "arte-6d4bba7de45eba3c": {
+      "sourceKey": "prova-enem-2015-ppl-d2-c13-padrao--122",
+      "board": "Enem",
+      "year": 2015,
+      "number": 122,
+      "focus": "Palavra ritmada e acompanhamento repetido",
+      "support": "Um exercício inspirado na relação entre ritmo e palavra no rap usa um ciclo instrumental de quatro pulsos. O baixo ataca em 1 e 3. Na primeira volta, o MC começa em 1 e pronuncia quatro sílabas igualmente espaçadas. Na segunda, começa em 2 e pronuncia oito sílabas no espaço antes ocupado por quatro, mantendo a base.",
+      "prompt": "Como localizar a diferença de fase entre as duas entradas do MC?",
+      "method": "Compare o intervalo entre ataques da voz com os ciclos da base.",
+      "steps": [
+        "Escolha o pulso 1 da base como referência comum.",
+        "A voz começa em 1 na primeira volta e em 2 na seguinte."
+      ],
+      "answer": "Na segunda volta há atraso de um pulso na posição da entrada."
+    },
+    "arte-71cf1d7cf100cfe8": {
+      "sourceKey": "unesp-2017-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--57",
+      "board": "Unesp",
+      "year": 2017,
+      "number": 57,
+      "focus": "Música de cena e revelação por montagem",
+      "support": "Em uma variação do problema da música no cinema discutido por Arnaldo Jabor, o primeiro plano mostra uma cadeira vazia durante uma melodia lenta. No segundo, a câmera revela uma violinista no cômodo vizinho. A personagem à porta pede que ela pare; a música cessa. Uma versão alternativa troca a cadeira por uma mala aberta.",
+      "prompt": "Como o primeiro plano seria percebido se a música começasse só depois de vermos o arco no violino?",
+      "method": "Use as ações vistas para explicar a origem e o efeito narrativo do som.",
+      "steps": [
+        "Na versão original, a fonte do som ainda está oculta na primeira imagem.",
+        "Começar depois da revelação remove a antecipação sonora."
+      ],
+      "answer": "A cadeira deixaria de ser interpretada sob a música antes que sua origem fosse conhecida."
+    },
+    "arte-74a31a02241d44a3": {
+      "sourceKey": "prova-enem-2015-ppl-d2-c13-padrao--122",
+      "board": "Enem",
+      "year": 2015,
+      "number": 122,
+      "focus": "Palavra ritmada e acompanhamento repetido",
+      "support": "Um exercício inspirado na relação entre ritmo e palavra no rap usa um ciclo instrumental de quatro pulsos. O baixo ataca em 1 e 3. Na primeira volta, o MC começa em 1 e pronuncia quatro sílabas igualmente espaçadas. Na segunda, começa em 2 e pronuncia oito sílabas no espaço antes ocupado por quatro, mantendo a base.",
+      "prompt": "Qual instrumento permite acompanhar a repetição mesmo sem ouvir as palavras?",
+      "method": "Compare o intervalo entre ataques da voz com os ciclos da base.",
+      "steps": [
+        "O baixo retorna aos pulsos 1 e 3 em todos os ciclos.",
+        "A parte verbal muda de entrada e densidade."
+      ],
+      "answer": "O baixo fornece uma referência recorrente."
+    },
+    "arte-79493bc5a1de3052": {
+      "sourceKey": "unesp-2011-1-fase-meio-de-ano-conhecimentos-gerais-objetiva--15",
+      "board": "Unesp",
+      "year": 2011,
+      "number": 15,
+      "focus": "Gestos de corrida transformados em frase de dança",
+      "support": "Na adaptação da crônica que aproxima corrida e balé, duas intérpretes percorrem a mesma diagonal em quatro pulsos. Lia desliza sem interromper os braços. Isa avança com ataques curtos e para bruscamente no quarto pulso. Na repetição, Isa parte dois pulsos depois de Lia.",
+      "prompt": "Qual diferença entre as intérpretes já existia antes da entrada atrasada?",
+      "method": "Compare ritmo, direção, nível e qualidade sem confundir uma dimensão com outra.",
+      "steps": [
+        "As duas percorrem a mesma diagonal em quatro pulsos.",
+        "Uma articula o gesto de modo contínuo e a outra usa ataques e interrupção."
+      ],
+      "answer": "A diferença inicial é a qualidade do movimento."
+    },
+    "arte-7b0767552dbcb73f": {
+      "sourceKey": "unesp-2024-2-fase-meio-de-ano-linguagens-dia-2-discursiva--35",
+      "board": "Unesp",
+      "year": 2024,
+      "number": 35,
+      "focus": "Breaking, trajetórias e entrada em cânone",
+      "support": "Uma sequência de breaking criada para a aula ocupa quatro pulsos: avance nos dois primeiros, gire no terceiro, sustente uma posição no quarto. B começa a mesma frase um pulso depois de A. O DJ mantém o mesmo andamento. Em outra tomada, A avança rente ao chão, mantendo as marcas temporais.",
+      "prompt": "Qual recurso de registro mostra melhor a diferença entre avançar e girar sem sair do lugar?",
+      "method": "Anote separadamente caminho, modo de execução e relação com a batida.",
+      "steps": [
+        "Um close dos pés pode ocultar a relação com o espaço.",
+        "Um plano aberto com pontos fixos permite seguir o deslocamento do centro do corpo."
+      ],
+      "answer": "Filme a sequência com enquadramento aberto e referência no piso."
+    },
+    "arte-7b330e126ffc29ec": {
+      "sourceKey": "unesp-2010-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--19",
+      "board": "Unesp",
+      "year": 2010,
+      "number": 19,
+      "focus": "Corte, enquadramento e espaço fora de campo",
+      "support": "A discussão de Martin Esslin sobre a câmera inspira esta montagem. Plano A: por seis segundos, a câmera acompanha uma mulher até uma porta, sem interrupção. Aos quatro segundos ouvimos duas batidas. Um corte leva ao plano B, onde vemos uma mão bater de novo. Outro corte mostra a mulher recuando.",
+      "prompt": "Que efeito de sentido resulta de mostrar a mulher recuando depois da mão?",
+      "method": "Marque os cortes e siga o momento em que a fonte do som se torna visível.",
+      "steps": [
+        "A montagem apresenta as batidas antes da reação.",
+        "A justaposição convida a relacionar o recuo ao som da porta."
+      ],
+      "answer": "O recuo pode ser lido como resposta às batidas."
+    },
+    "arte-7b3bb9dcbccf8361": {
+      "sourceKey": "unesp-2021-1-fase-vestibular-regular-conhecimentos-gerais-areas-de-exatas-e-humanidades-objetiva--36",
+      "board": "Unesp",
+      "year": 2021,
+      "number": 36,
+      "focus": "Duas matrizes, margem e rotação",
+      "support": "A gravura histórica de Helman inspira uma impressão didática em duas cores. Na matriz preta, uma estrela fica no canto inferior esquerdo da face entintada. A matriz azul imprime o fundo. Na prova em papel, a cruz de registro azul do lado esquerdo está 1 mm acima da preta e a do lado direito está 3 mm acima.",
+      "prompt": "Em qual canto da folha deve aparecer a estrela preta depois do contato?",
+      "method": "Use cruzes em cantos diferentes para reconstruir a posição relativa das cores.",
+      "steps": [
+        "A posição vertical é inferior e permanece inferior ao erguer a folha.",
+        "A coordenada esquerda passa para a direita na leitura da estampa."
+      ],
+      "answer": "No canto inferior direito."
+    },
+    "arte-7b91f95c2e004e3c": {
+      "sourceKey": "uem-2022-verao-especifica-arte--37",
+      "board": "UEM",
+      "year": 2022,
+      "number": 37,
+      "focus": "Documentação participativa do patrimônio",
+      "support": "Uma associação prepara um arquivo de frevo, em adaptação à questão sobre salvaguarda cultural. Há uma sombrinha antiga, vídeos de duas gerações de passistas e entrevistas com mestras. Uma das entrevistadas aceita guardar sua fala no arquivo da comunidade, mas não autoriza exibição pública.",
+      "prompt": "Como deve ser tratada a entrevista com autorização restrita?",
+      "method": "Distinga conservação de objetos, acesso ao registro e transmissão de conhecimentos.",
+      "steps": [
+        "A mestra autorizou guarda, delimitando o uso.",
+        "Catalogar um depoimento não concede por si autorização para divulgá-lo."
+      ],
+      "answer": "Registre a condição de acesso e respeite a guarda comunitária."
+    },
+    "arte-7b974a6e589eabc5": {
+      "sourceKey": "prova-unesp-2017-he-artes-cenicas-ia-sp-grupo-3--2",
+      "board": "Unesp",
+      "year": 2017,
+      "number": 2,
+      "focus": "O intérprete mostra uma conduta da personagem",
+      "support": "A questão sobre o ator brechtiano inspira um ensaio fictício. Ao interpretar um cobrador que ameaça despejar uma família, o ator primeiro executa a ordem. Depois olha para os espectadores e reconta a ação em terceira pessoa, imitando o modo cerimonioso de exibir o documento. A cena termina com a ordem ainda em aberto.",
+      "prompt": "O que muda quando o ator passa a falar do cobrador em terceira pessoa?",
+      "method": "Compare o que a personagem faz ao modo como o ator apresenta esse ato.",
+      "steps": [
+        "Na primeira passagem ele executa a ação como personagem.",
+        "Na segunda torna o comportamento da personagem objeto de relato."
+      ],
+      "answer": "O ator se apresenta também como alguém que mostra e comenta a conduta."
+    },
+    "arte-7ba8c50a78796a08": {
+      "sourceKey": "unesp-2021-1-fase-vestibular-regular-conhecimentos-gerais-areas-de-exatas-e-humanidades-objetiva--36",
+      "board": "Unesp",
+      "year": 2021,
+      "number": 36,
+      "focus": "Duas matrizes, margem e rotação",
+      "support": "A gravura histórica de Helman inspira uma impressão didática em duas cores. Na matriz preta, uma estrela fica no canto inferior esquerdo da face entintada. A matriz azul imprime o fundo. Na prova em papel, a cruz de registro azul do lado esquerdo está 1 mm acima da preta e a do lado direito está 3 mm acima.",
+      "prompt": "Se todas as cruzes azuis estivessem exatamente 2 mm à direita, como reposicionar a imagem azul no papel?",
+      "method": "Use cruzes em cantos diferentes para reconstruir a posição relativa das cores.",
+      "steps": [
+        "O erro horizontal é uniforme e tem o mesmo sentido nos dois cantos.",
+        "Uma correção oposta à diferença deve aproximar as marcas."
+      ],
+      "answer": "O azul deve imprimir 2 mm mais à esquerda."
+    },
+    "arte-7d4cad86963cd7b2": {
+      "sourceKey": "uel-2019-segunda-fase-arte--1",
+      "board": "UEL",
+      "year": 2019,
+      "number": 1,
+      "focus": "Ação do público no parangolé",
+      "support": "A questão da UEL relaciona o parangolé de Hélio Oiticica a outra linguagem artística. Na experiência didática, uma capa de tecido tem uma faixa azul exterior e uma inscrição no forro. A visitante veste a capa e abre os braços. Outra pessoa observa de longe e fotografa apenas a capa fechada.",
+      "prompt": "Que componente da experiência a foto da capa fechada deixa de registrar?",
+      "method": "Compare a veste parada à sua ativação por uma pessoa em movimento.",
+      "steps": [
+        "A inscrição fica no forro e aparece com a abertura dos braços.",
+        "A fotografia fixa registra apenas um estado do tecido."
+      ],
+      "answer": "Ela não mostra a revelação da inscrição pela ação de quem veste a capa."
+    },
+    "arte-7e4d4cb26efa8885": {
+      "sourceKey": "unesp-2024-2-fase-meio-de-ano-linguagens-dia-2-discursiva--35",
+      "board": "Unesp",
+      "year": 2024,
+      "number": 35,
+      "focus": "Breaking, trajetórias e entrada em cânone",
+      "support": "Uma sequência de breaking criada para a aula ocupa quatro pulsos: avance nos dois primeiros, gire no terceiro, sustente uma posição no quarto. B começa a mesma frase um pulso depois de A. O DJ mantém o mesmo andamento. Em outra tomada, A avança rente ao chão, mantendo as marcas temporais.",
+      "prompt": "Há diferença de andamento entre A e B apenas porque não chegam juntos à posição final?",
+      "method": "Anote separadamente caminho, modo de execução e relação com a batida.",
+      "steps": [
+        "As duas frases têm quatro pulsos com durações iguais.",
+        "O início de B é que se deslocou em relação ao de A."
+      ],
+      "answer": "Há defasagem de um pulso, com andamento comum."
+    },
+    "arte-7ed6f32c37d73334": {
+      "sourceKey": "prova-enem-2018-regular-d2-c7-padrao--102",
+      "board": "Enem",
+      "year": 2018,
+      "number": 102,
+      "focus": "Limites da fotografia técnica na conservação",
+      "support": "Inspirado na questão sobre o escurecimento do pigmento vermelhão, um laboratório examina uma tela didática. A área vermelha apresenta uma faixa escura em foto comum. Na luz rasante a faixa não projeta sombra. No infravermelho, um traço diferente atravessa a faixa e continua além dela. A data dos materiais é desconhecida.",
+      "prompt": "A ausência de sombra permite concluir que a faixa escura é um desenho preparatório?",
+      "method": "Compare hipóteses de alteração física, material e histórica sem confundir os registros.",
+      "steps": [
+        "A luz rasante não mostrou relevo detectável na faixa.",
+        "Uma diferença de cor na superfície também pode ser plana."
+      ],
+      "answer": "Não. A ausência de sombra não determina profundidade ou função da faixa."
+    },
+    "arte-81646a8ee041e9f3": {
+      "sourceKey": "prova-enem-2011-ppl-d2-c6-padrao--112",
+      "board": "Enem",
+      "year": 2011,
+      "number": 112,
+      "focus": "Espelhamento e registro na xilogravura",
+      "support": "Inspirada nas xilogravuras de J. Borges, uma oficina cria uma matriz de madeira em relevo. Olhando a face entintada, vê-se um peixe voltado para a direita, a palavra MAR escrita normalmente e um triângulo alto à esquerda. Uma segunda matriz imprime o contorno vermelho do peixe. As duas recebem marcas de registro.",
+      "prompt": "Um peixe saiu voltado para o lado correto, mas com halo vermelho igualmente deslocado em toda a folha. Seria suficiente espelhar o desenho vermelho?",
+      "method": "Separe inversão por contato de deslocamento entre passagens.",
+      "steps": [
+        "A orientação já coincide entre as duas imagens.",
+        "Um halo uniforme indica translação relativa das impressões."
+      ],
+      "answer": "Corrija o posicionamento da matriz ou da folha na segunda passagem."
+    },
+    "arte-8339ee70992edeca": {
+      "sourceKey": "prova-unicamp-2018-unicamp-he-artes-visuais--3",
+      "board": "Unicamp",
+      "year": 2018,
+      "number": 3,
+      "focus": "Tema, acabamento e comparação entre pinturas",
+      "support": "A prova aproxima uma pintura mitológica de Cabanel e O sono, de Courbet. Em um exercício de curadoria inspirado na comparação, a ficha A anuncia “deusa nascida do mar” e a B descreve duas pessoas adormecidas em um interior. Nenhuma ficha informa preço, recepção pública ou técnica empregada.",
+      "prompt": "Uma legenda reduz Courbet a um pintor que apenas copiava o real. Que pergunta analítica ajudaria a melhorá-la?",
+      "method": "Compare uma característica formal por vez e delimite a interpretação.",
+      "steps": [
+        "Uma cena cotidiana continua dependendo de escolhas do pintor.",
+        "Enquadramento, luz e relação entre corpos organizam o que o público percebe."
+      ],
+      "answer": "A legenda pode perguntar como a composição constrói a visão do sono em vez de pressupor cópia mecânica."
+    },
+    "arte-849294840deb4fe9": {
+      "sourceKey": "prova-enem-2018-ppl-d1-c13-padrao--41",
+      "board": "Enem",
+      "year": 2018,
+      "number": 41,
+      "focus": "Interação e regras de uma obra digital",
+      "support": "Em adaptação à questão sobre obras digitais abertas à ação do espectador, uma instalação projeta pontos brancos. Ao caminhar à esquerda, a visitante aumenta o espaçamento entre eles. À direita, eles se agrupam. Nenhum gesto muda a cor. Sem movimento, a última configuração permanece na parede.",
+      "prompt": "Que experiência distinguiria essa instalação de um vídeo de pontos em movimento repetido?",
+      "method": "Distinga as regras definidas no programa das configurações produzidas pelo público.",
+      "steps": [
+        "Num vídeo linear, o percurso do visitante não controla a imagem.",
+        "Alterne o sentido dos passos e observe se a projeção acompanha a mudança repetidamente."
+      ],
+      "answer": "Teste respostas reproduzíveis a movimentos opostos."
+    },
+    "arte-84ca7d0818cfc2ed": {
+      "sourceKey": "prova-unicamp-2022-unicamp-he-arquitetura-e-urbanismo--1",
+      "board": "Unicamp",
+      "year": 2022,
+      "number": 1,
+      "focus": "Projeções de uma pilha de cubos",
+      "support": "Na adaptação da prova de desenho ortográfico, uma base quadrada tem quatro células. Nas duas da frente há pilhas de 1 e 2 cubos, da esquerda para a direita. Atrás delas há, respectivamente, 3 e 1 cubos. As pilhas são opacas e assentam na mesma base.",
+      "prompt": "Quantas células aparecem ocupadas na planta e quantos cubos existem de fato?",
+      "method": "Reconstrua as colunas de cubos por posição na planta.",
+      "steps": [
+        "Cada uma das quatro células tem ao menos um cubo.",
+        "Some as alturas 1 + 2 + 3 + 1."
+      ],
+      "answer": "Há quatro células ocupadas e sete cubos."
+    },
+    "arte-8d984527f67be1d4": {
+      "sourceKey": "unesp-2023-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--81",
+      "board": "Unesp",
+      "year": 2023,
+      "number": 81,
+      "focus": "Altura, duração, timbre e intensidade",
+      "support": "A prova sobre as cordas do violoncelo inspira três tomadas. Na A, ouve-se uma nota de 220 Hz por dois segundos. Na B, o mesmo instrumento produz 440 Hz durante dois segundos ao mesmo nível sonoro. Na C, uma flauta toca 220 Hz por um segundo, também ao mesmo nível.",
+      "prompt": "Se o pulso do exercício durar meio segundo, quantos pulsos ocupa a nota da tomada C?",
+      "method": "Mude um parâmetro por vez antes de nomear a diferença ouvida.",
+      "steps": [
+        "A nota da flauta dura um segundo.",
+        "Divida um segundo por meio segundo por pulso."
+      ],
+      "answer": "Ela ocupa dois pulsos."
+    },
+    "arte-8dbec3cb547ee0f6": {
+      "sourceKey": "unesp-2023-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--81",
+      "board": "Unesp",
+      "year": 2023,
+      "number": 81,
+      "focus": "Altura, duração, timbre e intensidade",
+      "support": "A prova sobre as cordas do violoncelo inspira três tomadas. Na A, ouve-se uma nota de 220 Hz por dois segundos. Na B, o mesmo instrumento produz 440 Hz durante dois segundos ao mesmo nível sonoro. Na C, uma flauta toca 220 Hz por um segundo, também ao mesmo nível.",
+      "prompt": "Qual característica de A e C permanece igual apesar da troca de instrumento?",
+      "method": "Mude um parâmetro por vez antes de nomear a diferença ouvida.",
+      "steps": [
+        "Ambas têm frequência fundamental de 220 Hz.",
+        "A frequência fundamental serve de referência para a altura percebida."
+      ],
+      "answer": "A altura nominal permanece igual."
+    },
+    "arte-8fb7a76c70241111": {
+      "sourceKey": "prova-unesp-2017-he-artes-cenicas-ia-sp-grupo-3--2",
+      "board": "Unesp",
+      "year": 2017,
+      "number": 2,
+      "focus": "O intérprete mostra uma conduta da personagem",
+      "support": "A questão sobre o ator brechtiano inspira um ensaio fictício. Ao interpretar um cobrador que ameaça despejar uma família, o ator primeiro executa a ordem. Depois olha para os espectadores e reconta a ação em terceira pessoa, imitando o modo cerimonioso de exibir o documento. A cena termina com a ordem ainda em aberto.",
+      "prompt": "Qual seria o efeito de encerrar antes de mostrar a decisão da família?",
+      "method": "Compare o que a personagem faz ao modo como o ator apresenta esse ato.",
+      "steps": [
+        "O público já conhece a ameaça e as relações de autoridade.",
+        "Sem desfecho, precisa considerar respostas e consequências possíveis."
+      ],
+      "answer": "O encerramento mantém a decisão aberta ao julgamento dos espectadores."
+    },
+    "arte-909507826e681582": {
+      "sourceKey": "prova-unicamp-2018-unicamp-he-artes-visuais--3",
+      "board": "Unicamp",
+      "year": 2018,
+      "number": 3,
+      "focus": "Tema, acabamento e comparação entre pinturas",
+      "support": "A prova aproxima uma pintura mitológica de Cabanel e O sono, de Courbet. Em um exercício de curadoria inspirado na comparação, a ficha A anuncia “deusa nascida do mar” e a B descreve duas pessoas adormecidas em um interior. Nenhuma ficha informa preço, recepção pública ou técnica empregada.",
+      "prompt": "O título da primeira ficha permite afirmar que toda figura pintada por Cabanel era mitológica?",
+      "method": "Compare uma característica formal por vez e delimite a interpretação.",
+      "steps": [
+        "As fichas descrevem apenas as obras selecionadas.",
+        "Um conjunto de duas obras não representa toda a produção de cada pintor."
+      ],
+      "answer": "A conclusão precisa ficar restrita à pintura comparada."
+    },
+    "arte-90e12987a8d30763": {
+      "sourceKey": "unesp-2026-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--16",
+      "board": "Unesp",
+      "year": 2026,
+      "number": 16,
+      "focus": "Detalhes cotidianos e identificação iconográfica",
+      "support": "Em um estudo do autorretrato com cachorro de Gustave Courbet, uma turma prepara duas legendas. A primeira descreve uma pessoa sentada com um cão. A segunda a chama de imperador, por ocupar o centro da imagem. Na comparação da prova, outra pintura mostra Napoleão com insígnias de poder.",
+      "prompt": "Qual argumento compara os retratos sem supor que um tema comum tenha menor valor artístico?",
+      "method": "Distinga o elemento retratado da interpretação histórica de sua presença.",
+      "steps": [
+        "A figura com o cão e a figura com insígnias organizam posições sociais distintas.",
+        "A centralidade e o tratamento pictórico podem conferir relevância a ambas."
+      ],
+      "answer": "Uma cena cotidiana também pode receber a atenção antes associada à representação de poder."
+    },
+    "arte-94e8624e24dbd821": {
+      "sourceKey": "unesp-2026-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--16",
+      "board": "Unesp",
+      "year": 2026,
+      "number": 16,
+      "focus": "Detalhes cotidianos e identificação iconográfica",
+      "support": "Em um estudo do autorretrato com cachorro de Gustave Courbet, uma turma prepara duas legendas. A primeira descreve uma pessoa sentada com um cão. A segunda a chama de imperador, por ocupar o centro da imagem. Na comparação da prova, outra pintura mostra Napoleão com insígnias de poder.",
+      "prompt": "A centralidade no quadro basta para identificar a pessoa como imperador?",
+      "method": "Distinga o elemento retratado da interpretação histórica de sua presença.",
+      "steps": [
+        "Estar no centro é uma posição compositiva disponível a figuras de qualquer condição.",
+        "Compare com as insígnias específicas que caracterizam o retrato de poder."
+      ],
+      "answer": "A posição não identifica um imperador."
+    },
+    "arte-97d4f770c77201ec": {
+      "sourceKey": "unesp-2026-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--16",
+      "board": "Unesp",
+      "year": 2026,
+      "number": 16,
+      "focus": "Detalhes cotidianos e identificação iconográfica",
+      "support": "Em um estudo do autorretrato com cachorro de Gustave Courbet, uma turma prepara duas legendas. A primeira descreve uma pessoa sentada com um cão. A segunda a chama de imperador, por ocupar o centro da imagem. Na comparação da prova, outra pintura mostra Napoleão com insígnias de poder.",
+      "prompt": "Como a presença de um cão mudaria de sentido se o contexto fosse um retrato oficial de caça?",
+      "method": "Distinga o elemento retratado da interpretação histórica de sua presença.",
+      "steps": [
+        "O mesmo animal pode acompanhar diferentes práticas.",
+        "Vestimentas, gestos e outros objetos ajudariam a decidir a interpretação."
+      ],
+      "answer": "O cão poderia funcionar como atributo da caça em vez de simples companhia cotidiana."
+    },
+    "arte-9aa7f41b87205ee9": {
+      "sourceKey": "unesp-2019-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--84",
+      "board": "Unesp",
+      "year": 2019,
+      "number": 84,
+      "focus": "Contorno, dobra e espaço vazio",
+      "support": "A escultura em ferro de Amilcar de Castro apresentada na prova sugere esta maquete de ateliê. Uma tira escura é recortada de uma placa e dobrada para a frente, sem se soltar. Atrás do vão, há uma parede clara. De frente, o vão lembra uma seta. Visto de lado, torna-se estreito.",
+      "prompt": "A seta prova que a maquete foi feita para sinalizar uma saída?",
+      "method": "Siga o contorno compartilhado pela chapa e pelo espaço aberto.",
+      "steps": [
+        "O contorno permite reconhecer uma forma semelhante a uma seta.",
+        "A função de sinalização dependeria de contexto, localização e intenção comunicativa."
+      ],
+      "answer": "O reconhecimento da forma, sozinho, não estabelece sua função."
+    },
+    "arte-9b00320b80941497": {
+      "sourceKey": "prova-unesp-2018-he-artes-cenicas-ia-sp-grupo-3--4",
+      "board": "Unesp",
+      "year": 2018,
+      "number": 4,
+      "focus": "Distanciamento e relação com o espectador",
+      "support": "Numa cena didática inspirada na discussão de Odette Aslan sobre Brecht, uma trabalhadora aceita uma redução de salário. Antes da assinatura, a atriz sai do papel e mostra à plateia um cartaz com os preços dos alimentos. Depois repete o gesto de assinar enquanto outro ator anuncia uma alternativa de ação coletiva.",
+      "prompt": "Que mudança enfraqueceria a comparação social introduzida pela montagem?",
+      "method": "Observe como a encenação torna uma decisão social discutível.",
+      "steps": [
+        "A cena associa a assinatura ao custo dos alimentos.",
+        "Um cartaz sem relação com esse custo deixaria essa associação sem apoio."
+      ],
+      "answer": "Substituir os preços por um ornamento sem informação enfraqueceria a comparação."
+    },
+    "arte-a55a6d6b7eb54330": {
+      "sourceKey": "prova-enem-2025-belem-2o-dia-azul--108",
+      "board": "Enem",
+      "year": 2025,
+      "number": 108,
+      "focus": "Superfície, alteração de cor e desenho preparatório",
+      "support": "A questão sobre a alteração de cor numa pintura de Van Gogh inspira o exame fictício de uma tela de estudo. Na luz comum há uma região cinza. Com luz rasante surgem sombras nas cristas de tinta. Na reflectografia infravermelha aparece uma linha escura sob uma flor. As fotografias foram alinhadas pelas bordas da tela.",
+      "prompt": "Se as sombras das cristas mudarem de lado ao inverter a iluminação rasante, qual interpretação ganha força?",
+      "method": "Relacione cada observação à técnica que a produz antes de propor uma causa.",
+      "steps": [
+        "A direção da luz altera o lado da sombra produzida por uma saliência.",
+        "Uma linha desenhada plana não inverteria sua própria localização desse modo."
+      ],
+      "answer": "A marca observada é compatível com relevo da superfície."
+    },
+    "arte-a82b805af7c004ae": {
+      "sourceKey": "prova-unesp-2018-he-artes-cenicas-ia-sp-grupo-3--4",
+      "board": "Unesp",
+      "year": 2018,
+      "number": 4,
+      "focus": "Distanciamento e relação com o espectador",
+      "support": "Numa cena didática inspirada na discussão de Odette Aslan sobre Brecht, uma trabalhadora aceita uma redução de salário. Antes da assinatura, a atriz sai do papel e mostra à plateia um cartaz com os preços dos alimentos. Depois repete o gesto de assinar enquanto outro ator anuncia uma alternativa de ação coletiva.",
+      "prompt": "Por que repetir a assinatura depois de anunciar uma alternativa pode produzir distanciamento?",
+      "method": "Observe como a encenação torna uma decisão social discutível.",
+      "steps": [
+        "O primeiro gesto poderia parecer inevitável.",
+        "A alternativa torna visível que outras condutas eram possíveis."
+      ],
+      "answer": "A repetição permite examinar as condições que conduziram à decisão."
+    },
+    "arte-a943513e1354693d": {
+      "sourceKey": "prova-enem-2025-belem-2o-dia-azul--108",
+      "board": "Enem",
+      "year": 2025,
+      "number": 108,
+      "focus": "Superfície, alteração de cor e desenho preparatório",
+      "support": "A questão sobre a alteração de cor numa pintura de Van Gogh inspira o exame fictício de uma tela de estudo. Na luz comum há uma região cinza. Com luz rasante surgem sombras nas cristas de tinta. Na reflectografia infravermelha aparece uma linha escura sob uma flor. As fotografias foram alinhadas pelas bordas da tela.",
+      "prompt": "A zona cinza indica por si só qual composto químico está presente?",
+      "method": "Relacione cada observação à técnica que a produz antes de propor uma causa.",
+      "steps": [
+        "Cor aparente pode resultar de diferentes materiais ou alterações.",
+        "Fotografias de superfície não identificam inequivocamente um composto."
+      ],
+      "answer": "É preciso análise material complementar para atribuir a cor a uma substância."
+    },
+    "arte-aab93ac8fd16c33e": {
+      "sourceKey": "unesp-2017-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--57",
+      "board": "Unesp",
+      "year": 2017,
+      "number": 57,
+      "focus": "Música de cena e revelação por montagem",
+      "support": "Em uma variação do problema da música no cinema discutido por Arnaldo Jabor, o primeiro plano mostra uma cadeira vazia durante uma melodia lenta. No segundo, a câmera revela uma violinista no cômodo vizinho. A personagem à porta pede que ela pare; a música cessa. Uma versão alternativa troca a cadeira por uma mala aberta.",
+      "prompt": "Uma espectadora diz que a violinista estava necessariamente diante da cadeira. O que o som permite concluir?",
+      "method": "Use as ações vistas para explicar a origem e o efeito narrativo do som.",
+      "steps": [
+        "Música pode ser ouvida através de uma porta ou parede.",
+        "O segundo plano localiza a instrumentista no cômodo vizinho."
+      ],
+      "answer": "A audição da música não exige que a fonte compartilhe o quadro ou o cômodo da cadeira."
+    },
+    "arte-b97f915262474d82": {
+      "sourceKey": "prova-unesp-2017-he-artes-cenicas-ia-sp-grupo-3--2",
+      "board": "Unesp",
+      "year": 2017,
+      "number": 2,
+      "focus": "O intérprete mostra uma conduta da personagem",
+      "support": "A questão sobre o ator brechtiano inspira um ensaio fictício. Ao interpretar um cobrador que ameaça despejar uma família, o ator primeiro executa a ordem. Depois olha para os espectadores e reconta a ação em terceira pessoa, imitando o modo cerimonioso de exibir o documento. A cena termina com a ordem ainda em aberto.",
+      "prompt": "Que aspecto da ameaça aparece no gesto cerimonioso de exibir o documento?",
+      "method": "Compare o que a personagem faz ao modo como o ator apresenta esse ato.",
+      "steps": [
+        "O gesto reúne autoridade formal e violência da consequência.",
+        "A repetição destaca essa relação para exame da plateia."
+      ],
+      "answer": "A formalidade do documento ajuda a produzir obediência à ameaça."
+    },
+    "arte-bb956c1f606b1e1b": {
+      "sourceKey": "unesp-2011-2-fase-meio-de-ano-conhecimentos-especificos-dia-1-discursiva--1",
+      "board": "Unesp",
+      "year": 2011,
+      "number": 1,
+      "focus": "Iconografia da Liberdade e contexto revolucionário",
+      "support": "A questão sobre A Liberdade guiando o povo inspira a comparação de dois recortes da obra de Delacroix. No primeiro, vê-se uma figura erguendo a bandeira tricolor francesa. No segundo, vê-se somente um pedaço do tecido vermelho. A ficha do museu relaciona a pintura aos acontecimentos franceses de julho de 1830.",
+      "prompt": "Qual legenda separa melhor descrição e interpretação da figura?",
+      "method": "Combine atributos visuais com o contexto documentado pela ficha da obra.",
+      "steps": [
+        "Erguer uma bandeira é observável na cena.",
+        "Personificar a Liberdade envolve relacionar o gesto, o título e o repertório histórico."
+      ],
+      "answer": "A figura ergue o tricolor e, no contexto da obra, funciona como alegoria da Liberdade."
+    },
+    "arte-be17e91bf98be14a": {
+      "sourceKey": "prova-unicamp-2022-unicamp-he-arquitetura-e-urbanismo--1",
+      "board": "Unicamp",
+      "year": 2022,
+      "number": 1,
+      "focus": "Projeções de uma pilha de cubos",
+      "support": "Na adaptação da prova de desenho ortográfico, uma base quadrada tem quatro células. Nas duas da frente há pilhas de 1 e 2 cubos, da esquerda para a direita. Atrás delas há, respectivamente, 3 e 1 cubos. As pilhas são opacas e assentam na mesma base.",
+      "prompt": "Em uma vista lateral ortográfica, qual é a maior altura na faixa dianteira e na traseira?",
+      "method": "Reconstrua as colunas de cubos por posição na planta.",
+      "steps": [
+        "Na faixa dianteira compare 1 e 2.",
+        "Na traseira compare 3 e 1."
+      ],
+      "answer": "A dianteira alcança dois cubos e a traseira, três."
+    },
+    "arte-be7b20461bc11651": {
+      "sourceKey": "prova-enem-2018-regular-d2-c7-padrao--102",
+      "board": "Enem",
+      "year": 2018,
+      "number": 102,
+      "focus": "Limites da fotografia técnica na conservação",
+      "support": "Inspirado na questão sobre o escurecimento do pigmento vermelhão, um laboratório examina uma tela didática. A área vermelha apresenta uma faixa escura em foto comum. Na luz rasante a faixa não projeta sombra. No infravermelho, um traço diferente atravessa a faixa e continua além dela. A data dos materiais é desconhecida.",
+      "prompt": "Por que o traço no infravermelho e a faixa visível não devem ser identificados automaticamente como uma só marca?",
+      "method": "Compare hipóteses de alteração física, material e histórica sem confundir os registros.",
+      "steps": [
+        "Seus percursos coincidem apenas em parte.",
+        "As duas técnicas respondem a propriedades distintas dos materiais."
+      ],
+      "answer": "É preciso comparar a continuidade e a posição antes de atribuir origem comum."
+    },
+    "arte-bf2e9ed83c8f94f0": {
+      "sourceKey": "unesp-2020-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--20",
+      "board": "Unesp",
+      "year": 2020,
+      "number": 20,
+      "focus": "Perspectiva e consistência do volume",
+      "support": "A questão sobre Mirante, de Escher, inspira o desenho de uma passarela fictícia. No alto da folha, as bordas de um piso reto convergem para o mesmo ponto. Dois pilares de mesma altura aparecem com tamanhos diferentes. Na planta, um pilar está na frente da passarela e o outro atrás.",
+      "prompt": "Qual vista acrescentar se duas plantas idênticas puderem corresponder a passarelas de alturas diferentes?",
+      "method": "Compare o que cada projeção conserva e o que ela oculta.",
+      "steps": [
+        "A planta conserva posição horizontal, mas não informa todas as alturas.",
+        "Uma elevação ou seção mostra as cotas verticais."
+      ],
+      "answer": "Acrescente uma vista frontal ou lateral com alturas."
+    },
+    "arte-bfd72c253186ab65": {
+      "sourceKey": "uel-2019-segunda-fase-arte--1",
+      "board": "UEL",
+      "year": 2019,
+      "number": 1,
+      "focus": "Ação do público no parangolé",
+      "support": "A questão da UEL relaciona o parangolé de Hélio Oiticica a outra linguagem artística. Na experiência didática, uma capa de tecido tem uma faixa azul exterior e uma inscrição no forro. A visitante veste a capa e abre os braços. Outra pessoa observa de longe e fotografa apenas a capa fechada.",
+      "prompt": "Uma câmera enquadra somente o rosto de quem veste a capa. Que análise ficará prejudicada?",
+      "method": "Compare a veste parada à sua ativação por uma pessoa em movimento.",
+      "steps": [
+        "O rosto pode registrar expressão, mas esconde o tecido.",
+        "É a relação entre corpo, dobras e inscrição que organiza a transformação observada."
+      ],
+      "answer": "A análise da passagem entre exterior e forro ficará incompleta."
+    },
+    "arte-c2c56fed7002075d": {
+      "sourceKey": "prova-unesp-2017-he-artes-cenicas-ia-sp-grupo-3--2",
+      "board": "Unesp",
+      "year": 2017,
+      "number": 2,
+      "focus": "O intérprete mostra uma conduta da personagem",
+      "support": "A questão sobre o ator brechtiano inspira um ensaio fictício. Ao interpretar um cobrador que ameaça despejar uma família, o ator primeiro executa a ordem. Depois olha para os espectadores e reconta a ação em terceira pessoa, imitando o modo cerimonioso de exibir o documento. A cena termina com a ordem ainda em aberto.",
+      "prompt": "A passagem em terceira pessoa revela necessariamente a opinião pessoal real do ator?",
+      "method": "Compare o que a personagem faz ao modo como o ator apresenta esse ato.",
+      "steps": [
+        "O comentário ocorre dentro de uma proposta de encenação.",
+        "Uma posição cênica não equivale a depoimento biográfico."
+      ],
+      "answer": "A fala mostra uma perspectiva construída para o espetáculo."
+    },
+    "arte-c37de1d0cf5f7fcc": {
+      "sourceKey": "unesp-2017-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--57",
+      "board": "Unesp",
+      "year": 2017,
+      "number": 57,
+      "focus": "Música de cena e revelação por montagem",
+      "support": "Em uma variação do problema da música no cinema discutido por Arnaldo Jabor, o primeiro plano mostra uma cadeira vazia durante uma melodia lenta. No segundo, a câmera revela uma violinista no cômodo vizinho. A personagem à porta pede que ela pare; a música cessa. Uma versão alternativa troca a cadeira por uma mala aberta.",
+      "prompt": "Que ação evidencia que a música faz parte do mundo narrado?",
+      "method": "Use as ações vistas para explicar a origem e o efeito narrativo do som.",
+      "steps": [
+        "A personagem dirige um pedido à violinista.",
+        "A música para em resposta, conectando som e ação."
+      ],
+      "answer": "O pedido para parar e a interrupção da execução sustentam a origem na cena."
+    },
+    "arte-c4581fe803160d70": {
+      "sourceKey": "unesp-2024-2-fase-meio-de-ano-linguagens-dia-2-discursiva--35",
+      "board": "Unesp",
+      "year": 2024,
+      "number": 35,
+      "focus": "Breaking, trajetórias e entrada em cânone",
+      "support": "Uma sequência de breaking criada para a aula ocupa quatro pulsos: avance nos dois primeiros, gire no terceiro, sustente uma posição no quarto. B começa a mesma frase um pulso depois de A. O DJ mantém o mesmo andamento. Em outra tomada, A avança rente ao chão, mantendo as marcas temporais.",
+      "prompt": "Quando A sustenta a posição no pulso 4, o que B executa?",
+      "method": "Anote separadamente caminho, modo de execução e relação com a batida.",
+      "steps": [
+        "B começou um pulso depois de A.",
+        "O pulso global 4 corresponde ao terceiro pulso da frase de B."
+      ],
+      "answer": "B está girando."
+    },
+    "arte-c95316dbb0d4ffa2": {
+      "sourceKey": "prova-unicamp-2022-unicamp-he-arquitetura-e-urbanismo--1",
+      "board": "Unicamp",
+      "year": 2022,
+      "number": 1,
+      "focus": "Projeções de uma pilha de cubos",
+      "support": "Na adaptação da prova de desenho ortográfico, uma base quadrada tem quatro células. Nas duas da frente há pilhas de 1 e 2 cubos, da esquerda para a direita. Atrás delas há, respectivamente, 3 e 1 cubos. As pilhas são opacas e assentam na mesma base.",
+      "prompt": "Qual posição horizontal contém o cubo mais alto acima da base?",
+      "method": "Reconstrua as colunas de cubos por posição na planta.",
+      "steps": [
+        "O único nível 3 pertence à pilha mais alta.",
+        "Localize a pilha de três na descrição da planta."
+      ],
+      "answer": "A célula traseira esquerda."
+    },
+    "arte-ca088396fef70409": {
+      "sourceKey": "unesp-2011-1-fase-meio-de-ano-conhecimentos-gerais-objetiva--15",
+      "board": "Unesp",
+      "year": 2011,
+      "number": 15,
+      "focus": "Gestos de corrida transformados em frase de dança",
+      "support": "Na adaptação da crônica que aproxima corrida e balé, duas intérpretes percorrem a mesma diagonal em quatro pulsos. Lia desliza sem interromper os braços. Isa avança com ataques curtos e para bruscamente no quarto pulso. Na repetição, Isa parte dois pulsos depois de Lia.",
+      "prompt": "Ao terminar a diagonal no quarto pulso, em que ponto da frase está Isa na repetição se Lia começou no primeiro?",
+      "method": "Compare ritmo, direção, nível e qualidade sem confundir uma dimensão com outra.",
+      "steps": [
+        "Isa começa no pulso global 3.",
+        "Quando Lia alcança o pulso global 4, Isa executa o segundo pulso de sua própria frase."
+      ],
+      "answer": "Isa está no segundo pulso da diagonal."
+    },
+    "arte-cefac8a110768ed1": {
+      "sourceKey": "unesp-2026-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--16",
+      "board": "Unesp",
+      "year": 2026,
+      "number": 16,
+      "focus": "Detalhes cotidianos e identificação iconográfica",
+      "support": "Em um estudo do autorretrato com cachorro de Gustave Courbet, uma turma prepara duas legendas. A primeira descreve uma pessoa sentada com um cão. A segunda a chama de imperador, por ocupar o centro da imagem. Na comparação da prova, outra pintura mostra Napoleão com insígnias de poder.",
+      "prompt": "Se a obra for exposta sem ficha, o que ainda se pode afirmar apenas pela cena descrita?",
+      "method": "Distinga o elemento retratado da interpretação histórica de sua presença.",
+      "steps": [
+        "É possível nomear pessoa, posição e animal.",
+        "Autorretrato e nome do pintor dependem também de documentação."
+      ],
+      "answer": "O observador pode descrever a cena, mas a identidade de Courbet precisa de confirmação."
+    },
+    "arte-d2c47a81d52ddc85": {
+      "sourceKey": "prova-enem-2011-ppl-d2-c6-padrao--112",
+      "board": "Enem",
+      "year": 2011,
+      "number": 112,
+      "focus": "Espelhamento e registro na xilogravura",
+      "support": "Inspirada nas xilogravuras de J. Borges, uma oficina cria uma matriz de madeira em relevo. Olhando a face entintada, vê-se um peixe voltado para a direita, a palavra MAR escrita normalmente e um triângulo alto à esquerda. Uma segunda matriz imprime o contorno vermelho do peixe. As duas recebem marcas de registro.",
+      "prompt": "Como preparar letras para que a palavra MAR fique legível na folha?",
+      "method": "Separe inversão por contato de deslocamento entre passagens.",
+      "steps": [
+        "As letras escritas de forma habitual ficam espelhadas na estampa.",
+        "Antecipe a inversão preparando toda a palavra em espelho na face da matriz."
+      ],
+      "answer": "Inverta tanto a ordem aparente quanto o desenho das letras na matriz."
+    },
+    "arte-d32a4a21d9202970": {
+      "sourceKey": "prova-enem-2018-regular-d2-c7-padrao--102",
+      "board": "Enem",
+      "year": 2018,
+      "number": 102,
+      "focus": "Limites da fotografia técnica na conservação",
+      "support": "Inspirado na questão sobre o escurecimento do pigmento vermelhão, um laboratório examina uma tela didática. A área vermelha apresenta uma faixa escura em foto comum. Na luz rasante a faixa não projeta sombra. No infravermelho, um traço diferente atravessa a faixa e continua além dela. A data dos materiais é desconhecida.",
+      "prompt": "Que dado ajudaria a testar se a faixa escureceu após a pintura?",
+      "method": "Compare hipóteses de alteração física, material e histórica sem confundir os registros.",
+      "steps": [
+        "A aparência atual é um registro de um único momento.",
+        "Uma fotografia antiga bem documentada poderia mostrar se a região tinha outra aparência."
+      ],
+      "answer": "Compare uma imagem anterior controlando iluminação e reprodução de cor."
+    },
+    "arte-d9a071eb299df781": {
+      "sourceKey": "uem-2022-verao-especifica-arte--37",
+      "board": "UEM",
+      "year": 2022,
+      "number": 37,
+      "focus": "Documentação participativa do patrimônio",
+      "support": "Uma associação prepara um arquivo de frevo, em adaptação à questão sobre salvaguarda cultural. Há uma sombrinha antiga, vídeos de duas gerações de passistas e entrevistas com mestras. Uma das entrevistadas aceita guardar sua fala no arquivo da comunidade, mas não autoriza exibição pública.",
+      "prompt": "Expor a sombrinha e cancelar os encontros de aprendizagem preservaria qual parte da prática?",
+      "method": "Distinga conservação de objetos, acesso ao registro e transmissão de conhecimentos.",
+      "steps": [
+        "O objeto poderia continuar materialmente conservado.",
+        "A execução e a transmissão corporal exigem oportunidades de encontro."
+      ],
+      "answer": "Preservaria o objeto, mas enfraqueceria a transmissão do saber dançar."
+    },
+    "arte-dc0ee0720f151263": {
+      "sourceKey": "prova-unicamp-2011-unicamp-he-artes-visuais--6",
+      "board": "Unicamp",
+      "year": 2011,
+      "number": 6,
+      "focus": "Cor, repetição e figura-fundo",
+      "support": "A comparação de pinturas de Malevich e Volpi na prova motiva este estudo de bandeirinhas. Seis recortes vermelhos iguais formam uma fileira sobre um campo azul. Os espaços azuis entre duas pontas vermelhas lembram losangos. Uma só bandeirinha recebe um pequeno ponto branco.",
+      "prompt": "Qual elemento tende a quebrar a regularidade da fileira e por quê?",
+      "method": "Isole a borda, a cor e o intervalo para explicar a organização visual.",
+      "steps": [
+        "Cinco bandeirinhas repetem cor e forma sem marcas.",
+        "O ponto é a única ocorrência branca e introduz contraste local."
+      ],
+      "answer": "A bandeirinha pontuada atrai o olhar por romper a repetição."
+    },
+    "arte-df70fc0498e04665": {
+      "sourceKey": "unesp-2011-2-fase-meio-de-ano-conhecimentos-especificos-dia-1-discursiva--1",
+      "board": "Unesp",
+      "year": 2011,
+      "number": 1,
+      "focus": "Iconografia da Liberdade e contexto revolucionário",
+      "support": "A questão sobre A Liberdade guiando o povo inspira a comparação de dois recortes da obra de Delacroix. No primeiro, vê-se uma figura erguendo a bandeira tricolor francesa. No segundo, vê-se somente um pedaço do tecido vermelho. A ficha do museu relaciona a pintura aos acontecimentos franceses de julho de 1830.",
+      "prompt": "Se a ficha fosse retirada, que detalhe do contexto ficaria mais difícil confirmar?",
+      "method": "Combine atributos visuais com o contexto documentado pela ficha da obra.",
+      "steps": [
+        "As cores permanecem visíveis mesmo sem ficha.",
+        "Identificar o episódio exato exige informação histórica adicional."
+      ],
+      "answer": "A ligação específica com julho de 1830 ficaria menos segura."
+    },
+    "arte-e9b1c5f90c1eb8f3": {
+      "sourceKey": "unesp-2020-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--20",
+      "board": "Unesp",
+      "year": 2020,
+      "number": 20,
+      "focus": "Perspectiva e consistência do volume",
+      "support": "A questão sobre Mirante, de Escher, inspira o desenho de uma passarela fictícia. No alto da folha, as bordas de um piso reto convergem para o mesmo ponto. Dois pilares de mesma altura aparecem com tamanhos diferentes. Na planta, um pilar está na frente da passarela e o outro atrás.",
+      "prompt": "A planta mostra um pilar atrás e o desenho o coloca à frente da mesma borda sem abertura. Qual incoerência aparece?",
+      "method": "Compare o que cada projeção conserva e o que ela oculta.",
+      "steps": [
+        "Compare a ordem de profundidade dada pela planta e pela oclusão.",
+        "Quando objetos opacos se sobrepõem, o da frente cobre parte do de trás."
+      ],
+      "answer": "As duas representações atribuem ordens de profundidade incompatíveis."
+    },
+    "arte-ea903f55ea815f20": {
+      "sourceKey": "prova-unesp-2018-he-artes-cenicas-ia-sp-grupo-3--4",
+      "board": "Unesp",
+      "year": 2018,
+      "number": 4,
+      "focus": "Distanciamento e relação com o espectador",
+      "support": "Numa cena didática inspirada na discussão de Odette Aslan sobre Brecht, uma trabalhadora aceita uma redução de salário. Antes da assinatura, a atriz sai do papel e mostra à plateia um cartaz com os preços dos alimentos. Depois repete o gesto de assinar enquanto outro ator anuncia uma alternativa de ação coletiva.",
+      "prompt": "Qual pergunta dirigida à plateia está mais ligada ao mecanismo da cena?",
+      "method": "Observe como a encenação torna uma decisão social discutível.",
+      "steps": [
+        "O recurso mostra a limitação material e uma possibilidade coletiva.",
+        "A questão deve relacionar escolha e condições, em vez de exigir apenas identificação emocional."
+      ],
+      "answer": "Que condições tornam a assinatura provável e o que permitiria agir de outro modo?"
+    },
+    "arte-ed24770d24443bb2": {
+      "sourceKey": "prova-unesp-2017-he-artes-cenicas-ia-sp-grupo-3--2",
+      "board": "Unesp",
+      "year": 2017,
+      "number": 2,
+      "focus": "O intérprete mostra uma conduta da personagem",
+      "support": "A questão sobre o ator brechtiano inspira um ensaio fictício. Ao interpretar um cobrador que ameaça despejar uma família, o ator primeiro executa a ordem. Depois olha para os espectadores e reconta a ação em terceira pessoa, imitando o modo cerimonioso de exibir o documento. A cena termina com a ordem ainda em aberto.",
+      "prompt": "Por que apenas falar mais alto a ameaça não reproduz a transformação da segunda passagem?",
+      "method": "Compare o que a personagem faz ao modo como o ator apresenta esse ato.",
+      "steps": [
+        "Volume altera intensidade da voz.",
+        "O segundo gesto transforma a relação entre intérprete, papel e público."
+      ],
+      "answer": "A mudança decisiva é expor a ação como comportamento examinável."
+    },
+    "arte-ef8dc69540f5031e": {
+      "sourceKey": "unesp-2011-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--7",
+      "board": "Unesp",
+      "year": 2011,
+      "number": 7,
+      "focus": "Pulso, acento e entrada da melodia",
+      "support": "A discussão da prova sobre arranjos de bossa nova inspira uma sequência nova. O violão mantém quatro batidas regulares por compasso, com acento na primeira. A voz entra na segunda batida do primeiro compasso, sustenta a nota por duas batidas e faz silêncio na quarta. No compasso seguinte, a voz entra na terceira.",
+      "prompt": "Se a voz sustentar a mesma altura durante duas batidas, quantos novos ataques são necessários depois da entrada?",
+      "method": "Marque primeiro as batidas igualmente espaçadas e só depois localize ataques e pausas.",
+      "steps": [
+        "Duração e número de ataques são propriedades diferentes.",
+        "Uma nota sustentada ocupa tempo sem ser rearticulada."
+      ],
+      "answer": "Nenhum novo ataque é necessário."
+    },
+    "arte-f2bff8cc9f2e9cc4": {
+      "sourceKey": "unesp-2020-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--20",
+      "board": "Unesp",
+      "year": 2020,
+      "number": 20,
+      "focus": "Perspectiva e consistência do volume",
+      "support": "A questão sobre Mirante, de Escher, inspira o desenho de uma passarela fictícia. No alto da folha, as bordas de um piso reto convergem para o mesmo ponto. Dois pilares de mesma altura aparecem com tamanhos diferentes. Na planta, um pilar está na frente da passarela e o outro atrás.",
+      "prompt": "Por que o encontro aparente das bordas não significa que o piso se estreita fisicamente?",
+      "method": "Compare o que cada projeção conserva e o que ela oculta.",
+      "steps": [
+        "Duas retas paralelas em profundidade podem convergir no desenho.",
+        "A planta permite verificar se a largura real se conserva."
+      ],
+      "answer": "A convergência pode ser apenas efeito da perspectiva."
+    },
+    "arte-f465c87516a08341": {
+      "sourceKey": "prova-enem-2011-ppl-d2-c6-padrao--112",
+      "board": "Enem",
+      "year": 2011,
+      "number": 112,
+      "focus": "Espelhamento e registro na xilogravura",
+      "support": "Inspirada nas xilogravuras de J. Borges, uma oficina cria uma matriz de madeira em relevo. Olhando a face entintada, vê-se um peixe voltado para a direita, a palavra MAR escrita normalmente e um triângulo alto à esquerda. Uma segunda matriz imprime o contorno vermelho do peixe. As duas recebem marcas de registro.",
+      "prompt": "Onde aparece o triângulo da matriz quando a folha é lida sem virar de cabeça para baixo?",
+      "method": "Separe inversão por contato de deslocamento entre passagens.",
+      "steps": [
+        "O triângulo começa no alto à esquerda da face entintada.",
+        "A inversão lateral conserva sua posição vertical."
+      ],
+      "answer": "No alto à direita."
+    },
+    "arte-fd7adc03340ab525": {
+      "sourceKey": "prova-unicamp-2011-unicamp-he-artes-visuais--6",
+      "board": "Unicamp",
+      "year": 2011,
+      "number": 6,
+      "focus": "Cor, repetição e figura-fundo",
+      "support": "A comparação de pinturas de Malevich e Volpi na prova motiva este estudo de bandeirinhas. Seis recortes vermelhos iguais formam uma fileira sobre um campo azul. Os espaços azuis entre duas pontas vermelhas lembram losangos. Uma só bandeirinha recebe um pequeno ponto branco.",
+      "prompt": "Um colega atribui os losangos a seis recortes azuis colados. Como verificar a afirmação?",
+      "method": "Isole a borda, a cor e o intervalo para explicar a organização visual.",
+      "steps": [
+        "As bordas aparentes dos losangos pertencem às pontas vermelhas.",
+        "Ao retirar duas peças vermelhas, o contorno do losango desaparece."
+      ],
+      "answer": "O teste mostra que a forma surge do intervalo do fundo."
+    },
+    "arte--do-que-se-ve-ao-que-se-interpreta-d18de2e020c34b": {
+      "sourceKey": "unesp-2013-2-fase-vestibular-regular-conhecimentos-especificos-dia-1-discursiva--1",
+      "focus": "Força da construção",
+      "support": "Uma gravura didática mostra uma prisão com torres espessas e janelas muito pequenas em relação à largura dos muros.",
+      "prompt": "Que duas observações tornam verificável a leitura de solidez?",
+      "method": "Relacione cada adjetivo a uma proporção ou forma que o leitor possa localizar.",
+      "steps": [
+        "Compare a largura das torres com os pequenos vãos.",
+        "Observe quanto da fachada permanece fechado."
+      ],
+      "answer": "A grande espessura aparente das torres e a pequena superfície das aberturas sustentam a leitura.",
+      "board": "Unesp",
+      "year": 2013,
+      "number": 1
+    },
+    "arte--do-que-se-ve-ao-que-se-interpreta-b9da52cffc4eb3": {
+      "sourceKey": "unesp-2026-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--16",
+      "focus": "Cena cotidiana",
+      "support": "Num estudo inspirado em Courbet, uma pessoa de roupa de passeio está sentada junto a um cão. Não há trono, cerimônia ou insígnia.",
+      "prompt": "Que detalhe sustenta a leitura de uma cena cotidiana?",
+      "method": "Escolha uma ação visível antes de atribuir posição social ou intenção.",
+      "steps": [
+        "A postura sentada e a companhia do cão descrevem uma situação comum.",
+        "A falta de insígnias impede presumir um cargo específico."
+      ],
+      "answer": "A pessoa em repouso ao lado do cão sustenta a leitura sem exigir uma biografia inventada.",
+      "board": "Unesp",
+      "year": 2026,
+      "number": 16
+    },
+    "arte--do-que-se-ve-ao-que-se-interpreta-7e472b7bec726b": {
+      "sourceKey": "prova-fuvest-2027-1a-fase-caderno-v1--57",
+      "focus": "Cor e direção",
+      "support": "Uma pintura de campo usa pinceladas longas numa faixa de trigo e marcas curtas que interrompem o céu. O título registra a presença de aves.",
+      "prompt": "Como sustentar uma leitura de agitação por meio da forma?",
+      "method": "Procure uma relação entre marcas, direções e ritmo.",
+      "steps": [
+        "As pinceladas organizam o campo em linhas contínuas.",
+        "As interrupções no céu mudam o ritmo e podem produzir tensão."
+      ],
+      "answer": "A alternância entre continuidade e interrupção sustenta a leitura de agitação.",
+      "board": "Fuvest",
+      "year": 2027,
+      "number": 57
+    },
+    "arte--do-que-se-ve-ao-que-se-interpreta-3a96232db58202": {
+      "sourceKey": "prova-santa-casa-2022-1dia-gerais--30",
+      "focus": "O que uma fotografia mostra",
+      "support": "Uma fotografia histórica mostra dois bebedouros de acabamento diferente, separados por placas que indicam a quem se destinam.",
+      "prompt": "Que indício visual sustenta a leitura de segregação?",
+      "method": "Localize o mecanismo que organiza o uso do espaço.",
+      "steps": [
+        "As placas separam os usuários por categoria.",
+        "A diferença entre os aparelhos torna visível a desigualdade desse acesso."
+      ],
+      "answer": "As placas de destinação e a distinção material dos bebedouros.",
+      "board": "Santa Casa",
+      "year": 2022,
+      "number": 30
+    },
+    "arte--do-que-se-ve-ao-que-se-interpreta-2ea8d84cfbd006": {
+      "sourceKey": "prova-unicamp-2020-1a-fase-caderno-q-x--81",
+      "focus": "Escala interna",
+      "support": "Em uma composição, uma figura ocupa grande parte do primeiro plano. Atrás dela, os elementos da paisagem são comparativamente menores.",
+      "prompt": "Que conclusão depende apenas dessas proporções e qual exigiria outra fonte?",
+      "method": "Separe efeito visual e tamanho físico do objeto original.",
+      "steps": [
+        "A figura pode dominar a composição independentemente do tamanho da reprodução.",
+        "Centímetros da tela exigem medida documental."
+      ],
+      "answer": "Pode-se sustentar o destaque da figura. A largura física da obra requer a ficha.",
+      "board": "Unicamp",
+      "year": 2020,
+      "number": 81
+    },
+    "arte--do-que-se-ve-ao-que-se-interpreta-0236beeca33853": {
+      "sourceKey": "unesp-2027-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--39",
+      "focus": "Comparação de capas",
+      "support": "Duas capas para um evento artístico usam o mesmo nome, mas uma concentra a figura em uma massa escura e a outra a desfaz em linhas abertas.",
+      "prompt": "Que aspecto do desenho muda mesmo quando o assunto permanece?",
+      "method": "Compare a distribuição de peso visual sem recorrer à biografia do artista.",
+      "steps": [
+        "A massa escura concentra contraste em uma região.",
+        "As linhas abertas dispersam o olhar e permitem ver o fundo entre os traços."
+      ],
+      "answer": "Muda o modo de organizar figura, fundo e percurso do olhar.",
+      "board": "Unesp",
+      "year": 2027,
+      "number": 39
+    },
+    "arte--do-que-se-ve-ao-que-se-interpreta-ec89b5af410880": {
+      "sourceKey": "prova-santa-casa-2020-2dia-gerais--22",
+      "focus": "Indício arquitetônico",
+      "support": "Uma reprodução didática de um retábulo mostra no interior de uma igreja arcos pontiagudos e nervuras que convergem para pilares. Um recorte mostra um único rosto.",
+      "prompt": "Qual reprodução oferece mais elementos para justificar uma interpretação sobre a arquitetura?",
+      "method": "Verifique que formas essenciais à hipótese permaneceram visíveis.",
+      "steps": [
+        "No recorte do rosto não se veem arcos ou nervuras.",
+        "A vista ampla permite mostrar sua forma e relação com os pilares."
+      ],
+      "answer": "A vista ampla. Ela permite justificar a leitura por elementos arquitetônicos específicos.",
+      "board": "Santa Casa",
+      "year": 2020,
+      "number": 22
+    },
+    "arte--do-que-se-ve-ao-que-se-interpreta-a996fcbde13699": {
+      "sourceKey": "unesp-2026-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--13",
+      "focus": "Limite da intenção",
+      "support": "A pintura mostra uma pessoa sentada de frente para o observador. Um aluno escreve que ela está esperando por alguém que não veio.",
+      "prompt": "Que parte da leitura pode ser defendida diretamente e que parte precisa de outro indício?",
+      "method": "Decomponha a frase em posição observável e narrativa imaginada.",
+      "steps": [
+        "A posição frontal e o corpo sentado podem ser descritos.",
+        "A ausência de uma pessoa esperada é um acontecimento que a postura sozinha não revela."
+      ],
+      "answer": "A postura está documentada na imagem. O motivo da espera é uma hipótese.",
+      "board": "Unesp",
+      "year": 2026,
+      "number": 13
+    },
+    "arte--do-que-se-ve-ao-que-se-interpreta-94ab5fe7c21874": {
+      "sourceKey": "unesp-2019-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--19",
+      "focus": "Reconhecer pela descrição",
+      "support": "Uma ficha de exposição descreve uma figura em primeiro plano com proporções alongadas e formas simplificadas. Duas imagens candidatas mostram figuras humanas.",
+      "prompt": "Por que a presença de uma pessoa não basta para reconhecer a obra?",
+      "method": "Compare sinais que distinguem as candidatas, em vez do assunto que ambas compartilham.",
+      "steps": [
+        "As duas imagens satisfazem o critério “figura humana”.",
+        "É preciso verificar proporções, posição e simplificação que a descrição especifica."
+      ],
+      "answer": "A identificação depende da combinação dos traços formais.",
+      "board": "Unesp",
+      "year": 2019,
+      "number": 19
+    },
+    "arte--do-que-se-ve-ao-que-se-interpreta-a1aa4fe9d9fd79": {
+      "sourceKey": "unifesp-2016-prova-complementar-1-dia-lingua-portuguesa-e-lingua-inglesa-objetiva--17",
+      "focus": "Tempo da cena",
+      "support": "Uma pintura histórica representa um episódio anterior à vida do pintor. Uma aluna afirma que a obra vale como registro ocular do acontecimento só por conter muitos detalhes.",
+      "prompt": "Que informação deve entrar em sua revisão da análise?",
+      "method": "Separe a descrição do que se vê e a condição de testemunha histórica.",
+      "steps": [
+        "Detalhes podem ser construídos numa reconstituição posterior.",
+        "A cronologia impede atribuir automaticamente ao pintor a condição de testemunha."
+      ],
+      "answer": "A data de produção e a data do episódio permitem tratar a cena como representação retrospectiva.",
+      "board": "Unifesp",
+      "year": 2016,
+      "number": 17
+    },
+    "arte--ler-a-ficha-de-uma-obra-beb63dbee38478": {
+      "sourceKey": "prova-fuvest-2027-1a-fase-caderno-v1--57",
+      "focus": "Técnica e suporte",
+      "support": "Uma ficha de pintura traz “óleo sobre tela”. Um aluno escreve que tela é técnica e óleo é tamanho.",
+      "prompt": "Como distribuir as informações nos campos adequados e onde procurar o tamanho?",
+      "method": "Leia os termos na ordem material ou processo, superfície e dimensões.",
+      "steps": [
+        "Óleo designa a técnica de pintura.",
+        "Tela é o suporte, e o tamanho vem em um campo próprio de medidas."
+      ],
+      "answer": "Técnica: pintura a óleo. Suporte: tela. Tamanho: dimensões.",
+      "board": "Fuvest",
+      "year": 2027,
+      "number": 57
+    },
+    "arte--ler-a-ficha-de-uma-obra-5e0ef22061eeb3": {
+      "sourceKey": "unesp-2019-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--19",
+      "focus": "Ano da mostra",
+      "support": "Uma apresentação informa que o MoMA recebeu em 2018 uma exposição dedicada a Tarsila do Amaral. Um cartaz escolar dá 2018 como data de criação de todas as pinturas expostas.",
+      "prompt": "Que dado da ficha seria necessário para corrigir o cartaz?",
+      "method": "Diferencie a história da exposição e a de cada objeto.",
+      "steps": [
+        "2018 situa a mostra nos Estados Unidos.",
+        "Uma retrospectiva pode reunir obras produzidas em datas distintas."
+      ],
+      "answer": "Consulte a data de produção indicada no registro de cada obra.",
+      "board": "Unesp",
+      "year": 2019,
+      "number": 19
+    },
+    "arte--ler-a-ficha-de-uma-obra-90c4be29c50638": {
+      "sourceKey": "unifesp-2016-prova-complementar-1-dia-lingua-portuguesa-e-lingua-inglesa-objetiva--17",
+      "focus": "Cena e produção",
+      "support": "A legenda de Tiradentes esquartejado registra Pedro Américo e o ano de 1893. O episódio histórico representado ocorreu no século anterior.",
+      "prompt": "Qual das duas datas serve para situar o ato de pintar e qual situa o assunto?",
+      "method": "Atribua cada data ao acontecimento que ela documenta.",
+      "steps": [
+        "1893 acompanha a obra e seu autor.",
+        "O episódio retratado possui cronologia própria."
+      ],
+      "answer": "A data da obra é 1893. A data do episódio caracteriza o assunto, não a execução da pintura.",
+      "board": "Unifesp",
+      "year": 2016,
+      "number": 17
+    },
+    "arte--ler-a-ficha-de-uma-obra-8692b2f911f2f4": {
+      "sourceKey": "fuvest-2025-1a-fase-v1-objetiva--1",
+      "focus": "Acervo e autoria",
+      "support": "Uma exposição apresenta um manto de tradição indígena e informa o museu europeu em cujo acervo ele permaneceu. O nome individual de quem o confeccionou não consta da ficha didática.",
+      "prompt": "Que erro haveria em pôr o nome do museu no campo “autor”?",
+      "method": "Distinga a guarda do objeto dos saberes e pessoas envolvidos em sua produção.",
+      "steps": [
+        "O museu responde por uma etapa de custódia.",
+        "A identificação da comunidade e da tradição exige tratamento próprio, sem inventar um nome individual."
+      ],
+      "answer": "Instituição de guarda não identifica a autoria do objeto.",
+      "board": "Fuvest",
+      "year": 2025,
+      "number": 1
+    },
+    "arte--ler-a-ficha-de-uma-obra-0d8c4c0051663f": {
+      "sourceKey": "unesp-2027-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--39",
+      "focus": "Dois impressos, duas funções",
+      "support": "O catálogo e o programa de um evento de 1922 têm capas desenhadas pelo mesmo artista. Um arquivo digital mostra só a ilustração das capas.",
+      "prompt": "Que campo de descrição ajuda a distinguir os documentos mesmo com autoria e ano iguais?",
+      "method": "Identifique o tipo de objeto e o seu uso.",
+      "steps": [
+        "Um programa orienta sobre a sequência de atividades.",
+        "Um catálogo registra ou apresenta obras e participantes."
+      ],
+      "answer": "O campo de tipo ou função documental distingue programa e catálogo.",
+      "board": "Unesp",
+      "year": 2027,
+      "number": 39
+    },
+    "arte--ler-a-ficha-de-uma-obra-9ffcbbc53cf330": {
+      "sourceKey": "prova-santa-casa-2020-2dia-gerais--22",
+      "focus": "Tamanho da reprodução",
+      "support": "A turma projeta uma reprodução de um retábulo com o dobro da largura que ela tinha na apostila. A ficha não traz dimensões do original.",
+      "prompt": "É possível recuperar a largura física do retábulo com essas duas reproduções?",
+      "method": "Distinga duas escalas da cópia das medidas do suporte histórico.",
+      "steps": [
+        "Conhece-se o aumento entre apostila e projeção.",
+        "Falta a razão entre qualquer uma dessas cópias e o objeto."
+      ],
+      "answer": "Não. A largura física exige a medida do original ou uma escala documentada.",
+      "board": "Santa Casa",
+      "year": 2020,
+      "number": 22
+    },
+    "arte--ler-a-ficha-de-uma-obra-7d763895ba0098": {
+      "sourceKey": "prova-unicamp-2020-1a-fase-caderno-q-x--81",
+      "focus": "Número de acervo",
+      "support": "Um catálogo escolar encontra duas pinturas com o mesmo título abreviado, mas referências de acervo e dimensões diferentes.",
+      "prompt": "Qual verificação convém fazer antes de tratá-las como uma única obra?",
+      "method": "Cruze campos que identifiquem cada objeto no catálogo responsável.",
+      "steps": [
+        "O título pode se repetir ou aparecer traduzido.",
+        "Instituição, número local, dimensão e suporte distinguem os registros."
+      ],
+      "answer": "Confronte as fichas completas, começando pela instituição e pelo número de acervo de cada exemplar.",
+      "board": "Unicamp",
+      "year": 2020,
+      "number": 81
+    },
+    "arte--ler-a-ficha-de-uma-obra-9acfa0160822a5": {
+      "sourceKey": "prova-unicamp-2024-2a-fase-2o-dia-humanas-e-artes--9",
+      "focus": "Perspectiva de quem descreve",
+      "support": "A etiqueta antiga de um manto lista material e local de guarda. O depoimento de uma liderança o relaciona à continuidade dos ancestrais.",
+      "prompt": "Como citar as duas fontes sem confundir suas contribuições?",
+      "method": "Nomeie o que cada fonte documenta e quem apresenta cada interpretação.",
+      "steps": [
+        "A etiqueta registra dados materiais e institucionais.",
+        "O depoimento traz a relação cultural atribuída ao objeto pela comunidade."
+      ],
+      "answer": "Apresente a informação de guarda como documental e atribua explicitamente a leitura de ancestralidade à liderança.",
+      "board": "Unicamp",
+      "year": 2024,
+      "number": 9
+    },
+    "arte--ler-a-ficha-de-uma-obra-d261d0e4700570": {
+      "sourceKey": "unesp-2019-1-fase-vestibular-regular-conhecimentos-gerais-objetiva--20",
+      "focus": "Influência e autoria",
+      "support": "Uma apresentação curatorial relaciona os planos construídos numa pintura de Tarsila a procedimentos de uma vanguarda europeia. A legenda escolar troca a autoria por “artista europeu desconhecido”.",
+      "prompt": "Qual confusão entre os campos do catálogo produziu esse erro?",
+      "method": "Procure a diferença entre autoria atribuída ao objeto e relação crítica proposta pela curadoria.",
+      "steps": [
+        "A identificação de Tarsila trata da artista.",
+        "Aproximar uma forma de outra tradição é interpretação sobre influência."
+      ],
+      "answer": "Mantenha Tarsila na autoria e atribua a comparação estilística ao texto curatorial.",
+      "board": "Unesp",
+      "year": 2019,
+      "number": 20
+    },
+    "arte--ler-a-ficha-de-uma-obra-f77e917bb26bd5": {
+      "sourceKey": "unesp-2018-1-fase-meio-de-ano-conhecimentos-gerais-objetiva--58",
+      "focus": "Circulação e recepção",
+      "support": "Uma exposição provocou debate público. A turma tem uma foto de uma obra, uma nota dos organizadores e um registro de onde e quando a mostra esteve aberta.",
+      "prompt": "Que registros convém usar para estudar circulação e recepção?",
+      "method": "Associe cada pergunta ao documento que poderia respondê-la.",
+      "steps": [
+        "O registro com locais e datas situa a circulação.",
+        "A nota pode documentar a posição dos organizadores diante do debate, e sua autoria deve ser indicada."
+      ],
+      "answer": "Use a cronologia para o percurso e a nota atribuída aos organizadores como uma das fontes sobre a recepção.",
+      "board": "Unesp",
+      "year": 2018,
+      "number": 58
+    }
+  },
+  "lessons": {
+    "arte--linha-forma-e-contraste-numa-imagem": [
+      "arte-5e7ba3f596792e8e",
+      "arte-dc0ee0720f151263",
+      "arte-9aa7f41b87205ee9",
+      "arte-fd7adc03340ab525",
+      "arte-0ac821496f09fdaf",
+      "arte-538177471f8f24d5",
+      "arte-2c8448ef05077c88",
+      "arte-5e2aac5d2e215436",
+      "arte-50d9ca8aba60a2b5",
+      "arte-0f47314fa5feb360"
+    ],
+    "arte--do-que-se-ve-ao-que-se-interpreta": [
+      "arte--do-que-se-ve-ao-que-se-interpreta-d18de2e020c34b",
+      "arte--do-que-se-ve-ao-que-se-interpreta-b9da52cffc4eb3",
+      "arte--do-que-se-ve-ao-que-se-interpreta-7e472b7bec726b",
+      "arte--do-que-se-ve-ao-que-se-interpreta-3a96232db58202",
+      "arte--do-que-se-ve-ao-que-se-interpreta-2ea8d84cfbd006",
+      "arte--do-que-se-ve-ao-que-se-interpreta-0236beeca33853",
+      "arte--do-que-se-ve-ao-que-se-interpreta-ec89b5af410880",
+      "arte--do-que-se-ve-ao-que-se-interpreta-a996fcbde13699",
+      "arte--do-que-se-ve-ao-que-se-interpreta-94ab5fe7c21874",
+      "arte--do-que-se-ve-ao-que-se-interpreta-a1aa4fe9d9fd79"
+    ],
+    "arte--o-cotidiano-na-pintura-realista-de-gustave-courbet": [
+      "arte-59933a9c68310485",
+      "arte-4f8314bda53e618d",
+      "arte-94e8624e24dbd821",
+      "arte-909507826e681582",
+      "arte-cefac8a110768ed1",
+      "arte-127730171c21d26b",
+      "arte-97d4f770c77201ec",
+      "arte-2b1034c8a767253f",
+      "arte-90e12987a8d30763",
+      "arte-8339ee70992edeca"
+    ],
+    "arte--a-forma-que-aparece-entre-os-objetos": [
+      "arte-5e7ba3f596792e8e",
+      "arte-dc0ee0720f151263",
+      "arte-9aa7f41b87205ee9",
+      "arte-fd7adc03340ab525",
+      "arte-0ac821496f09fdaf",
+      "arte-538177471f8f24d5",
+      "arte-2c8448ef05077c88",
+      "arte-5e2aac5d2e215436",
+      "arte-50d9ca8aba60a2b5",
+      "arte-0f47314fa5feb360"
+    ],
+    "arte--como-sugerir-profundidade-numa-superficie-plana": [
+      "arte-4bfbb782e1e9a50d",
+      "arte-17422d1ab49b89c3",
+      "arte-f2bff8cc9f2e9cc4",
+      "arte-84ca7d0818cfc2ed",
+      "arte-3dc3fa3d51736a05",
+      "arte-c95316dbb0d4ffa2",
+      "arte-e9b1c5f90c1eb8f3",
+      "arte-62ea0522d19010e0",
+      "arte-bf2e9ed83c8f94f0",
+      "arte-be17e91bf98be14a"
+    ],
+    "arte--a-imagem-que-a-matriz-imprime-ao-contrario": [
+      "arte-36452e736d73d86d",
+      "arte-7b3bb9dcbccf8361",
+      "arte-d2c47a81d52ddc85",
+      "arte-05b19e57b24bfa04",
+      "arte-f465c87516a08341",
+      "arte-67e68c713d2b43f5",
+      "arte-07e94369c16489f0",
+      "arte-7ba8c50a78796a08",
+      "arte-81646a8ee041e9f3",
+      "arte-2ca998562ba19364"
+    ],
+    "sub--arte--figura-e-fundo-podem-disputar-o-olhar": [
+      "arte-5e7ba3f596792e8e",
+      "arte-dc0ee0720f151263",
+      "arte-9aa7f41b87205ee9",
+      "arte-fd7adc03340ab525",
+      "arte-0ac821496f09fdaf",
+      "arte-538177471f8f24d5",
+      "arte-2c8448ef05077c88",
+      "arte-5e2aac5d2e215436",
+      "arte-50d9ca8aba60a2b5",
+      "arte-0f47314fa5feb360"
+    ],
+    "ampliacao--reconstruir-volumes-a-partir-de-vistas": [
+      "arte-4bfbb782e1e9a50d",
+      "arte-17422d1ab49b89c3",
+      "arte-f2bff8cc9f2e9cc4",
+      "arte-84ca7d0818cfc2ed",
+      "arte-3dc3fa3d51736a05",
+      "arte-c95316dbb0d4ffa2",
+      "arte-e9b1c5f90c1eb8f3",
+      "arte-62ea0522d19010e0",
+      "arte-bf2e9ed83c8f94f0",
+      "arte-be17e91bf98be14a"
+    ],
+    "ampliacao--gravura-registro-cor": [
+      "arte-36452e736d73d86d",
+      "arte-7b3bb9dcbccf8361",
+      "arte-d2c47a81d52ddc85",
+      "arte-05b19e57b24bfa04",
+      "arte-f465c87516a08341",
+      "arte-67e68c713d2b43f5",
+      "arte-07e94369c16489f0",
+      "arte-7ba8c50a78796a08",
+      "arte-81646a8ee041e9f3",
+      "arte-2ca998562ba19364"
+    ],
+    "unidade--arte--leitura-de-imagens": [
+      "arte-5e7ba3f596792e8e",
+      "arte-dc0ee0720f151263",
+      "arte-09934539f89398a8",
+      "arte-59933a9c68310485",
+      "arte-4f8314bda53e618d",
+      "arte-4bfbb782e1e9a50d",
+      "arte-17422d1ab49b89c3",
+      "arte-36452e736d73d86d",
+      "arte-7b3bb9dcbccf8361",
+      "arte-9aa7f41b87205ee9"
+    ],
+    "arte--pulso-ritmo-e-pausa-como-acompanhar-uma-musica": [
+      "arte-4a06aa0299972dd6",
+      "arte-74a31a02241d44a3",
+      "arte-c4581fe803160d70",
+      "arte-79493bc5a1de3052",
+      "arte-282748c10b9b0c8b",
+      "arte-510fba0c3bca0a0a",
+      "arte-4d0958aeea2f046a",
+      "arte-1458f9d13fd7784b",
+      "arte-641665d200aca26b",
+      "arte-6d4bba7de45eba3c"
+    ],
+    "arte--ouvir-altura-intensidade-duracao-e-timbre": [
+      "arte-4a06aa0299972dd6",
+      "arte-0f7d6cc308ca5a42",
+      "arte-282748c10b9b0c8b",
+      "arte-8dbec3cb547ee0f6",
+      "arte-641665d200aca26b",
+      "arte-4ca5acc0659dbfc6",
+      "arte-ef8dc69540f5031e",
+      "arte-29bacfe2709ef3b1",
+      "arte-4b3e7f0300c085c7",
+      "arte-8d984527f67be1d4"
+    ],
+    "arte--um-padrao-que-continua-sob-outra-melodia": [
+      "arte-4a06aa0299972dd6",
+      "arte-74a31a02241d44a3",
+      "arte-0f7d6cc308ca5a42",
+      "arte-282748c10b9b0c8b",
+      "arte-510fba0c3bca0a0a",
+      "arte-8dbec3cb547ee0f6",
+      "arte-641665d200aca26b",
+      "arte-6d4bba7de45eba3c",
+      "arte-4ca5acc0659dbfc6",
+      "arte-ef8dc69540f5031e"
+    ],
+    "arte--o-movimento-da-danca-tem-direcao-e-qualidade": [
+      "arte-c4581fe803160d70",
+      "arte-79493bc5a1de3052",
+      "arte-4d0958aeea2f046a",
+      "arte-1458f9d13fd7784b",
+      "arte-067263c39b11021d",
+      "arte-ca088396fef70409",
+      "arte-7e4d4cb26efa8885",
+      "arte-47f37e515d43c295",
+      "arte-7b0767552dbcb73f",
+      "arte-45f9640307cf549b"
+    ],
+    "sub--arte--quando-musica-e-movimento-entram-em-defasagem": [
+      "arte-4a06aa0299972dd6",
+      "arte-74a31a02241d44a3",
+      "arte-c4581fe803160d70",
+      "arte-79493bc5a1de3052",
+      "arte-282748c10b9b0c8b",
+      "arte-510fba0c3bca0a0a",
+      "arte-4d0958aeea2f046a",
+      "arte-1458f9d13fd7784b",
+      "arte-641665d200aca26b",
+      "arte-6d4bba7de45eba3c"
+    ],
+    "unidade--arte--som-e-corpo": [
+      "arte-4a06aa0299972dd6",
+      "arte-74a31a02241d44a3",
+      "arte-c4581fe803160d70",
+      "arte-79493bc5a1de3052",
+      "arte-0f7d6cc308ca5a42",
+      "arte-282748c10b9b0c8b",
+      "arte-510fba0c3bca0a0a",
+      "arte-4d0958aeea2f046a",
+      "arte-1458f9d13fd7784b",
+      "arte-8dbec3cb547ee0f6"
+    ],
+    "arte--onde-comeca-e-termina-um-plano-de-cinema": [
+      "arte-1a83ac901d9efc61",
+      "arte-c37de1d0cf5f7fcc",
+      "arte-49e1adaf2373a735",
+      "arte-0bd47328a71411ec",
+      "arte-29a23abda97ecd90",
+      "arte-2ff4a5fa2379f837",
+      "arte-7b330e126ffc29ec",
+      "arte-0526a153185290f4",
+      "arte-042c4239a738c03a",
+      "arte-50f9a05b8de73afa"
+    ],
+    "arte--a-ordem-dos-planos-produz-um-argumento": [
+      "arte-1a83ac901d9efc61",
+      "arte-c37de1d0cf5f7fcc",
+      "arte-0bd47328a71411ec",
+      "arte-29a23abda97ecd90",
+      "arte-7b330e126ffc29ec",
+      "arte-0526a153185290f4",
+      "arte-50f9a05b8de73afa",
+      "arte-71cf1d7cf100cfe8",
+      "arte-6bfa5f2aa51335ec",
+      "arte-aab93ac8fd16c33e"
+    ],
+    "arte--um-som-pode-vir-de-fora-do-quadro-e-de-dentro-da-historia": [
+      "arte-1a83ac901d9efc61",
+      "arte-c37de1d0cf5f7fcc",
+      "arte-49e1adaf2373a735",
+      "arte-0bd47328a71411ec",
+      "arte-29a23abda97ecd90",
+      "arte-2ff4a5fa2379f837",
+      "arte-7b330e126ffc29ec",
+      "arte-0526a153185290f4",
+      "arte-042c4239a738c03a",
+      "arte-50f9a05b8de73afa"
+    ],
+    "sub--arte--o-som-que-comeca-antes-da-imagem": [
+      "arte-1a83ac901d9efc61",
+      "arte-c37de1d0cf5f7fcc",
+      "arte-49e1adaf2373a735",
+      "arte-0bd47328a71411ec",
+      "arte-29a23abda97ecd90",
+      "arte-2ff4a5fa2379f837",
+      "arte-7b330e126ffc29ec",
+      "arte-0526a153185290f4",
+      "arte-042c4239a738c03a",
+      "arte-50f9a05b8de73afa"
+    ],
+    "ampliacao--montagem-ponto-escuta": [
+      "arte-1a83ac901d9efc61",
+      "arte-c37de1d0cf5f7fcc",
+      "arte-49e1adaf2373a735",
+      "arte-0bd47328a71411ec",
+      "arte-29a23abda97ecd90",
+      "arte-2ff4a5fa2379f837",
+      "arte-7b330e126ffc29ec",
+      "arte-0526a153185290f4",
+      "arte-042c4239a738c03a",
+      "arte-50f9a05b8de73afa"
+    ],
+    "unidade--arte--imagem-e-montagem": [
+      "arte-1a83ac901d9efc61",
+      "arte-c37de1d0cf5f7fcc",
+      "arte-49e1adaf2373a735",
+      "arte-0bd47328a71411ec",
+      "arte-29a23abda97ecd90",
+      "arte-2ff4a5fa2379f837",
+      "arte-7b330e126ffc29ec",
+      "arte-0526a153185290f4",
+      "arte-042c4239a738c03a",
+      "arte-50f9a05b8de73afa"
+    ],
+    "arte--o-que-se-preserva-em-um-patrimonio-imaterial": [
+      "arte-12a1aa6c6ae4ab87",
+      "arte-10d953ef03c96301",
+      "arte-7d4cad86963cd7b2",
+      "arte-5e8cba75c6ab0164",
+      "arte-d9a071eb299df781",
+      "arte-09efb3bc18cb8402",
+      "arte-5e98fdf4256686b8",
+      "arte-7b91f95c2e004e3c",
+      "arte-bfd72c253186ab65",
+      "arte-59a9ebff8e99fe13"
+    ],
+    "arte--o-publico-pode-completar-a-experiencia-de-uma-obra": [
+      "arte-7d4cad86963cd7b2",
+      "arte-6a73e0be988f4076",
+      "arte-0bdae7b218f322fd",
+      "arte-09efb3bc18cb8402",
+      "arte-5038784cebcd27f9",
+      "arte-a82b805af7c004ae",
+      "arte-bfd72c253186ab65",
+      "arte-849294840deb4fe9",
+      "arte-629d9a0bc1b385c7",
+      "arte-115b347124939dd5"
+    ],
+    "sub--arte--documentar-uma-pratica-sem-congela-la": [
+      "arte-12a1aa6c6ae4ab87",
+      "arte-10d953ef03c96301",
+      "arte-7d4cad86963cd7b2",
+      "arte-5e8cba75c6ab0164",
+      "arte-d9a071eb299df781",
+      "arte-09efb3bc18cb8402",
+      "arte-5e98fdf4256686b8",
+      "arte-7b91f95c2e004e3c",
+      "arte-bfd72c253186ab65",
+      "arte-59a9ebff8e99fe13"
+    ],
+    "ampliacao--brecht-estranhamento-e-espectador": [
+      "arte-0bdae7b218f322fd",
+      "arte-7b974a6e589eabc5",
+      "arte-a82b805af7c004ae",
+      "arte-b97f915262474d82",
+      "arte-629d9a0bc1b385c7",
+      "arte-c2c56fed7002075d",
+      "arte-9b00320b80941497",
+      "arte-8fb7a76c70241111",
+      "arte-ea903f55ea815f20",
+      "arte-ed24770d24443bb2"
+    ],
+    "unidade--arte--arte-memoria-e-participacao": [
+      "arte-12a1aa6c6ae4ab87",
+      "arte-10d953ef03c96301",
+      "arte-6a73e0be988f4076",
+      "arte-0bdae7b218f322fd",
+      "arte-7b974a6e589eabc5",
+      "arte-7d4cad86963cd7b2",
+      "arte-5e8cba75c6ab0164",
+      "arte-d9a071eb299df781",
+      "arte-5038784cebcd27f9",
+      "arte-a82b805af7c004ae"
+    ],
+    "ampliacao--arte-graduacao-iconografia-atributos": [
+      "arte-09934539f89398a8",
+      "arte-59933a9c68310485",
+      "arte-2c5f1e11e9823edb",
+      "arte-94e8624e24dbd821",
+      "arte-bb956c1f606b1e1b",
+      "arte-cefac8a110768ed1",
+      "arte-df70fc0498e04665",
+      "arte-97d4f770c77201ec",
+      "arte-45f688ca79a7ed3f",
+      "arte-90e12987a8d30763"
+    ],
+    "ampliacao--arte-graduacao-imagem-tecnica-pintura": [
+      "arte-418474abd0ebc26e",
+      "arte-7ed6f32c37d73334",
+      "arte-0c57052158d04544",
+      "arte-be7b20461bc11651",
+      "arte-a943513e1354693d",
+      "arte-d32a4a21d9202970",
+      "arte-41745bbb81d78f1c",
+      "arte-25d02b26b6173393",
+      "arte-a55a6d6b7eb54330",
+      "arte-1e6dfc749915fbc0"
+    ],
+    "arte--ler-a-ficha-de-uma-obra": [
+      "arte--ler-a-ficha-de-uma-obra-beb63dbee38478",
+      "arte--ler-a-ficha-de-uma-obra-5e0ef22061eeb3",
+      "arte--ler-a-ficha-de-uma-obra-90c4be29c50638",
+      "arte--ler-a-ficha-de-uma-obra-8692b2f911f2f4",
+      "arte--ler-a-ficha-de-uma-obra-0d8c4c0051663f",
+      "arte--ler-a-ficha-de-uma-obra-9ffcbbc53cf330",
+      "arte--ler-a-ficha-de-uma-obra-7d763895ba0098",
+      "arte--ler-a-ficha-de-uma-obra-9acfa0160822a5",
+      "arte--ler-a-ficha-de-uma-obra-d261d0e4700570",
+      "arte--ler-a-ficha-de-uma-obra-f77e917bb26bd5"
+    ]
+  }
+}

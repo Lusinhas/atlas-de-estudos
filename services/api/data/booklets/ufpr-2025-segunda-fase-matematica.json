@@ -1,0 +1,745 @@
+{
+  "exam": {
+    "sourceKey": "ufpr-2025-segunda-fase-matematica",
+    "institutionSlug": "ufpr",
+    "year": 2025,
+    "phase": "2ª fase",
+    "booklet": "Matemática",
+    "kind": "vestibular",
+    "title": "UFPR · 2025 · 2ª fase · Matemática",
+    "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/2fase/012-Matematica.pdf",
+    "answerUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/criterios/2fase/matematica.pdf",
+    "questionCount": 7,
+    "metadata": {
+      "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/2fase/provas_2fase.html",
+      "scope": "Prova específica completa",
+      "wording": "Enunciados em redação do Atlas; dados e subitens do original.",
+      "totalOriginal": 7
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "ufpr-2025-segunda-fase-matematica--1",
+      "examSourceKey": "ufpr-2025-segunda-fase-matematica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere \\(f(x)=(1-m)x^2+(2m-1)x+1\\), com \\(m\\ne1\\)."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Qual é o menor inteiro \\(m\\) para o qual a parábola tem máximo?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Quais valores reais de \\(m\\) produzem uma raiz dupla?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Parâmetro de uma parábola Considere \\(f(x)=(1-m)x^2+(2m-1)x+1\\), com \\(m\\ne1\\). Qual é o menor inteiro \\(m\\) para o qual a parábola tem máximo? Quais valores reais de \\(m\\) produzem uma raiz dupla?",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/2fase/012-Matematica.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 1,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/2fase/provas_2fase.html",
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/criterios/2fase/matematica.pdf",
+        "wording": "Redação própria, mantendo os dados e subitens.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Parâmetro de uma parábola",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O máximo exige concavidade para baixo: \\(1-m<0\\). O primeiro inteiro maior que 1 é 2."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Iguale o discriminante a zero: \\((2m-1)^2-4(1-m)=4m^2-3=0\\). Ambos os valores obtidos respeitam \\(m\\ne1\\)."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "NC/UFPR · Critérios de avaliação",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/criterios/2fase/matematica.pdf",
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2025-segunda-fase-matematica--2",
+      "examSourceKey": "ufpr-2025-segunda-fase-matematica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma progressão aritmética tem nove termos e \\(a_3+a_6+a_9=18\\)."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Encontre o sexto termo."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se a progressão começa em 2, qual é sua razão?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Três termos igualmente espaçados Uma progressão aritmética tem nove termos e \\(a_3+a_6+a_9=18\\). Encontre o sexto termo. Se a progressão começa em 2, qual é sua razão?",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/2fase/012-Matematica.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 2,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/2fase/provas_2fase.html",
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/criterios/2fase/matematica.pdf",
+        "wording": "Redação própria, mantendo os dados e subitens.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Três termos igualmente espaçados",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Os termos de índices 3 e 9 estão à mesma distância do sexto. Portanto, \\(a_3+a_9=2a_6\\) e \\(3a_6=18\\)."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Do primeiro termo ao sexto há cinco acréscimos de \\(r\\). Logo \\(2+5r=6\\) e \\(r=4/5\\)."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "NC/UFPR · Critérios de avaliação",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/criterios/2fase/matematica.pdf",
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2025-segunda-fase-matematica--3",
+      "examSourceKey": "ufpr-2025-segunda-fase-matematica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No triângulo \\(ABC\\), retângulo em \\(C\\), tome \\(D\\) em \\(AC\\), \\(F\\) em \\(BC\\) e \\(E\\) em \\(AB\\) de modo que \\(CDEF\\) seja um retângulo. Os segmentos \\(AD\\) e \\(BF\\) medem 4 e 3 cm, respectivamente."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule a área de \\(CDEF\\)."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se a área de \\(ADE\\) vale o dobro da de \\(EFB\\), calcule a tangente do ângulo em \\(A\\)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Retângulo inscrito em triângulo No triângulo \\(ABC\\), retângulo em \\(C\\), tome \\(D\\) em \\(AC\\), \\(F\\) em \\(BC\\) e \\(E\\) em \\(AB\\) de modo que \\(CDEF\\) seja um retângulo. Os segmentos \\(AD\\) e \\(BF\\) medem 4 e 3 cm, respectivamente. Calcule a área de \\(CDEF\\). Se a área de \\(ADE\\) vale o dobro da de \\(EFB\\), calcule a tangente do ângulo em \\(A\\).",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/2fase/012-Matematica.pdf",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 3,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/2fase/provas_2fase.html",
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/criterios/2fase/matematica.pdf",
+        "wording": "Redação própria, mantendo os dados e subitens.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Retângulo inscrito em triângulo",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Escreva \\(DE=u\\) e \\(EF=v\\). A inclinação da hipotenusa é a mesma nos dois triângulos pequenos: \\(u/4=3/v\\). Portanto \\(uv=12\\) cm²."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "As áreas são \\(4u/2\\) e \\(3v/2\\). A relação entre elas dá \\(u=3v/2\\), de onde \\(v=2\\sqrt2\\) e \\(u=3\\sqrt2\\). A tangente é \\(u/4\\)."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "NC/UFPR · Critérios de avaliação",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/criterios/2fase/matematica.pdf",
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2025-segunda-fase-matematica--4",
+      "examSourceKey": "ufpr-2025-segunda-fase-matematica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "As idades de três pessoas satisfazem \\(A=C+2\\) e \\(B=C-4\\)."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Qual é a diferença entre as idades de A e B?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se \\(A+B=58\\), determine a idade de C."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Idades e equações As idades de três pessoas satisfazem \\(A=C+2\\) e \\(B=C-4\\). Qual é a diferença entre as idades de A e B? Se \\(A+B=58\\), determine a idade de C.",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/2fase/012-Matematica.pdf",
+      "page": 6,
+      "metadata": {
+        "originalNumber": 4,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/2fase/provas_2fase.html",
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/criterios/2fase/matematica.pdf",
+        "wording": "Redação própria, mantendo os dados e subitens.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Idades e equações",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Subtraia as duas expressões: \\((C+2)-(C-4)=6\\)."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A soma dá \\(2C-2=58\\). Assim, \\(C=30\\)."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "NC/UFPR · Critérios de avaliação",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/criterios/2fase/matematica.pdf",
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2025-segunda-fase-matematica--5",
+      "examSourceKey": "ufpr-2025-segunda-fase-matematica",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma pirâmide reta, de base quadrada, tem volume \\(100\\sqrt2\\) cm³. Calcule o lado da base em cada caso."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A altura é \\(3\\sqrt2\\) cm."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "As faces laterais são triângulos equiláteros."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Lado da base de uma pirâmide Uma pirâmide reta, de base quadrada, tem volume \\(100\\sqrt2\\) cm³. Calcule o lado da base em cada caso. A altura é \\(3\\sqrt2\\) cm. As faces laterais são triângulos equiláteros.",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/2fase/012-Matematica.pdf",
+      "page": 7,
+      "metadata": {
+        "originalNumber": 5,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/2fase/provas_2fase.html",
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/criterios/2fase/matematica.pdf",
+        "wording": "Redação própria, mantendo os dados e subitens.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Lado da base de uma pirâmide",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Com lado \\(s\\) e altura \\(h\\), vale \\(V=s^2h/3\\). Substituindo \\(h=3\\sqrt2\\), obtemos \\(s^2=100\\)."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A aresta lateral mede \\(s\\). O centro do quadrado dista \\(s/\\sqrt2\\) de um vértice. Pitágoras dá \\(h=s/\\sqrt2\\) e o volume dá \\(s^3=600\\)."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "NC/UFPR · Critérios de avaliação",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/criterios/2fase/matematica.pdf",
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2025-segunda-fase-matematica--6",
+      "examSourceKey": "ufpr-2025-segunda-fase-matematica",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Duas retas perpendiculares se encontram em \\(P\\), de abscissa 2. A reta crescente \\(r\\) corta o eixo vertical em \\(R\\) e a decrescente em \\(Q\\), acima de \\(R\\). O triângulo \\(PQR\\) tem área de 5 cm², com os eixos graduados em centímetros."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Quanto mede \\(QR\\)?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se a inclinação de \\(r\\) excede 45°, determine seu coeficiente angular."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Retas perpendiculares e área Duas retas perpendiculares se encontram em \\(P\\), de abscissa 2. A reta crescente \\(r\\) corta o eixo vertical em \\(R\\) e a decrescente em \\(Q\\), acima de \\(R\\). O triângulo \\(PQR\\) tem área de 5 cm², com os eixos graduados em centímetros. Quanto mede \\(QR\\)? Se a inclinação de \\(r\\) excede 45°, determine seu coeficiente angular.",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/2fase/012-Matematica.pdf",
+      "page": 8,
+      "metadata": {
+        "originalNumber": 6,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/2fase/provas_2fase.html",
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/criterios/2fase/matematica.pdf",
+        "wording": "Redação própria, mantendo os dados e subitens.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Retas perpendiculares e área",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A distância de \\(P\\) ao eixo vertical é 2. Tomando \\(QR\\) como base, a área é \\(QR\\cdot2/2=5\\)."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Os coeficientes angulares são \\(m\\) e \\(-1/m\\). Em duas unidades horizontais as variações verticais, em módulo, somam \\(2m+2/m=5\\). As raízes são \\(2\\) e \\(1/2\\); a condição \\(m>1\\) seleciona 2."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "NC/UFPR · Critérios de avaliação",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/criterios/2fase/matematica.pdf",
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ufpr-2025-segunda-fase-matematica--7",
+      "examSourceKey": "ufpr-2025-segunda-fase-matematica",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Seis restaurantes serão visitados uma vez cada, em ordem aleatória. Três servem comida japonesa; os demais servem comida mexicana."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Qual é a probabilidade de começar por comida japonesa?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Qual é a probabilidade de começar por comida japonesa e depois escolher comida mexicana?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Probabilidade sem reposição Seis restaurantes serão visitados uma vez cada, em ordem aleatória. Três servem comida japonesa; os demais servem comida mexicana. Qual é a probabilidade de começar por comida japonesa? Qual é a probabilidade de começar por comida japonesa e depois escolher comida mexicana?",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/2fase/012-Matematica.pdf",
+      "page": 9,
+      "metadata": {
+        "originalNumber": 7,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/2fase/provas_2fase.html",
+        "answerUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/criterios/2fase/matematica.pdf",
+        "wording": "Redação própria, mantendo os dados e subitens.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Probabilidade sem reposição",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Três das seis possibilidades iniciais servem comida japonesa."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Depois de uma escolha japonesa sobram cinco opções, três delas mexicanas. Multiplique \\(3/6\\) por \\(3/5\\)."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "NC/UFPR · Critérios de avaliação",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/criterios/2fase/matematica.pdf",
+        "sourcePage": null
+      }
+    }
+  ]
+}

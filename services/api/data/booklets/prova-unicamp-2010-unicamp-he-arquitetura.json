@@ -1,0 +1,166 @@
+{
+  "exam": {
+    "sourceKey": "prova-unicamp-2010-unicamp-he-arquitetura",
+    "institutionSlug": "unicamp",
+    "year": 2010,
+    "phase": "Habilidades específicas",
+    "booklet": "Arquitetura",
+    "kind": "vestibular",
+    "title": "Unicamp · 2010 · Habilidades específicas · Arquitetura",
+    "sourceUrl": "https://www.comvest.unicamp.br/vest2010/F2/provas/aptidao/arquitetura2010.pdf",
+    "answerUrl": null,
+    "questionCount": 2,
+    "metadata": {
+      "group": "cadernos",
+      "bookId": "2010-unicamp-he-arquitetura",
+      "label": "Habilidades específicas · Arquitetura",
+      "aliases": [],
+      "wholeOnly": false,
+      "officialArchive": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2010/provas-e-habilidades-especificas-2011/",
+      "pageCount": 3,
+      "totalOriginal": 2,
+      "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2010/",
+      "coverage": "Todas as propostas do caderno oficial, com indicação da etapa original.",
+      "wording": "Comandos em redação do Atlas e encaminhamentos práticos autorais."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "prova-unicamp-2010-unicamp-he-arquitetura--1",
+      "examSourceKey": "prova-unicamp-2010-unicamp-he-arquitetura",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Represente um Volkswagen Fusca de memória, a mão livre e a grafite. Use variações de tom para mostrar os volumes, a iluminação e as superfícies."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Desenhar um Fusca de memória Represente um Volkswagen Fusca de memória, a mão livre e a grafite. Use variações de tom para mostrar os volumes, a iluminação e as superfícies.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/vest2010/F2/provas/aptidao/arquitetura2010.pdf",
+      "page": 1,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2010/",
+        "originalLabel": "1",
+        "answerProvenance": "Uma realização possível, elaborada pelo Atlas para esta tarefa aberta.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Desenhar um Fusca de memória",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Parto de uma vista de três quartos. Marco duas elipses para as rodas do lado visível e desenho a linha do chão antes da carroceria. A roda mais distante fica menor; a curva contínua do teto e os para-lamas salientes tornam o modelo reconhecível."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Escolho luz no alto à esquerda. Deixo uma faixa do papel aparente no teto e escureço aos poucos a lateral oposta e o espaço sob os para-lamas. Aproximo os traços para sugerir a borracha fosca dos pneus; deixo transições mais contínuas na lataria. A sombra projetada no chão ancora as rodas."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2010-unicamp-he-arquitetura--2",
+      "examSourceKey": "prova-unicamp-2010-unicamp-he-arquitetura",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Use o Monumento à Terceira Internacional, de Vladimir Tatlin, como ponto de partida para uma colagem plana que relacione movimento, construção e uso. O croqui de referência está na página 3 da prova."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Trabalhe exclusivamente com os papéis preto, vermelho, prateado e de jornal fornecidos. Construa a imagem por recorte e colagem, sem marcas de desenho ou peças em relevo."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Traduzir a torre de Tatlin em colagem Use o Monumento à Terceira Internacional, de Vladimir Tatlin, como ponto de partida para uma colagem plana que relacione movimento, construção e uso. O croqui de referência está na página 3 da prova. Trabalhe exclusivamente com os papéis preto, vermelho, prateado e de jornal fornecidos. Construa a imagem por recorte e colagem, sem marcas de desenho ou peças em relevo.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/vest2010/F2/provas/aptidao/arquitetura2010.pdf",
+      "page": 2,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2010/",
+        "originalLabel": "2",
+        "answerProvenance": "Uma realização possível, elaborada pelo Atlas para esta tarefa aberta.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Traduzir a torre de Tatlin em colagem",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Recortaria no preto uma diagonal que sobe da esquerda para a direita. Dentro dela, três formas em escalas decrescentes distinguiriam a base, o volume intermediário e o topo. Interromper a diagonal em pontos diferentes de cada forma faria o olho contorná-las como se mudassem de posição."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Usaria uma área compacta de vermelho na base e tiras de jornal progressivamente mais estreitas junto ao topo, onde o projeto de Tatlin previa difusão de informação. Pequenos recortes prateados dariam continuidade ao giro entre esses planos. Testaria a leitura das silhuetas antes de colar todas as peças rente à folha."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

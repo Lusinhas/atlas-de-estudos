@@ -1,0 +1,24 @@
+{
+  "name": "@atlas/core",
+  "private": true,
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": "./src/index.ts",
+    "./citations": "./src/content/citations/index.ts",
+    "./lessons": "./src/lessons/index.ts",
+    "./markup": "./src/content/markup/index.ts",
+    "./notation": "./src/content/notation/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "bun test ./tests"
+  },
+  "dependencies": {
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "typescript": "7.0.2",
+    "@types/bun": "1.4.5"
+  }
+}

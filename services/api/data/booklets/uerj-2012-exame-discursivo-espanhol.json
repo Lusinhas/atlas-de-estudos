@@ -1,0 +1,847 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2012-exame-discursivo-espanhol",
+    "institutionSlug": "uerj",
+    "year": 2012,
+    "phase": "2ª fase",
+    "booklet": "Espanhol",
+    "title": "UERJ 2012 · Exame Discursivo · Espanhol",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Espanhol.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "questionCount": 10,
+      "originalQuestionCount": 10,
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+      "coverage": "Questões 01–10 da prova específica de Espanhol (integral).",
+      "sectionPages": [3, 9],
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2012-discursivo-espanhol-01",
+      "examSourceKey": "uerj-2012-exame-discursivo-espanhol",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Cite duas hipóteses de extinção sem intervenção humana e uma dependente de ação humana mencionadas no primeiro parágrafo."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto de divulgação sobre hipóteses para o futuro da humanidade, Neoteo. Caderno oficial, página 3.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 1 e trechos destacados, página 4.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf#page=4",
+          "page": 4
+        }
+      ],
+      "searchText": "Hipóteses para o futuro Cite duas hipóteses de extinção sem intervenção humana e uma dependente de ação humana mencionadas no primeiro parágrafo.",
+      "answer": "Impacto de um asteroide e ataque extraterrestre aparecem no primeiro grupo. No segundo, a humanidade provocaria a própria destruição ou tornaria a Terra inabitável.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 4,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Hipóteses para o futuro",
+        "originalNumber": 1,
+        "edition": 2012,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [3],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Hipóteses para o futuro",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Classifique as possibilidades pela origem que o texto atribui ao acontecimento, não pela probabilidade científica de cada cenário."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2012-discursivo-espanhol-02",
+      "examSourceKey": "uerj-2012-exame-discursivo-espanhol",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Por que o autor menciona cientistas e quem são eles?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto de divulgação sobre hipóteses para o futuro da humanidade, Neoteo. Caderno oficial, página 3.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 2 e trechos destacados, página 4.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf#page=4",
+          "page": 4
+        }
+      ],
+      "searchText": "O apoio de especialistas Por que o autor menciona cientistas e quem são eles?",
+      "answer": "Para dar credibilidade às previsões debatidas; os nomes indicados são Peter Ward e Shostak.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 4,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "O apoio de especialistas",
+        "originalNumber": 2,
+        "edition": 2012,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [3],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "O apoio de especialistas",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A referência a especialistas justifica discutir as hipóteses, mas não as apresenta como certezas sobre o futuro."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2012-discursivo-espanhol-03",
+      "examSourceKey": "uerj-2012-exame-discursivo-espanhol",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Retire duas passagens em espanhol nas quais o autor relativiza as previsões científicas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto de divulgação sobre hipóteses para o futuro da humanidade, Neoteo. Caderno oficial, página 3.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 3 e trechos destacados, página 5.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf#page=5",
+          "page": 5
+        }
+      ],
+      "searchText": "Sinais de incerteza Retire duas passagens em espanhol nas quais o autor relativiza as previsões científicas.",
+      "answer": "Por exemplo, “Es una apuesta arriesgada basada solo en teorías especulativas” e “¿Eso se dará? Nunca lo sabremos”.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Sinais de incerteza",
+        "originalNumber": 3,
+        "edition": 2012,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [3],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Sinais de incerteza",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A caracterização da hipótese como aposta e a declaração de desconhecimento reservam espaço à dúvida."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2012-discursivo-espanhol-04",
+      "examSourceKey": "uerj-2012-exame-discursivo-espanhol",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quais são os referentes de la e lo nas duas passagens destacadas sobre previsão e viagem?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto de divulgação sobre hipóteses para o futuro da humanidade, Neoteo. Caderno oficial, página 3.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 4 e trechos destacados, página 5.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf#page=5",
+          "page": 5
+        }
+      ],
+      "searchText": "Dois objetos pronominais Quais são os referentes de la e lo nas duas passagens destacadas sobre previsão e viagem?",
+      "answer": "La retoma a resposta procurada. Lo remete a realizar uma viagem hiperespacial em estado de hibernação.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Dois objetos pronominais",
+        "originalNumber": 4,
+        "edition": 2012,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [3],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Dois objetos pronominais",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O primeiro pronome retoma um nome feminino. O segundo representa uma ação mencionada anteriormente."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2012-discursivo-espanhol-05",
+      "examSourceKey": "uerj-2012-exame-discursivo-espanhol",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que ressalva o artigo faz sobre viagens humanas em hibernação e como usa o exemplo dos tardígrados?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto de divulgação sobre hipóteses para o futuro da humanidade, Neoteo. Caderno oficial, página 3.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 5 e trechos destacados, página 6.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf#page=6",
+          "page": 6
+        }
+      ],
+      "searchText": "Um limite da previsão Que ressalva o artigo faz sobre viagens humanas em hibernação e como usa o exemplo dos tardígrados?",
+      "answer": "O artigo as apresenta como dependentes de mudanças hipotéticas que tornassem o organismo humano apto. Os tardígrados ilustram que um ser vivo pode suportar as condições consideradas, o que alimenta a especulação.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 6,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Um limite da previsão",
+        "originalNumber": 5,
+        "edition": 2012,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [3],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Um limite da previsão",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Diferencie a observação envolvendo outro organismo da extrapolação para humanos; o texto não afirma que essa aplicação humana já existe."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2012-discursivo-espanhol-06",
+      "examSourceKey": "uerj-2012-exame-discursivo-espanhol",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dê em espanhol um exemplo de primeira pessoa do plural que exclua o leitor e outro que o inclua. Justifique."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto de divulgação sobre hipóteses para o futuro da humanidade, Neoteo. Caderno oficial, página 3.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 6 e trechos destacados, página 6.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf#page=6",
+          "page": 6
+        }
+      ],
+      "searchText": "Quem está incluído em nós? Dê em espanhol um exemplo de primeira pessoa do plural que exclua o leitor e outro que o inclua. Justifique.",
+      "answer": "“Nos estamos refiriendo” designa quem produz o texto. “Podríamos divergir” inclui autor e leitor como integrantes da humanidade.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 6,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Quem está incluído em nós?",
+        "originalNumber": 6,
+        "edition": 2012,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [3],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Quem está incluído em nós?",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A pessoa gramatical é a mesma. O conjunto de indivíduos a que se refere varia conforme a atividade descrita."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2012-discursivo-espanhol-07",
+      "examSourceKey": "uerj-2012-exame-discursivo-espanhol",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Como as formas saldrá e esté distinguem os graus de certeza de Olegario?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Mario Benedetti, Los bomberos. Caderno oficial, página 7.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf#page=7",
+          "page": 7,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Previsões em dois modos Como as formas saldrá e esté distinguem os graus de certeza de Olegario?",
+      "answer": "O futuro do indicativo apresenta a previsão como certa. A forma do subjuntivo deixa a realização em aberto.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 7,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Previsões em dois modos",
+        "originalNumber": 7,
+        "edition": 2012,
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [7],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Previsões em dois modos",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Compare o compromisso assumido com o acontecimento previsto, além do tempo em que ocorreria."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2012-discursivo-espanhol-08",
+      "examSourceKey": "uerj-2012-exame-discursivo-espanhol",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Por que os amigos de Olegario se interessam pelo incêndio? Que duas ações realizam?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Mario Benedetti, Los bomberos. Caderno oficial, página 7.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf#page=7",
+          "page": 7,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 8 e trechos destacados, página 8.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf#page=8",
+          "page": 8
+        }
+      ],
+      "searchText": "Os amigos seguem o carro Por que os amigos de Olegario se interessam pelo incêndio? Que duas ações realizam?",
+      "answer": "Querem conferir seu novo pressentimento. Chamam um táxi e pedem ao motorista que siga os bombeiros.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 8,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Os amigos seguem o carro",
+        "originalNumber": 8,
+        "edition": 2012,
+        "sourcePage": 8,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [7],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Os amigos seguem o carro",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A curiosidade sobre o poder de previsão motiva o deslocamento e explica por que acompanham o veículo."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2012-discursivo-espanhol-09",
+      "examSourceKey": "uerj-2012-exame-discursivo-espanhol",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Cite duas reações serenas de Olegario e uma reação oposta dos amigos."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Mario Benedetti, Los bomberos. Caderno oficial, página 7.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf#page=7",
+          "page": 7,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 9 e trechos destacados, página 8.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf#page=8",
+          "page": 8
+        }
+      ],
+      "searchText": "Tranquilidade e expectativa Cite duas reações serenas de Olegario e uma reação oposta dos amigos.",
+      "answer": "Olegario sorri e ajeita o nó da gravata. Os amigos ficam tensos à espera da confirmação da previsão.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 8,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Tranquilidade e expectativa",
+        "originalNumber": 9,
+        "edition": 2012,
+        "sourcePage": 8,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [7],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Tranquilidade e expectativa",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O contraste desloca o suspense para os observadores: mesmo estando em jogo a própria casa, ele parece menos abalado."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2012-discursivo-espanhol-10",
+      "examSourceKey": "uerj-2012-exame-discursivo-espanhol",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Por que os bombeiros dão nome ao conto cuja figura central é Olegario?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Mario Benedetti, Los bomberos. Caderno oficial, página 7.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf#page=7",
+          "page": 7,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 10 e trechos destacados, página 9.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf#page=9",
+          "page": 9
+        }
+      ],
+      "searchText": "A escolha do título Por que os bombeiros dão nome ao conto cuja figura central é Olegario?",
+      "answer": "A passagem dos bombeiros desencadeia o pressentimento sobre o incêndio em sua própria casa, e o destino do veículo permite verificá-lo.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 9,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "A escolha do título",
+        "originalNumber": 10,
+        "edition": 2012,
+        "sourcePage": 9,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [7],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Espanhol.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "A escolha do título",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O título privilegia o acontecimento que põe à prova a previsão mais lembrada da personagem."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Espanhol.pdf",
+        "sourcePage": 1
+      }
+    }
+  ]
+}

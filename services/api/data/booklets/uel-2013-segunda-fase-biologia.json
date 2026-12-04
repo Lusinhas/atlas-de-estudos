@@ -1,0 +1,473 @@
+{
+  "exam": {
+    "sourceKey": "uel-2013-segunda-fase-biologia",
+    "institutionSlug": "uel",
+    "year": 2013,
+    "phase": "2ª fase",
+    "booklet": "Biologia",
+    "title": "UEL · 2013 · 2ª fase · Biologia",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjM0YWZlNzE5Y2NiOTI2ZDM0NTg2YjFmMmYzYWU5OTFjMTZmOTdjM2E5MDQwOWY5YjlhNThjMDMxOTNiMmU0MmNlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjM0YWZlNzE5Y2NiOTI2ZDM0NTg2YjFmMmYzYWU5OTFjMTZmOTdjM2E5MDQwOWY5YjlhNThjMDMxOTNiMmU0MmNlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+    "questionCount": 4,
+    "metadata": {
+      "totalOriginal": 4,
+      "questionCount": 4,
+      "includedNumbers": [1, 2, 3, 4],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/127/Fase/2/Atividade/8180",
+      "sourceSha256": "f9bc969acc5b7f4edba0fb0555fa45a4ff13a1739e1631a3cf89b6af775262dc",
+      "nativeCoverage": "Bloco disciplinar completo, com 4 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2013-segunda-fase-biologia--1",
+      "examSourceKey": "uel-2013-segunda-fase-biologia",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um texto da página 1 aborda a presença de um fungo associado a doença em anfíbios."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Classifique e explique a interação. Dê um exemplo análogo em humanos, com organismo não fúngico e nome da doença."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Cite três exemplos de anfíbios."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Fungo e anfíbio na relação ecológica Um texto da página 1 aborda a presença de um fungo associado a doença em anfíbios. Classifique e explique a interação. Dê um exemplo análogo em humanos, com organismo não fúngico e nome da doença. Cite três exemplos de anfíbios.",
+      "answer": "É parasitismo: espécies distintas interagem, com benefício para o parasita e prejuízo para o hospedeiro. Um paralelo é a pediculose, em que piolhos se alimentam de sangue e causam incômodo ao ser humano. Sapos, rãs e salamandras pertencem à classe dos anfíbios. Também seriam exemplos pererecas e cecílias.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjM0YWZlNzE5Y2NiOTI2ZDM0NTg2YjFmMmYzYWU5OTFjMTZmOTdjM2E5MDQwOWY5YjlhNThjMDMxOTNiMmU0MmNlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 1,
+      "metadata": {
+        "topic": "Fungo e anfíbio na relação ecológica",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2013,
+        "sourcePage": 1,
+        "answerSourcePage": 1,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/127/Fase/2/Atividade/8180",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjM0YWZlNzE5Y2NiOTI2ZDM0NTg2YjFmMmYzYWU5OTFjMTZmOTdjM2E5MDQwOWY5YjlhNThjMDMxOTNiMmU0MmNlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=1",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Fungo e anfíbio na relação ecológica",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "É parasitismo: espécies distintas interagem, com benefício para o parasita e prejuízo para o hospedeiro. Um paralelo é a pediculose, em que piolhos se alimentam de sangue e causam incômodo ao ser humano."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Sapos, rãs e salamandras pertencem à classe dos anfíbios. Também seriam exemplos pererecas e cecílias."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjM0YWZlNzE5Y2NiOTI2ZDM0NTg2YjFmMmYzYWU5OTFjMTZmOTdjM2E5MDQwOWY5YjlhNThjMDMxOTNiMmU0MmNlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=1",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uel-2013-segunda-fase-biologia--2",
+      "examSourceKey": "uel-2013-segunda-fase-biologia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O molusco Elysia chlorotica pode conservar cloroplastos de algas das quais se alimenta. Discuta as consequências dessa associação."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Qual a função da clorofila na fotossíntese?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Que vantagem potencial isso oferece em relação a um molusco dependente apenas da ingestão de alimento?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Clorofila e nutrição em um molusco O molusco Elysia chlorotica pode conservar cloroplastos de algas das quais se alimenta. Discuta as consequências dessa associação. Qual a função da clorofila na fotossíntese? Que vantagem potencial isso oferece em relação a um molusco dependente apenas da ingestão de alimento?",
+      "answer": "A clorofila absorve luz. A energia captada nos fotossistemas inicia a conversão em energia química usada, entre outras etapas, na incorporação de carbono a compostos orgânicos. A atividade dos cloroplastos pode suplementar a obtenção de compostos orgânicos quando alimento externo é escasso. Isso não faz do animal uma planta nem prova que se torne independente de todas as fontes de alimento.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjM0YWZlNzE5Y2NiOTI2ZDM0NTg2YjFmMmYzYWU5OTFjMTZmOTdjM2E5MDQwOWY5YjlhNThjMDMxOTNiMmU0MmNlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 2,
+      "metadata": {
+        "topic": "Clorofila e nutrição em um molusco",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2013,
+        "sourcePage": 2,
+        "answerSourcePage": 2,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/127/Fase/2/Atividade/8180",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjM0YWZlNzE5Y2NiOTI2ZDM0NTg2YjFmMmYzYWU5OTFjMTZmOTdjM2E5MDQwOWY5YjlhNThjMDMxOTNiMmU0MmNlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=2",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Clorofila e nutrição em um molusco",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A clorofila absorve luz. A energia captada nos fotossistemas inicia a conversão em energia química usada, entre outras etapas, na incorporação de carbono a compostos orgânicos."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A atividade dos cloroplastos pode suplementar a obtenção de compostos orgânicos quando alimento externo é escasso. Isso não faz do animal uma planta nem prova que se torne independente de todas as fontes de alimento."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjM0YWZlNzE5Y2NiOTI2ZDM0NTg2YjFmMmYzYWU5OTFjMTZmOTdjM2E5MDQwOWY5YjlhNThjMDMxOTNiMmU0MmNlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=2",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "uel-2013-segunda-fase-biologia--3",
+      "examSourceKey": "uel-2013-segunda-fase-biologia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Analise o esquema e as curvas hormonais da página 3."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Identifique A, B, C e D."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Que evento explica a manutenção de B elevado e a presença de D no endométrio? Cite duas funções do hormônio nesse contexto."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Ovulação e preparação do endométrio Analise o esquema e as curvas hormonais da página 3. Identifique A, B, C e D. Que evento explica a manutenção de B elevado e a presença de D no endométrio? Cite duas funções do hormônio nesse contexto.",
+      "answer": "A corresponde aos estrogênios e B à progesterona; C assinala a ovulação, e D é o blastocisto implantando-se. Trata-se do início de uma gestação, com nidação. A progesterona ajuda a manter o endométrio secretor, adequado à implantação, e reduz a contratilidade uterina, favorecendo a continuidade da gestação.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjM0YWZlNzE5Y2NiOTI2ZDM0NTg2YjFmMmYzYWU5OTFjMTZmOTdjM2E5MDQwOWY5YjlhNThjMDMxOTNiMmU0MmNlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 3,
+      "metadata": {
+        "topic": "Ovulação e preparação do endométrio",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2013,
+        "sourcePage": 3,
+        "answerSourcePage": 3,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/127/Fase/2/Atividade/8180",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjM0YWZlNzE5Y2NiOTI2ZDM0NTg2YjFmMmYzYWU5OTFjMTZmOTdjM2E5MDQwOWY5YjlhNThjMDMxOTNiMmU0MmNlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=3",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "comparação ou inferência",
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Ovulação e preparação do endométrio",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A corresponde aos estrogênios e B à progesterona; C assinala a ovulação, e D é o blastocisto implantando-se."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Trata-se do início de uma gestação, com nidação. A progesterona ajuda a manter o endométrio secretor, adequado à implantação, e reduz a contratilidade uterina, favorecendo a continuidade da gestação."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjM0YWZlNzE5Y2NiOTI2ZDM0NTg2YjFmMmYzYWU5OTFjMTZmOTdjM2E5MDQwOWY5YjlhNThjMDMxOTNiMmU0MmNlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=3",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "uel-2013-segunda-fase-biologia--4",
+      "examSourceKey": "uel-2013-segunda-fase-biologia",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na página 4, dois gráficos acompanham DNA e número de cromossomos em células vegetais. Conte cromossomos pelos centrômeros e moléculas de DNA pelas cromátides."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Identifique as divisões em A e B e associe-as à reprodução sexuada ou assexuada, justificando."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Compare a composição genética dos descendentes nos dois modos de reprodução."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Divisão celular, cromátides e descendência Na página 4, dois gráficos acompanham DNA e número de cromossomos em células vegetais. Conte cromossomos pelos centrômeros e moléculas de DNA pelas cromátides. Identifique as divisões em A e B e associe-as à reprodução sexuada ou assexuada, justificando. Compare a composição genética dos descendentes nos dois modos de reprodução.",
+      "answer": "A é mitose: após duplicação e uma divisão, as filhas conservam a ploidia da célula inicial; esse processo sustenta a reprodução assexuada. B é meiose, com duas divisões e redução da ploidia; integra o ciclo sexuado. Em plantas, a meiose do esporófito forma esporos, dos quais se desenvolve o gametófito. Em reprodução assexuada os descendentes tendem a ser geneticamente semelhantes ao progenitor, exceto por mutações. Segregação, recombinação e fecundação geram combinações variadas no ciclo sexuado.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjM0YWZlNzE5Y2NiOTI2ZDM0NTg2YjFmMmYzYWU5OTFjMTZmOTdjM2E5MDQwOWY5YjlhNThjMDMxOTNiMmU0MmNlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 4,
+      "metadata": {
+        "topic": "Divisão celular, cromátides e descendência",
+        "originalNumber": 4,
+        "institution": "UEL",
+        "edition": 2013,
+        "sourcePage": 4,
+        "answerSourcePage": 4,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/127/Fase/2/Atividade/8180",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjM0YWZlNzE5Y2NiOTI2ZDM0NTg2YjFmMmYzYWU5OTFjMTZmOTdjM2E5MDQwOWY5YjlhNThjMDMxOTNiMmU0MmNlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=4",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "comparação ou inferência",
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Divisão celular, cromátides e descendência",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A é mitose: após duplicação e uma divisão, as filhas conservam a ploidia da célula inicial; esse processo sustenta a reprodução assexuada. B é meiose, com duas divisões e redução da ploidia; integra o ciclo sexuado. Em plantas, a meiose do esporófito forma esporos, dos quais se desenvolve o gametófito."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Em reprodução assexuada os descendentes tendem a ser geneticamente semelhantes ao progenitor, exceto por mutações. Segregação, recombinação e fecundação geram combinações variadas no ciclo sexuado."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjM0YWZlNzE5Y2NiOTI2ZDM0NTg2YjFmMmYzYWU5OTFjMTZmOTdjM2E5MDQwOWY5YjlhNThjMDMxOTNiMmU0MmNlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=4",
+        "sourcePage": 4
+      }
+    }
+  ]
+}

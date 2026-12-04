@@ -1,0 +1,381 @@
+{
+  "exam": {
+    "sourceKey": "treino-ext--uel-2023-2-fase",
+    "institutionSlug": "uel",
+    "year": 2023,
+    "phase": "2ª fase",
+    "booklet": "Conhecimentos Específicos · Artes · Conhecimentos Específicos",
+    "title": "UEL · 2023 · 2ª fase",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmY4MDVhM2Y2MzAwMTQxOTAyNDA4OWQxODA5YzhmODNhNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ%3D%3D#page=1",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmY4MDVhM2Y2MzAwMTQxOTAyNDA4OWQxODA5YzhmODNhNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==",
+    "questionCount": 4,
+    "metadata": {
+      "group": "treino",
+      "external": true,
+      "pageCount": 7,
+      "totalOriginal": 4,
+      "questionCount": 4,
+      "includedNumbers": [1, 2, 3, 4],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/296/Fase/2/Atividade/18868",
+      "sourceSha256": "1a5a095eb4c009f9a31cc12edb037369c20881ef9fa33076d8718e906f358a4f",
+      "nativeCoverage": "Bloco disciplinar completo, com 4 questões discursivas e expectativa de resposta da Cops no mesmo documento.",
+      "existingNumbers": [1]
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2023-2a-fase-artes-01",
+      "examSourceKey": "treino-ext--uel-2023-2-fase",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "O universo do trabalho e seus agentes foram assunto de interesse de diversos artistas no decorrer da História da Arte, inclusive do pintor paulista Cândido Portinari (1903-1962) e do fotógrafo Armínio Kaiser (1925-2014), que registrou intensamente, a partir da década de 1950, Londrina e região.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Com base nas imagens, nos contextos históricos em que as obras foram produzidas e nos conhecimentos sobre leitura de imagem, responda aos itens a seguir.",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "a) Aponte três similaridades formais entre a pintura “Lavrador de café” (1934) e a fotografia “O rapaz e a enxada” (1967).",
+          "role": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "b) Identifique e discorra criticamente sobre um aspecto socioeconômico abordado nessas duas obras.",
+          "role": "body"
+        },
+        {
+          "type": "figure",
+          "asset": {
+            "key": "media/7b508894f02cda2abe23ba29.webp",
+            "alt": "Duas obras lado a lado. À esquerda, um homem em primeiro plano segura uma enxada. À direita, um rapaz carrega uma enxada em uma estrada de terra.",
+            "caption": "Cândido Portinari, Lavrador de café (1934), e Armínio Kaiser, O rapaz e a enxada (1967). Imagens do caderno de Artes da UEL."
+          },
+          "layout": "wide"
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Analise as imagens a seguir.",
+          "role": "body"
+        },
+        {
+          "type": "figure",
+          "asset": {
+            "key": "media/ba3efbca4172f35544b2445c.webp",
+            "alt": "Lavrador de café, pintura de Cândido Portinari."
+          },
+          "layout": "wide"
+        },
+        {
+          "type": "source",
+          "text": "Cândido Portinari. Lavrador de café, 1934. Óleo sobre tela. 100 × 81 cm. Acervo: MASP – Museu de Arte de São Paulo Assis Chateaubriand (São Paulo). Disponível em: <https://masp.org.br/acervo/obra/o-lavrador-de-cafe>."
+        },
+        {
+          "type": "figure",
+          "asset": {
+            "key": "media/e3ba17092967503a82d25ba9.webp",
+            "alt": "O rapaz e a enxada, fotografia de Armínio Kaiser."
+          },
+          "layout": "wide"
+        },
+        {
+          "type": "source",
+          "text": "Armínio Kaiser. O rapaz e a enxada, 1967. Reprodução em offset de Fotografia. Dimensões 21 x 21 cm. CHOMA, D.; COSTA, T.; SILVA VIEIRA, E. L. (Orgs.) Ao sabor do café: fotografias de Armínio Kaiser. Londrina: Câmara Clara, 2008. Capa."
+        }
+      ],
+      "searchText": null,
+      "answer": null,
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmY4MDVhM2Y2MzAwMTQxOTAyNDA4OWQxODA5YzhmODNhNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ%3D%3D#page=1",
+      "page": null,
+      "metadata": {
+        "group": "treino",
+        "external": true,
+        "sourceLabel": "UEL 2023",
+        "phaseLabel": "2ª fase · Conhecimentos Específicos · Artes · Conhecimentos Específicos",
+        "method": "Compare primeiro as posturas dos trabalhadores, as ferramentas e o enquadramento. Depois procure um detalhe particular de cada imagem para sustentar a interpretação.",
+        "figure": {
+          "src": "/figuras-treinos/uel-2023-artes-trabalho-rural.webp",
+          "alt": "Duas obras lado a lado. À esquerda, um homem em primeiro plano segura uma enxada. À direita, um rapaz carrega uma enxada em uma estrada de terra.",
+          "caption": "Cândido Portinari, Lavrador de café (1934), e Armínio Kaiser, O rapaz e a enxada (1967). Imagens do caderno de Artes da UEL."
+        },
+        "originalSource": "https://operobal.uel.br/wp-content/uploads/2023/09/Revista-Dialogos-Pedagogicos-2023.pdf#page=127",
+        "alias": "uel-2023-2a-fase-artes-01"
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": null,
+        "steps": [],
+        "why": "São exemplos a enxada portada pelos dois, os pés descalços e a grande área de chão à volta das figuras. O tamanho das mãos e dos pés do homem sublinha a exigência do trabalho manual. Na fotografia, a ferramenta supera o porte do rapaz. Esses detalhes permitem discutir as condições precárias do trabalho rural e a participação de crianças nesse trabalho. Aceitam-se outras observações corretas e justificadas a partir das imagens.",
+        "parts": [],
+        "sourceProvider": null,
+        "sourceUrl": "https://operobal.uel.br/wp-content/uploads/2023/09/Revista-Dialogos-Pedagogicos-2023.pdf#page=127",
+        "sourcePage": null,
+        "author": "Atlas",
+        "kind": "editorial"
+      },
+      "external": true
+    },
+    {
+      "sourceKey": "treino-ext--uel-2023-2-fase--2",
+      "examSourceKey": "treino-ext--uel-2023-2-fase",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Interprete as obras de Adriana Varejão reproduzidas no caderno à luz de sua relação com a história colonial."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Descreva duas características da produção que a aproximam de questões contemporâneas."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Identifique três elementos que dialogam com a arte barroca."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Adriana Varejão e o barroco Interprete as obras de Adriana Varejão reproduzidas no caderno à luz de sua relação com a história colonial. Descreva duas características da produção que a aproximam de questões contemporâneas. Identifique três elementos que dialogam com a arte barroca.",
+      "answer": "A pintura adquire espessura e ultrapassa a superfície plana, aproximando-se da escultura. Além disso, a apropriação dos azulejos transforma um repertório colonial em matéria de crítica sobre representação, corpo e violência. A ornamentação da azulejaria luso-brasileira; o efeito de movimento e excesso visual; e a imagem dramática de feridas e chagas são três vínculos. Ela reelabora esses sinais, sem simplesmente repetir um modelo histórico.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmY4MDVhM2Y2MzAwMTQxOTAyNDA4OWQxODA5YzhmODNhNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==",
+      "page": 3,
+      "metadata": {
+        "topic": "Adriana Varejão e o barroco",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2023,
+        "sourcePage": 3,
+        "answerSourcePage": 3,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/296/Fase/2/Atividade/18868",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmY4MDVhM2Y2MzAwMTQxOTAyNDA4OWQxODA5YzhmODNhNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==#page=3",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "comparação ou inferência",
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Adriana Varejão e o barroco",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A pintura adquire espessura e ultrapassa a superfície plana, aproximando-se da escultura. Além disso, a apropriação dos azulejos transforma um repertório colonial em matéria de crítica sobre representação, corpo e violência."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A ornamentação da azulejaria luso-brasileira; o efeito de movimento e excesso visual; e a imagem dramática de feridas e chagas são três vínculos. Ela reelabora esses sinais, sem simplesmente repetir um modelo histórico."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmY4MDVhM2Y2MzAwMTQxOTAyNDA4OWQxODA5YzhmODNhNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==#page=3",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "treino-ext--uel-2023-2-fase--3",
+      "examSourceKey": "treino-ext--uel-2023-2-fase",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Compare os propósitos dos desenhos de Victor Meirelles, Andreas Vesalius e Walmor Corrêa mostrados na questão."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Três finalidades para o desenho Compare os propósitos dos desenhos de Victor Meirelles, Andreas Vesalius e Walmor Corrêa mostrados na questão.",
+      "answer": "Em Meirelles o desenho é estudo acadêmico do modelo para um retrato, com anatomia, proporção e volume verossímeis. Em Vesalius a ilustração explica e comunica conhecimento anatômico obtido pela observação do corpo. Walmor Corrêa emprega convenções do registro científico para dar plausibilidade a seres imaginados, tornando instável a fronteira entre documentação e ficção.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmY4MDVhM2Y2MzAwMTQxOTAyNDA4OWQxODA5YzhmODNhNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==",
+      "page": 5,
+      "metadata": {
+        "topic": "Três finalidades para o desenho",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2023,
+        "sourcePage": 5,
+        "answerSourcePage": 5,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/296/Fase/2/Atividade/18868",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmY4MDVhM2Y2MzAwMTQxOTAyNDA4OWQxODA5YzhmODNhNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==#page=5",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Três finalidades para o desenho",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em Meirelles o desenho é estudo acadêmico do modelo para um retrato, com anatomia, proporção e volume verossímeis. Em Vesalius a ilustração explica e comunica conhecimento anatômico obtido pela observação do corpo. Walmor Corrêa emprega convenções do registro científico para dar plausibilidade a seres imaginados, tornando instável a fronteira entre documentação e ficção."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmY4MDVhM2Y2MzAwMTQxOTAyNDA4OWQxODA5YzhmODNhNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==#page=5",
+        "sourcePage": 5
+      }
+    },
+    {
+      "sourceKey": "treino-ext--uel-2023-2-fase--4",
+      "examSourceKey": "treino-ext--uel-2023-2-fase",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O que é cenário e por que ele importa para a construção de um espetáculo cênico?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Cenário como recurso dramatúrgico O que é cenário e por que ele importa para a construção de um espetáculo cênico?",
+      "answer": "É a organização de elementos materiais ou virtuais que define o espaço da ação. Pode sugerir época e lugar, criar obstáculos ou percursos para os atores e estabelecer relações com a plateia. Um palco quase vazio também pode ser uma escolha cenográfica: importa como o espaço selecionado participa da produção de sentido.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmY4MDVhM2Y2MzAwMTQxOTAyNDA4OWQxODA5YzhmODNhNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==",
+      "page": 7,
+      "metadata": {
+        "topic": "Cenário como recurso dramatúrgico",
+        "originalNumber": 4,
+        "institution": "UEL",
+        "edition": 2023,
+        "sourcePage": 7,
+        "answerSourcePage": 7,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/296/Fase/2/Atividade/18868",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmY4MDVhM2Y2MzAwMTQxOTAyNDA4OWQxODA5YzhmODNhNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==#page=7",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Cenário como recurso dramatúrgico",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "É a organização de elementos materiais ou virtuais que define o espaço da ação. Pode sugerir época e lugar, criar obstáculos ou percursos para os atores e estabelecer relações com a plateia. Um palco quase vazio também pode ser uma escolha cenográfica: importa como o espaço selecionado participa da produção de sentido."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmY4MDVhM2Y2MzAwMTQxOTAyNDA4OWQxODA5YzhmODNhNzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==#page=7",
+        "sourcePage": 7
+      }
+    }
+  ]
+}

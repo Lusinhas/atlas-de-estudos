@@ -1,0 +1,198 @@
+{
+  "exam": {
+    "sourceKey": "ime-2023-primeira-fase-prova-objetiva",
+    "institutionSlug": "ime",
+    "year": 2023,
+    "phase": "Primeira fase",
+    "booklet": "Prova objetiva",
+    "title": "IME 2022/2023 · Primeira fase · Prova objetiva",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/provas-anteriores/2022-2023/provaobjetiva2022.pdf",
+    "answerUrl": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/provas-anteriores/2022-2023/gabaritooficialbjetiva20222023.pdf",
+    "metadata": {
+      "sourceIndexUrl": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/provas-anteriores-cfg",
+      "applicationYear": 2022,
+      "yearType": "ingresso",
+      "includedNumbers": [22]
+    },
+    "questionCount": 1
+  },
+  "questions": [
+    {
+      "sourceKey": "ime-2023-primeira-fase-prova-objetiva--22",
+      "examSourceKey": "ime-2023-primeira-fase-prova-objetiva",
+      "number": 22,
+      "code": "22",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "figure",
+          "asset": {
+            "key": "media/a2f767c372c3ef9622fe4573.webp",
+            "alt": "Figuras 1 e 2. A primeira identifica as superfícies A e B da parede, e a segunda mostra a película isolante."
+          },
+          "layout": "wide"
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere uma parede plana que apresenta temperaturas conhecidas e distintas em suas superfícies A e B (Figura 1), respectivamente iguais a \\(T_{A1}\\) e \\(T_{B1}\\). De modo a minimizar a taxa de transferência de calor, decide-se recobrir a superfície B com uma película isolante."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dados:"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "espessura da parede: 10 cm;",
+            "espessura da película isolante: 6 mm;",
+            "razão entre a taxa de transferência de calor da parede recoberta com a película isolante e a taxa de transferência de calor na situação não isolada: 0,4."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Observações:"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "com o recobrimento da superfície B (Figura 2), suponha as temperaturas externas iguais a \\(T_P\\) (lado da película) e a \\(T_{A2}\\);",
+            "a taxa de transferência de calor é constante ao longo das paredes nas duas situações."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para garantir-se \\(T_{B1}-T_{A1}=T_P-T_{A2}\\), a razão entre as condutividades térmicas da película isolante e do material da parede é:"
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "0,04"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "0,06"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "0,40"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "0,60"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "0,80"
+            }
+          ]
+        }
+      ],
+      "answer": "A",
+      "sourceUrl": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/provas-anteriores/2022-2023/provaobjetiva2022.pdf",
+      "page": 10,
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "kind": "editorial",
+        "title": "Resistência térmica acrescentada à parede",
+        "author": "Atlas de Estudos",
+        "parts": [],
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A diferença de temperaturas entre as superfícies externas permanece igual. Para uma camada plana de espessura \\(L\\), condutividade \\(k\\) e área \\(A\\), a resistência térmica é \\(R=L/(kA)\\). A taxa de transferência é proporcional ao inverso da resistência."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Com a película, as duas resistências estão em série. Se \\(R_p\\) é a resistência da parede e \\(R_i\\) a da película, a razão entre as taxas satisfaz"
+          },
+          {
+            "type": "formula",
+            "display": true,
+            "tex": "0{,}4=\\frac{R_p}{R_p+R_i}\\quad\\Longrightarrow\\quad R_i=1{,}5R_p."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A parede tem 100 mm de espessura, e a película tem 6 mm. Como têm a mesma área, a razão entre suas condutividades resulta em"
+          },
+          {
+            "type": "formula",
+            "display": true,
+            "tex": "\\frac{k_i}{k_p}=\\frac{L_i}{L_p}\\frac{R_p}{R_i}=\\frac{6}{100}\\cdot\\frac{1}{1{,}5}=0{,}04."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A condutividade da película é 4% da condutividade da parede, alternativa A."
+          }
+        ],
+        "why": null,
+        "sourceProvider": "IME · gabarito definitivo",
+        "sourceUrl": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/provas-anteriores/2022-2023/gabaritooficialbjetiva20222023.pdf",
+        "sourcePage": 1
+      },
+      "metadata": {
+        "originalNumber": 22,
+        "sourcePage": 10,
+        "difficultySource": "Estimativa editorial do Atlas",
+        "originalAnswer": "A",
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "searchText": " Considere uma parede plana que apresenta temperaturas conhecidas e distintas em suas superfícies A e B (Figura 1), respectivamente iguais a \\(T_{A1}\\) e \\(T_{B1}\\). De modo a minimizar a taxa de transferência de calor, decide-se recobrir a superfície B com uma película isolante. Dados:  Observações:  Para garantir-se \\(T_{B1}-T_{A1}=T_P-T_{A2}\\), a razão entre as condutividades térmicas da película isolante e do material da parede é:"
+    }
+  ]
+}

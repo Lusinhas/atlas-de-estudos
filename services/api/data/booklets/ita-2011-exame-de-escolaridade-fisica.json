@@ -1,0 +1,3321 @@
+{
+  "exam": {
+    "sourceKey": "ita-2011-exame-de-escolaridade-fisica",
+    "institutionSlug": "ita",
+    "year": 2011,
+    "phase": "Exame de escolaridade",
+    "booklet": "Física",
+    "title": "ITA 2011 · Exame de escolaridade · Física",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2011.pdf",
+    "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2011.pdf",
+    "questionCount": 30,
+    "metadata": {
+      "originalQuestionCount": 30,
+      "includedNumbers": [
+        1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22,
+        23, 24, 25, 26, 27, 28, 29, 30
+      ],
+      "pendingNumbers": [],
+      "coverage": "Caderno completo, com 20 questões objetivas e dez discursivas, conservadas a ordem e a identificação originais.",
+      "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+      "sourceSha256": "98815cf29e745c48a2b48240df79dc7ce8a89532452fc7171b55e6fd72c2fe35",
+      "totalOriginal": 30
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "ita-2011-exame-de-escolaridade-fisica--1",
+      "examSourceKey": "ita-2011-exame-de-escolaridade-fisica",
+      "number": 1,
+      "code": "1",
+      "kind": "objetiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em um hexágono regular de lado 10 m, seis objetos partem juntos, cada um a 2 m/s em direção à posição instantânea do próximo. Em quanto tempo se encontram e que distância cada um percorre?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "5,8 s e 11,5 m"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "11,5 s e 5,8 m"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "10 s e 20 m"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "20 s e 10 m"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "20 s e 40 m"
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "hasSolution": true,
+      "page": 1,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2011.pdf",
+      "metadata": {
+        "originalNumber": 1,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2011.pdf",
+        "originalAnswer": "C",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "fd3f9931f3533285087433ec442249cf75e84cc35bbb0840bd071c5182308ce5",
+            "skill": "Perseguição nos vértices de um hexágono"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Perseguição nos vértices de um hexágono Em um hexágono regular de lado 10 m, seis objetos partem juntos, cada um a 2 m/s em direção à posição instantânea do próximo. Em quanto tempo se encontram e que distância cada um percorre?",
+      "aliases": [],
+      "solution": {
+        "title": "Perseguição nos vértices de um hexágono",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A simetria preserva a forma hexagonal. Na direção do lado, o perseguidor anda a 2 m/s e o perseguido tem componente 2cos 60°=1 m/s. Cada lado encurta a 1 m/s e se fecha após 10 s; a distância sobre a trajetória curva é 2×10=20 m."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2011-exame-de-escolaridade-fisica--2",
+      "examSourceKey": "ita-2011-exame-de-escolaridade-fisica",
+      "number": 2,
+      "code": "2",
+      "kind": "objetiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um cubo de lado 4 cm flutua com 70% de sua área externa em contato com a água. Uma rã pousa no centro da face superior e a imersão aumenta 0,50 cm. Determine a densidade do cubo e a massa da rã."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "0,20 g/cm³ e 6,4 g"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "0,70 g/cm³ e 6,4 g"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "0,70 g/cm³ e 8,0 g"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "0,80 g/cm³ e 6,4 g"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "0,80 g/cm³ e 8,0 g"
+            }
+          ]
+        }
+      ],
+      "answer": "E",
+      "hasSolution": true,
+      "page": 1,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2011.pdf",
+      "metadata": {
+        "originalNumber": 2,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2011.pdf",
+        "originalAnswer": "E",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "6d3846997bdfe50ca11aa238381f931bbc34e7a37c955785c76363319862429c",
+            "skill": "Área molhada de um cubo flutuante"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Área molhada de um cubo flutuante Um cubo de lado 4 cm flutua com 70% de sua área externa em contato com a água. Uma rã pousa no centro da face superior e a imersão aumenta 0,50 cm. Determine a densidade do cubo e a massa da rã.",
+      "aliases": [],
+      "solution": {
+        "title": "Área molhada de um cubo flutuante",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Com h imerso, a área molhada vale 4²+4×4h, isto é, o fundo mais as partes de quatro faces laterais. Igualando a 0,70×6×16 obtemos h=3,2 cm. A fração de volume imersa é 0,8 e a densidade é 0,8 g/cm³. O volume extra deslocado é 16×0,50=8 cm³, correspondente a 8 g de água e da rã."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2011-exame-de-escolaridade-fisica--3",
+      "examSourceKey": "ita-2011-exame-de-escolaridade-fisica",
+      "number": 3,
+      "code": "3",
+      "kind": "objetiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma pessoa de 80 kg se solta da ponte com corda elástica de comprimento natural 16 m e chega à elongação máxima ao atingir 20 m abaixo da ponte. Durante a descida, emite som a 235 Hz. A que profundidades um ouvinte na ponte percebe 225 Hz? Use g=10 m/s² e som a 340 m/s."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "11,4 m"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "11,4 e 14,4 m"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "11,4 e 18,4 m"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "14,4 e 18,4 m"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "11,4, 14,4 e 18,4 m"
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "hasSolution": true,
+      "page": 1,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2011.pdf",
+      "metadata": {
+        "originalNumber": 3,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2011.pdf",
+        "originalAnswer": "C",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "2d50cac9f745274fb6f1380e92c7b9ea636e815406c2396ea9af905e413d08f7",
+            "skill": "Efeito Doppler durante queda elástica"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Efeito Doppler durante queda elástica Uma pessoa de 80 kg se solta da ponte com corda elástica de comprimento natural 16 m e chega à elongação máxima ao atingir 20 m abaixo da ponte. Durante a descida, emite som a 235 Hz. A que profundidades um ouvinte na ponte percebe 225 Hz? Use g=10 m/s² e som a 340 m/s.",
+      "aliases": [],
+      "solution": {
+        "title": "Efeito Doppler durante queda elástica",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para uma fonte que se afasta, 225=235×340/(340+u), logo u≈15,1 m/s. Em queda livre isso ocorre em u²/(2g)≈11,4 m."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No ponto de máxima extensão, mg×20=k×4²/2, dando k=2000 N/m. Na parte tensa use mgh=mu²/2+k(h−16)²/2. A raiz compatível com 16<h<20 é cerca de 18,4 m; a outra raiz não pertence ao regime da corda esticada."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2011-exame-de-escolaridade-fisica--4",
+      "examSourceKey": "ita-2011-exame-de-escolaridade-fisica",
+      "number": 4,
+      "code": "4",
+      "kind": "objetiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em um cenário de ficção, a Terra passa a uma órbita solar mais próxima e o período lunar passa de cerca de um mês para 80 dias. O que acontece ao ano terrestre e à distância média Terra–Lua, nessa ordem?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Encurta; a distância cai à metade."
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Encurta; a distância aproximadamente dobra."
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Encurta; a distância fica quatro vezes maior."
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Alonga; a distância cai à metade."
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Alonga; a distância cai a um quarto."
+            }
+          ]
+        }
+      ],
+      "answer": "B",
+      "hasSolution": true,
+      "page": 1,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2011.pdf",
+      "metadata": {
+        "originalNumber": 4,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2011.pdf",
+        "originalAnswer": "B",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "42b1345b1d41fe8fed1a3dc67dd3f1d5d3b01ac58ec2addeb006cdd1ff8283da",
+            "skill": "Alteração de órbitas no cenário de H. G. Wells"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Alteração de órbitas no cenário de H. G. Wells Em um cenário de ficção, a Terra passa a uma órbita solar mais próxima e o período lunar passa de cerca de um mês para 80 dias. O que acontece ao ano terrestre e à distância média Terra–Lua, nessa ordem?",
+      "aliases": [],
+      "solution": {
+        "title": "Alteração de órbitas no cenário de H. G. Wells",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Pela terceira lei de Kepler, menor semieixo da órbita terrestre implica período menor. Para a Lua em torno da Terra, o semieixo cresce com T^(2/3): um período cerca de 80/28 vezes maior eleva a distância por um fator próximo de 2."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2011-exame-de-escolaridade-fisica--5",
+      "examSourceKey": "ita-2011-exame-de-escolaridade-fisica",
+      "number": 5,
+      "code": "5",
+      "kind": "objetiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma bola M está no ponto médio entre duas molas colineares idênticas, de comprimento natural ℓ e constante k. Afasta-se o corpo perpendicularmente à linha inicial por pequena distância x. Qual é o termo de menor ordem da aceleração nessa direção?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "−kx/M"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "−kx²/(2Mℓ)"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "−kx²/(Mℓ)"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "−kx³/(2Mℓ²)"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "−kx³/(Mℓ²)"
+            }
+          ]
+        }
+      ],
+      "answer": "E",
+      "hasSolution": true,
+      "page": 2,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2011.pdf",
+      "metadata": {
+        "originalNumber": 5,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2011.pdf",
+        "originalAnswer": "E",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "96cfb1fe57255c558b5d923681b85f6dc59ac6276421f904cd34a19b3f498fcc",
+            "skill": "Primeiro termo da força de duas molas transversais"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Primeiro termo da força de duas molas transversais Uma bola M está no ponto médio entre duas molas colineares idênticas, de comprimento natural ℓ e constante k. Afasta-se o corpo perpendicularmente à linha inicial por pequena distância x. Qual é o termo de menor ordem da aceleração nessa direção?",
+      "aliases": [],
+      "solution": {
+        "title": "Primeiro termo da força de duas molas transversais",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O novo comprimento é L=√(ℓ²+x²)≈ℓ+x²/(2ℓ). A força de cada mola tem componente restauradora −k(L−ℓ)x/L. Somando as duas e aproximando L por ℓ no denominador, fica Ma≈−kx³/ℓ²."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2011-exame-de-escolaridade-fisica--6",
+      "examSourceKey": "ita-2011-exame-de-escolaridade-fisica",
+      "number": 6,
+      "code": "6",
+      "kind": "objetiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma carga M parte e termina em repouso após subir H. A corda suporta tração de no máximo nMg, com n>1. Sob gravidade g, qual o menor tempo possível de elevação?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "√[2H/((n−1)g)]"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "√[2nH/((n−1)g)]"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "√[nH/(2(n−1)²g)]"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "√[4nH/((n−2)g)]"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "√[4nH/((n−1)g)]"
+            }
+          ]
+        }
+      ],
+      "answer": "B",
+      "hasSolution": true,
+      "page": 2,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2011.pdf",
+      "metadata": {
+        "originalNumber": 6,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2011.pdf",
+        "originalAnswer": "B",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "a482fca1eb4969c8296237423faa8955b1b52f0ed68dee3bb93d6840db0db838",
+            "skill": "Tempo mínimo para elevar uma massa"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Tempo mínimo para elevar uma massa Uma carga M parte e termina em repouso após subir H. A corda suporta tração de no máximo nMg, com n>1. Sob gravidade g, qual o menor tempo possível de elevação?",
+      "aliases": [],
+      "solution": {
+        "title": "Tempo mínimo para elevar uma massa",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Acelere com tração máxima, a₁=(n−1)g, e depois reduza a tração a zero para frear com g. Se o pico de rapidez é v, o tempo é t=v/[(n−1)g]+v/g. O gráfico v×t é triangular, com área H=vt/2. A eliminação de v conduz ao tempo da segunda alternativa."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2011-exame-de-escolaridade-fisica--7",
+      "examSourceKey": "ita-2011-exame-de-escolaridade-fisica",
+      "number": 7,
+      "code": "7",
+      "kind": "objetiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma partícula sai de uma extremidade de seu movimento harmônico simples e percorre a no primeiro segundo e b no segundo seguinte sem inverter o sentido. Qual é a amplitude x₀?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2a³/(3a²−b²)"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2b²/(4a−b)"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2a²/(3a−b)"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2a²b/(3a²−b²)"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "4a²/(3a−2b)"
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "hasSolution": true,
+      "page": 2,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2011.pdf",
+      "metadata": {
+        "originalNumber": 7,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2011.pdf",
+        "originalAnswer": "C",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "71415e41eb08754aafbe6faaea39c5c7e6499b86616a5d531c43c1947baa2f48",
+            "skill": "Amplitude a partir de dois deslocamentos"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Amplitude a partir de dois deslocamentos Uma partícula sai de uma extremidade de seu movimento harmônico simples e percorre a no primeiro segundo e b no segundo seguinte sem inverter o sentido. Qual é a amplitude x₀?",
+      "aliases": [],
+      "solution": {
+        "title": "Amplitude a partir de dois deslocamentos",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Se c é o cosseno do avanço de fase em um segundo, a=x₀(1−c), enquanto a+b=x₀(1−cos 2θ)=2x₀(1−c²)=2a(1+c). Logo c=(b−a)/(2a) e a substituição na primeira relação dá x₀=2a²/(3a−b)."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2011-exame-de-escolaridade-fisica--8",
+      "examSourceKey": "ita-2011-exame-de-escolaridade-fisica",
+      "number": 8,
+      "code": "8",
+      "kind": "objetiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Duas partículas partem de O com rapidez v₀ sob ângulos diferentes α e β que produzem um segundo ponto comum. T₁,T₂ são os tempos de subida e t₁,t₂ os de chegada das respectivas partículas a esse ponto. Quanto vale t₁T₁+t₂T₂?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2v₀²(tan α+tan β)/g²"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2v₀²/g²"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "4v₀²sen α/g²"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "4v₀²sen β/g²"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2v₀²(sen α+sen β)/g²"
+            }
+          ]
+        }
+      ],
+      "answer": "B",
+      "hasSolution": true,
+      "page": 2,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2011.pdf",
+      "metadata": {
+        "originalNumber": 8,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2011.pdf",
+        "originalAnswer": "B",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "25379dd377519ececb824cc3503c60d5cf873958224541e5ce53033265727327",
+            "skill": "Interseção de trajetórias com a mesma rapidez inicial"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Interseção de trajetórias com a mesma rapidez inicial Duas partículas partem de O com rapidez v₀ sob ângulos diferentes α e β que produzem um segundo ponto comum. T₁,T₂ são os tempos de subida e t₁,t₂ os de chegada das respectivas partículas a esse ponto. Quanto vale t₁T₁+t₂T₂?",
+      "aliases": [],
+      "solution": {
+        "title": "Interseção de trajetórias com a mesma rapidez inicial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Expressando cada parábola como y=x tan θ−gx²(1+tan²θ)/(2v₀²), sua igualdade para x≠0 dá x=2v₀²/[g(tan α+tan β)]. Como t=x/(v₀cos θ) e T=v₀sen θ/g, o produto de cada trajetória é x tan θ/g. A soma cancela as tangentes e vale 2v₀²/g²."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2011-exame-de-escolaridade-fisica--9",
+      "examSourceKey": "ita-2011-exame-de-escolaridade-fisica",
+      "number": 9,
+      "code": "9",
+      "kind": "objetiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma aceleração é dada por μ(r+a³/r²), com r e a comprimentos. Propõe-se velocidade inicial 2√(μa). Qual é a avaliação dimensional correta entre as opções?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Não existe erro dimensional."
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Substituir por 2a²√μ."
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Substituir por 2a²√(μ/r)."
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Substituir por 2√(a²μ/r)."
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Substituir por 2a√μ."
+            }
+          ]
+        }
+      ],
+      "answer": "E",
+      "hasSolution": true,
+      "page": 3,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2011.pdf",
+      "metadata": {
+        "originalNumber": 9,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2011.pdf",
+        "originalAnswer": "E",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "88066d0caca5f5d0539222ce91b09c6b3a57d504c3115e173e776b822adea4e2",
+            "skill": "Consistência dimensional de uma velocidade"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Consistência dimensional de uma velocidade Uma aceleração é dada por μ(r+a³/r²), com r e a comprimentos. Propõe-se velocidade inicial 2√(μa). Qual é a avaliação dimensional correta entre as opções?",
+      "aliases": [],
+      "solution": {
+        "title": "Consistência dimensional de uma velocidade",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O parêntese tem dimensão de comprimento, então μ tem dimensão T⁻². A expressão dada tem dimensão √L/T. Para obter velocidade com os parâmetros iniciais μ e a, precisa-se de a√μ; entre as alternativas é 2a√μ."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2011-exame-de-escolaridade-fisica--10",
+      "examSourceKey": "ita-2011-exame-de-escolaridade-fisica",
+      "number": 10,
+      "code": "10",
+      "kind": "objetiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um prisma hexagonal regular uniforme, de aresta da base 2 m e peso 15 N, repousa em um único vértice inferior. Sua projeção sobre a base superior é R; N fica diametralmente oposto. Uma força vertical de 10 N deve mantê-lo de pé. Onde a aplicar na base superior?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O diagrama original integra a questão."
+        },
+        {
+          "type": "source",
+          "provider": "ITA",
+          "text": "Enunciado e figuras no caderno, página 3.",
+          "url": "https://www.vestibular.ita.br/provas/fisica_2011.pdf#page=3"
+        }
+      ],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Em RM a 2 m de R."
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Em RN a 4 m de R."
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Em RN a 3 m de R."
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Em RN a 2 m de R."
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Em RP a 2,5 m de R."
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "hasSolution": true,
+      "page": 3,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2011.pdf",
+      "metadata": {
+        "originalNumber": 10,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2011.pdf",
+        "originalAnswer": "C",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "sourceMaterialRequired": true,
+        "sourcePages": [3],
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "39aff448c538e6e590de1b4e86c31f570c7454fdf92c4f4c60db234be8d133b2",
+            "skill": "Ponto de suspensão de um prisma regular"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Ponto de suspensão de um prisma regular Um prisma hexagonal regular uniforme, de aresta da base 2 m e peso 15 N, repousa em um único vértice inferior. Sua projeção sobre a base superior é R; N fica diametralmente oposto. Uma força vertical de 10 N deve mantê-lo de pé. Onde a aplicar na base superior?",
+      "aliases": [],
+      "solution": {
+        "title": "Ponto de suspensão de um prisma regular",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As três forças verticais precisam ter linhas de ação coplanares, logo o ponto está em RN, que passa pelo centro. A linha do peso fica a um raio do hexágono, 2 m, do apoio. O equilíbrio dos torques verticais de força com braços horizontais dá 10d=15×2, isto é, d=3 m."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2011-exame-de-escolaridade-fisica--11",
+      "examSourceKey": "ita-2011-exame-de-escolaridade-fisica",
+      "number": 11,
+      "code": "11",
+      "kind": "objetiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um pêndulo de 35 cm faz um relógio atrasar 1 min por dia. Uma volta completa da porca à direita encurta o fio em 1 mm e uma à esquerda o alonga na mesma medida. Qual ajuste aproxima o funcionamento correto?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Uma volta à esquerda."
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Meia volta à esquerda."
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Meia volta à direita."
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Uma volta à direita."
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Uma volta e meia à direita."
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "hasSolution": true,
+      "page": 3,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2011.pdf",
+      "metadata": {
+        "originalNumber": 11,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2011.pdf",
+        "originalAnswer": "C",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "c6940aedcfacb7a4880543a6786159a3f8b41eff9fe1684de548b4ae02965bd6",
+            "skill": "Correção de um relógio de pêndulo"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Correção de um relógio de pêndulo Um pêndulo de 35 cm faz um relógio atrasar 1 min por dia. Uma volta completa da porca à direita encurta o fio em 1 mm e uma à esquerda o alonga na mesma medida. Qual ajuste aproxima o funcionamento correto?",
+      "aliases": [],
+      "solution": {
+        "title": "Correção de um relógio de pêndulo",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para acelerar o relógio é preciso encurtar seu período por cerca de 1/1440. Como período é proporcional a √L, a variação relativa do comprimento deve ser aproximadamente −2/1440. Para 350 mm isso dá −0,49 mm, cerca de meia volta à direita."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2011-exame-de-escolaridade-fisica--12",
+      "examSourceKey": "ita-2011-exame-de-escolaridade-fisica",
+      "number": 12,
+      "code": "12",
+      "kind": "objetiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um feixe de luz colimado de diâmetro 1 cm incide no eixo da face esférica de um hemisfério de vidro n=3/2 e raio 10 cm. A face plana repousa sobre uma parede. Qual diâmetro tem a região iluminada na parede, na aproximação paraxial?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1 cm"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2/3 cm"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1/2 cm"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1/3 cm"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1/10 cm"
+            }
+          ]
+        }
+      ],
+      "answer": "B",
+      "hasSolution": true,
+      "page": 3,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2011.pdf",
+      "metadata": {
+        "originalNumber": 12,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2011.pdf",
+        "originalAnswer": "B",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "4d3eecec7991b0f2ff30a7bd6374417485fcd7badf1bfc24016b968ea62046f5",
+            "skill": "Refração em um hemisfério de vidro"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Refração em um hemisfério de vidro Um feixe de luz colimado de diâmetro 1 cm incide no eixo da face esférica de um hemisfério de vidro n=3/2 e raio 10 cm. A face plana repousa sobre uma parede. Qual diâmetro tem a região iluminada na parede, na aproximação paraxial?",
+      "aliases": [],
+      "solution": {
+        "title": "Refração em um hemisfério de vidro",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Um raio que entra à altura y tem ângulo de incidência i≈y/R; dentro do vidro faz com a normal ângulo i/n. O desvio em direção ao eixo é i−i/n. No percurso de aproximadamente R até a parede, a altura cai por R i(1−1/n). Resta y/n. O diâmetro também é reduzido pelo fator n, para 2/3 cm."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2011-exame-de-escolaridade-fisica--13",
+      "examSourceKey": "ita-2011-exame-de-escolaridade-fisica",
+      "number": 13,
+      "code": "13",
+      "kind": "objetiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual processo, ao ser invertido no tempo, é compatível com a segunda lei da termodinâmica tal como aparece no exemplo idealizado?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Queda com impacto que imobiliza o corpo no chão."
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Movimento orbital de um satélite no campo gravitacional terrestre."
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Frenagem brusca de um carro."
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Resfriamento de um corpo quente em banho frio."
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Transferência de matéria entre estrelas de um sistema binário."
+            }
+          ]
+        }
+      ],
+      "answer": "B",
+      "hasSolution": true,
+      "page": 4,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2011.pdf",
+      "metadata": {
+        "originalNumber": 13,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2011.pdf",
+        "originalAnswer": "B",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "a6cbcbb0e0c666bbe4af27abccdf00be61b03159beb0f35dbd16969cfdea137b",
+            "skill": "Reversibilidade de um movimento macroscópico"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Reversibilidade de um movimento macroscópico Qual processo, ao ser invertido no tempo, é compatível com a segunda lei da termodinâmica tal como aparece no exemplo idealizado?",
+      "aliases": [],
+      "solution": {
+        "title": "Reversibilidade de um movimento macroscópico",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma órbita gravitacional ideal não gera calor por atrito nem requer fluxo espontâneo de energia contra um gradiente. Ao inverter as velocidades o satélite retrilha a órbita. As alternativas com impacto inelástico, frenagem e transferência irreversível dissipam energia ou equilibram diferenças."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2011-exame-de-escolaridade-fisica--14",
+      "examSourceKey": "ita-2011-exame-de-escolaridade-fisica",
+      "number": 14,
+      "code": "14",
+      "kind": "objetiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dois faróis separados por 2 m são observados por pupila de diâmetro 5 mm com luz de comprimento médio 570 nm. Adote resolução angular 1,22λ/D. Qual a distância máxima aproximada para distinguir as fontes?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "100 m"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "500 m"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1 km"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "10 km"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "100 km"
+            }
+          ]
+        }
+      ],
+      "answer": "D",
+      "hasSolution": true,
+      "page": 4,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2011.pdf",
+      "metadata": {
+        "originalNumber": 14,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2011.pdf",
+        "originalAnswer": "D",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "3da86cc1f109e54b7a4f4fb72114b72cf997cd74a40345738e4620af0575c792",
+            "skill": "Separação de faróis pelo critério de Rayleigh"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Separação de faróis pelo critério de Rayleigh Dois faróis separados por 2 m são observados por pupila de diâmetro 5 mm com luz de comprimento médio 570 nm. Adote resolução angular 1,22λ/D. Qual a distância máxima aproximada para distinguir as fontes?",
+      "aliases": [],
+      "solution": {
+        "title": "Separação de faróis pelo critério de Rayleigh",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para ângulos pequenos, a separação angular é 2/d. Igualando à resolução, d≈2×0,005/(1,22×570×10⁻⁹)≈14.400 m. Dentre as ordens dadas, 10 km é a mais próxima."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2011-exame-de-escolaridade-fisica--15",
+      "examSourceKey": "ita-2011-exame-de-escolaridade-fisica",
+      "number": 15,
+      "code": "15",
+      "kind": "objetiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em cada aresta de um cubo há um capacitor idêntico. Uma tensão V é imposta entre vértices diametralmente opostos M e Q. N e P na figura são vizinhos entre si e pertencem aos dois grupos intermediários simétricos. Qual o módulo da tensão NP?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O diagrama original integra a questão."
+        },
+        {
+          "type": "source",
+          "provider": "ITA",
+          "text": "Enunciado e figuras no caderno, página 4.",
+          "url": "https://www.vestibular.ita.br/provas/fisica_2011.pdf#page=4"
+        }
+      ],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "V/2"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "V/3"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "V/4"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "V/5"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "V/6"
+            }
+          ]
+        }
+      ],
+      "answer": "D",
+      "hasSolution": true,
+      "page": 4,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2011.pdf",
+      "metadata": {
+        "originalNumber": 15,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2011.pdf",
+        "originalAnswer": "D",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "sourceMaterialRequired": true,
+        "sourcePages": [4],
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "d656a51ab0e4a22a1051810b156fcffeef536dc789dae60651c4cec568c1c105",
+            "skill": "Divisão de potencial em uma rede cúbica"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Divisão de potencial em uma rede cúbica Em cada aresta de um cubo há um capacitor idêntico. Uma tensão V é imposta entre vértices diametralmente opostos M e Q. N e P na figura são vizinhos entre si e pertencem aos dois grupos intermediários simétricos. Qual o módulo da tensão NP?",
+      "aliases": [],
+      "solution": {
+        "title": "Divisão de potencial em uma rede cúbica",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os três vizinhos de M são equipotenciais em u e os três vizinhos de Q, em w. Com M a V e Q a 0, o balanço de carga em um nó de cada grupo dá 3u=V+2w e 3w=2u. Logo u=3V/5 e w=2V/5; a diferença é V/5."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2011-exame-de-escolaridade-fisica--16",
+      "examSourceKey": "ita-2011-exame-de-escolaridade-fisica",
+      "number": 16,
+      "code": "16",
+      "kind": "objetiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um fio de raio 1 mm e comprimento 1 cm começa a fundir com 1 A. Outro fio do mesmo metal tem raio 4 mm e comprimento 4 cm. Desprezando condução pelos contatos, suponha igual perda de calor por área na temperatura de fusão. Qual corrente limite terá o segundo?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1/8 A"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1/4 A"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1 A"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "4 A"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "8 A"
+            }
+          ]
+        }
+      ],
+      "answer": "E",
+      "hasSolution": true,
+      "page": 4,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2011.pdf",
+      "metadata": {
+        "originalNumber": 16,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2011.pdf",
+        "originalAnswer": "E",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "8b40aa150fde4e694aa0aa4c3b682f6a98fd84ac0e8ff33b7948f7ce4280ab83",
+            "skill": "Aquecimento e resfriamento superficial de um fio"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Aquecimento e resfriamento superficial de um fio Um fio de raio 1 mm e comprimento 1 cm começa a fundir com 1 A. Outro fio do mesmo metal tem raio 4 mm e comprimento 4 cm. Desprezando condução pelos contatos, suponha igual perda de calor por área na temperatura de fusão. Qual corrente limite terá o segundo?",
+      "aliases": [],
+      "solution": {
+        "title": "Aquecimento e resfriamento superficial de um fio",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No limite, I²ρL/(πr²) iguala a perda proporcional a 2πrL. O comprimento cancela e I² é proporcional a r³. Quadruplicar o raio multiplica I por 4^(3/2)=8."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2011-exame-de-escolaridade-fisica--17",
+      "examSourceKey": "ita-2011-exame-de-escolaridade-fisica",
+      "number": 17,
+      "code": "17",
+      "kind": "objetiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Próton (m,e), dêuteron (2m,e) e partícula alfa (4m,2e) têm órbitas circulares no mesmo campo magnético. Quais as razões dos períodos do dêuteron e da alfa em relação ao próton?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1 e 1"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1 e √2"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "√2 e 2"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2 e √2"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2 e 2"
+            }
+          ]
+        }
+      ],
+      "answer": "E",
+      "hasSolution": true,
+      "page": 4,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2011.pdf",
+      "metadata": {
+        "originalNumber": 17,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2011.pdf",
+        "originalAnswer": "E",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "e1df5b84b968f77ecb331df134d54ae0db264ee69b0c4efb2b3894f23da740ae",
+            "skill": "Período de íons em campo magnético"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Período de íons em campo magnético Próton (m,e), dêuteron (2m,e) e partícula alfa (4m,2e) têm órbitas circulares no mesmo campo magnético. Quais as razões dos períodos do dêuteron e da alfa em relação ao próton?",
+      "aliases": [],
+      "solution": {
+        "title": "Período de íons em campo magnético",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em órbita perpendicular ao campo a frequência angular é |q|B/m. Assim os períodos são proporcionais a m/|q|. Para o dêuteron a razão é 2/1 e para a alfa é 4/2, ambas iguais a dois."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2011-exame-de-escolaridade-fisica--18",
+      "examSourceKey": "ita-2011-exame-de-escolaridade-fisica",
+      "number": 18,
+      "code": "18",
+      "kind": "objetiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma bobina com 100 espiras de 400 cm² e resistência 20 Ω começa com a normal paralela a um campo de 7,0×10⁻⁴ T. Qual módulo da carga que circula quando é girada em 180°?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1,4×10⁻⁴ C"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2,8×10⁻⁴ C"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1,4×10⁻² C"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2,8×10⁻² C"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1,4 C"
+            }
+          ]
+        }
+      ],
+      "answer": "B",
+      "hasSolution": true,
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2011.pdf",
+      "metadata": {
+        "originalNumber": 18,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2011.pdf",
+        "originalAnswer": "B",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "49ee9166129eed4084da82ad23828f04dd814b7c1e678086709c83209d183403",
+            "skill": "Carga induzida em meia-volta"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Carga induzida em meia-volta Uma bobina com 100 espiras de 400 cm² e resistência 20 Ω começa com a normal paralela a um campo de 7,0×10⁻⁴ T. Qual módulo da carga que circula quando é girada em 180°?",
+      "aliases": [],
+      "solution": {
+        "title": "Carga induzida em meia-volta",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A variação do fluxo concatenado em módulo é 2NBA. Integrando I=ε/R no tempo, |Q|=2NBA/R. Como A=0,04 m², resulta 2×100×7×10⁻⁴×0,04/20=2,8×10⁻⁴ C."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2011-exame-de-escolaridade-fisica--19",
+      "examSourceKey": "ita-2011-exame-de-escolaridade-fisica",
+      "number": 19,
+      "code": "19",
+      "kind": "objetiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um capacitor C armazena energia E; outro de capacitância 2C está descarregado. Eles são ligados em paralelo sem fonte externa. Qual a energia eletrostática total ao alcançar o novo equilíbrio?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "0"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "E/9"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "E/3"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "4E/9"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "E"
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "hasSolution": true,
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2011.pdf",
+      "metadata": {
+        "originalNumber": 19,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2011.pdf",
+        "originalAnswer": "C",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "da4d6a29369d7d795b10bffc914a1ea2ae890b5fb3f57a5676fdd12f47574f17",
+            "skill": "Energia após redistribuição de carga"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Energia após redistribuição de carga Um capacitor C armazena energia E; outro de capacitância 2C está descarregado. Eles são ligados em paralelo sem fonte externa. Qual a energia eletrostática total ao alcançar o novo equilíbrio?",
+      "aliases": [],
+      "solution": {
+        "title": "Energia após redistribuição de carga",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Se a carga inicial total é Q, E=Q²/(2C). Ela se conserva, mas a capacitância equivalente passa a 3C. A energia final é Q²/(6C)=E/3. O excedente é transferido no transitório de conexão."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2011-exame-de-escolaridade-fisica--20",
+      "examSourceKey": "ita-2011-exame-de-escolaridade-fisica",
+      "number": 20,
+      "code": "20",
+      "kind": "objetiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em uma mesma fotocélula, a luz monocromática tem em a o dobro da intensidade que em b, com frequência igual nas duas medições. Qual par de curvas da corrente versus tensão corresponde à situação?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O diagrama original integra a questão."
+        },
+        {
+          "type": "source",
+          "provider": "ITA",
+          "text": "Enunciado e figuras no caderno, página 5.",
+          "url": "https://www.vestibular.ita.br/provas/fisica_2011.pdf#page=5"
+        }
+      ],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A: saturação dupla em a e cortes negativos diferentes."
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "B: mesma saturação, cortes negativos diferentes."
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "C: saturação dupla em a e mesmo potencial de corte negativo."
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "D: as correntes são nulas até tensão zero, sem corrente sob pequena tensão contrária."
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "E: b tem a maior saturação e só há corrente após tensão positiva comum."
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "hasSolution": true,
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2011.pdf",
+      "metadata": {
+        "originalNumber": 20,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2011.pdf",
+        "originalAnswer": "C",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "sourceMaterialRequired": true,
+        "sourcePages": [5],
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "4329b5fd1b186fb79572611d32fe96493389760ca73712aca77dce9de0d7b880",
+            "skill": "Intensidade luminosa e curvas fotoelétricas"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Intensidade luminosa e curvas fotoelétricas Em uma mesma fotocélula, a luz monocromática tem em a o dobro da intensidade que em b, com frequência igual nas duas medições. Qual par de curvas da corrente versus tensão corresponde à situação?",
+      "aliases": [],
+      "solution": {
+        "title": "Intensidade luminosa e curvas fotoelétricas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Dobrar a intensidade à mesma frequência duplica o fluxo de fótons e a corrente de saturação. A energia cinética máxima de cada fotoelétron é hf−φ; não depende da intensidade. Assim a tensão negativa de corte é idêntica nas duas curvas."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2011-exame-de-escolaridade-fisica--21",
+      "examSourceKey": "ita-2011-exame-de-escolaridade-fisica",
+      "number": 21,
+      "code": "21",
+      "kind": "discursiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma barra homogênea horizontal de comprimento x+y está articulada à esquerda em O. A distância x de O, um fio sobe até uma polia fixa e sustenta a primeira de duas polias móveis em cascata; o bloco da última pesa P. Qual é a força do pino na barra, com cabos e polias ideais?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O diagrama original integra a questão."
+        },
+        {
+          "type": "source",
+          "provider": "ITA",
+          "text": "Enunciado e figuras no caderno, página 6.",
+          "url": "https://www.vestibular.ita.br/provas/fisica_2011.pdf#page=6"
+        }
+      ],
+      "choices": [],
+      "answer": null,
+      "hasSolution": true,
+      "page": 6,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2011.pdf",
+      "metadata": {
+        "originalNumber": 21,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "originalAnswer": null,
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Resolução discursiva autoral do Atlas de Estudos.",
+        "sourceMaterialRequired": true,
+        "sourcePages": [6],
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "6943729ff0293b140aec304069ec65853763f7a709d0c78d1408a90cd2b59500",
+            "skill": "Reação da articulação em barra sustentada por polias"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Reação da articulação em barra sustentada por polias Uma barra homogênea horizontal de comprimento x+y está articulada à esquerda em O. A distância x de O, um fio sobe até uma polia fixa e sustenta a primeira de duas polias móveis em cascata; o bloco da última pesa P. Qual é a força do pino na barra, com cabos e polias ideais?",
+      "aliases": [],
+      "solution": {
+        "title": "Reação da articulação em barra sustentada por polias",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Se a tração que chega à barra é T, a primeira polia móvel sustenta 2T e a segunda multiplica essa sustentação para 4T=P. Portanto T=P/4."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O torque sobre o pino dá Tx=W(x+y)/2, com W o peso da barra. A reação vertical é W−T=P(x−y)/[4(x+y)] e a horizontal é zero. O sinal positivo indica para cima, o negativo para baixo."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2011-exame-de-escolaridade-fisica--22",
+      "examSourceKey": "ita-2011-exame-de-escolaridade-fisica",
+      "number": 22,
+      "code": "22",
+      "kind": "discursiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um corpo m é lançado a 45° com rapidez v. No ápice ele encontra outro de massa M que vem verticalmente do chão. Os dois ficam unidos. Determine o deslocamento horizontal entre o ponto de lançamento do segundo e o ponto de queda do conjunto. Indique qual velocidade vertical é usada."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [],
+      "answer": null,
+      "hasSolution": true,
+      "page": 6,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2011.pdf",
+      "metadata": {
+        "originalNumber": 22,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "originalAnswer": null,
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Resolução discursiva autoral do Atlas de Estudos.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "317eb216728b50159dfeb35b0057c87724653bbb7fb83ecb295f7ae57b7bfd57",
+            "skill": "Queda após uma colisão inelástica no ápice"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Queda após uma colisão inelástica no ápice Um corpo m é lançado a 45° com rapidez v. No ápice ele encontra outro de massa M que vem verticalmente do chão. Os dois ficam unidos. Determine o deslocamento horizontal entre o ponto de lançamento do segundo e o ponto de queda do conjunto. Indique qual velocidade vertical é usada.",
+      "aliases": [],
+      "solution": {
+        "title": "Queda após uma colisão inelástica no ápice",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O encontro se dá à altura h=v²/(4g). Escreva U para a componente vertical do segundo corpo no choque, positiva se ele sobe; a do primeiro já é zero. A conservação do momento dá uₓ=mv/[√2(m+M)] e uᵧ=MU/(m+M)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O tempo até o chão é a raiz positiva t=[uᵧ+√(uᵧ²+2gh)]/g. Logo d=mv[uᵧ+√(uᵧ²+v²/2)]/[√2(m+M)g], pois a trajetória vertical do segundo corpo localiza o impacto diretamente acima de sua origem. Se V é a velocidade para cima no instante do encontro, use U=V. Se designar a rapidez de lançamento, use U=±√(V²−2gh) segundo a fase do movimento."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2011-exame-de-escolaridade-fisica--23",
+      "examSourceKey": "ita-2011-exame-de-escolaridade-fisica",
+      "number": 23,
+      "code": "23",
+      "kind": "discursiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um pêndulo de comprimento L parte do repouso com o fio horizontal. Ao passar pela vertical, o fio encontra um pino a distância x abaixo do apoio original e passa a girar em torno dele com raio L−x. Para quais x a massa alcança o alto do novo círculo seguindo o arco?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [],
+      "answer": null,
+      "hasSolution": true,
+      "page": 6,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2011.pdf",
+      "metadata": {
+        "originalNumber": 23,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "originalAnswer": null,
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Resolução discursiva autoral do Atlas de Estudos.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "ea6186287fe2c7fdefdbb382fbbda001a840e5f6f2bd27dde4670d7406f964db",
+            "skill": "Pêndulo interceptado por um pino"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Pêndulo interceptado por um pino Um pêndulo de comprimento L parte do repouso com o fio horizontal. Ao passar pela vertical, o fio encontra um pino a distância x abaixo do apoio original e passa a girar em torno dele com raio L−x. Para quais x a massa alcança o alto do novo círculo seguindo o arco?",
+      "aliases": [],
+      "solution": {
+        "title": "Pêndulo interceptado por um pino",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No ponto inferior a rapidez satisfaz v₀²=2gL. Se r=L−x, a subida de 2r até o alto deixa vtopo²=2gL−4gr. Não basta energia para chegar: para conservar a trajetória circular, a tração no topo deve ser não negativa, exigindo vtopo²≥gr."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Então 2L≥5r=5(L−x), ou x≥3L/5. Para raio positivo o intervalo é 3L/5≤x<L; no limite inferior a tração se anula por um instante no topo."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2011-exame-de-escolaridade-fisica--24",
+      "examSourceKey": "ita-2011-exame-de-escolaridade-fisica",
+      "number": 24,
+      "code": "24",
+      "kind": "discursiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um prisma de seção transversal equilátera tem densidade metade da densidade da água. As figuras mostram orientações invertidas, com o mesmo eixo horizontal, uma com vértice para cima e outra com vértice para baixo. Compare a estabilidade transversal para pequenas inclinações."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O diagrama original integra a questão."
+        },
+        {
+          "type": "source",
+          "provider": "ITA",
+          "text": "Enunciado e figuras no caderno, página 6.",
+          "url": "https://www.vestibular.ita.br/provas/fisica_2011.pdf#page=6"
+        }
+      ],
+      "choices": [],
+      "answer": null,
+      "hasSolution": true,
+      "page": 6,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2011.pdf",
+      "metadata": {
+        "originalNumber": 24,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "originalAnswer": null,
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Resolução discursiva autoral do Atlas de Estudos.",
+        "sourceMaterialRequired": true,
+        "sourcePages": [6],
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "5637381f60b2d53c5f32a37edbf8da573ecde73923be11cb673416985609eb62",
+            "skill": "Estabilidade de duas orientações de uma seção triangular"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Estabilidade de duas orientações de uma seção triangular Um prisma de seção transversal equilátera tem densidade metade da densidade da água. As figuras mostram orientações invertidas, com o mesmo eixo horizontal, uma com vértice para cima e outra com vértice para baixo. Compare a estabilidade transversal para pequenas inclinações.",
+      "aliases": [],
+      "solution": {
+        "title": "Estabilidade de duas orientações de uma seção triangular",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em ambas as orientações metade do volume fica submersa. Inverter o corpo troca as metades emersa e imersa. Como têm volumes iguais, seus centroides estão à mesma distância do centro de massa G em lados opostos. Logo a distância BG do centro de empuxo ao centro de massa é igual nos dois casos. A largura da linha d’água e o volume deslocado também são os mesmos; resulta igual estabilidade inicial."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Mais precisamente, com altura h da seção e lado s, o triângulo que tem metade da área tem altura h/√2. Assim BG=(2h/3)(1−1/√2). Em termos de metacentro M, BM=Ilinha d’água/Vdeslocado=2h/(9√2), pois a largura de flutuação é s/√2 e s²=4h²/3. Como BM<BG, M está abaixo de G: as duas posições são igualmente instáveis para essa inclinação."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2011-exame-de-escolaridade-fisica--25",
+      "examSourceKey": "ita-2011-exame-de-escolaridade-fisica",
+      "number": 25,
+      "code": "25",
+      "kind": "discursiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma película vertical de sabão, no ar, aparece escura no topo quando vista por reflexão de luz branca. Logo abaixo, a primeira faixa colorida reforça primeiro comprimentos de onda vermelhos ou azuis? Justifique."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [],
+      "answer": null,
+      "hasSolution": true,
+      "page": 6,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2011.pdf",
+      "metadata": {
+        "originalNumber": 25,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "originalAnswer": null,
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Resolução discursiva autoral do Atlas de Estudos.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "4170665357844d38a4e18dc2072b9167b42d00e73a845cb062ae74055a6ce83d",
+            "skill": "Primeira faixa colorida em película de sabão"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Primeira faixa colorida em película de sabão Uma película vertical de sabão, no ar, aparece escura no topo quando vista por reflexão de luz branca. Logo abaixo, a primeira faixa colorida reforça primeiro comprimentos de onda vermelhos ou azuis? Justifique.",
+      "aliases": [],
+      "solution": {
+        "title": "Primeira faixa colorida em película de sabão",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No alto o filme é tão fino que a inversão de fase de uma das reflexões favorece cancelamento, deixando-o escuro. Para o primeiro máximo refletido, em incidência próxima da normal, 2ne=λ/2. A espessura e aumenta ao descer. Entre vermelho e azul, a menor λ precisa de menor espessura: a faixa azul aparece primeiro."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2011-exame-de-escolaridade-fisica--26",
+      "examSourceKey": "ita-2011-exame-de-escolaridade-fisica",
+      "number": 26,
+      "code": "26",
+      "kind": "discursiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um tubo de órgão tem 7 cm e é aberto nas duas extremidades. Considerando 340 m/s para o som e faixa audível entre 20 e 20.000 Hz, qual o maior harmônico audível?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [],
+      "answer": null,
+      "hasSolution": true,
+      "page": 6,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2011.pdf",
+      "metadata": {
+        "originalNumber": 26,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "originalAnswer": null,
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Resolução discursiva autoral do Atlas de Estudos.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "f40a7ced2234539289d12406c02dc45e432963f1ea3795096c919d063262ddaf",
+            "skill": "Harmônico mais alto de um tubo curto"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Harmônico mais alto de um tubo curto Um tubo de órgão tem 7 cm e é aberto nas duas extremidades. Considerando 340 m/s para o som e faixa audível entre 20 e 20.000 Hz, qual o maior harmônico audível?",
+      "aliases": [],
+      "solution": {
+        "title": "Harmônico mais alto de um tubo curto",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A fundamental vale 340/(2×0,07)≈2429 Hz e as frequências são múltiplos inteiros dela. O maior inteiro que não supera 20.000/2429 é 8. O oitavo harmônico tem cerca de 19,4 kHz; o nono ultrapassa 20 kHz."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2011-exame-de-escolaridade-fisica--27",
+      "examSourceKey": "ita-2011-exame-de-escolaridade-fisica",
+      "number": 27,
+      "code": "27",
+      "kind": "discursiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma bolha de metano de 10 cm³ nasce a 30 m de profundidade em água de densidade 1000 kg/m³. A pressão atmosférica é 10⁵ Pa e g=10 m/s². Para gás ideal de Cv=3R que se expande adiabaticamente em equilíbrio mecânico aproximado, qual o volume na superfície?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [],
+      "answer": null,
+      "hasSolution": true,
+      "page": 6,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2011.pdf",
+      "metadata": {
+        "originalNumber": 27,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "originalAnswer": null,
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Resolução discursiva autoral do Atlas de Estudos.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "97678819fb733479f858544d7541513e6955287ed99581720e9d3026a3b9005b",
+            "skill": "Expansão adiabática de uma bolha"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Expansão adiabática de uma bolha Uma bolha de metano de 10 cm³ nasce a 30 m de profundidade em água de densidade 1000 kg/m³. A pressão atmosférica é 10⁵ Pa e g=10 m/s². Para gás ideal de Cv=3R que se expande adiabaticamente em equilíbrio mecânico aproximado, qual o volume na superfície?",
+      "aliases": [],
+      "solution": {
+        "title": "Expansão adiabática de uma bolha",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No fundo a pressão é 10⁵+1000×10×30=4×10⁵ Pa. Temos Cp=Cv+R=4R e γ=4/3. De piVi^γ=pfVf^γ, Vf=10×4^(3/4)≈28,3 cm³. Desprezam-se tensão superficial e variações dinâmicas de pressão."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2011-exame-de-escolaridade-fisica--28",
+      "examSourceKey": "ita-2011-exame-de-escolaridade-fisica",
+      "number": 28,
+      "code": "28",
+      "kind": "discursiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um fio muito longo é tangente a uma espira circular de raio R no mesmo plano. As correntes têm sentidos que geram campos opostos no centro. Uma carga passa pelo centro com velocidade paralela ao fio. Qual a razão entre corrente na espira e no fio para que a força magnética se anule?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O diagrama original integra a questão."
+        },
+        {
+          "type": "source",
+          "provider": "ITA",
+          "text": "Enunciado e figuras no caderno, página 6.",
+          "url": "https://www.vestibular.ita.br/provas/fisica_2011.pdf#page=6"
+        }
+      ],
+      "choices": [],
+      "answer": null,
+      "hasSolution": true,
+      "page": 6,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2011.pdf",
+      "metadata": {
+        "originalNumber": 28,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "originalAnswer": null,
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Resolução discursiva autoral do Atlas de Estudos.",
+        "sourceMaterialRequired": true,
+        "sourcePages": [6],
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "ab9bd82b0d8e8e12dea1ffd9525f4e9b4a0a660712e94afe4b2db567237ee504",
+            "skill": "Compensação de campos de um fio e uma espira"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Compensação de campos de um fio e uma espira Um fio muito longo é tangente a uma espira circular de raio R no mesmo plano. As correntes têm sentidos que geram campos opostos no centro. Uma carga passa pelo centro com velocidade paralela ao fio. Qual a razão entre corrente na espira e no fio para que a força magnética se anule?",
+      "aliases": [],
+      "solution": {
+        "title": "Compensação de campos de um fio e uma espira",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No centro, ambos os campos são perpendiculares ao plano, e a velocidade, que está nele, só terá força magnética nula se o campo resultante for zero. Igualando μ₀Iesp/(2R) a μ₀Ifio/(2πR), resulta Iesp/Ifio=1/π."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2011-exame-de-escolaridade-fisica--29",
+      "examSourceKey": "ita-2011-exame-de-escolaridade-fisica",
+      "number": 29,
+      "code": "29",
+      "kind": "discursiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um guia de vidro em ferradura, imerso no ar, tem índice 3/2, raio interno R e espessura radial d. A luz entra normalmente por uma face plana. Para que toda a luz percorra a curva por reflexão interna e saia pela outra face, qual é a menor razão R/d no limite geométrico?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O diagrama original integra a questão."
+        },
+        {
+          "type": "source",
+          "provider": "ITA",
+          "text": "Enunciado e figuras no caderno, página 7.",
+          "url": "https://www.vestibular.ita.br/provas/fisica_2011.pdf#page=7"
+        }
+      ],
+      "choices": [],
+      "answer": null,
+      "hasSolution": true,
+      "page": 7,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2011.pdf",
+      "metadata": {
+        "originalNumber": 29,
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "originalAnswer": null,
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Resolução discursiva autoral do Atlas de Estudos.",
+        "sourceMaterialRequired": true,
+        "sourcePages": [7],
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "407a5d33fe6db09d9538c90828565a079c139f362ca40044868a367092cf7c03",
+            "skill": "Reflexão interna em uma peça de vidro curva"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Reflexão interna em uma peça de vidro curva Um guia de vidro em ferradura, imerso no ar, tem índice 3/2, raio interno R e espessura radial d. A luz entra normalmente por uma face plana. Para que toda a luz percorra a curva por reflexão interna e saia pela outra face, qual é a menor razão R/d no limite geométrico?",
+      "aliases": [],
+      "solution": {
+        "title": "Reflexão interna em uma peça de vidro curva",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No primeiro encontro com a parede circular externa, um raio paralelo ao eixo do canal tem parâmetro de impacto b entre R e R+d. O seno de seu ângulo de incidência é b/(R+d). Na reflexão especular em um círculo esse parâmetro se conserva, mantendo o ângulo nos encontros seguintes."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O caso mais crítico é b=R. Exija R/(R+d)≥1/n=2/3, ou R/d≥2. O valor limite é 2; uma margem estritamente acima de 2 garante incidência além do ângulo crítico até para o raio extremo."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2011-exame-de-escolaridade-fisica--30",
+      "examSourceKey": "ita-2011-exame-de-escolaridade-fisica",
+      "number": 30,
+      "code": "30",
+      "kind": "discursiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No modelo de Bohr do hidrogênio, imponha que o comprimento orbital seja um número inteiro de comprimentos de onda de de Broglie e obtenha as energias permitidas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [],
+      "answer": null,
+      "hasSolution": true,
+      "page": 7,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2011.pdf",
+      "metadata": {
+        "originalNumber": 30,
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "originalAnswer": null,
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Resolução discursiva autoral do Atlas de Estudos.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "61dee6cfce5c173f68fcd8781ae0d740d7cf818ecb1efdacef3279b53971856d",
+            "skill": "Quantização de órbitas de Bohr pela onda de matéria"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Quantização de órbitas de Bohr pela onda de matéria No modelo de Bohr do hidrogênio, imponha que o comprimento orbital seja um número inteiro de comprimentos de onda de de Broglie e obtenha as energias permitidas.",
+      "aliases": [],
+      "solution": {
+        "title": "Quantização de órbitas de Bohr pela onda de matéria",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "De 2πr=n h/(mv) resulta mvr=nℏ. A força de Coulomb torna circular a órbita: mv²/r=ke²/r². Substituindo o momento angular, rₙ=n²ℏ²/(mke²)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A soma da energia cinética com a potencial é E=ke²/(2r)−ke²/r=−ke²/(2r). Logo Eₙ=−mk²e⁴/(2ℏ²n²), ou aproximadamente −13,6 eV/n², para n=1,2,… e próton tratado como fixo."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    }
+  ]
+}

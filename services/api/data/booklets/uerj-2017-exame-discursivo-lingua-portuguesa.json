@@ -1,0 +1,854 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2017-exame-discursivo-lingua-portuguesa",
+    "institutionSlug": "uerj",
+    "year": 2017,
+    "phase": "2ª fase",
+    "booklet": "Língua Portuguesa e Literaturas",
+    "title": "UERJ 2017 · Exame Discursivo · Língua Portuguesa e Literaturas",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_LP_LB.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_LP_LB.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "questionCount": 10,
+      "originalQuestionCount": 10,
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+      "coverage": "Questões 01–10 da prova específica de Língua Portuguesa e Literaturas (integral).",
+      "sectionPages": [2, 9],
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2017-discursivo-lingua-portuguesa-01",
+      "examSourceKey": "uerj-2017-exame-discursivo-lingua-portuguesa",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A que vertente barroca se liga o poema sobre verdade e mentira? Justifique por seu modo de argumentar."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Poema barroco sobre verdade e mentira no caderno. Caderno oficial, página 2.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_LP_LB.pdf#page=2",
+          "page": 2,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 1 e trechos destacados, página 3.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_LP_LB.pdf#page=3",
+          "page": 3
+        }
+      ],
+      "searchText": "Um raciocínio barroco A que vertente barroca se liga o poema sobre verdade e mentira? Justifique por seu modo de argumentar.",
+      "answer": "Conceptismo. O poeta articula os dois conceitos por uma sequência de raciocínios que expõe as consequências de optar pela verdade.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 3,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_LP_LB.pdf",
+      "metadata": {
+        "topic": "Um raciocínio barroco",
+        "originalNumber": 1,
+        "edition": 2017,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [2],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_LP_LB.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Um raciocínio barroco",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O traço relevante é o jogo intelectual entre ideias, não apenas um ornamento de som ou de vocabulário."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_LP_LB.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2017-discursivo-lingua-portuguesa-02",
+      "examSourceKey": "uerj-2017-exame-discursivo-lingua-portuguesa",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Reorganize os termos destacados sem a inversão e explique a função poética do hipérbato."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Poema barroco sobre verdade e mentira no caderno. Caderno oficial, página 2.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_LP_LB.pdf#page=2",
+          "page": 2,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 2 e trechos destacados, página 3.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_LP_LB.pdf#page=3",
+          "page": 3
+        }
+      ],
+      "searchText": "Hipérbato em ordem direta Reorganize os termos destacados sem a inversão e explique a função poética do hipérbato.",
+      "answer": "Uma ordem possível é “O mentir nesta cidade traz consigo tanta mentira, tanta utilidade”. A inversão facilita a rima.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 3,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_LP_LB.pdf",
+      "metadata": {
+        "topic": "Hipérbato em ordem direta",
+        "originalNumber": 2,
+        "edition": 2017,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [2],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_LP_LB.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Hipérbato em ordem direta",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Preserve o núcleo do sujeito e seu verbo na reescrita; depois compare a terminação dos versos com a do original."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_LP_LB.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2017-discursivo-lingua-portuguesa-03",
+      "examSourceKey": "uerj-2017-exame-discursivo-lingua-portuguesa",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Copie duas manifestações de preocupação de Natividade e explicite a comparação feita entre o discurso e posições políticas anteriores."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Machado de Assis, Esaú e Jacó; diálogo sobre discursos políticos. Caderno oficial, página 4.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_LP_LB.pdf#page=4",
+          "page": 4,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 3 e trechos destacados, página 5.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_LP_LB.pdf#page=5",
+          "page": 5
+        }
+      ],
+      "searchText": "Duas leituras do discurso de Paulo Copie duas manifestações de preocupação de Natividade e explicite a comparação feita entre o discurso e posições políticas anteriores.",
+      "answer": "Natividade observa que as palavras têm sentido republicano e teme que prejudiquem a carreira do rapaz por desagradar ao imperador. O discurso se aproxima do que os liberais diziam em 1848.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_LP_LB.pdf",
+      "metadata": {
+        "topic": "Duas leituras do discurso de Paulo",
+        "originalNumber": 3,
+        "edition": 2017,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [4],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_LP_LB.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Duas leituras do discurso de Paulo",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As falas começam pelo apelo a Agostinho e estão no trecho da página 4. A comparação histórica relativiza a novidade que preocupa a mãe."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_LP_LB.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2017-discursivo-lingua-portuguesa-04",
+      "examSourceKey": "uerj-2017-exame-discursivo-lingua-portuguesa",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quais as duas orações de infinitivo indicadas e como fica a passagem ao substituir a condição reduzida por uma oração desenvolvida?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Machado de Assis, Esaú e Jacó; diálogo sobre discursos políticos. Caderno oficial, página 4.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_LP_LB.pdf#page=4",
+          "page": 4,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 4 e trechos destacados, página 5.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_LP_LB.pdf#page=5",
+          "page": 5
+        }
+      ],
+      "searchText": "Infinitivos e reescrita Quais as duas orações de infinitivo indicadas e como fica a passagem ao substituir a condição reduzida por uma oração desenvolvida?",
+      "answer": "“Supô-los excelentes” e “consultar pessoas”. Na reescrita: “O melhor dos remédios, no segundo caso, é supô-los excelentes, ou, se a razão não aceita esta imaginação, consultar pessoas que a aceitam, e crer nelas”.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_LP_LB.pdf",
+      "metadata": {
+        "topic": "Infinitivos e reescrita",
+        "originalNumber": 4,
+        "edition": 2017,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [4],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_LP_LB.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Infinitivos e reescrita",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na transformação, a oração condicional ganha sujeito e verbo finito. Os infinitivos que nomeiam as duas possibilidades permanecem."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_LP_LB.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2017-discursivo-lingua-portuguesa-05",
+      "examSourceKey": "uerj-2017-exame-discursivo-lingua-portuguesa",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em que voz se encontra a construção destacada e por que ela se adapta à preocupação de Natividade?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Machado de Assis, Esaú e Jacó; diálogo sobre discursos políticos. Caderno oficial, página 4.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_LP_LB.pdf#page=4",
+          "page": 4,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 5 e trechos destacados, página 6.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_LP_LB.pdf#page=6",
+          "page": 6
+        }
+      ],
+      "searchText": "O foco naquilo que será cortado Em que voz se encontra a construção destacada e por que ela se adapta à preocupação de Natividade?",
+      "answer": "Voz passiva. O que a preocupa são as palavras a retirar, independentemente de quem as cortará.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 6,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_LP_LB.pdf",
+      "metadata": {
+        "topic": "O foco naquilo que será cortado",
+        "originalNumber": 5,
+        "edition": 2017,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [4],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_LP_LB.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "O foco naquilo que será cortado",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na passiva, a expressão que sofre a ação assume o foco da construção."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_LP_LB.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2017-discursivo-lingua-portuguesa-06",
+      "examSourceKey": "uerj-2017-exame-discursivo-lingua-portuguesa",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que crítica decorre da troca de papéis entre posições republicanas e monárquicas? Qual a relação semântica da construção indicada?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Machado de Assis, Esaú e Jacó; diálogo sobre discursos políticos. Caderno oficial, página 4.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_LP_LB.pdf#page=4",
+          "page": 4,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 6 e trechos destacados, página 6.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_LP_LB.pdf#page=6",
+          "page": 6
+        }
+      ],
+      "searchText": "Papéis políticos intercambiáveis Que crítica decorre da troca de papéis entre posições republicanas e monárquicas? Qual a relação semântica da construção indicada?",
+      "answer": "A troca põe em dúvida uma oposição profunda entre os discursos dos dois lados. A relação linguística pedida é de consequência.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 6,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_LP_LB.pdf",
+      "metadata": {
+        "topic": "Papéis políticos intercambiáveis",
+        "originalNumber": 6,
+        "edition": 2017,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [4],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_LP_LB.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Papéis políticos intercambiáveis",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A possibilidade de mudar os rótulos sem modificar substancialmente as falas sustenta o efeito irônico."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_LP_LB.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2017-discursivo-lingua-portuguesa-07",
+      "examSourceKey": "uerj-2017-exame-discursivo-lingua-portuguesa",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que passagem do telegrama justifica a detenção e que crítica social ela permite reconhecer?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Murilo Rubião, narrativa sobre Cariba no povoado. Caderno oficial, página 7.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_LP_LB.pdf#page=7",
+          "page": 7,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 7 e trechos destacados, página 8.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_LP_LB.pdf#page=8",
+          "page": 8
+        }
+      ],
+      "searchText": "O perigo das perguntas Que passagem do telegrama justifica a detenção e que crítica social ela permite reconhecer?",
+      "answer": "O telegrama não identifica fatos criminosos específicos e apresenta o suposto suspeito como perigoso pelo hábito de fazer perguntas. A crítica incide sobre uma sociedade que trata o questionamento como ameaça.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 8,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_LP_LB.pdf",
+      "metadata": {
+        "topic": "O perigo das perguntas",
+        "originalNumber": 7,
+        "edition": 2017,
+        "sourcePage": 8,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [7],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_LP_LB.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "O perigo das perguntas",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para a transcrição, localize a fala do delegado que começa por mencionar o telegrama da Chefia de Polícia. A falta de descrição precisa torna a acusação reveladora."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_LP_LB.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2017-discursivo-lingua-portuguesa-08",
+      "examSourceKey": "uerj-2017-exame-discursivo-lingua-portuguesa",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Compare conduziriam e conduziam nas frases sobre as ladeiras. Por que a primeira forma se ajusta à narrativa?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Murilo Rubião, narrativa sobre Cariba no povoado. Caderno oficial, página 7.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_LP_LB.pdf#page=7",
+          "page": 7,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 8 e trechos destacados, página 8.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_LP_LB.pdf#page=8",
+          "page": 8
+        }
+      ],
+      "searchText": "Duas maneiras de narrar o caminho Compare conduziriam e conduziam nas frases sobre as ladeiras. Por que a primeira forma se ajusta à narrativa?",
+      "answer": "Conduziriam mantém aberta a possibilidade de as ladeiras levarem ao povoado; conduziam apresenta o trajeto como estabelecido. O futuro do pretérito conserva a incerteza vivida por Cariba.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 8,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_LP_LB.pdf",
+      "metadata": {
+        "topic": "Duas maneiras de narrar o caminho",
+        "originalNumber": 8,
+        "edition": 2017,
+        "sourcePage": 8,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [7],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_LP_LB.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Duas maneiras de narrar o caminho",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A diferença é de modalidade narrativa, além de tempo verbal. Uma voz relata expectativa, a outra afirma o percurso."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_LP_LB.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2017-discursivo-lingua-portuguesa-09",
+      "examSourceKey": "uerj-2017-exame-discursivo-lingua-portuguesa",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em que tempo e modo passam a aparecer os verbos destacados? Qual o efeito dessa mudança diante da situação de Cariba?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Murilo Rubião, narrativa sobre Cariba no povoado. Caderno oficial, página 7.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_LP_LB.pdf#page=7",
+          "page": 7,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 9 e trechos destacados, página 9.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_LP_LB.pdf#page=9",
+          "page": 9
+        }
+      ],
+      "searchText": "O tempo da prisão Em que tempo e modo passam a aparecer os verbos destacados? Qual o efeito dessa mudança diante da situação de Cariba?",
+      "answer": "Presente do indicativo. Ele dá à prisão um sentido de permanência, como se não houvesse perspectiva de mudança.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 9,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_LP_LB.pdf",
+      "metadata": {
+        "topic": "O tempo da prisão",
+        "originalNumber": 9,
+        "edition": 2017,
+        "sourcePage": 9,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [7],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_LP_LB.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "O tempo da prisão",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A narração se aproxima de um agora contínuo, reforçando o caráter indefinido da situação do personagem."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_LP_LB.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2017-discursivo-lingua-portuguesa-10",
+      "examSourceKey": "uerj-2017-exame-discursivo-lingua-portuguesa",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Compare os sentidos produzidos quando ainda modifica ser a única pessoa ou quando modifica fazer perguntas. Por que o texto prefere a primeira versão?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Murilo Rubião, narrativa sobre Cariba no povoado. Caderno oficial, página 7.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_LP_LB.pdf#page=7",
+          "page": 7,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 10 e trechos destacados, página 9.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_LP_LB.pdf#page=9",
+          "page": 9
+        }
+      ],
+      "searchText": "A posição de ainda Compare os sentidos produzidos quando ainda modifica ser a única pessoa ou quando modifica fazer perguntas. Por que o texto prefere a primeira versão?",
+      "answer": "Na primeira, Cariba continua a ser o único que pergunta. Na segunda, sugere-se que outras pessoas poderiam ter perguntado e deixado de fazê-lo. A primeira destaca a singularidade que levou à prisão.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 9,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_LP_LB.pdf",
+      "metadata": {
+        "topic": "A posição de ainda",
+        "originalNumber": 10,
+        "edition": 2017,
+        "sourcePage": 9,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [7],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_LP_LB.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "A posição de ainda",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A mudança de posição altera o alcance do advérbio, embora praticamente todas as palavras permaneçam iguais."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2017_ED_PR_LP_LB.pdf",
+        "sourcePage": 1
+      }
+    }
+  ]
+}

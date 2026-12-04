@@ -1,0 +1,840 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2014-exame-discursivo-ingles",
+    "institutionSlug": "uerj",
+    "year": 2014,
+    "phase": "2ª fase",
+    "booklet": "Inglês",
+    "title": "UERJ 2014 · Exame Discursivo · Inglês",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Ingles.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "questionCount": 10,
+      "originalQuestionCount": 10,
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+      "coverage": "Questões 01–10 da prova específica de Inglês (integral).",
+      "sectionPages": [16, 22],
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2014-discursivo-ingles-01",
+      "examSourceKey": "uerj-2014-exame-discursivo-ingles",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quais parágrafos resumem a situação inicial de Tehmina e que dilema introduzem?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Resenha de If Today Be Sweet, romance de Thrity Umrigar. Caderno oficial, página 16.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf#page=16",
+          "page": 16,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Escolher onde viver Quais parágrafos resumem a situação inicial de Tehmina e que dilema introduzem?",
+      "answer": "Os parágrafos 1 e 2. A viúva precisa decidir entre retomar a vida conhecida na Índia e construir outra em Ohio com a família do filho.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 16,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Escolher onde viver",
+        "originalNumber": 1,
+        "edition": 2014,
+        "sourcePage": 16,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [16],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Ingles.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Escolher onde viver",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A escolha combina pertencimento cultural e convivência familiar; não se reduz a preferir uma paisagem."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Ingles.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2014-discursivo-ingles-02",
+      "examSourceKey": "uerj-2014-exame-discursivo-ingles",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual missão histórica é atribuída ao grupo de Tehmina na Índia e como ela encara essa tradição?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Resenha de If Today Be Sweet, romance de Thrity Umrigar. Caderno oficial, página 16.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf#page=16",
+          "page": 16,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 2 e trechos destacados, página 17.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf#page=17",
+          "page": 17
+        }
+      ],
+      "searchText": "A herança de um compromisso Qual missão histórica é atribuída ao grupo de Tehmina na Índia e como ela encara essa tradição?",
+      "answer": "Sua comunidade deveria tornar mais rica e doce a vida daqueles que a receberam. Tehmina leva esse encargo a sério.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 17,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "A herança de um compromisso",
+        "originalNumber": 2,
+        "edition": 2014,
+        "sourcePage": 17,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [16],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Ingles.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "A herança de um compromisso",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A metáfora da doçura dá à integração uma dimensão de contribuição para a sociedade que acolhe o imigrante."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Ingles.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2014-discursivo-ingles-03",
+      "examSourceKey": "uerj-2014-exame-discursivo-ingles",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Retire a expressão inglesa que formula a escolha de Tehmina nos Estados Unidos e cite dois valores associados à condição de cidadã."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Resenha de If Today Be Sweet, romance de Thrity Umrigar. Caderno oficial, página 16.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf#page=16",
+          "page": 16,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 3 e trechos destacados, página 17.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf#page=17",
+          "page": 17
+        }
+      ],
+      "searchText": "Estrangeira ou cidadã Retire a expressão inglesa que formula a escolha de Tehmina nos Estados Unidos e cite dois valores associados à condição de cidadã.",
+      "answer": "“Whether to live in America as a stranger or as a citizen”; vínculo com a comunidade e participação.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 17,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Estrangeira ou cidadã",
+        "originalNumber": 3,
+        "edition": 2014,
+        "sourcePage": 17,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [16],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Ingles.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Estrangeira ou cidadã",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A escolha de residência implica decidir quanto pretende envolver-se na vida coletiva."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Ingles.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2014-discursivo-ingles-04",
+      "examSourceKey": "uerj-2014-exame-discursivo-ingles",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Transcreva o adjetivo inglês que explicita o juízo da resenha e indique duas razões para essa avaliação."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Resenha de If Today Be Sweet, romance de Thrity Umrigar. Caderno oficial, página 16.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf#page=16",
+          "page": 16,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 4 e trechos destacados, página 18.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf#page=18",
+          "page": 18
+        }
+      ],
+      "searchText": "A avaliação da obra Transcreva o adjetivo inglês que explicita o juízo da resenha e indique duas razões para essa avaliação.",
+      "answer": "“Excellent”. A resenha valoriza a celebração de família e comunidade e o tratamento sensível das questões de identidade e imigração.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 18,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "A avaliação da obra",
+        "originalNumber": 4,
+        "edition": 2014,
+        "sourcePage": 18,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [16],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Ingles.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "A avaliação da obra",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Procure razões atribuídas ao livro pela resenha, distinguindo o elogio à escrita dos fatos do enredo."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Ingles.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2014-discursivo-ingles-05",
+      "examSourceKey": "uerj-2014-exame-discursivo-ingles",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Transcreva a reação física de Sorab no trecho e traduza a pergunta em que ele reavalia a juventude da mãe."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Thrity Umrigar, If Today Be Sweet. Fragmento do romance. Caderno oficial, páginas 18 e 19.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf#page=18",
+          "page": 18,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "O efeito de uma pergunta Transcreva a reação física de Sorab no trecho e traduza a pergunta em que ele reavalia a juventude da mãe.",
+      "answer": "“Sorab felt the familiar rush of heat in the back of his neck”. Na pergunta, ele indaga se a outra pessoa percebe que sua mãe passou, ou desperdiçou, a juventude cozinhando e cuidando de mais cinco pessoas.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 19,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "O efeito de uma pergunta",
+        "originalNumber": 5,
+        "edition": 2014,
+        "sourcePage": 19,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [18, 19],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Ingles.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "O efeito de uma pergunta",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A correção de passou para desperdiçou incorpora à pergunta uma avaliação do custo do trabalho doméstico para a mãe."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Ingles.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2014-discursivo-ingles-06",
+      "examSourceKey": "uerj-2014-exame-discursivo-ingles",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Indique um fato apresentado como prova de que a mãe de Sorab tinha ajuda e uma lembrança do filho que revele outra perspectiva sobre seu cotidiano."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Thrity Umrigar, If Today Be Sweet. Fragmento do romance. Caderno oficial, páginas 18 e 19.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf#page=18",
+          "page": 18,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 6 e trechos destacados, página 20.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf#page=20",
+          "page": 20
+        }
+      ],
+      "searchText": "Trabalho mesmo com ajuda Indique um fato apresentado como prova de que a mãe de Sorab tinha ajuda e uma lembrança do filho que revele outra perspectiva sobre seu cotidiano.",
+      "answer": "Ela contava com empregados e vendedores que entregavam mantimentos. Sorab se lembra, por exemplo, do rosto cansado da mãe, responsável por coordenar aquela rotina.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 20,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Trabalho mesmo com ajuda",
+        "originalNumber": 6,
+        "edition": 2014,
+        "sourcePage": 20,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [18, 19],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Ingles.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Trabalho mesmo com ajuda",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A presença de ajudantes não eliminava o trabalho de administrar a casa e as visitas."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Ingles.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2014-discursivo-ingles-07",
+      "examSourceKey": "uerj-2014-exame-discursivo-ingles",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Traduza a construção em que se imagina trocar empregados e fornecedores por outra solução. Dê dois exemplos do que a personagem desejava."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Thrity Umrigar, If Today Be Sweet. Fragmento do romance. Caderno oficial, páginas 18 e 19.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf#page=18",
+          "page": 18,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 7 e trechos destacados, página 20.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf#page=20",
+          "page": 20
+        }
+      ],
+      "searchText": "As máquinas desejadas Traduza a construção em que se imagina trocar empregados e fornecedores por outra solução. Dê dois exemplos do que a personagem desejava.",
+      "answer": "“No lugar de empregados e vendedores, eu gostaria de ter tido...” Entre os desejos estão um supermercado de preços fixos e uma máquina de lavar louça que não reclamasse.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 20,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "As máquinas desejadas",
+        "originalNumber": 7,
+        "edition": 2014,
+        "sourcePage": 20,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [18, 19],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Ingles.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "As máquinas desejadas",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os exemplos traduzem o desejo de reduzir negociações e conflitos, não apenas substituir força de trabalho por máquinas."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Ingles.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2014-discursivo-ingles-08",
+      "examSourceKey": "uerj-2014-exame-discursivo-ingles",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual o valor da conjunção repetida na lista de lembranças de Sorab e qual seu efeito?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Thrity Umrigar, If Today Be Sweet. Fragmento do romance. Caderno oficial, páginas 18 e 19.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf#page=18",
+          "page": 18,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 8 e trechos destacados, página 21.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf#page=21",
+          "page": 21
+        }
+      ],
+      "searchText": "Uma longa acumulação Qual o valor da conjunção repetida na lista de lembranças de Sorab e qual seu efeito?",
+      "answer": "Adição. A repetição acumula problemas, tarefas e cobranças para dar a sensação de sobrecarga da mãe.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 21,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Uma longa acumulação",
+        "originalNumber": 8,
+        "edition": 2014,
+        "sourcePage": 21,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [18, 19],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Ingles.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Uma longa acumulação",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O ritmo reproduz a sucessão quase ininterrupta de demandas domésticas."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Ingles.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2014-discursivo-ingles-09",
+      "examSourceKey": "uerj-2014-exame-discursivo-ingles",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Escolha uma passagem inglesa pedida no enunciado e explique por que o passado simples se distingue do past perfect no relato."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Thrity Umrigar, If Today Be Sweet. Fragmento do romance. Caderno oficial, páginas 18 e 19.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf#page=18",
+          "page": 18,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 9 e trechos destacados, página 21.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf#page=21",
+          "page": 21
+        }
+      ],
+      "searchText": "Diferentes passados Escolha uma passagem inglesa pedida no enunciado e explique por que o passado simples se distingue do past perfect no relato.",
+      "answer": "Um exemplo está no trecho que começa “Sorab wanted to tell Susan” e contém “he had longed”. O passado simples situa o desejo de contar; o mais-que-perfeito remete a um desejo vivido antes desse momento.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 21,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Diferentes passados",
+        "originalNumber": 9,
+        "edition": 2014,
+        "sourcePage": 21,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [18, 19],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Ingles.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Diferentes passados",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Ao transcrever a frase completa da página indicada, conserve as duas referências temporais. A ordem dos verbos não é necessariamente a ordem em que os fatos ocorreram."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Ingles.pdf",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "uerj-2014-discursivo-ingles-10",
+      "examSourceKey": "uerj-2014-exame-discursivo-ingles",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "ingles",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que desejo Sorab associa a uma vida seamless? Indique duas palavras da passagem que expressem esse ideal."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Thrity Umrigar, If Today Be Sweet. Fragmento do romance. Caderno oficial, páginas 18 e 19.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf#page=18",
+          "page": 18,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 10 e trechos destacados, página 22.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf#page=22",
+          "page": 22
+        }
+      ],
+      "searchText": "Uma vida sem costuras Que desejo Sorab associa a uma vida seamless? Indique duas palavras da passagem que expressem esse ideal.",
+      "answer": "Quer reunir os entes queridos sob o mesmo teto e sentir a vida integrada. As ideias de estar inteiro e completo expressam esse ideal.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 22,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_Lingua_Estrangeira.pdf",
+      "metadata": {
+        "topic": "Uma vida sem costuras",
+        "originalNumber": 10,
+        "edition": 2014,
+        "sourcePage": 22,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [18, 19],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Ingles.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Uma vida sem costuras",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A metáfora da ausência de emendas responde ao sentimento de desenraizamento de quem vive entre lugares e vínculos familiares."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2014_ED_PR_Ingles.pdf",
+        "sourcePage": 2
+      }
+    }
+  ]
+}

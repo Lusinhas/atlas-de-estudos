@@ -1,0 +1,162 @@
+{
+  "exam": {
+    "sourceKey": "fuvest-2012-fau-bidimensional",
+    "institutionSlug": "fuvest",
+    "year": 2012,
+    "phase": "Habilidades específicas",
+    "booklet": "FAU · Bidimensional",
+    "title": "Fuvest · 2012 · FAU · Bidimensional",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.fau.usp.br/wp-content/uploads/2021/02/Bidimensional_2012.pdf",
+    "answerUrl": null,
+    "questionCount": 2,
+    "metadata": {
+      "sourceIndexUrl": "https://www.fau.usp.br/ensino/graduacao/apoio-ao-aluno/secretaria-cg/",
+      "wholeOnly": false,
+      "totalOriginal": 2,
+      "coverage": "Todas as propostas deste documento específico. As opções de escolha e a numeração impressa estão indicadas em cada atividade.",
+      "pageCount": 2,
+      "questionCount": 2
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "fuvest-2012-fau-bidimensional--1",
+      "examSourceKey": "fuvest-2012-fau-bidimensional",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A partir do trecho de As cidades invisíveis, que imagina ligações geométricas entre olhares de transeuntes, crie em A3 um desenho que interprete essas relações sem ilustrar literalmente as personagens."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, página 2."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Desenhar o encontro entre olhares A partir do trecho de As cidades invisíveis, que imagina ligações geométricas entre olhares de transeuntes, crie em A3 um desenho que interprete essas relações sem ilustrar literalmente as personagens.",
+      "answer": null,
+      "sourceUrl": "https://www.fau.usp.br/wp-content/uploads/2021/02/Bidimensional_2012.pdf",
+      "page": 2,
+      "metadata": {
+        "sourceIndexUrl": "https://www.fau.usp.br/ensino/graduacao/apoio-ao-aluno/secretaria-cg/",
+        "originalLabel": "1",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "2",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Desenhar o encontro entre olhares",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em vez de desenhar rostos, marque quatro concentrações de textura e deixe que delas partam linhas que se cruzam. Em um trecho, a repetição de linhas pode sugerir uma relação insistente. Em outro, uma única diagonal desaparece na margem. A diferença de densidade dá duração a encontros que, no texto, são fugazes."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "fuvest-2012-fau-bidimensional--2",
+      "examSourceKey": "fuvest-2012-fau-bidimensional",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Interprete o mesmo trecho de Calvino numa colagem bidimensional. A base é a folha vermelha A3 e o outro papel fornecido é branco."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, página 2."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Transformar o encontro em colagem Interprete o mesmo trecho de Calvino numa colagem bidimensional. A base é a folha vermelha A3 e o outro papel fornecido é branco.",
+      "answer": null,
+      "sourceUrl": "https://www.fau.usp.br/wp-content/uploads/2021/02/Bidimensional_2012.pdf",
+      "page": 2,
+      "metadata": {
+        "sourceIndexUrl": "https://www.fau.usp.br/ensino/graduacao/apoio-ao-aluno/secretaria-cg/",
+        "originalLabel": "2",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "2",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Transformar o encontro em colagem",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Recorte três formas brancas estreitas e conserve o vermelho entre elas como corredor contínuo. Uma pequena mudança na extremidade de um recorte deve transformar dois encontros aparentes num terceiro. Experimente a sequência antes de colar para que o espaço vermelho tenha função ativa, sem reproduzir em papel o mesmo desenho da questão anterior."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

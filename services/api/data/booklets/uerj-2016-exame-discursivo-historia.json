@@ -1,0 +1,783 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2016-exame-discursivo-historia",
+    "institutionSlug": "uerj",
+    "year": 2016,
+    "phase": "2ª fase",
+    "booklet": "História",
+    "kind": "vestibular",
+    "title": "UERJ 2016 · Exame Discursivo · História",
+    "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Historia.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Historia.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "questionCount": 10,
+      "originalQuestionCount": 10,
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+      "coverage": "Caderno integral de História, questões 01 a 10.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2016-discursivo-historia-01",
+      "examSourceKey": "uerj-2016-exame-discursivo-historia",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que duas características dos astecas ajudam a explicar a admiração expressa nos documentos? Cite dois objetivos europeus na conquista da América."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Mapa de Tenochtitlán de 1524 e relatos europeus. Consulte o material na página 3 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Historia.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Tenochtitlán aos olhos dos conquistadores Que duas características dos astecas ajudam a explicar a admiração expressa nos documentos? Cite dois objetivos europeus na conquista da América.",
+      "answer": "Uma sociedade intensamente urbanizada e dotada de arquitetura monumental e comércio organizado. Entre os objetivos europeus estavam obter metais preciosos e ampliar os domínios e a fé cristã.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Historia.pdf",
+      "page": 3,
+      "metadata": {
+        "topic": "Tenochtitlán aos olhos dos conquistadores",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 3,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Historia.pdf",
+        "originalNumber": 1,
+        "institution": "UERJ",
+        "edition": 2016,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Tenochtitlán aos olhos dos conquistadores",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A complexidade observada pelos visitantes impede identificar conquista com encontro unilateral entre uma sociedade organizada e outra sem instituições."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Historia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2016-discursivo-historia-02",
+      "examSourceKey": "uerj-2016-exame-discursivo-historia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual o interesse econômico central dos neerlandeses e que duas realizações tornaram conhecido o governo de Nassau?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Textos e imagens sobre a presença neerlandesa no Nordeste. Consulte o material na página 4 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Historia.pdf#page=4",
+          "page": 4,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "O Brasil de Nassau Qual o interesse econômico central dos neerlandeses e que duas realizações tornaram conhecido o governo de Nassau?",
+      "answer": "Controlar a produção e o comércio de açúcar. Nassau promoveu obras urbanas no Recife e patrocinou artistas e naturalistas que registraram a região.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Historia.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "O Brasil de Nassau",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 4,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Historia.pdf",
+        "originalNumber": 2,
+        "institution": "UERJ",
+        "edition": 2016,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "O Brasil de Nassau",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A exploração econômica podia coexistir com urbanismo e produção científica, que também ajudavam a conhecer e administrar a área ocupada."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Historia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2016-discursivo-historia-03",
+      "examSourceKey": "uerj-2016-exame-discursivo-historia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dê uma proposta da Revolução Científica e explique uma razão para a oposição católica a algumas de suas ideias."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Material histórico sobre a Revolução Científica e a Igreja. Consulte o material na página 5 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Historia.pdf#page=5",
+          "page": 5,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Ciência e autoridade no século XVII Dê uma proposta da Revolução Científica e explique uma razão para a oposição católica a algumas de suas ideias.",
+      "answer": "A investigação da natureza pela observação e demonstração sustentou, por exemplo, a defesa do heliocentrismo. Ela contestava interpretações cosmológicas ligadas à autoridade doutrinária da Igreja.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Historia.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Ciência e autoridade no século XVII",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 5,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Historia.pdf",
+        "originalNumber": 3,
+        "institution": "UERJ",
+        "edition": 2016,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Ciência e autoridade no século XVII",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A oposição incidiu sobre proposições e autoridades específicas; não é necessário identificar todo o cristianismo com rejeição a toda investigação científica."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Historia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2016-discursivo-historia-04",
+      "examSourceKey": "uerj-2016-exame-discursivo-historia",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que modelo de governar incorporou algumas ideias iluministas sem abandonar a concentração do poder? Dê uma medida representativa."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Retrato de José II e Leopoldo da Toscana, de Pompeo Batoni. Consulte o material na página 6 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Historia.pdf#page=6",
+          "page": 6,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Reformar sob poder absoluto Que modelo de governar incorporou algumas ideias iluministas sem abandonar a concentração do poder? Dê uma medida representativa.",
+      "answer": "Despotismo esclarecido ou absolutismo ilustrado. Uma medida foi racionalizar a administração e a arrecadação, criando instrumentos mais uniformes de fiscalização.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Historia.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "Reformar sob poder absoluto",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 6,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Historia.pdf",
+        "originalNumber": 4,
+        "institution": "UERJ",
+        "edition": 2016,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Reformar sob poder absoluto",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O adjetivo esclarecido não significa governo representativo: as reformas eram conduzidas de cima para baixo pela monarquia."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Historia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2016-discursivo-historia-05",
+      "examSourceKey": "uerj-2016-exame-discursivo-historia",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quem financiou parte da expansão ferroviária no Brasil? Relacione a uma transformação econômica em cada país a expansão apresentada."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Tabela da malha ferroviária do Brasil e dos Estados Unidos. Consulte o material na página 7 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Historia.pdf#page=7",
+          "page": 7,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "As ferrovias em duas economias Quem financiou parte da expansão ferroviária no Brasil? Relacione a uma transformação econômica em cada país a expansão apresentada.",
+      "answer": "Cafeicultores e capitais ligados ao comércio ou investimento externo participaram. No Brasil, trilhos agilizaram o escoamento do café aos portos; nos EUA, conectaram áreas do Oeste a centros industriais e mercados consumidores.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Historia.pdf",
+      "page": 7,
+      "metadata": {
+        "topic": "As ferrovias em duas economias",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 7,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Historia.pdf",
+        "originalNumber": 5,
+        "institution": "UERJ",
+        "edition": 2016,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "As ferrovias em duas economias",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O mesmo meio de transporte pode servir a articulações territoriais diferentes conforme a produção e a direção das redes."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Historia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2016-discursivo-historia-06",
+      "examSourceKey": "uerj-2016-exame-discursivo-historia",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Identifique dois grupos que atuaram pelo fim do cativeiro e um grupo contrário, explicando sua oposição."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Materiais da prova sobre o movimento de abolição no Brasil. Consulte o material na página 8 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Historia.pdf#page=8",
+          "page": 8,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Forças do abolicionismo Identifique dois grupos que atuaram pelo fim do cativeiro e um grupo contrário, explicando sua oposição.",
+      "answer": "Pessoas escravizadas e libertas e associações abolicionistas participaram de fugas, campanhas e mobilização pública. Grandes proprietários dependentes do trabalho escravizado temiam perder patrimônio e controle da força de trabalho.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Historia.pdf",
+      "page": 8,
+      "metadata": {
+        "topic": "Forças do abolicionismo",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 8,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Historia.pdf",
+        "originalNumber": 6,
+        "institution": "UERJ",
+        "edition": 2016,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Forças do abolicionismo",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os defensores do fim do cativeiro não se reduziam a parlamentares, e a resistência senhorial tinha base econômica."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Historia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2016-discursivo-historia-07",
+      "examSourceKey": "uerj-2016-exame-discursivo-historia",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Aponte dois traços da intervenção udenista e uma iniciativa ou crise de que o partido participou."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Documentos de lideranças da União Democrática Nacional, 1945–1965. Consulte o material na página 9 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Historia.pdf#page=9",
+          "page": 9,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "A atuação da UDN Aponte dois traços da intervenção udenista e uma iniciativa ou crise de que o partido participou.",
+      "answer": "Oposição ao trabalhismo varguista e recurso a campanhas moralizadoras que associavam adversários à corrupção. Setores da UDN apoiaram o golpe de 1964.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Historia.pdf",
+      "page": 9,
+      "metadata": {
+        "topic": "A atuação da UDN",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 9,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Historia.pdf",
+        "originalNumber": 7,
+        "institution": "UERJ",
+        "edition": 2016,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A atuação da UDN",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As falas devem ser lidas nas disputas da época, sem confundir a defesa pública de moralização com adesão constante às regras democráticas."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Historia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2016-discursivo-historia-08",
+      "examSourceKey": "uerj-2016-exame-discursivo-historia",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual a principal diferença entre as posições diante do novo governo brasileiro em 1964? Que aspecto internacional ajuda a explicar a atitude dos EUA?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Pronunciamentos de representante norte-americano e de parlamentar mexicano sobre o Brasil. Consulte o material na página 10 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Historia.pdf#page=10",
+          "page": 10,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Duas leituras de 1964 Qual a principal diferença entre as posições diante do novo governo brasileiro em 1964? Que aspecto internacional ajuda a explicar a atitude dos EUA?",
+      "answer": "O representante dos EUA apoia e oferece cooperação ao novo regime; o mexicano critica a derrubada do governo e o peso de interesses estrangeiros. A rivalidade da Guerra Fria favoreceu o apoio norte-americano a forças anticomunistas.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Historia.pdf",
+      "page": 10,
+      "metadata": {
+        "topic": "Duas leituras de 1964",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 10,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Historia.pdf",
+        "originalNumber": 8,
+        "institution": "UERJ",
+        "edition": 2016,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Duas leituras de 1964",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O mesmo episódio recebeu leituras opostas quanto à legitimidade e à influência externa sobre a América Latina."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 3,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Historia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2016-discursivo-historia-09",
+      "examSourceKey": "uerj-2016-exame-discursivo-historia",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual a principal diferença entre suas representações e que processo contemporâneo contribuiu para a mudança de perspectiva?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Duas imagens sobre o continente africano reproduzidas na questão. Consulte o material na página 11 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Historia.pdf#page=11",
+          "page": 11,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Como representar a África? Qual a principal diferença entre suas representações e que processo contemporâneo contribuiu para a mudança de perspectiva?",
+      "answer": "Uma comprime o continente em estereótipos, enquanto a outra valoriza a diversidade e a presença histórica dos povos africanos. A descolonização e a crítica ao eurocentrismo contribuíram para a reavaliação dessas imagens.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Historia.pdf",
+      "page": 11,
+      "metadata": {
+        "topic": "Como representar a África?",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 11,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Historia.pdf",
+        "originalNumber": 9,
+        "institution": "UERJ",
+        "edition": 2016,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Como representar a África?",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Compare o lugar atribuído aos africanos: são objeto de uma visão externa ou sujeitos de culturas e histórias plurais?"
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 3,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Historia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2016-discursivo-historia-10",
+      "examSourceKey": "uerj-2016-exame-discursivo-historia",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que mudança na representação das mulheres se vê em Frozen? Dê um direito conquistado pelas mulheres no Brasil a partir dos anos 1930."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Textos de análise de dois filmes de animação lançados em épocas diferentes. Consulte o material na página 12 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Historia.pdf#page=12",
+          "page": 12,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "De Branca de Neve a Frozen Que mudança na representação das mulheres se vê em Frozen? Dê um direito conquistado pelas mulheres no Brasil a partir dos anos 1930.",
+      "answer": "As personagens femininas ganham protagonismo e autonomia, e a solução não depende apenas do resgate por um príncipe. O reconhecimento do voto feminino em 1932 é um exemplo de direito conquistado.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_Historia.pdf",
+      "page": 12,
+      "metadata": {
+        "topic": "De Branca de Neve a Frozen",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 12,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Historia.pdf",
+        "originalNumber": 10,
+        "institution": "UERJ",
+        "edition": 2016,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "De Branca de Neve a Frozen",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O item articula uma mudança da representação cultural a uma conquista jurídica, sem afirmar que uma seja consequência imediata da outra."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 3,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/03/2016_ED_PR_Historia.pdf"
+      }
+    }
+  ]
+}

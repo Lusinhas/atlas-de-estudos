@@ -1,0 +1,1104 @@
+{
+  "exam": {
+    "sourceKey": "ufpr-2025-primeira-fase-ingles",
+    "year": 2025,
+    "institutionSlug": "ufpr",
+    "phase": "1ª fase",
+    "kind": "vestibular",
+    "booklet": "Conhecimentos gerais · Inglês",
+    "title": "UFPR · 2025 · 1ª fase · Conhecimentos gerais · Inglês",
+    "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/definitivo/Geral.pdf",
+    "answerUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/definitivo/Geral.pdf",
+    "questionCount": 9,
+    "metadata": {
+      "originalQuestionCount": 90,
+      "totalOriginal": 90,
+      "includedNumbers": [21, 40, 42, 46, 48, 49, 52, 78, 79],
+      "language": "ingles"
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "ufpr-2025-primeira-fase-ingles--21",
+      "examSourceKey": "ufpr-2025-primeira-fase-ingles",
+      "number": 21,
+      "code": "21",
+      "subjectSlug": "quimica",
+      "kind": "objetiva",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/definitivo/Geral.pdf",
+      "page": 6,
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Observações realizadas durante eclipses solares permitiram a constatação de uma emissão característica de cor verde na coroa solar. No século XIX, esse resultado levou a comunidade científica a acreditar na existência de um novo elemento químico, o qual foi denominado [i]coronium[/i], por causa da origem de sua descoberta. Apenas no início do século XX, evidências mostraram que esse elemento não existe, e a emissão verde, na realidade, deve-se à presença do íon de ferro altamente ionizado \\(\\mathrm{Fe}^{13+}\\) (Fe, \\(Z=26\\)). Considerando os valores de \\(Z\\) para Ne = 10, Ar = 18 e Kr = 36, a distribuição eletrônica de mais baixa energia desse íon altamente ionizado é:",
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O ferro neutro tem 26 elétrons. Uma carga \\(+13\\) indica que treze foram retirados, de modo que o íon conserva \\(26-13=13\\) elétrons."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Dez deles completam a configuração do neônio. Os três restantes ocupam primeiro \\(3s\\), com dois elétrons, e depois \\(3p\\), com um elétron. A configuração de menor energia é \\([\\mathrm{Ne}]\\,3s^2\\,3p^1\\), alternativa A."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "Núcleo de Concursos da UFPR · gabarito definitivo",
+        "sourcePage": 6,
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/definitivo/Geral.pdf"
+      },
+      "metadata": {
+        "originalNumber": 21,
+        "sourcePage": 6,
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        },
+        "transcription": {
+          "status": "pending"
+        }
+      },
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Observações realizadas durante eclipses solares permitiram a constatação de uma emissão característica de cor verde na coroa solar. No século XIX, esse resultado levou a comunidade científica a acreditar na existência de um novo elemento químico, o qual foi denominado [i]coronium[/i], por causa da origem de sua descoberta. Apenas no início do século XX, evidências mostraram que esse elemento não existe, e a emissão verde, na realidade, deve-se à presença do íon de ferro altamente ionizado \\(\\mathrm{Fe}^{13+}\\) (Fe, \\(Z=26\\)). Considerando os valores de \\(Z\\) para Ne = 10, Ar = 18 e Kr = 36, a distribuição eletrônica de mais baixa energia desse íon altamente ionizado é:"
+        }
+      ],
+      "context": null,
+      "answer": "A",
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\([\\mathrm{Ne}]\\,3s^2\\,3p^1\\)."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\([\\mathrm{Ne}]\\,3s^2\\,3p^6\\,3d^5\\)."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\([\\mathrm{Ar}]\\,3d^6\\,4s^2\\)."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\([\\mathrm{Ar}]\\,3d^{10}\\,4s^2\\,4p^1\\)."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\([\\mathrm{Kr}]\\,4d^1\\)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sourceKey": "ufpr-2025-primeira-fase-ingles--40",
+      "examSourceKey": "ufpr-2025-primeira-fase-ingles",
+      "number": 40,
+      "code": "40",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "objetiva",
+      "page": 10,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/definitivo/Geral.pdf",
+      "searchText": "Um dos desafios tecnológicos do século XXI é implantar uma matriz energética na qual as fontes de energia renováveis sejam predominantes. Sobre as fontes de energia renováveis, é correto afirmar:",
+      "hasSolution": true,
+      "aliases": [],
+      "metadata": {
+        "originalNumber": 40,
+        "sourcePage": 10,
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma fonte é renovável quando seu recurso pode ser reposto em uma escala de tempo compatível com o uso. No caso do etanol, esse recurso é a biomassa produzida em novos cultivos."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A renovação da matéria-prima não torna toda a cadeia isenta de impactos. A ampliação dos canaviais pode disputar terras e estimular a conversão de áreas naturais em áreas agrícolas. A alternativa C reúne essas duas dimensões."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourcePage": 10,
+        "sourceProvider": "Núcleo de Concursos da UFPR · gabarito definitivo",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/definitivo/Geral.pdf"
+      },
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um dos desafios tecnológicos do século XXI é implantar uma matriz energética na qual as fontes de energia renováveis sejam predominantes. Sobre as fontes de energia renováveis, é correto afirmar:"
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "As energias renováveis já respondem por mais da metade da produção energética na China, superando o Brasil em termos de participação dessas fontes na produção nacional."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O petróleo vem sendo explorado nos EUA desde o século XIX, e o esgotamento de suas reservas fez desse país um dos maiores consumidores mundiais de energia gerada por fontes não renováveis."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O etanol é uma fonte de energia renovável, mas o uso de terras agrícolas para a produção de biocombustível pode contribuir para o desmatamento de áreas naturais."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A participação dos combustíveis fósseis no consumo mundial de energia nos últimos 20 anos recuou fortemente devido ao aumento da produção de energia eólica e solar."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O elevado potencial brasileiro para a produção de energia hidrelétrica e geotérmica permitiu atender ao aumento da demanda nacional por eletricidade sem recorrer a fontes não renováveis."
+            }
+          ]
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "sourceKey": "ufpr-2025-primeira-fase-ingles--42",
+      "examSourceKey": "ufpr-2025-primeira-fase-ingles",
+      "number": 42,
+      "code": "42",
+      "subjectSlug": "geografia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "objetiva",
+      "page": 11,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/definitivo/Geral.pdf",
+      "searchText": "De 1961 a 2014, a produção mundial de cereais cresceu de 1,4 tonelada por hectare para 4 toneladas por hectare. Sobre as causas e consequências desse processo, é correto afirmar:",
+      "hasSolution": true,
+      "aliases": [],
+      "metadata": {
+        "originalNumber": 42,
+        "sourcePage": 11,
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O indicador é a quantidade colhida por hectare. A produtividade aumenta quando se obtém mais produção em uma mesma área. A simples expansão de lavouras sobre novas terras não explica um salto nesse indicador."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "\\[\\frac{4}{1{,}4}\\approx 2{,}86.\\]"
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A difusão de variedades de maior rendimento, fertilizantes, irrigação e técnicas de manejo na Revolução Verde contribuiu para esse aumento. No recorte mundial do enunciado, a expansão da oferta de cereais contribuiu para a redução da desnutrição, sem eliminar o problema do acesso desigual aos alimentos. A resposta é E."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourcePage": 11,
+        "sourceProvider": "Núcleo de Concursos da UFPR · gabarito definitivo",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/definitivo/Geral.pdf"
+      },
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "De 1961 a 2014, a produção mundial de cereais cresceu de 1,4 tonelada por hectare para 4 toneladas por hectare. Sobre as causas e consequências desse processo, é correto afirmar:"
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A revolução tecnológica já atingiu seu potencial de aumento da produção, de modo que, para continuar enfrentando a explosão demográfica, é preciso um novo modelo produtivo."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O aumento de produção se deu por meio da ocupação de grandes áreas de florestas, sendo, portanto, ambientalmente insustentável."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Cereais são plantas adaptadas a regiões de clima temperado, de modo que o aumento de produtividade se concentrou no hemisfério Norte."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O uso intensivo de maquinário, fertilizantes químicos e pesticidas eleva os custos de produção agrícola, de modo que o aumento da produção se deu pelos investimentos do agronegócio."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O crescimento da produção de cereais no mundo foi resultado das tecnologias da revolução verde e provocou a diminuição da desnutrição em escala mundial."
+            }
+          ]
+        }
+      ],
+      "answer": "E"
+    },
+    {
+      "sourceKey": "ufpr-2025-primeira-fase-ingles--46",
+      "examSourceKey": "ufpr-2025-primeira-fase-ingles",
+      "number": 46,
+      "code": "46",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "objetiva",
+      "page": 11,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/definitivo/Geral.pdf",
+      "searchText": "Com a adoção do Islã, religião propagada pelo profeta Maomé, os árabes iniciaram uma grande sequência de conquistas territoriais que foram sedimentadas com a formação dos califados omíada (a partir de 661 d.C.) e abássida (a partir de 750 d.C.). Alguns fatores fizeram com que essa expansão e sua subsequente manutenção fossem facilitadas, entre eles:",
+      "hasSolution": true,
+      "aliases": [],
+      "metadata": {
+        "originalNumber": 46,
+        "sourcePage": 11,
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Nos primeiros califados, a conquista de um território não exigia que todos os seus moradores adotassem o Islã imediatamente. Comunidades submetidas podiam conservar práticas religiosas sob condições estabelecidas pelas autoridades."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma dessas condições era pagar a jizia, tributo cobrado de súditos não muçulmanos. A manutenção de comunidades religiosas e dessa receita ajudava o governo a incorporar territórios. É a relação descrita em B."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourcePage": 11,
+        "sourceProvider": "Núcleo de Concursos da UFPR · gabarito definitivo",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/definitivo/Geral.pdf"
+      },
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Com a adoção do Islã, religião propagada pelo profeta Maomé, os árabes iniciaram uma grande sequência de conquistas territoriais que foram sedimentadas com a formação dos califados omíada (a partir de 661 d.C.) e abássida (a partir de 750 d.C.). Alguns fatores fizeram com que essa expansão e sua subsequente manutenção fossem facilitadas, entre eles:"
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "os laços diplomáticos estabelecidos com as regiões do norte da Europa cristã, especialmente o tratado entre o califado abássida e o reino franco de Carlos Martel."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "a permissão de que povos conquistados mantivessem suas religiões mediante o pagamento da [i]jizia[/i], imposto cobrado de súditos não muçulmanos."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "o fundamentalismo religioso dos árabes, que eram movidos pelo fervor da [i]jihad[/i], termo que pode ser traduzido como “guerra santa”."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "a realocação da capital dos califados para Constantinopla, cidade bizantina conquistada pelas forças islâmicas e localizada entre a Ásia e a Europa."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "a conversão voluntária de judeus, especialmente no norte da África e na península Ibérica, que ficaram conhecidos como moçárabes."
+            }
+          ]
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "sourceKey": "ufpr-2025-primeira-fase-ingles--48",
+      "examSourceKey": "ufpr-2025-primeira-fase-ingles",
+      "number": 48,
+      "code": "48",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "objetiva",
+      "page": 12,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/definitivo/Geral.pdf",
+      "searchText": "No trecho, o historiador Jean Delumeau aponta que uma separação bem demarcada entre o período medieval e o período renascentista é fruto de análises historiográficas posteriores, e não necessariamente dos processos históricos ocorridos entre os séculos XIV e XVI. Com base no texto e nos conhecimentos sobre História Moderna, assinale a alternativa que apresenta corretamente um elemento de continuidade entre os períodos.",
+      "hasSolution": true,
+      "aliases": [],
+      "metadata": {
+        "originalNumber": 48,
+        "sourcePage": 12,
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Delumeau critica a imagem de uma passagem brusca das trevas para a luz. Para testar as alternativas, é preciso encontrar algo documentado tanto antes quanto depois do início do Renascimento."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A fé cristã orientava a cultura medieval e continuou presente na produção renascentista. Um exemplo é a pintura do teto da Capela Sistina: Michelangelo usou recursos artísticos de seu tempo para representar episódios do Gênesis. A renovação da linguagem artística coexistiu com a permanência dos temas cristãos, como afirma C."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "Núcleo de Concursos da UFPR · gabarito definitivo",
+        "sourcePage": 12,
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/definitivo/Geral.pdf"
+      },
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No trecho, o historiador Jean Delumeau aponta que uma separação bem demarcada entre o período medieval e o período renascentista é fruto de análises historiográficas posteriores, e não necessariamente dos processos históricos ocorridos entre os séculos XIV e XVI. Com base no texto e nos conhecimentos sobre História Moderna, assinale a alternativa que apresenta corretamente um elemento de continuidade entre os períodos."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere o excerto abaixo:"
+        },
+        {
+          "type": "quote",
+          "text": "A nossa compreensão do período que vai de Filipe, o Belo a Henrique IV ficaria muito facilitada se fossem suprimidos dos livros de História dois termos solidários e solidariamente inexatos: “Idade Média” e “Renascimento”. Com isso se abandonaria todo um conjunto de preconceitos. Ficar-se-ia, especialmente, livre da ideia de ter havido um corte brusco que veio separar uma época de luz de um período de trevas."
+        },
+        {
+          "type": "source",
+          "text": "Delumeau, J. [i]A Civilização do Renascimento[/i]. Lisboa: Editora Estampa, 1994. p. 19. v. 1. Adaptado."
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A organização política e econômica feudal, que se espalhou das regiões francesas para a península Itálica especialmente nos séculos XV e XVI."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A doutrina de Despotismo Esclarecido, que embasava a legitimidade dos governantes no Medievo e manteve-se firme nos séculos seguintes."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A religiosidade cristã, marcante nos séculos medievais e perceptível em diversas obras artísticas e textos do Renascimento"
+            },
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "no Ocidente."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O espírito cruzadístico, que moveu diversas campanhas militares desde o século XI e, no Renascimento, delimitou o movimento inquisitorial."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A ideia de antropocentrismo, que foi amplamente discutida nos mosteiros medievais e ganhou verniz cultural com os artistas do Renascimento."
+            }
+          ]
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "sourceKey": "ufpr-2025-primeira-fase-ingles--49",
+      "examSourceKey": "ufpr-2025-primeira-fase-ingles",
+      "number": 49,
+      "code": "49",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "objetiva",
+      "page": 12,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/definitivo/Geral.pdf",
+      "searchText": "Em julho de 2021, manifestantes incendiaram uma estátua do bandeirante Borba Gato, localizada na Zona Sul de São Paulo. A ação foi considerada vandalismo por alguns e um ato político por outros. A dissonância nessas posturas revela um embate público sobre a construção de imagens e memória da História do Brasil. Assinale a alternativa que explica corretamente esse embate entre a construção de imagens dos bandeirantes e a memória da História do Brasil.",
+      "hasSolution": true,
+      "aliases": [],
+      "metadata": {
+        "originalNumber": 49,
+        "sourcePage": 12,
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Um monumento público homenageia uma determinada interpretação do passado. A construção da figura do bandeirante como desbravador valorizou a expansão territorial, sobretudo na memória paulista."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Essa imagem heroica é questionada quando se considera a experiência das populações indígenas submetidas à captura, à escravização e à violência das bandeiras. A disputa em torno da estátua põe em confronto essas memórias. A alternativa B explicita o motivo."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourcePage": 12,
+        "sourceProvider": "Núcleo de Concursos da UFPR · gabarito definitivo",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/definitivo/Geral.pdf"
+      },
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em julho de 2021, manifestantes incendiaram uma estátua do bandeirante Borba Gato, localizada na Zona Sul de São Paulo. A ação foi considerada vandalismo por alguns e um ato político por outros. A dissonância nessas posturas revela um embate público sobre a construção de imagens e memória da História do Brasil. Assinale a alternativa que explica corretamente esse embate entre a construção de imagens dos bandeirantes e a memória da História do Brasil."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Por serem portugueses de nascimento, bandeirantes como Borba Gato passaram a ser vistos de forma negativa durante o período da República Velha, uma vez que o novo governo buscava fomentar o nacionalismo por meio de personagens nativos da História do Brasil."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Tradicionalmente considerados heróis e forjados como símbolos de identidade nacional, os bandeirantes passaram a ser questionados pela historiografia recente por suas ações violentas e excludentes, como o assassinato, a caça e a tentativa de escravização de indígenas nativos."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Desprezados desde o início do século XX por movimentos culturais como o dos modernistas, os bandeirantes foram recuperados como fruto de orgulho nacional durante a ditadura militar, motivo pelo qual passaram a ser questionados novamente após a redemocratização."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Símbolos marcantes da identidade brasileira, os bandeirantes foram idolatrados por seu vasto conhecimento sobre o território, ao passo que, mais recentemente, passaram a ser questionados por não representarem o Brasil como um todo, dada sua vinculação exclusiva com São Paulo."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Embora muitos bandeirantes fossem violentos, motivo que sustenta certos questionamentos contemporâneos, a caça aos indígenas não era a prerrogativa das expedições, que são, hoje, louvadas pelo pioneirismo na catalogação de espécies de fauna e flora nativas no território brasileiro."
+            }
+          ]
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "sourceKey": "ufpr-2025-primeira-fase-ingles--52",
+      "examSourceKey": "ufpr-2025-primeira-fase-ingles",
+      "number": 52,
+      "code": "52",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "objetiva",
+      "page": 13,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/definitivo/Geral.pdf",
+      "searchText": "O texto apresentado foi retirado de um documento público conhecido como Declaração de Balfour, que consiste em uma carta escrita pelo secretário britânico dos Assuntos Estrangeiros, Arthur Balfour, para o líder da comunidade judaica no Reino Unido, Lionel Rothschild, em 1917. Considerada um indicativo importante para a formação de um Estado judeu no Oriente Médio, o contexto histórico e político da Declaração pode ser identificado como:",
+      "hasSolution": true,
+      "aliases": [],
+      "metadata": {
+        "originalNumber": 52,
+        "sourcePage": 13,
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A data é 1917, durante a Primeira Guerra Mundial. A Palestina ainda era parte do Império Otomano, adversário do Reino Unido. As autoridades britânicas já discutiam o futuro político de áreas sob domínio otomano."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A Declaração Balfour deve ser lida nesse cenário de expansão da influência britânica e de disputa pela reorganização do Oriente Médio. A alternativa A situa a declaração nesse contexto, décadas antes da criação de Israel."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourcePage": 13,
+        "sourceProvider": "Núcleo de Concursos da UFPR · gabarito definitivo",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/definitivo/Geral.pdf"
+      },
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O texto apresentado foi retirado de um documento público conhecido como Declaração de Balfour, que consiste em uma carta escrita pelo secretário britânico dos Assuntos Estrangeiros, Arthur Balfour, para o líder da comunidade judaica no Reino Unido, Lionel Rothschild, em 1917. Considerada um indicativo importante para a formação de um Estado judeu no Oriente Médio, o contexto histórico e político da Declaração pode ser identificado como:"
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Leia o excerto a seguir:"
+        },
+        {
+          "type": "quote",
+          "text": "O governo de Sua Majestade encara favoravelmente o estabelecimento, na Palestina, de um Lar Nacional para o Povo Judeu e empregará todos os seus esforços no sentido de facilitar a realização desse objetivo, entendendo-se claramente que nada será feito que possa atentar contra os direitos civis e religiosos das coletividades não judaicas existentes na Palestina, nem contra os direitos e o estatuto político de que gozam os judeus em qualquer outro país."
+        },
+        {
+          "type": "source",
+          "text": "Disponível em: https://imagesonline.bl.uk/asset/2781. Adaptado."
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "de imperialismo britânico e de divisão do Império Otomano."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "de busca por petróleo e pelo desmantelamento das lideranças dos partidos palestinos."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "de atuação internacional da ONU e de contenção do avanço bolchevique."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "de sionismo e de reparação histórica pelo Holocausto."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "de nacionalismo árabe e de supressão do radicalismo islâmico."
+            }
+          ]
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "sourceKey": "ufpr-2025-primeira-fase-ingles--78",
+      "examSourceKey": "ufpr-2025-primeira-fase-ingles",
+      "number": 78,
+      "code": "78",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "objetiva",
+      "page": 20,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/definitivo/Geral.pdf",
+      "searchText": "Tendo por base esse trecho sobre a obra de Karl Marx, bem como a leitura da obra de Quintaneiro, Barbosa e Oliveira, é correto afirmar:",
+      "hasSolution": true,
+      "aliases": [],
+      "metadata": {
+        "originalNumber": 78,
+        "sourcePage": 20,
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Marx critica os economistas que tratavam a produção capitalista como se obedecesse a uma ordem natural invariável. Regimes anteriores tiveram outras relações de propriedade e de trabalho. As relações burguesas também são históricas."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O modo como as pessoas produzem a própria existência condiciona as ideias e representações que elaboram. A alternativa que faz derivar pensamento e consciência das relações materiais exprime essa perspectiva."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourcePage": 20,
+        "sourceProvider": "Núcleo de Concursos da UFPR · gabarito definitivo",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/definitivo/Geral.pdf"
+      },
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Tendo por base esse trecho sobre a obra de Karl Marx, bem como a leitura da obra de Quintaneiro, Barbosa e Oliveira, é correto afirmar:"
+        }
+      ],
+      "context": [
+        {
+          "type": "quote",
+          "text": "“Segundo Marx, os economistas de seu tempo não reconhecem a historicidade dos fenômenos que se manifestam na sociedade capitalista, por isso suas teorias são comparáveis às dos teólogos, para os quais ‘toda religião estranha é pura invenção humana, enquanto a deles próprios é uma emanação de deus’. Ele questiona a perspectiva para a qual as relações burguesas de produção são naturais, estão de acordo com as leis da natureza, como se fossem ‘independentes da influência do tempo’. Assim, as instituições feudais teriam sido históricas, ironiza, mas as burguesas seriam naturais e, portanto, imutáveis. Para ele, tanto os processos ligados à produção são transitórios, como as ideias, concepções, gostos, crenças, categorias do conhecimento e ideologias os quais, gerados socialmente, dependem do modo como os indivíduos se organizam para produzir”."
+        },
+        {
+          "type": "source",
+          "text": "Quintaneiro, T.; Barbosa, M. L. de O.; Oliveira, M. G. M. de.[i] Um toque de clássicos[/i]: Marx, Durkheim e Weber[i]. [/i]Belo Horizonte: Editora UFMG, 2003. p. 29-30."
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Não é o ser social quem determina a consciência, mas a consciência que determina o ser social."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O materialismo histórico formulado por Marx é uma ideologia que reafirma a importância do mundo das ideias na construção das sociedades capitalistas."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "As relações materiais têm pouca ou nenhuma relação com a teoria formulada por Marx, que julgava suficiente o desenvolvimento do comunismo como uma ideia revolucionária."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O pensamento e a consciência são decorrências da relação entre indivíduo e natureza, ou seja, derivam das relações materiais."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A luta de classes, a alienação, a ideologia e a revolução são conceitos que prescindem de análise histórico-materialista, pois são atemporais, assim como o de burguesia."
+            }
+          ]
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "sourceKey": "ufpr-2025-primeira-fase-ingles--79",
+      "examSourceKey": "ufpr-2025-primeira-fase-ingles",
+      "number": 79,
+      "code": "79",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "objetiva",
+      "page": 20,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/definitivo/Geral.pdf",
+      "searchText": "Considerando o trecho citado, em que se discorre sobre a perspectiva sociológica desenvolvida por Harriet Martineau, é correto afirmar:",
+      "hasSolution": true,
+      "aliases": [],
+      "metadata": {
+        "originalNumber": 79,
+        "sourcePage": 20,
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para Harriet Martineau, formular conclusões sobre uma sociedade exigia procedimentos sistemáticos de observação. Um método comum permitiria analisar evidências e comparar situações sem depender apenas da opinião de quem observa."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "É nesse projeto de fundar uma disciplina apoiada em um método de investigação confiável que aparece a influência positivista indicada em A."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourcePage": 20,
+        "sourceProvider": "Núcleo de Concursos da UFPR · gabarito definitivo",
+        "sourceUrl": "https://servicos.nc.ufpr.br/documentos/ps2025/provas/definitivo/Geral.pdf"
+      },
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considerando o trecho citado, em que se discorre sobre a perspectiva sociológica desenvolvida por Harriet Martineau, é correto afirmar:"
+        }
+      ],
+      "context": [
+        {
+          "type": "quote",
+          "text": "“Quanto ao seu positivismo, é importante situá-lo, sobretudo, no contexto da Inglaterra do século XIX, no qual intelectuais, reformadores e técnicos governamentais entendiam postulados positivistas, em especial, como uma orientação prática para a intervenção social e a produção de políticas públicas. Nessa acepção, a publicidade dos dados, a ciência estatística, os métodos empíricos de pesquisa e as possibilidades de entender ‘as leis que governam o social deveriam servir ao aprimoramento e avaliação do [i]status[/i] geral da sociedade em vista de um ideal ou utopia’. Essa relação prática com o positivismo modelou o pensamento sociológico da Inglaterra. Cabe notar que a própria Martineau se envolveu diretamente com o processo de introdução da [i]expertise[/i] científica na esfera governamental do país, buscando qualificar o debate público e as decisões do Estado”."
+        },
+        {
+          "type": "source",
+          "text": "Daflon, V. T.; Campos, L. R. (Orgs.). [i]Pioneiras da sociologia[/i]: mulheres intelectuais nos séculos XVIII e XIX. Niterói: EdUFF, 2022. p. 83."
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "As ideias do positivismo que mais influenciaram Martineau se vinculavam à proposta de uma nova disciplina fundada em um método positivo, uniforme e confiável, a serviço do estudo da sociedade."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O positivismo de Martineau se assemelhava ao de Auguste Comte, sobretudo no que dizia respeito ao conteúdo moral da catequese positivista."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Martineau elaborou boa parte de suas análises sociológicas tecendo críticas ao positivismo e à incapacidade do movimento de pensar as relações sociais e a própria sociedade."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A Sociologia estruturada a partir dos princípios da escola positivista possibilitou a Martineau demonstrar que as discussões teórico-conceituais são mais importantes do que as histórico-sociais."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A teoria social desenvolvida por Martineau não possuía bases epistemológicas seguras, o que levou a intelectual a adotar uma interpretação idealizada e utópica da sociedade inglesa do século XIX."
+            }
+          ]
+        }
+      ],
+      "answer": "A"
+    }
+  ]
+}

@@ -1,0 +1,352 @@
+{
+  "exam": {
+    "sourceKey": "uel-2026-segunda-fase-lingua-portuguesa",
+    "institutionSlug": "uel",
+    "year": 2026,
+    "phase": "2ª fase",
+    "booklet": "Língua Portuguesa e Literaturas",
+    "title": "UEL · 2026 · 2ª fase · Língua Portuguesa e Literaturas",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmYjVkMDczODVhOGQ3Mzc1NDdkYWUzOWUxNjIzNzBmMzg4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmYjVkMDczODVhOGQ3Mzc1NDdkYWUzOWUxNjIzNzBmMzg4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==",
+    "questionCount": 3,
+    "metadata": {
+      "totalOriginal": 3,
+      "questionCount": 3,
+      "includedNumbers": [1, 2, 3],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/370/Fase/2/Atividade/21032",
+      "sourceSha256": "4de679136debff2e3b11a79e4dad1284778534bdc1d6c7e708147d68ad8147b2",
+      "nativeCoverage": "Bloco disciplinar completo, com 3 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2026-segunda-fase-lingua-portuguesa--1",
+      "examSourceKey": "uel-2026-segunda-fase-lingua-portuguesa",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere o diálogo de O rei da vela sobre o escritor Pinote."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Como a personagem permite satirizar a neutralidade e a submissão dos intelectuais aos interesses burgueses?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Reescreva a frase sobre a utilidade do dinheiro sem empregar só e dos e explique o sentido de só."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Pinote e os limites da neutralidade Considere o diálogo de O rei da vela sobre o escritor Pinote. Como a personagem permite satirizar a neutralidade e a submissão dos intelectuais aos interesses burgueses? Reescreva a frase sobre a utilidade do dinheiro sem empregar só e dos e explique o sentido de só.",
+      "answer": "Pinote adapta o que escreve ao que lhe pode render sustento e aprovação. Ao renunciar à ficção ou a posições estéticas pouco rentáveis e alegar neutralidade, acaba servindo às conveniências de quem controla os recursos. “O dinheiro é útil exclusivamente nas mãos de quem não tem talento.” Só impõe restrição: na lógica irônica do enunciado, essa utilidade cabe precisamente ao grupo sem talento, cujo poder econômico lhe permite subordinar os talentosos.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmYjVkMDczODVhOGQ3Mzc1NDdkYWUzOWUxNjIzNzBmMzg4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==",
+      "page": 1,
+      "metadata": {
+        "topic": "Pinote e os limites da neutralidade",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2026,
+        "sourcePage": 1,
+        "answerSourcePage": 1,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/370/Fase/2/Atividade/21032",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmYjVkMDczODVhOGQ3Mzc1NDdkYWUzOWUxNjIzNzBmMzg4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=1",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Pinote e os limites da neutralidade",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Pinote adapta o que escreve ao que lhe pode render sustento e aprovação. Ao renunciar à ficção ou a posições estéticas pouco rentáveis e alegar neutralidade, acaba servindo às conveniências de quem controla os recursos."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "“O dinheiro é útil exclusivamente nas mãos de quem não tem talento.” Só impõe restrição: na lógica irônica do enunciado, essa utilidade cabe precisamente ao grupo sem talento, cujo poder econômico lhe permite subordinar os talentosos."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmYjVkMDczODVhOGQ3Mzc1NDdkYWUzOWUxNjIzNzBmMzg4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=1",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uel-2026-segunda-fase-lingua-portuguesa--2",
+      "examSourceKey": "uel-2026-segunda-fase-lingua-portuguesa",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Relacione os episódios da trajetória das irmãs ao conflito político narrado no romance."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Que episódio aproxima Bibiana e Belonísia, e qual separação se relaciona à formação de Bibiana como professora?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Que conflito nasce da atuação de Severo e quais são seus efeitos na vida das irmãs?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Partida, fala e disputa por terra em Torto arado Relacione os episódios da trajetória das irmãs ao conflito político narrado no romance. Que episódio aproxima Bibiana e Belonísia, e qual separação se relaciona à formação de Bibiana como professora? Que conflito nasce da atuação de Severo e quais são seus efeitos na vida das irmãs?",
+      "answer": "Na infância, o acidente com a faca de Donana lesa gravemente a língua de Belonísia, e Bibiana passa a ajudá-la a comunicar-se. Mais tarde Bibiana deixa Água Negra com Severo; fora dali estuda e se torna professora, separando-se por um período da irmã. Severo organiza trabalhadores e reivindica direitos à terra, contrariando o poder do proprietário. Seu assassinato atinge a família e a comunidade. A narrativa liga a morte de Salomão à ação de Santa Rita Pescadeira através das irmãs; elas se reconciliam, e Inácio parte para estudar.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmYjVkMDczODVhOGQ3Mzc1NDdkYWUzOWUxNjIzNzBmMzg4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==",
+      "page": 3,
+      "metadata": {
+        "topic": "Partida, fala e disputa por terra em Torto arado",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2026,
+        "sourcePage": 3,
+        "answerSourcePage": 3,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/370/Fase/2/Atividade/21032",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmYjVkMDczODVhOGQ3Mzc1NDdkYWUzOWUxNjIzNzBmMzg4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=3",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Partida, fala e disputa por terra em Torto arado",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Na infância, o acidente com a faca de Donana lesa gravemente a língua de Belonísia, e Bibiana passa a ajudá-la a comunicar-se. Mais tarde Bibiana deixa Água Negra com Severo; fora dali estuda e se torna professora, separando-se por um período da irmã."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Severo organiza trabalhadores e reivindica direitos à terra, contrariando o poder do proprietário. Seu assassinato atinge a família e a comunidade. A narrativa liga a morte de Salomão à ação de Santa Rita Pescadeira através das irmãs; elas se reconciliam, e Inácio parte para estudar."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmYjVkMDczODVhOGQ3Mzc1NDdkYWUzOWUxNjIzNzBmMzg4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=3",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "uel-2026-segunda-fase-lingua-portuguesa--3",
+      "examSourceKey": "uel-2026-segunda-fase-lingua-portuguesa",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Compare o emprego de aspirar no relato de atendimento e na citação de Camilo Castelo Branco. Considere também a reprovação informal ao trabalho de uma enfermeira."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Explique os dois sentidos de aspirar e sua regência."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Reescreva a frase de censura em registro formal, explicando as substituições."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Regência verbal e adequação do registro Compare o emprego de aspirar no relato de atendimento e na citação de Camilo Castelo Branco. Considere também a reprovação informal ao trabalho de uma enfermeira. Explique os dois sentidos de aspirar e sua regência. Reescreva a frase de censura em registro formal, explicando as substituições.",
+      "answer": "Na primeira passagem, é sugar ou retirar algo, com objeto direto. Na segunda, aspirar a um legado significa desejá-lo e rege a preposição a. O sentido e a estrutura do complemento se esclarecem mutuamente. “Não adianta repreender a enfermeira responsável pelo banho por ter realizado o trabalho de modo insatisfatório.” Repreender corresponde à expressão coloquial para dar uma bronca; de modo insatisfatório substitui a qualificação depreciativa do serviço sem reproduzir seu registro informal.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmYjVkMDczODVhOGQ3Mzc1NDdkYWUzOWUxNjIzNzBmMzg4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==",
+      "page": 4,
+      "metadata": {
+        "topic": "Regência verbal e adequação do registro",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2026,
+        "sourcePage": 4,
+        "answerSourcePage": 4,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/370/Fase/2/Atividade/21032",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmYjVkMDczODVhOGQ3Mzc1NDdkYWUzOWUxNjIzNzBmMzg4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=4",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "cálculo ou transformação",
+            "comparação ou inferência",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Regência verbal e adequação do registro",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Na primeira passagem, é sugar ou retirar algo, com objeto direto. Na segunda, aspirar a um legado significa desejá-lo e rege a preposição a. O sentido e a estrutura do complemento se esclarecem mutuamente."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "“Não adianta repreender a enfermeira responsável pelo banho por ter realizado o trabalho de modo insatisfatório.” Repreender corresponde à expressão coloquial para dar uma bronca; de modo insatisfatório substitui a qualificação depreciativa do serviço sem reproduzir seu registro informal."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmYjVkMDczODVhOGQ3Mzc1NDdkYWUzOWUxNjIzNzBmMzg4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=4",
+        "sourcePage": 4
+      }
+    }
+  ]
+}

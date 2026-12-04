@@ -1,0 +1,1 @@
+export { DividedLessons } from "./lessons";

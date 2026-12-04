@@ -1,0 +1,742 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2025-exame-discursivo-matematica",
+    "institutionSlug": "uerj",
+    "year": 2025,
+    "phase": "2ª fase",
+    "booklet": "Matemática",
+    "title": "UERJ 2025 · Exame Discursivo · Matemática",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/provas/Matematica.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Matematica_retificado.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=15203",
+      "questionCount": 10,
+      "coverage": "Todas as dez questões numeradas do caderno, com redação independente, dados matemáticos preservados e resoluções do Atlas conferidas com o padrão da UERJ.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2025-discursivo-matematica-01",
+      "examSourceKey": "uerj-2025-exame-discursivo-matematica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Compare dois planos de compra para 30 dias. No primeiro usam-se três ovos por dia, vendidos em caixas de 30 por R$ 15,00. No segundo, dois ovos por dia, em caixas de dez por R$ 6,00. Qual é a diferença entre os gastos?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Despesas em embalagens inteiras Compare dois planos de compra para 30 dias. No primeiro usam-se três ovos por dia, vendidos em caixas de 30 por R$ 15,00. No segundo, dois ovos por dia, em caixas de dez por R$ 6,00. Qual é a diferença entre os gastos?",
+      "answer": "O segundo plano custa R$ 9,00 a menos.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/provas/Matematica.pdf",
+      "page": 3,
+      "metadata": {
+        "topic": "Despesas em embalagens inteiras",
+        "institution": "UERJ",
+        "edition": 2025,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=15203",
+        "originalNumber": 1,
+        "sourcePage": 3,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Matematica_retificado.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O primeiro exige 90 ovos, ou três caixas a R$ 15,00, totalizando R$ 45,00."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O segundo exige 60 ovos, ou seis caixas a R$ 6,00. O gasto é R$ 36,00 e a diferença é R$ 9,00."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Despesas em embalagens inteiras",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2025-discursivo-matematica-02",
+      "examSourceKey": "uerj-2025-exame-discursivo-matematica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Use os pares aproximados (população, área em km²) do Censo de 2022: Arraial do Cabo (31.000, 155), Casimiro de Abreu (46.000, 460), Maricá (198.000, 360), Rio das Ostras (156.000, 220) e Saquarema (90.000, 360). Calcule a maior e a menor densidade demográfica e identifique os municípios."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Densidades demográficas extremas Use os pares aproximados (população, área em km²) do Censo de 2022: Arraial do Cabo (31.000, 155), Casimiro de Abreu (46.000, 460), Maricá (198.000, 360), Rio das Ostras (156.000, 220) e Saquarema (90.000, 360). Calcule a maior e a menor densidade demográfica e identifique os municípios.",
+      "answer": "Maior: Rio das Ostras, aproximadamente 709 hab./km². Menor: Casimiro de Abreu, 100 hab./km².",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/provas/Matematica.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "Densidades demográficas extremas",
+        "institution": "UERJ",
+        "edition": 2025,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=15203",
+        "originalNumber": 2,
+        "sourcePage": 4,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Matematica_retificado.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Divida a população pela área de cada município. Na ordem dos dados, as densidades são 200, 100, 550, aproximadamente 709,09 e 250 habitantes por quilômetro quadrado."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A comparação desses quocientes identifica Rio das Ostras e Casimiro de Abreu nos extremos."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Densidades demográficas extremas",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2025-discursivo-matematica-03",
+      "examSourceKey": "uerj-2025-exame-discursivo-matematica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em um empréstimo de principal \\(x\\), R$ 1.050,00 equivalem a três quartos de \\(x\\). O contrato prevê que os pagamentos totais somem \\(13x/7\\). Quanto será pago além do principal?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Acréscimo total sobre um empréstimo Em um empréstimo de principal \\(x\\), R$ 1.050,00 equivalem a três quartos de \\(x\\). O contrato prevê que os pagamentos totais somem \\(13x/7\\). Quanto será pago além do principal?",
+      "answer": "R$ 1.200,00.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/provas/Matematica.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Acréscimo total sobre um empréstimo",
+        "institution": "UERJ",
+        "edition": 2025,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=15203",
+        "originalNumber": 3,
+        "sourcePage": 5,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Matematica_retificado.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "De \\(3x/4=1050\\), segue \\(x=1400\\) reais. O pagamento total é \\(13\\cdot1400/7=2600\\) reais."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Subtraia o valor recebido: R$ 2.600,00 menos R$ 1.400,00 resulta em R$ 1.200,00."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Acréscimo total sobre um empréstimo",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2025-discursivo-matematica-04",
+      "examSourceKey": "uerj-2025-exame-discursivo-matematica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere \\(A=\\begin{pmatrix}3&1\\\\2&-1\\end{pmatrix}\\), \\(B=\\begin{pmatrix}1&2\\\\0&-1\\end{pmatrix}\\) e a igualdade \\(2X+B-2A=AB\\). Determine \\(X\\)."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Isolar uma matriz desconhecida Considere \\(A=\\begin{pmatrix}3&1\\\\2&-1\\end{pmatrix}\\), \\(B=\\begin{pmatrix}1&2\\\\0&-1\\end{pmatrix}\\) e a igualdade \\(2X+B-2A=AB\\). Determine \\(X\\).",
+      "answer": "\\(X=\\begin{pmatrix}4&5/2\\\\3&2\\end{pmatrix}\\).",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/provas/Matematica.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "Isolar uma matriz desconhecida",
+        "institution": "UERJ",
+        "edition": 2025,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=15203",
+        "originalNumber": 4,
+        "sourcePage": 6,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Matematica_retificado.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Multiplique linhas de A por colunas de B para obter \\(AB=\\begin{pmatrix}3&5\\\\2&5\\end{pmatrix}\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Reorganizando, \\(2X=AB-B+2A=\\begin{pmatrix}8&5\\\\6&4\\end{pmatrix}\\). Divida cada elemento por 2."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Isolar uma matriz desconhecida",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2025-discursivo-matematica-05",
+      "examSourceKey": "uerj-2025-exame-discursivo-matematica",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Três quadrados de lados 4, 8 e 2 cm, nessa ordem, estão lado a lado sobre a mesma linha horizontal. Um segmento passa pelos cantos superiores esquerdos dos dois primeiros; outro passa pelos cantos superiores direitos dos dois últimos. Prolongados, eles se encontram em M, acima do quadrado central. Quanto mede a área do triângulo formado por M e pelo lado superior do quadrado central?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Área entre dois lados inclinados Três quadrados de lados 4, 8 e 2 cm, nessa ordem, estão lado a lado sobre a mesma linha horizontal. Um segmento passa pelos cantos superiores esquerdos dos dois primeiros; outro passa pelos cantos superiores direitos dos dois últimos. Prolongados, eles se encontram em M, acima do quadrado central. Quanto mede a área do triângulo formado por M e pelo lado superior do quadrado central?",
+      "answer": "24 cm².",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/provas/Matematica.pdf",
+      "page": 7,
+      "metadata": {
+        "topic": "Área entre dois lados inclinados",
+        "institution": "UERJ",
+        "edition": 2025,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=15203",
+        "originalNumber": 5,
+        "sourcePage": 7,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Matematica_retificado.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Tome o canto inferior esquerdo do primeiro quadrado como origem. A reta da esquerda passa por \\((0,4)\\) e \\((4,8)\\), então \\(y=x+4\\). A da direita passa por \\((12,8)\\) e \\((14,2)\\), portanto \\(y=44-3x\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As retas encontram-se em \\((10,14)\\). Acima da base que está na altura 8, o triângulo tem altura 6 e base 8. Sua área vale \\(8\\cdot6/2=24\\) cm²."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Área entre dois lados inclinados",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2025-discursivo-matematica-06",
+      "examSourceKey": "uerj-2025-exame-discursivo-matematica",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No plano vertical, AC é uma rampa de 120 m. De C até B há um trecho horizontal de 200 m e o ângulo interno ACB mede 120°: a rampa forma 60° com o prolongamento da horizontal no sentido oposto a B. Qual a distância direta AB?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Travessia por um trecho inclinado No plano vertical, AC é uma rampa de 120 m. De C até B há um trecho horizontal de 200 m e o ângulo interno ACB mede 120°: a rampa forma 60° com o prolongamento da horizontal no sentido oposto a B. Qual a distância direta AB?",
+      "answer": "280 m.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/provas/Matematica.pdf",
+      "page": 8,
+      "metadata": {
+        "topic": "Travessia por um trecho inclinado",
+        "institution": "UERJ",
+        "edition": 2025,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=15203",
+        "originalNumber": 6,
+        "sourcePage": 8,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Matematica_retificado.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Pela lei dos cossenos, \\(AB^2=120^2+200^2-2\\cdot120\\cdot200\\cos120°\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O cosseno é −1/2, então \\(AB^2=14\\,400+40\\,000+24\\,000=78\\,400\\). A raiz positiva é 280 m."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Travessia por um trecho inclinado",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2025-discursivo-matematica-07",
+      "examSourceKey": "uerj-2025-exame-discursivo-matematica",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um cilindro reto está inscrito em uma semiesfera de raio 1. Sua base fica sobre a face plana e tem centro coincidente com o centro A da esfera. O raio AB alcança um ponto B da borda superior do cilindro e faz ângulo agudo \\(\\theta\\) com o plano da base. Exprima a altura e a área lateral em função de \\(\\theta\\); determine o ângulo que maximiza a área lateral."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Área lateral máxima em uma semiesfera Um cilindro reto está inscrito em uma semiesfera de raio 1. Sua base fica sobre a face plana e tem centro coincidente com o centro A da esfera. O raio AB alcança um ponto B da borda superior do cilindro e faz ângulo agudo \\(\\theta\\) com o plano da base. Exprima a altura e a área lateral em função de \\(\\theta\\); determine o ângulo que maximiza a área lateral.",
+      "answer": "\\(h=\\sin\\theta\\), \\(A_L=\\pi\\sin(2\\theta)\\) e \\(\\theta=45°\\).",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/provas/Matematica.pdf",
+      "page": 9,
+      "metadata": {
+        "topic": "Área lateral máxima em uma semiesfera",
+        "institution": "UERJ",
+        "edition": 2025,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=15203",
+        "originalNumber": 7,
+        "sourcePage": 9,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Matematica_retificado.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["modelagem com restrições", "cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na seção axial, a projeção vertical de AB dá a altura \\(\\sin\\theta\\), e a projeção horizontal dá o raio da base, \\(\\cos\\theta\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O produto do comprimento da circunferência pela altura é \\(2\\pi\\cos\\theta\\sin\\theta=\\pi\\sin(2\\theta)\\). Para o ângulo agudo dado, o máximo ocorre quando \\(2\\theta=90°\\)."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Área lateral máxima em uma semiesfera",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2025-discursivo-matematica-08",
+      "examSourceKey": "uerj-2025-exame-discursivo-matematica",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma fábrica vende dois produtos C e N com lucros unitários de R$ 4,00 e R$ 3,00. A encomenda fixa semanal contém 200 unidades de C e 150 de N. A capacidade total é de 600 unidades; com demanda suficiente, pode-se exceder a encomenda fixa em qualquer produto. Calcule o lucro da encomenda fixa e o maior lucro semanal permitido."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Lucro de uma produção com limites Uma fábrica vende dois produtos C e N com lucros unitários de R$ 4,00 e R$ 3,00. A encomenda fixa semanal contém 200 unidades de C e 150 de N. A capacidade total é de 600 unidades; com demanda suficiente, pode-se exceder a encomenda fixa em qualquer produto. Calcule o lucro da encomenda fixa e o maior lucro semanal permitido.",
+      "answer": "Encomenda fixa: R$ 1.250,00. Máximo: R$ 2.250,00.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/provas/Matematica.pdf",
+      "page": 10,
+      "metadata": {
+        "topic": "Lucro de uma produção com limites",
+        "institution": "UERJ",
+        "edition": 2025,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=15203",
+        "originalNumber": 8,
+        "sourcePage": 10,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Matematica_retificado.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O lucro da encomenda é \\(200\\cdot4+150\\cdot3=1250\\) reais."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Como a margem de C é maior, reserve as 150 unidades obrigatórias de N e use toda a capacidade restante para C. Com 450 unidades de C e 150 de N, o lucro é \\(450\\cdot4+150\\cdot3=2250\\) reais."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Lucro de uma produção com limites",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2025-discursivo-matematica-09",
+      "examSourceKey": "uerj-2025-exame-discursivo-matematica",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na sequência dos inteiros positivos ímpares, \\(S_1\\) soma os primeiros \\(n\\) termos e \\(S_2\\) soma os \\(n\\) termos imediatamente seguintes, com \\(n\\ge1\\). Encontre \\(S_2\\) e a razão \\(S_1/S_2\\)."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Dois blocos consecutivos de ímpares Na sequência dos inteiros positivos ímpares, \\(S_1\\) soma os primeiros \\(n\\) termos e \\(S_2\\) soma os \\(n\\) termos imediatamente seguintes, com \\(n\\ge1\\). Encontre \\(S_2\\) e a razão \\(S_1/S_2\\).",
+      "answer": "\\(S_2=3n^2\\); \\(S_1/S_2=1/3\\).",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/provas/Matematica.pdf",
+      "page": 11,
+      "metadata": {
+        "topic": "Dois blocos consecutivos de ímpares",
+        "institution": "UERJ",
+        "edition": 2025,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=15203",
+        "originalNumber": 9,
+        "sourcePage": 11,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Matematica_retificado.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os primeiros \\(n\\) ímpares têm soma \\(n[1+(2n-1)]/2=n^2\\). A soma dos primeiros \\(2n\\) termos é, pelo mesmo argumento, \\(4n^2\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O segundo bloco vale a diferença \\(4n^2-n^2=3n^2\\). Dividir a soma do primeiro pela do segundo dá 1/3."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Dois blocos consecutivos de ímpares",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2025-discursivo-matematica-10",
+      "examSourceKey": "uerj-2025-exame-discursivo-matematica",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Três lâmpadas idênticas funcionam em paralelo. Cada uma, independentemente das demais, tem probabilidade de 20% de falhar quando o circuito é ligado. Qual a probabilidade de falharem duas ou mais?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Pelo menos duas falhas independentes Três lâmpadas idênticas funcionam em paralelo. Cada uma, independentemente das demais, tem probabilidade de 20% de falhar quando o circuito é ligado. Qual a probabilidade de falharem duas ou mais?",
+      "answer": "10,4%.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/provas/Matematica.pdf",
+      "page": 12,
+      "metadata": {
+        "topic": "Pelo menos duas falhas independentes",
+        "institution": "UERJ",
+        "edition": 2025,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=15203",
+        "originalNumber": 10,
+        "sourcePage": 12,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Matematica_retificado.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Exatamente duas falhas admitem três escolhas para a lâmpada que continua funcionando. A probabilidade desse evento é \\(3(0{,}2)^2(0{,}8)=0{,}096\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A ocorrência de três falhas tem probabilidade \\(0{,}2^3=0{,}008\\). Somando os casos disjuntos, o resultado é 0,104."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Pelo menos duas falhas independentes",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

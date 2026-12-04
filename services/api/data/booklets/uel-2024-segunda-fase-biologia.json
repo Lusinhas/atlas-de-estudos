@@ -1,0 +1,464 @@
+{
+  "exam": {
+    "sourceKey": "uel-2024-segunda-fase-biologia",
+    "institutionSlug": "uel",
+    "year": 2024,
+    "phase": "2ª fase",
+    "booklet": "Biologia",
+    "title": "UEL · 2024 · 2ª fase · Biologia",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjA2NDRmYTllZTViNjUzODhkZjgyNzVmZGMzOWQ5YzUxNmMwYTNkYmM2NDUzNDZhNTIwYTIxYzA1MzBlY2Q2MDFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjA2NDRmYTllZTViNjUzODhkZjgyNzVmZGMzOWQ5YzUxNmMwYTNkYmM2NDUzNDZhNTIwYTIxYzA1MzBlY2Q2MDFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+    "questionCount": 4,
+    "metadata": {
+      "totalOriginal": 4,
+      "questionCount": 4,
+      "includedNumbers": [1, 2, 3, 4],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/325/Fase/2/Atividade/19256",
+      "sourceSha256": "5bca5e1efa2c5febc114d26b59ae8f9ce2e72dd308a82454440ebd2014285b9c",
+      "nativeCoverage": "Bloco disciplinar completo, com 4 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2024-segunda-fase-biologia--1",
+      "examSourceKey": "uel-2024-segunda-fase-biologia",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Use a imagem dos perfis genéticos no caderno. Cada faixa representa um fragmento, e a identificação exige comparar o conjunto de posições em cada coluna."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A amostra coincide com a vítima, com o suspeito ou com uma terceira pessoa? Justifique."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Que macromolécula dos vestígios serviu de molde? Represente a estrutura de um de seus nucleotídeos."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Comparação de perfis de DNA Use a imagem dos perfis genéticos no caderno. Cada faixa representa um fragmento, e a identificação exige comparar o conjunto de posições em cada coluna. A amostra coincide com a vítima, com o suspeito ou com uma terceira pessoa? Justifique. Que macromolécula dos vestígios serviu de molde? Represente a estrutura de um de seus nucleotídeos.",
+      "answer": "Nenhum dos dois perfis conhecidos coincide em todas as bandas com o da amostra. Algumas posições comuns não bastam para a atribuição. Na comparação proposta, o sangue é de uma terceira pessoa não identificada. O molde é DNA. Um nucleotídeo reúne fosfato, desoxirribose e uma base nitrogenada. Esquematicamente: fosfato — desoxirribose — base; em uma cadeia, os açúcares se ligam por grupos fosfato.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjA2NDRmYTllZTViNjUzODhkZjgyNzVmZGMzOWQ5YzUxNmMwYTNkYmM2NDUzNDZhNTIwYTIxYzA1MzBlY2Q2MDFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 1,
+      "metadata": {
+        "topic": "Comparação de perfis de DNA",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2024,
+        "sourcePage": 1,
+        "answerSourcePage": 2,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/325/Fase/2/Atividade/19256",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjA2NDRmYTllZTViNjUzODhkZjgyNzVmZGMzOWQ5YzUxNmMwYTNkYmM2NDUzNDZhNTIwYTIxYzA1MzBlY2Q2MDFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=2",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Comparação de perfis de DNA",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Nenhum dos dois perfis conhecidos coincide em todas as bandas com o da amostra. Algumas posições comuns não bastam para a atribuição. Na comparação proposta, o sangue é de uma terceira pessoa não identificada."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O molde é DNA. Um nucleotídeo reúne fosfato, desoxirribose e uma base nitrogenada. Esquematicamente: fosfato — desoxirribose — base; em uma cadeia, os açúcares se ligam por grupos fosfato."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjA2NDRmYTllZTViNjUzODhkZjgyNzVmZGMzOWQ5YzUxNmMwYTNkYmM2NDUzNDZhNTIwYTIxYzA1MzBlY2Q2MDFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=2",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "uel-2024-segunda-fase-biologia--2",
+      "examSourceKey": "uel-2024-segunda-fase-biologia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere algas eucarióticas e o gênero Spirogyra na classificação escolar adotada na questão."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Em qual reino são colocadas nesse modelo? Dê dois grupos de algas."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Que organela permite a Spirogyra participar da fixação do carbono e como isso ocorre?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Algas e ciclo do carbono Considere algas eucarióticas e o gênero Spirogyra na classificação escolar adotada na questão. Em qual reino são colocadas nesse modelo? Dê dois grupos de algas. Que organela permite a Spirogyra participar da fixação do carbono e como isso ocorre?",
+      "answer": "No sistema apresentado ficam no reino Protista. Algas verdes e diatomáceas são dois exemplos. Em classificações filogenéticas modernas, algas não constituem um único grupo evolutivo. Os cloroplastos realizam fotossíntese. Ao assimilar carbono inorgânico disponível no meio, a alga o incorpora a compostos orgânicos, que podem passar a outros níveis da cadeia alimentar.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjA2NDRmYTllZTViNjUzODhkZjgyNzVmZGMzOWQ5YzUxNmMwYTNkYmM2NDUzNDZhNTIwYTIxYzA1MzBlY2Q2MDFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 3,
+      "metadata": {
+        "topic": "Algas e ciclo do carbono",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2024,
+        "sourcePage": 3,
+        "answerSourcePage": 4,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/325/Fase/2/Atividade/19256",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjA2NDRmYTllZTViNjUzODhkZjgyNzVmZGMzOWQ5YzUxNmMwYTNkYmM2NDUzNDZhNTIwYTIxYzA1MzBlY2Q2MDFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=4",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Algas e ciclo do carbono",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "No sistema apresentado ficam no reino Protista. Algas verdes e diatomáceas são dois exemplos. Em classificações filogenéticas modernas, algas não constituem um único grupo evolutivo."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Os cloroplastos realizam fotossíntese. Ao assimilar carbono inorgânico disponível no meio, a alga o incorpora a compostos orgânicos, que podem passar a outros níveis da cadeia alimentar."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjA2NDRmYTllZTViNjUzODhkZjgyNzVmZGMzOWQ5YzUxNmMwYTNkYmM2NDUzNDZhNTIwYTIxYzA1MzBlY2Q2MDFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=4",
+        "sourcePage": 4
+      }
+    },
+    {
+      "sourceKey": "uel-2024-segunda-fase-biologia--3",
+      "examSourceKey": "uel-2024-segunda-fase-biologia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere o recorte de 2023 da notícia sobre Amazônia e Cerrado citada na página 5."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Que bioma teve redução e qual teve aumento do desmatamento segundo o texto?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Se uma área antes desmatada do Cerrado deixar de ser explorada, que sucessão é esperada? Diferencie os três estágios do modelo apresentado."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Desmatamento e sucessão secundária Considere o recorte de 2023 da notícia sobre Amazônia e Cerrado citada na página 5. Que bioma teve redução e qual teve aumento do desmatamento segundo o texto? Se uma área antes desmatada do Cerrado deixar de ser explorada, que sucessão é esperada? Diferencie os três estágios do modelo apresentado.",
+      "answer": "A notícia registra redução na Amazônia e aumento no Cerrado. São tendências do intervalo noticiado, não um diagnóstico imutável de cada bioma. Se o solo permanece, a sucessão é secundária. Pioneiras de crescimento rápido ocupam a área; estágios intermediários apresentam substituição e diversificação das populações; em estágio tardio, a composição tende a maior estabilidade relativa. No Cerrado, o resultado depende também de solo, água e regime de perturbações.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjA2NDRmYTllZTViNjUzODhkZjgyNzVmZGMzOWQ5YzUxNmMwYTNkYmM2NDUzNDZhNTIwYTIxYzA1MzBlY2Q2MDFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 5,
+      "metadata": {
+        "topic": "Desmatamento e sucessão secundária",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2024,
+        "sourcePage": 5,
+        "answerSourcePage": 6,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/325/Fase/2/Atividade/19256",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjA2NDRmYTllZTViNjUzODhkZjgyNzVmZGMzOWQ5YzUxNmMwYTNkYmM2NDUzNDZhNTIwYTIxYzA1MzBlY2Q2MDFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=6",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "cálculo ou transformação",
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Desmatamento e sucessão secundária",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A notícia registra redução na Amazônia e aumento no Cerrado. São tendências do intervalo noticiado, não um diagnóstico imutável de cada bioma."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Se o solo permanece, a sucessão é secundária. Pioneiras de crescimento rápido ocupam a área; estágios intermediários apresentam substituição e diversificação das populações; em estágio tardio, a composição tende a maior estabilidade relativa. No Cerrado, o resultado depende também de solo, água e regime de perturbações."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjA2NDRmYTllZTViNjUzODhkZjgyNzVmZGMzOWQ5YzUxNmMwYTNkYmM2NDUzNDZhNTIwYTIxYzA1MzBlY2Q2MDFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=6",
+        "sourcePage": 6
+      }
+    },
+    {
+      "sourceKey": "uel-2024-segunda-fase-biologia--4",
+      "examSourceKey": "uel-2024-segunda-fase-biologia",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Compare as ações dos ramos simpático e parassimpático referidas no caderno."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Quais respostas de alerta são associadas ao simpático no texto?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Cite três alterações controladas pelo parassimpático."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Respostas autonômicas de alerta e repouso Compare as ações dos ramos simpático e parassimpático referidas no caderno. Quais respostas de alerta são associadas ao simpático no texto? Cite três alterações controladas pelo parassimpático.",
+      "answer": "A frequência cardíaca aumenta e mecanismos hormonais e metabólicos tornam mais glicose disponível. Essas respostas ajudam a suprir demanda imediata de energia. Elevação transitória da glicose não equivale a diagnóstico de diabetes. Redução da frequência cardíaca, estímulo à salivação e aumento da motilidade digestiva são três exemplos. Em órgãos diferentes, a resposta depende da inervação e dos receptores presentes.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjA2NDRmYTllZTViNjUzODhkZjgyNzVmZGMzOWQ5YzUxNmMwYTNkYmM2NDUzNDZhNTIwYTIxYzA1MzBlY2Q2MDFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 7,
+      "metadata": {
+        "topic": "Respostas autonômicas de alerta e repouso",
+        "originalNumber": 4,
+        "institution": "UEL",
+        "edition": 2024,
+        "sourcePage": 7,
+        "answerSourcePage": 8,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/325/Fase/2/Atividade/19256",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjA2NDRmYTllZTViNjUzODhkZjgyNzVmZGMzOWQ5YzUxNmMwYTNkYmM2NDUzNDZhNTIwYTIxYzA1MzBlY2Q2MDFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=8",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Respostas autonômicas de alerta e repouso",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A frequência cardíaca aumenta e mecanismos hormonais e metabólicos tornam mais glicose disponível. Essas respostas ajudam a suprir demanda imediata de energia. Elevação transitória da glicose não equivale a diagnóstico de diabetes."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Redução da frequência cardíaca, estímulo à salivação e aumento da motilidade digestiva são três exemplos. Em órgãos diferentes, a resposta depende da inervação e dos receptores presentes."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjA2NDRmYTllZTViNjUzODhkZjgyNzVmZGMzOWQ5YzUxNmMwYTNkYmM2NDUzNDZhNTIwYTIxYzA1MzBlY2Q2MDFlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=8",
+        "sourcePage": 8
+      }
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "exam": {
+    "sourceKey": "escola-naval-2022-provas-escritas-2022-cpaen-2022-fisica-e-portugues-azul",
+    "institutionSlug": "escola-naval",
+    "year": 2022,
+    "phase": "Provas escritas",
+    "booklet": "2022-CPAEN-2022_Física e Português AZUL",
+    "title": "Escola Naval 2022 · Provas escritas · 2022-CPAEN-2022_Física e Português AZUL",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.marinha.mil.br/sspm/sites/www.marinha.mil.br.sspm/files/provas/2022-CPAEN-2022_.zip",
+    "answerUrl": null,
+    "metadata": {
+      "sourceIndexUrl": "https://www.marinha.mil.br/sspm/escola-naval/a-en-provag",
+      "archiveMember": "2022-CPAEN-2022_Física e Português AZUL.pdf",
+      "yearType": "concurso",
+      "includedNumbers": [13]
+    },
+    "questionCount": 1
+  },
+  "questions": [
+    {
+      "sourceKey": "escola-naval-2022-provas-escritas-2022-cpaen-2022-fisica-e-portugues-azul--13",
+      "examSourceKey": "escola-naval-2022-provas-escritas-2022-cpaen-2022-fisica-e-portugues-azul",
+      "number": 13,
+      "code": "13",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Analise a figura abaixo."
+        },
+        {
+          "type": "figure",
+          "layout": "wide",
+          "asset": {
+            "key": "media/3d82ecd6a457499397c8a0db.webp",
+            "alt": "Circuito de cinco resistores com um amperímetro entre os nós centrais e um gerador com resistência interna."
+          }
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No circuito elétrico ilustrado na figura acima estão representados um gerador de força eletromotriz \\(\\varepsilon=4{,}0\\) V e resistência interna \\(r=1{,}0\\,\\Omega\\), cinco resistores de resistência \\(R=2{,}0\\,\\Omega\\) e um amperímetro ideal A. Sabendo-se que os fios de ligação têm resistências desprezíveis, qual o valor da intensidade da corrente elétrica, em ampères, medida pelo amperímetro?"
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "0,50"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1,0"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1,5"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2,0"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2,5"
+            }
+          ]
+        }
+      ],
+      "answer": "B",
+      "sourceUrl": "https://www.marinha.mil.br/sspm/sites/www.marinha.mil.br.sspm/files/provas/2022-CPAEN-2022_.zip",
+      "page": 7,
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "kind": "editorial",
+        "title": "Separe a corrente do gerador da corrente do amperímetro",
+        "author": "Atlas de Estudos",
+        "parts": [],
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "À esquerda do amperímetro, há dois resistores de 2 Ω ligados entre o mesmo par de nós. Em paralelo, eles equivalem a 1 Ω. O mesmo vale para o par da direita. Como o amperímetro ideal tem resistência nula, o ramo que o contém equivale a \\(1+1=2\\,\\Omega\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O resistor inferior de 2 Ω está em paralelo com esse ramo. A resistência externa equivale a 1 Ω. A resistência interna do gerador fica em série com ela, dando"
+          },
+          {
+            "type": "formula",
+            "display": true,
+            "tex": "I_{\\rm total}=\\frac{\\varepsilon}{r+R_{\\rm ext}}=\\frac{4{,}0}{1{,}0+1{,}0}\\,\\mathrm A=2{,}0\\,\\mathrm A."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A corrente total se reparte igualmente entre os dois ramos externos de 2 Ω. O amperímetro está em um deles e indica 1,0 A, alternativa B."
+          }
+        ],
+        "why": null,
+        "sourceProvider": "SSPM · gabarito definitivo",
+        "sourceUrl": "https://www.marinha.mil.br/sspm/sites/www.marinha.mil.br.sspm/files/arquivo/gabaritos/GabFINAL_CPAEN%202022.pdf",
+        "sourcePage": 2
+      },
+      "metadata": {
+        "originalNumber": 13,
+        "sourcePage": 7,
+        "difficultySource": "Estimativa editorial do Atlas",
+        "originalAnswer": "B",
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "searchText": "Analise a figura abaixo.  No circuito elétrico ilustrado na figura acima estão representados um gerador de força eletromotriz \\(\\varepsilon=4{,}0\\) V e resistência interna \\(r=1{,}0\\,\\Omega\\), cinco resistores de resistência \\(R=2{,}0\\,\\Omega\\) e um amperímetro ideal A. Sabendo-se que os fios de ligação têm resistências desprezíveis, qual o valor da intensidade da corrente elétrica, em ampères, medida pelo amperímetro?"
+    }
+  ]
+}

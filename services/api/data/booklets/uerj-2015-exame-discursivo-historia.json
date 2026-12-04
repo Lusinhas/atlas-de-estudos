@@ -1,0 +1,783 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2015-exame-discursivo-historia",
+    "institutionSlug": "uerj",
+    "year": 2015,
+    "phase": "2ª fase",
+    "booklet": "História",
+    "kind": "vestibular",
+    "title": "UERJ 2015 · Exame Discursivo · História",
+    "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Historia.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Historia.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "questionCount": 10,
+      "originalQuestionCount": 10,
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+      "coverage": "Caderno integral de História, questões 01 a 10.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2015-discursivo-historia-01",
+      "examSourceKey": "uerj-2015-exame-discursivo-historia",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dê dois efeitos políticos da expansão protestante e uma resposta da Igreja Católica."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Mapa da Reforma Protestante e texto sobre a expansão de igrejas nos séculos XVI e XVII. Consulte o material na página 3 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Historia.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Mudança religiosa e poder na Europa Dê dois efeitos políticos da expansão protestante e uma resposta da Igreja Católica.",
+      "answer": "A ruptura enfraqueceu a unidade religiosa da cristandade ocidental e permitiu a príncipes afirmar maior autonomia perante Roma, além de gerar conflitos confessionais. O Concílio de Trento foi uma resposta católica.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Historia.pdf",
+      "page": 3,
+      "metadata": {
+        "topic": "Mudança religiosa e poder na Europa",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 3,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Historia.pdf",
+        "originalNumber": 1,
+        "institution": "UERJ",
+        "edition": 2015,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Mudança religiosa e poder na Europa",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Conecte a disputa por autoridade religiosa à distribuição de poder político; a reação católica também passou por reorganização doutrinária e disciplinar."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Historia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-discursivo-historia-02",
+      "examSourceKey": "uerj-2015-exame-discursivo-historia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Cite duas estratégias portuguesas nos séculos XVII e XVIII e duas características da região que condicionaram essas estratégias."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Mapa, Forte Príncipe da Beira e referência à expedição de Pedro Teixeira. Consulte o material na página 4 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Historia.pdf#page=4",
+          "page": 4,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "A ocupação portuguesa da Amazônia Cite duas estratégias portuguesas nos séculos XVII e XVIII e duas características da região que condicionaram essas estratégias.",
+      "answer": "Construção de fortes e expedições fluviais ou missões. A extensa rede hidrográfica orientava o deslocamento, e a presença de numerosos povos indígenas exigia alianças ou enfrentamentos e conhecimento local.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Historia.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "A ocupação portuguesa da Amazônia",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 4,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Historia.pdf",
+        "originalNumber": 2,
+        "institution": "UERJ",
+        "edition": 2015,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A ocupação portuguesa da Amazônia",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A colonização avançou por eixos navegáveis e pontos fortificados; não constituiu domínio automático de uma área vazia."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Historia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-discursivo-historia-03",
+      "examSourceKey": "uerj-2015-exame-discursivo-historia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dê duas diferenças entre os movimentos e duas influências políticas ou filosóficas que ajudam a contextualizá-los."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Documentos sobre a Inconfidência Mineira e o manifesto baiano de 1798. Consulte o material na página 5 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Historia.pdf#page=5",
+          "page": 5,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Minas e Bahia em comparação Dê duas diferenças entre os movimentos e duas influências políticas ou filosóficas que ajudam a contextualizá-los.",
+      "answer": "Na Bahia houve participação popular mais ampla, incluindo artesãos e soldados negros, e propostas mais claras de igualdade e abolição. O Iluminismo e a independência norte-americana ou a Revolução Francesa são influências pertinentes, respeitada a cronologia de cada movimento.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Historia.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Minas e Bahia em comparação",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 5,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Historia.pdf",
+        "originalNumber": 3,
+        "institution": "UERJ",
+        "edition": 2015,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Minas e Bahia em comparação",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Não atribua automaticamente a Minas todos os objetivos da Bahia. Compare base social e programa político, situando as influências antes de cada episódio."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Historia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-discursivo-historia-04",
+      "examSourceKey": "uerj-2015-exame-discursivo-historia",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Por que a monarquia convocou os Estados Gerais? Cite duas repercussões da Revolução Francesa nas sociedades europeias ou americanas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Documento sobre os Estados Gerais e a mobilização revolucionária na França. Consulte o material na página 6 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Historia.pdf#page=6",
+          "page": 6,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "A convocação de 1789 Por que a monarquia convocou os Estados Gerais? Cite duas repercussões da Revolução Francesa nas sociedades europeias ou americanas.",
+      "answer": "A grave crise fiscal exigia negociar receitas e privilégios. A revolução difundiu princípios de igualdade jurídica e soberania popular e estimulou a contestação das hierarquias do Antigo Regime e de vínculos coloniais.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Historia.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "A convocação de 1789",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 6,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Historia.pdf",
+        "originalNumber": 4,
+        "institution": "UERJ",
+        "edition": 2015,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A convocação de 1789",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O motivo imediato era financeiro; os resultados ultrapassaram a arrecadação e alteraram a linguagem política internacional."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Historia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-discursivo-historia-05",
+      "examSourceKey": "uerj-2015-exame-discursivo-historia",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Como o Romantismo e o Modernismo das obras representaram a composição da sociedade brasileira?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Victor Meirelles, Primeira missa no Brasil, e Candido Portinari, Café. Consulte o material na página 7 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Historia.pdf#page=7",
+          "page": 7,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "A população brasileira na pintura Como o Romantismo e o Modernismo das obras representaram a composição da sociedade brasileira?",
+      "answer": "Meirelles idealiza a presença indígena e o encontro com os portugueses como cena de origem nacional. Portinari destaca trabalhadores negros e mestiços da lavoura, dando centralidade a agentes populares.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Historia.pdf",
+      "page": 7,
+      "metadata": {
+        "topic": "A população brasileira na pintura",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 7,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Historia.pdf",
+        "originalNumber": 5,
+        "institution": "UERJ",
+        "edition": 2015,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A população brasileira na pintura",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O tema, os corpos representados e suas posições na composição indicam concepções diferentes de quem participa da narrativa nacional."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Historia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-discursivo-historia-06",
+      "examSourceKey": "uerj-2015-exame-discursivo-historia",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Cite dois motivos para o conflito ligados à dinâmica da bacia do Prata no século XIX."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto historiográfico sobre os motivos da Guerra do Paraguai. Consulte o material na página 8 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Historia.pdf#page=8",
+          "page": 8,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Conflitos no Prata Cite dois motivos para o conflito ligados à dinâmica da bacia do Prata no século XIX.",
+      "answer": "Disputa pelo controle da navegação e das vias de acesso ao interior; e rivalidade regional agravada por intervenções no Uruguai e por disputas de fronteira.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Historia.pdf",
+      "page": 8,
+      "metadata": {
+        "topic": "Conflitos no Prata",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 8,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Historia.pdf",
+        "originalNumber": 6,
+        "institution": "UERJ",
+        "edition": 2015,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Conflitos no Prata",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "São questões de soberania e circulação que envolviam vários governos. Elas oferecem explicação histórica além de simples rivalidade pessoal entre dirigentes."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Historia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-discursivo-historia-07",
+      "examSourceKey": "uerj-2015-exame-discursivo-historia",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Indique dois objetivos da reforma e um efeito de sua execução sobre a cidade."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Imagens e texto sobre a comparação entre Rio de Janeiro e Paris. Consulte o material na página 9 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Historia.pdf#page=9",
+          "page": 9,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "A reforma Pereira Passos Indique dois objetivos da reforma e um efeito de sua execução sobre a cidade.",
+      "answer": "Abrir e modernizar vias no centro e melhorar condições sanitárias e a imagem da capital. A demolição de habitações populares deslocou moradores para subúrbios e morros.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Historia.pdf",
+      "page": 9,
+      "metadata": {
+        "topic": "A reforma Pereira Passos",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 9,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Historia.pdf",
+        "originalNumber": 7,
+        "institution": "UERJ",
+        "edition": 2015,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A reforma Pereira Passos",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A renovação dos espaços de prestígio se combinou à exclusão de parte da população das áreas valorizadas."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Historia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-discursivo-historia-08",
+      "examSourceKey": "uerj-2015-exame-discursivo-historia",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quais dois fatores brasileiros ajudam a explicar a passeata? Dê uma motivação para uma das mobilizações estrangeiras citadas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Material sobre a Passeata dos Cem Mil e manifestações em outros países. Consulte o material na página 10 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Historia.pdf#page=10",
+          "page": 10,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "As mobilizações de 1968 Quais dois fatores brasileiros ajudam a explicar a passeata? Dê uma motivação para uma das mobilizações estrangeiras citadas.",
+      "answer": "A repressão ao movimento estudantil e o protesto após a morte de Edson Luís mobilizaram estudantes e outros setores contra a ditadura. Na França, a contestação das estruturas universitárias se ampliou em protestos estudantis e operários.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Historia.pdf",
+      "page": 10,
+      "metadata": {
+        "topic": "As mobilizações de 1968",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 10,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Historia.pdf",
+        "originalNumber": 8,
+        "institution": "UERJ",
+        "edition": 2015,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "As mobilizações de 1968",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A coincidência no ano não torna as motivações idênticas. Nomear o país e seu conflito evita uma explicação genérica sobre a juventude."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Historia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-discursivo-historia-09",
+      "examSourceKey": "uerj-2015-exame-discursivo-historia",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Cite duas repercussões internacionais do Holocausto depois de 1945 e explique o sentido simbólico de memoriais como o da reportagem."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Reportagem sobre a preservação da memória do Holocausto na Europa. Consulte o material na página 11 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Historia.pdf#page=11",
+          "page": 11,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "O Holocausto e os memoriais Cite duas repercussões internacionais do Holocausto depois de 1945 e explique o sentido simbólico de memoriais como o da reportagem.",
+      "answer": "Fortalecimento da proteção internacional dos direitos humanos e da tipificação e condenação do genocídio. Os memoriais preservam testemunhos, homenageiam vítimas e combatem o apagamento e o negacionismo.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Historia.pdf",
+      "page": 11,
+      "metadata": {
+        "topic": "O Holocausto e os memoriais",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 11,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Historia.pdf",
+        "originalNumber": 9,
+        "institution": "UERJ",
+        "edition": 2015,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "O Holocausto e os memoriais",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma parte da resposta trata de efeitos jurídicos e políticos; a outra, da transmissão pública da memória."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Historia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-discursivo-historia-10",
+      "examSourceKey": "uerj-2015-exame-discursivo-historia",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Aponte uma característica da ação política do grupo e uma razão para a oposição norte-americana a ele."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Mapa e reportagem sobre a expansão do autodenominado Estado Islâmico no contexto de 2014. Consulte o material na página 12 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Historia.pdf#page=12",
+          "page": 12,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Poder e conflito no Oriente Médio Aponte uma característica da ação política do grupo e uma razão para a oposição norte-americana a ele.",
+      "answer": "O grupo procurava impor controle territorial sob uma interpretação fundamentalista e autoritária da religião. A ameaça a populações e a aliados regionais dos EUA e a desestabilização de Iraque e Síria ajudam a explicar a oposição.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_Historia.pdf",
+      "page": 12,
+      "metadata": {
+        "topic": "Poder e conflito no Oriente Médio",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 12,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Historia.pdf",
+        "originalNumber": 10,
+        "institution": "UERJ",
+        "edition": 2015,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Poder e conflito no Oriente Médio",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A resposta caracteriza o projeto político e situa os interesses geopolíticos no conflito daquela época."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_Historia.pdf"
+      }
+    }
+  ]
+}

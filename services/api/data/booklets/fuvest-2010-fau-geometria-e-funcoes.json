@@ -1,0 +1,395 @@
+{
+  "exam": {
+    "sourceKey": "fuvest-2010-fau-geometria-e-funcoes",
+    "institutionSlug": "fuvest",
+    "year": 2010,
+    "phase": "Habilidades específicas",
+    "booklet": "FAU · Geometria e funções",
+    "title": "Fuvest · 2010 · FAU · Geometria e funções",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.fau.usp.br/wp-content/uploads/2021/02/Geometria_2010.pdf",
+    "answerUrl": null,
+    "questionCount": 4,
+    "metadata": {
+      "sourceIndexUrl": "https://www.fau.usp.br/ensino/graduacao/apoio-ao-aluno/secretaria-cg/",
+      "sourceSha256": "18070df963eaead8f18a085ae6e27f44f8992cf878885f9ce9e974c6a7cce136",
+      "originalQuestionCount": 4,
+      "includedNumbers": [1, 2, 3, 4],
+      "pendingNumbers": [],
+      "coverage": "Caderno de geometria da FAU/USP completo, com as 4 questões e as respectivas partes do exame de ingresso.",
+      "totalOriginal": 4
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "fuvest-2010-fau-geometria-e-funcoes--1",
+      "examSourceKey": "fuvest-2010-fau-geometria-e-funcoes",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O caderno fornece a curva de f em [0,2]. Reproduza sua forma nas malhas para g₁(x)=−f(x), g₂(x)=f(−x), g₃(x)=f(x+1) e g₄(x)=1−f(−x), usando apenas o trecho fornecido e indicando os intervalos resultantes."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A figura ou a folha de respostas integra a questão. Consulte o original da FAU/USP."
+        },
+        {
+          "type": "source",
+          "provider": "FAU/USP",
+          "text": "Curva de referência e quatro expressões, página 2.",
+          "url": "https://www.fau.usp.br/wp-content/uploads/2021/02/Geometria_2010.pdf#page=2"
+        },
+        {
+          "type": "source",
+          "provider": "FAU/USP",
+          "text": "Primeira malha de respostas, página 4.",
+          "url": "https://www.fau.usp.br/wp-content/uploads/2021/02/Geometria_2010.pdf#page=4"
+        },
+        {
+          "type": "source",
+          "provider": "FAU/USP",
+          "text": "Continuação das malhas, página 5.",
+          "url": "https://www.fau.usp.br/wp-content/uploads/2021/02/Geometria_2010.pdf#page=5"
+        }
+      ],
+      "searchText": "Transformações de um mesmo gráfico O caderno fornece a curva de f em [0,2]. Reproduza sua forma nas malhas para g₁(x)=−f(x), g₂(x)=f(−x), g₃(x)=f(x+1) e g₄(x)=1−f(−x), usando apenas o trecho fornecido e indicando os intervalos resultantes.",
+      "answer": null,
+      "sourceUrl": "https://www.fau.usp.br/wp-content/uploads/2021/02/Geometria_2010.pdf",
+      "page": 2,
+      "metadata": {
+        "originalNumber": 1,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.fau.usp.br/ensino/graduacao/apoio-ao-aluno/secretaria-cg/",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "wording": "Enunciado adaptado a partir da prova da FAU/USP.",
+        "sourceMaterialRequired": true,
+        "sourcePages": [2, 4, 5],
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["leitura de evidência visual"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Transformações de um mesmo gráfico",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Escolha pontos de controle na curva, incluindo (0,1), (1,2), (2,0), seu pequeno vale e seu máximo local. Não substitua a curva por segmentos retos: cada transformação preserva os detalhes do traçado."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para g₁, (u,v) vai a (u,−v): reflexo em torno do eixo x, ainda em [0,2]. Para g₂, vai a (−u,v): reflexo em torno do eixo y, agora em [−2,0]. Para g₃, vai a (u−1,v), uma translação de uma unidade para a esquerda, no intervalo [−1,1]."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para g₄, cada ponto vai a (−u,1−v), em [−2,0]. Assim, de esquerda para direita, os pontos correspondentes aos três controles são (−2,1), (−1,−1) e (0,0). Entre eles, transfira também os extremos locais pela mesma regra."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "fuvest-2010-fau-geometria-e-funcoes--2",
+      "examSourceKey": "fuvest-2010-fau-geometria-e-funcoes",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Sejam O o ponto médio de AB e OC perpendicular a AB com OC=OA. Por A, trace uma reta r que corte BC em D e escolha uma posição não degenerada, por exemplo passando pelo interior de OC. A perpendicular a AB por D encontra AC em E e AB em F. Ligue B a E, marcando P=BE∩r. Trace a circunferência de centro O e raio OA e justifique por que P pertence a ela."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A figura ou a folha de respostas integra a questão. Consulte o original da FAU/USP."
+        },
+        {
+          "type": "source",
+          "provider": "FAU/USP",
+          "text": "Especificação da construção, página 2.",
+          "url": "https://www.fau.usp.br/wp-content/uploads/2021/02/Geometria_2010.pdf#page=2"
+        },
+        {
+          "type": "source",
+          "provider": "FAU/USP",
+          "text": "Pontos A, O e C na primeira metade da construção, página 6.",
+          "url": "https://www.fau.usp.br/wp-content/uploads/2021/02/Geometria_2010.pdf#page=6"
+        },
+        {
+          "type": "source",
+          "provider": "FAU/USP",
+          "text": "Ponto B na continuação da folha de respostas, página 7.",
+          "url": "https://www.fau.usp.br/wp-content/uploads/2021/02/Geometria_2010.pdf#page=7"
+        }
+      ],
+      "searchText": "Construção de um ponto sobre uma circunferência Sejam O o ponto médio de AB e OC perpendicular a AB com OC=OA. Por A, trace uma reta r que corte BC em D e escolha uma posição não degenerada, por exemplo passando pelo interior de OC. A perpendicular a AB por D encontra AC em E e AB em F. Ligue B a E, marcando P=BE∩r. Trace a circunferência de centro O e raio OA e justifique por que P pertence a ela.",
+      "answer": null,
+      "sourceUrl": "https://www.fau.usp.br/wp-content/uploads/2021/02/Geometria_2010.pdf",
+      "page": 2,
+      "metadata": {
+        "originalNumber": 2,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.fau.usp.br/ensino/graduacao/apoio-ao-aluno/secretaria-cg/",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "wording": "Enunciado adaptado a partir da prova da FAU/USP.",
+        "sourceMaterialRequired": true,
+        "sourcePages": [2, 6, 7],
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Construção de um ponto sobre uma circunferência",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Trace r, as retas BC e AC e a perpendicular por D conforme a construção. Depois de encontrar P, abra o compasso em OA para verificar a incidência. Ela pode ser demonstrada independentemente da precisão do desenho."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Meça as coordenadas em unidades de OA: A=(−1,0), B=(1,0) e C=(0,1). Escreva x=t para a perpendicular por D. Segue D=(t,1−t) e E=(t,1+t). As inclinações de AD e BE são (1−t)/(1+t) e (1+t)/(t−1). Seu produto é −1."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Assim AP é perpendicular a BP. O teorema de Tales põe P na circunferência de diâmetro AB, cujo centro é O e cujo raio é OA."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "fuvest-2010-fau-geometria-e-funcoes--3",
+      "examSourceKey": "fuvest-2010-fau-geometria-e-funcoes",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dados o foco F e dois pontos P e Q da parábola, construa a diretriz com régua e compasso no caso não colinear, indicando os pontos de tangência e o número de soluções. Repita a análise quando os pontos se alinham nas ordens P–F–Q e P–Q–F. F não pode pertencer à diretriz."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A figura ou a folha de respostas integra a questão. Consulte o original da FAU/USP."
+        },
+        {
+          "type": "source",
+          "provider": "FAU/USP",
+          "text": "Enunciado e caracterização da parábola, página 3.",
+          "url": "https://www.fau.usp.br/wp-content/uploads/2021/02/Geometria_2010.pdf#page=3"
+        },
+        {
+          "type": "source",
+          "provider": "FAU/USP",
+          "text": "Configuração não colinear, página 8.",
+          "url": "https://www.fau.usp.br/wp-content/uploads/2021/02/Geometria_2010.pdf#page=8"
+        },
+        {
+          "type": "source",
+          "provider": "FAU/USP",
+          "text": "Configurações alinhadas das partes de b, página 9.",
+          "url": "https://www.fau.usp.br/wp-content/uploads/2021/02/Geometria_2010.pdf#page=9"
+        }
+      ],
+      "searchText": "Diretrizes possíveis para foco e dois pontos da parábola Dados o foco F e dois pontos P e Q da parábola, construa a diretriz com régua e compasso no caso não colinear, indicando os pontos de tangência e o número de soluções. Repita a análise quando os pontos se alinham nas ordens P–F–Q e P–Q–F. F não pode pertencer à diretriz.",
+      "answer": null,
+      "sourceUrl": "https://www.fau.usp.br/wp-content/uploads/2021/02/Geometria_2010.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 3,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.fau.usp.br/ensino/graduacao/apoio-ao-aluno/secretaria-cg/",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "wording": "Enunciado adaptado a partir da prova da FAU/USP.",
+        "sourceMaterialRequired": true,
+        "sourcePages": [3, 8, 9],
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Diretrizes possíveis para foco e dois pontos da parábola",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Construa as circunferências de centros P e Q e raios PF e QF. A distância de cada centro à diretriz deve ser seu raio; logo ela deve ser uma tangente comum que deixe ambos os centros do mesmo lado. Uma reta que passe por F não é admissível."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No caso não colinear, as duas circunferências se cruzam em F e em outro ponto, dando duas tangentes exteriores. Para construí-las, chame os raios de R≥r. Se R>r, trace a circunferência auxiliar de raio R−r no centro maior e a de diâmetro PQ. Suas interseções dão os pontos de contato das duas tangentes traçadas do centro menor à circunferência auxiliar. Para cada direção radial assim obtida, marque nos dois círculos originais os pontos distantes de seus centros R e r no mesmo sentido e ligue-os. Esses são os contatos da diretriz. Se R=r, tome as paralelas a PQ a distância r, nos dois lados."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na ordem P–F–Q, as circunferências se tocam externamente em F. Conservam-se as duas tangentes exteriores; a terceira, que passa por F, não é diretriz. Na ordem P–Q–F elas são internamente tangentes em F, e a única reta comum tangente passa pelo foco: não há solução."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "fuvest-2010-fau-geometria-e-funcoes--4",
+      "examSourceKey": "fuvest-2010-fau-geometria-e-funcoes",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Represente o prisma de altura 6 sobre A=(0,0,0), B=(1,0,0), C=(1,2,0) e D=(0,2,0). (a) Corte-o pelo plano que contém P=(2,0,0), Q=(0,0,4), R=(0,6,0); determine as coordenadas nas arestas verticais e decida se a seção é um paralelogramo. (b) Se R passa a ser (0,y,0), com y>2, quando a seção é um losango?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Cortar um prisma e obter um losango Represente o prisma de altura 6 sobre A=(0,0,0), B=(1,0,0), C=(1,2,0) e D=(0,2,0). (a) Corte-o pelo plano que contém P=(2,0,0), Q=(0,0,4), R=(0,6,0); determine as coordenadas nas arestas verticais e decida se a seção é um paralelogramo. (b) Se R passa a ser (0,y,0), com y>2, quando a seção é um losango?",
+      "answer": null,
+      "sourceUrl": "https://www.fau.usp.br/wp-content/uploads/2021/02/Geometria_2010.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 4,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.fau.usp.br/ensino/graduacao/apoio-ao-aluno/secretaria-cg/",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "wording": "Enunciado adaptado a partir da prova da FAU/USP.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Cortar um prisma e obter um losango",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "(a) O plano tem equação x/2+y/6+z/4=1. Substituindo os pares da base, obtêm-se A′=(0,0,4), B′=(1,0,2), C′=(1,2,2/3), D′=(0,2,8/3). Todas as alturas ficam entre 0 e 6. Una na ordem A′B′C′D′."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os vetores dos lados opostos são iguais aos pares: A′B′=D′C′ e A′D′=B′C′. Isso também decorre de cada par estar na interseção de um mesmo plano secante com faces paralelas."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "(b) Escreva t para a coordenada variável de R. O vetor A′B′ continua (1,0,−2); A′D′ passa a (0,2,−8/t). Para lados adjacentes de mesmo comprimento, 5=4+64/t², portanto t=8. Nesse valor a seção ainda está inteiramente dentro do prisma."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

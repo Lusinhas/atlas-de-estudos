@@ -1,0 +1,467 @@
+{
+  "exam": {
+    "sourceKey": "uel-2013-segunda-fase-filosofia",
+    "institutionSlug": "uel",
+    "year": 2013,
+    "phase": "2ª fase",
+    "booklet": "Filosofia",
+    "title": "UEL · 2013 · 2ª fase · Filosofia",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmZGU0M2IzMTRhY2JmNGY5NjA1OWRmNGM3NzE5Y2I1OGU5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmZGU0M2IzMTRhY2JmNGY5NjA1OWRmNGM3NzE5Y2I1OGU5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+    "questionCount": 4,
+    "metadata": {
+      "totalOriginal": 4,
+      "questionCount": 4,
+      "includedNumbers": [1, 2, 3, 4],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/127/Fase/2/Atividade/8180",
+      "sourceSha256": "d2f91b42c726d1c78471603f3df500a2850983de4d192dd96982a987830e61aa",
+      "nativeCoverage": "Bloco disciplinar completo, com 4 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2013-segunda-fase-filosofia--1",
+      "examSourceKey": "uel-2013-segunda-fase-filosofia",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Compare a charge da televisão na página 1 com a alegoria de A República."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Explique o modelo político da cidade ideal de Platão."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O que significam politicamente a saída da caverna e a contemplação do Bem?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "A caverna e o governo justo Compare a charge da televisão na página 1 com a alegoria de A República. Explique o modelo político da cidade ideal de Platão. O que significam politicamente a saída da caverna e a contemplação do Bem?",
+      "answer": "A cidade justa organiza diferentes funções, com dirigentes formados pela filosofia para conhecer o bem comum. A justiça supõe que o governo não se subordine aos apetites ou à simples competição de opiniões. Assim como a tela filtra a realidade para as figuras acorrentadas, as sombras parecem ser o mundo inteiro aos prisioneiros. A educação permite questionar a aparência e conhecer princípios. O filósofo deve retornar e orientar a vida coletiva pelo Bem, em vez de usar as imagens para dominar.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmZGU0M2IzMTRhY2JmNGY5NjA1OWRmNGM3NzE5Y2I1OGU5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+      "page": 1,
+      "metadata": {
+        "topic": "A caverna e o governo justo",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2013,
+        "sourcePage": 1,
+        "answerSourcePage": 1,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/127/Fase/2/Atividade/8180",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmZGU0M2IzMTRhY2JmNGY5NjA1OWRmNGM3NzE5Y2I1OGU5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==#page=1",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "comparação ou inferência",
+            "leitura de evidência visual",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A caverna e o governo justo",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A cidade justa organiza diferentes funções, com dirigentes formados pela filosofia para conhecer o bem comum. A justiça supõe que o governo não se subordine aos apetites ou à simples competição de opiniões."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Assim como a tela filtra a realidade para as figuras acorrentadas, as sombras parecem ser o mundo inteiro aos prisioneiros. A educação permite questionar a aparência e conhecer princípios. O filósofo deve retornar e orientar a vida coletiva pelo Bem, em vez de usar as imagens para dominar."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmZGU0M2IzMTRhY2JmNGY5NjA1OWRmNGM3NzE5Y2I1OGU5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==#page=1",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uel-2013-segunda-fase-filosofia--2",
+      "examSourceKey": "uel-2013-segunda-fase-filosofia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere a situação de escolha moral representada na tirinha da página 2."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Diferencie autonomia e heteronomia da vontade."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Explique o imperativo categórico e aplique-o ao dilema da tirinha."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Autonomia e dever em Kant Considere a situação de escolha moral representada na tirinha da página 2. Diferencie autonomia e heteronomia da vontade. Explique o imperativo categórico e aplique-o ao dilema da tirinha.",
+      "answer": "Há autonomia quando a razão dá à vontade uma lei que pode valer para todos. Na heteronomia, a regra depende de algo exterior à lei moral, como recompensa, medo ou desejo de vantagem. Teste a máxima da personagem perguntando se todos poderiam adotá-la nas mesmas circunstâncias. A razão para agir não pode depender de reservar para si uma exceção conveniente. O imperativo é categórico porque obriga independentemente de um objetivo particular.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmZGU0M2IzMTRhY2JmNGY5NjA1OWRmNGM3NzE5Y2I1OGU5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+      "page": 2,
+      "metadata": {
+        "topic": "Autonomia e dever em Kant",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2013,
+        "sourcePage": 2,
+        "answerSourcePage": 2,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/127/Fase/2/Atividade/8180",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmZGU0M2IzMTRhY2JmNGY5NjA1OWRmNGM3NzE5Y2I1OGU5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==#page=2",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Autonomia e dever em Kant",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Há autonomia quando a razão dá à vontade uma lei que pode valer para todos. Na heteronomia, a regra depende de algo exterior à lei moral, como recompensa, medo ou desejo de vantagem."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Teste a máxima da personagem perguntando se todos poderiam adotá-la nas mesmas circunstâncias. A razão para agir não pode depender de reservar para si uma exceção conveniente. O imperativo é categórico porque obriga independentemente de um objetivo particular."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmZGU0M2IzMTRhY2JmNGY5NjA1OWRmNGM3NzE5Y2I1OGU5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==#page=2",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "uel-2013-segunda-fase-filosofia--3",
+      "examSourceKey": "uel-2013-segunda-fase-filosofia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Analise a passagem de O príncipe na página 3."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Distinga fortuna e virtù."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Explique a diferença entre a política maquiaveliana e a tradição moral cristã."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Virtù e fortuna Analise a passagem de O príncipe na página 3. Distinga fortuna e virtù. Explique a diferença entre a política maquiaveliana e a tradição moral cristã.",
+      "answer": "Fortuna designa a dimensão contingente das circunstâncias. Virtù é a capacidade de reconhecer ocasiões, agir e ajustar a conduta diante delas; pode conter efeitos da fortuna sem eliminar o acaso. Maquiavel investiga as relações efetivas pelas quais um governo se constitui e se mantém. A competência política não se identifica com a virtude cristã pessoal: uma conduta louvável moralmente pode produzir um resultado político desastroso e vice-versa.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmZGU0M2IzMTRhY2JmNGY5NjA1OWRmNGM3NzE5Y2I1OGU5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+      "page": 3,
+      "metadata": {
+        "topic": "Virtù e fortuna",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2013,
+        "sourcePage": 3,
+        "answerSourcePage": 3,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/127/Fase/2/Atividade/8180",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmZGU0M2IzMTRhY2JmNGY5NjA1OWRmNGM3NzE5Y2I1OGU5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==#page=3",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Virtù e fortuna",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Fortuna designa a dimensão contingente das circunstâncias. Virtù é a capacidade de reconhecer ocasiões, agir e ajustar a conduta diante delas; pode conter efeitos da fortuna sem eliminar o acaso."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Maquiavel investiga as relações efetivas pelas quais um governo se constitui e se mantém. A competência política não se identifica com a virtude cristã pessoal: uma conduta louvável moralmente pode produzir um resultado político desastroso e vice-versa."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmZGU0M2IzMTRhY2JmNGY5NjA1OWRmNGM3NzE5Y2I1OGU5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==#page=3",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "uel-2013-segunda-fase-filosofia--4",
+      "examSourceKey": "uel-2013-segunda-fase-filosofia",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Leia o comentário da página 4 sobre inferência causal."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Explique o papel da causalidade no conhecimento dos fenômenos naturais."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Caracterize o empirismo de Hume."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Experiência e expectativa em Hume Leia o comentário da página 4 sobre inferência causal. Explique o papel da causalidade no conhecimento dos fenômenos naturais. Caracterize o empirismo de Hume.",
+      "answer": "A observação de ocorrências regulares permite passar de uma ocorrência presente à expectativa de outra futura. Vemos a sucessão dos fatos, mas não uma necessidade lógica que obrigue o segundo a acontecer; o hábito sustenta a inferência. Hume parte das impressões da experiência; as ideias simples derivam delas. Ao procurar de qual impressão vem a suposta conexão necessária, ele limita a pretensão de deduzir o curso da natureza só pelo raciocínio.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmZGU0M2IzMTRhY2JmNGY5NjA1OWRmNGM3NzE5Y2I1OGU5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+      "page": 4,
+      "metadata": {
+        "topic": "Experiência e expectativa em Hume",
+        "originalNumber": 4,
+        "institution": "UEL",
+        "edition": 2013,
+        "sourcePage": 4,
+        "answerSourcePage": 4,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/127/Fase/2/Atividade/8180",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmZGU0M2IzMTRhY2JmNGY5NjA1OWRmNGM3NzE5Y2I1OGU5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==#page=4",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Experiência e expectativa em Hume",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A observação de ocorrências regulares permite passar de uma ocorrência presente à expectativa de outra futura. Vemos a sucessão dos fatos, mas não uma necessidade lógica que obrigue o segundo a acontecer; o hábito sustenta a inferência."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Hume parte das impressões da experiência; as ideias simples derivam delas. Ao procurar de qual impressão vem a suposta conexão necessária, ele limita a pretensão de deduzir o curso da natureza só pelo raciocínio."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmZGU0M2IzMTRhY2JmNGY5NjA1OWRmNGM3NzE5Y2I1OGU5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==#page=4",
+        "sourcePage": 4
+      }
+    }
+  ]
+}

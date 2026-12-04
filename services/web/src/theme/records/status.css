@@ -1,0 +1,60 @@
+.vaultStatus,
+.vaultLine {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  min-width: 0;
+}
+.vaultStatus {
+  gap: 0.4rem 0.85rem;
+  padding-block: 0.25rem;
+  color: #435976;
+}
+.vaultLine {
+  gap: 0.3rem 0.45rem;
+}
+.vaultLine svg {
+  color: #3e659c;
+}
+.vaultLine h3 {
+  margin: 0;
+  color: #29466d;
+  font: 650 0.88rem / 1.4 var(--text);
+}
+.vaultLine [role="status"] {
+  padding-inline-start: 0.55rem;
+  border-inline-start: 1px solid #a9bed6;
+  font: 450 0.86rem / 1.4 var(--text);
+}
+.vaultStatus small {
+  font: 450 0.8rem / 1.4 var(--text);
+}
+@media (max-width: 31rem) {
+  .vaultStatus {
+    width: 100%;
+  }
+}
+@media (max-width: 24rem) {
+  .vaultLine {
+    display: grid;
+    grid-template-columns: 1.1rem minmax(0, 1fr);
+    row-gap: 0.1rem;
+  }
+  .vaultLine [role="status"] {
+    grid-column: 2;
+    padding: 0;
+    border: 0;
+  }
+}
+
+.deviceState {
+  display: grid;
+  gap: 1rem;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .secretPanel,
+  .secretPanel img {
+    animation: notice-arrive 170ms ease-out both;
+  }
+}

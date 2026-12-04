@@ -1,0 +1,296 @@
+{
+  "exam": {
+    "sourceKey": "uel-2019-segunda-fase-filosofia",
+    "institutionSlug": "uel",
+    "year": 2019,
+    "phase": "2ª fase",
+    "booklet": "Filosofia",
+    "title": "UEL · 2019 · 2ª fase · Filosofia",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmNWEyNmQ1NDBlNGExMzNjYjkxNDdlODhjZDBiYWZkOTU5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmNWEyNmQ1NDBlNGExMzNjYjkxNDdlODhjZDBiYWZkOTU5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+    "questionCount": 4,
+    "metadata": {
+      "totalOriginal": 4,
+      "questionCount": 4,
+      "includedNumbers": [1, 2, 3, 4],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/229/Fase/2/Atividade/6072",
+      "sourceSha256": "4defc25a021e9fad0b7b698a5bbf266d79593bc32717e1794eaacd9141cf59aa",
+      "nativeCoverage": "Bloco disciplinar completo, com 4 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2019-segunda-fase-filosofia--1",
+      "examSourceKey": "uel-2019-segunda-fase-filosofia",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Explique em que termos Hobbes fundamenta a instituição contratual de um poder soberano capaz de coagir."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "O Estado soberano como garantia do pacto Explique em que termos Hobbes fundamenta a instituição contratual de um poder soberano capaz de coagir.",
+      "answer": "No estado de natureza não há autoridade que assegure o cumprimento dos acordos. A vulnerabilidade recíproca alimenta medo e desconfiança mesmo quando todos prefeririam a paz. Os indivíduos autorizam um representante comum e aceitam limitar seu exercício irrestrito da liberdade. O poder coercitivo sustenta a confiança nos pactos e visa à preservação da vida.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmNWEyNmQ1NDBlNGExMzNjYjkxNDdlODhjZDBiYWZkOTU5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+      "page": 1,
+      "metadata": {
+        "topic": "O Estado soberano como garantia do pacto",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2019,
+        "sourcePage": 1,
+        "answerSourcePage": 1,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/229/Fase/2/Atividade/6072",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmNWEyNmQ1NDBlNGExMzNjYjkxNDdlODhjZDBiYWZkOTU5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==#page=1",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "O Estado soberano como garantia do pacto",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No estado de natureza não há autoridade que assegure o cumprimento dos acordos. A vulnerabilidade recíproca alimenta medo e desconfiança mesmo quando todos prefeririam a paz. Os indivíduos autorizam um representante comum e aceitam limitar seu exercício irrestrito da liberdade. O poder coercitivo sustenta a confiança nos pactos e visa à preservação da vida."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmNWEyNmQ1NDBlNGExMzNjYjkxNDdlODhjZDBiYWZkOTU5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==#page=1",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uel-2019-segunda-fase-filosofia--2",
+      "examSourceKey": "uel-2019-segunda-fase-filosofia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Explique por que Hume não deriva a ligação entre uma causa e seu efeito da razão a priori."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Experiência e causalidade em Hume Explique por que Hume não deriva a ligação entre uma causa e seu efeito da razão a priori.",
+      "answer": "Ao examinar isoladamente um acontecimento, a razão não encontra nele uma necessidade que determine outro. A experiência permite observar sucessões regulares; o hábito leva a esperar um efeito semelhante em ocasiões futuras. Essa expectativa é indispensável à vida e à investigação empírica, mas não é uma demonstração lógica de conexão necessária.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmNWEyNmQ1NDBlNGExMzNjYjkxNDdlODhjZDBiYWZkOTU5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+      "page": 2,
+      "metadata": {
+        "topic": "Experiência e causalidade em Hume",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2019,
+        "sourcePage": 2,
+        "answerSourcePage": 2,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/229/Fase/2/Atividade/6072",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmNWEyNmQ1NDBlNGExMzNjYjkxNDdlODhjZDBiYWZkOTU5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==#page=2",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Experiência e causalidade em Hume",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Ao examinar isoladamente um acontecimento, a razão não encontra nele uma necessidade que determine outro. A experiência permite observar sucessões regulares; o hábito leva a esperar um efeito semelhante em ocasiões futuras. Essa expectativa é indispensável à vida e à investigação empírica, mas não é uma demonstração lógica de conexão necessária."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmNWEyNmQ1NDBlNGExMzNjYjkxNDdlODhjZDBiYWZkOTU5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==#page=2",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "uel-2019-segunda-fase-filosofia--3",
+      "examSourceKey": "uel-2019-segunda-fase-filosofia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Relacione o critério da falseabilidade à crítica de Popper ao cientificismo e à ideia de confirmação definitiva por observações."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Refutação e demarcação em Popper Relacione o critério da falseabilidade à crítica de Popper ao cientificismo e à ideia de confirmação definitiva por observações.",
+      "answer": "Nenhuma coleção finita de casos favoráveis prova logicamente uma lei universal. Uma hipótese científica, porém, exclui resultados possíveis e pode ser colocada à prova por tentativas de refutá-la. Se resiste, permanece corroborada, não infalível. A possibilidade de erro e crítica distingue o método de uma doutrina que acomoda qualquer resultado.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmNWEyNmQ1NDBlNGExMzNjYjkxNDdlODhjZDBiYWZkOTU5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+      "page": 3,
+      "metadata": {
+        "topic": "Refutação e demarcação em Popper",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2019,
+        "sourcePage": 3,
+        "answerSourcePage": 3,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/229/Fase/2/Atividade/6072",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmNWEyNmQ1NDBlNGExMzNjYjkxNDdlODhjZDBiYWZkOTU5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==#page=3",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Refutação e demarcação em Popper",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Nenhuma coleção finita de casos favoráveis prova logicamente uma lei universal. Uma hipótese científica, porém, exclui resultados possíveis e pode ser colocada à prova por tentativas de refutá-la. Se resiste, permanece corroborada, não infalível. A possibilidade de erro e crítica distingue o método de uma doutrina que acomoda qualquer resultado."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmNWEyNmQ1NDBlNGExMzNjYjkxNDdlODhjZDBiYWZkOTU5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==#page=3",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "uel-2019-segunda-fase-filosofia--4",
+      "examSourceKey": "uel-2019-segunda-fase-filosofia",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Segundo A República, por que a realização da justiça exigiria governantes filósofos ou governantes que se dediquem verdadeiramente à filosofia?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Por que o filósofo deve governar? Segundo A República, por que a realização da justiça exigiria governantes filósofos ou governantes que se dediquem verdadeiramente à filosofia?",
+      "answer": "Governar requer distinguir o bem comum das aparências e dos interesses particulares. A educação filosófica orienta a alma para o conhecimento do Bem, que serve de medida para ordenar as funções da cidade. O poder político sem esse conhecimento pode servir à ambição; o conhecimento separado do governo não institui por si só uma cidade justa.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmNWEyNmQ1NDBlNGExMzNjYjkxNDdlODhjZDBiYWZkOTU5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+      "page": 4,
+      "metadata": {
+        "topic": "Por que o filósofo deve governar?",
+        "originalNumber": 4,
+        "institution": "UEL",
+        "edition": 2019,
+        "sourcePage": 4,
+        "answerSourcePage": 4,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/229/Fase/2/Atividade/6072",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmNWEyNmQ1NDBlNGExMzNjYjkxNDdlODhjZDBiYWZkOTU5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==#page=4",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Por que o filósofo deve governar?",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Governar requer distinguir o bem comum das aparências e dos interesses particulares. A educação filosófica orienta a alma para o conhecimento do Bem, que serve de medida para ordenar as funções da cidade. O poder político sem esse conhecimento pode servir à ambição; o conhecimento separado do governo não institui por si só uma cidade justa."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjFjMTEwNDEwM2UxNzZiMjA3MTY5MDMyNWNiYTRkY2JmNWEyNmQ1NDBlNGExMzNjYjkxNDdlODhjZDBiYWZkOTU5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==#page=4",
+        "sourcePage": 4
+      }
+    }
+  ]
+}

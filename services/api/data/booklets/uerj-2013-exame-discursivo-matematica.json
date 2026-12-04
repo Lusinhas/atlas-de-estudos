@@ -1,0 +1,742 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2013-exame-discursivo-matematica",
+    "institutionSlug": "uerj",
+    "year": 2013,
+    "phase": "2ª fase",
+    "booklet": "Matemática",
+    "title": "UERJ 2013 · Exame Discursivo · Matemática",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Matematica.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Matematica.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+      "questionCount": 10,
+      "coverage": "Todas as dez questões numeradas do caderno, com redação independente, dados matemáticos preservados e resoluções do Atlas conferidas com o padrão da UERJ.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2013-discursivo-matematica-01",
+      "examSourceKey": "uerj-2013-exame-discursivo-matematica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um bem avaliado em R$ 50.000 conserva 64% de seu valor a cada biênio. O modelo admite capitalização proporcional para frações de biênio, isto é, o fator após \\(t\\) anos é \\(0{,}64^{t/2}\\). Qual será a avaliação depois de três anos?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Depreciação exponencial Um bem avaliado em R$ 50.000 conserva 64% de seu valor a cada biênio. O modelo admite capitalização proporcional para frações de biênio, isto é, o fator após \\(t\\) anos é \\(0{,}64^{t/2}\\). Qual será a avaliação depois de três anos?",
+      "answer": "R$ 25.600,00.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Matematica.pdf",
+      "page": 3,
+      "metadata": {
+        "topic": "Depreciação exponencial",
+        "institution": "UERJ",
+        "edition": 2013,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "originalNumber": 1,
+        "sourcePage": 3,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Matematica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O fator anual equivalente é \\(\\sqrt{0{,}64}=0{,}8\\). Em três anos, multiplica-se o valor inicial por \\(0{,}8^3=0{,}512\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O valor procurado é \\(50\\,000\\cdot0{,}512=25\\,600\\) reais."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Depreciação exponencial",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2013-discursivo-matematica-02",
+      "examSourceKey": "uerj-2013-exame-discursivo-matematica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Organize três filas de números: no topo há 4; no meio, \\(X,Y\\); na base, \\(1,Z,15\\). Cada fila cresce da esquerda para a direita. Cada entrada fora da base é a diferença positiva entre as duas que estão logo abaixo dela. Determine \\(X,Y,Z\\)."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Sistema em uma pirâmide de diferenças Organize três filas de números: no topo há 4; no meio, \\(X,Y\\); na base, \\(1,Z,15\\). Cada fila cresce da esquerda para a direita. Cada entrada fora da base é a diferença positiva entre as duas que estão logo abaixo dela. Determine \\(X,Y,Z\\).",
+      "answer": "X = 5, Y = 9 e Z = 6.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Matematica.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "Sistema em uma pirâmide de diferenças",
+        "institution": "UERJ",
+        "edition": 2013,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "originalNumber": 2,
+        "sourcePage": 4,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Matematica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A ordem das filas fixa os sinais: \\(X=Z-1\\), \\(Y=15-Z\\) e \\(Y-X=4\\). A soma das duas primeiras diferenças é \\(X+Y=14\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Somando \\(X+Y=14\\) a \\(Y-X=4\\), resulta \\(2Y=18\\). Assim, \\(Y=9\\), \\(X=5\\) e \\(Z=X+1=6\\)."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Sistema em uma pirâmide de diferenças",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2013-discursivo-matematica-03",
+      "examSourceKey": "uerj-2013-exame-discursivo-matematica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Duas retas transversais são cortadas por três segmentos paralelos, de comprimentos sucessivos 20, \\(m\\) e \\(x\\) metros. Na primeira transversal, os dois trechos entre os segmentos têm o mesmo comprimento. As duas faixas trapezoidais assim formadas têm áreas na razão \\(1:2\\), da menor para a maior. Quanto mede \\(x\\)?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Áreas de trapézios adjacentes Duas retas transversais são cortadas por três segmentos paralelos, de comprimentos sucessivos 20, \\(m\\) e \\(x\\) metros. Na primeira transversal, os dois trechos entre os segmentos têm o mesmo comprimento. As duas faixas trapezoidais assim formadas têm áreas na razão \\(1:2\\), da menor para a maior. Quanto mede \\(x\\)?",
+      "answer": "100 m.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Matematica.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Áreas de trapézios adjacentes",
+        "institution": "UERJ",
+        "edition": 2013,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "originalNumber": 3,
+        "sourcePage": 5,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Matematica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As paralelas estão igualmente espaçadas, pois interceptam segmentos iguais na mesma transversal. O segmento central é a base média do trapézio total, de modo que \\(m=(20+x)/2\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As duas faixas têm a mesma altura. A relação entre suas áreas fornece \\(m+x=2(20+m)\\) e, portanto, \\(m=x-40\\). A igualdade \\((20+x)/2=x-40\\) dá \\(x=100\\) m."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Áreas de trapézios adjacentes",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2013-discursivo-matematica-04",
+      "examSourceKey": "uerj-2013-exame-discursivo-matematica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma pilha de cubos se organiza em andares triangulares. A base de uma pilha de quatro andares tem quatro fileiras, com 1, 2, 3 e 4 cubos. Mantém-se esse padrão até uma pilha de 100 andares. Quantos cubos ficam apenas na base?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Base triangular de uma pilha Uma pilha de cubos se organiza em andares triangulares. A base de uma pilha de quatro andares tem quatro fileiras, com 1, 2, 3 e 4 cubos. Mantém-se esse padrão até uma pilha de 100 andares. Quantos cubos ficam apenas na base?",
+      "answer": "5.050 cubos.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Matematica.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "Base triangular de uma pilha",
+        "institution": "UERJ",
+        "edition": 2013,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "originalNumber": 4,
+        "sourcePage": 6,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Matematica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O número procurado é a soma de 1 a 100. Forme 50 pares reunindo o primeiro e o último termos, depois o segundo e o penúltimo, e assim sucessivamente."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Cada par soma 101. A base contém \\(50\\cdot101=5\\,050\\) cubos."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Base triangular de uma pilha",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2013-discursivo-matematica-05",
+      "examSourceKey": "uerj-2013-exame-discursivo-matematica",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Cada dobra divide a área de uma folha em duas partes iguais, e o processo se repete sempre pela metade. Qual o menor número de dobras para que cada parte resultante tenha área estritamente inferior a 0,0001% da folha aberta?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Dobras e potências de dois Cada dobra divide a área de uma folha em duas partes iguais, e o processo se repete sempre pela metade. Qual o menor número de dobras para que cada parte resultante tenha área estritamente inferior a 0,0001% da folha aberta?",
+      "answer": "20 dobras.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Matematica.pdf",
+      "page": 7,
+      "metadata": {
+        "topic": "Dobras e potências de dois",
+        "institution": "UERJ",
+        "edition": 2013,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "originalNumber": 5,
+        "sourcePage": 7,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Matematica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A porcentagem indicada representa \\(10^{-6}\\) da área original. Após \\(n\\) dobras, a fração de área é \\(2^{-n}\\). A condição exige \\(2^n>10^6\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Como \\(2^{19}=524\\,288\\) e \\(2^{20}=1\\,048\\,576\\), o primeiro expoente que ultrapassa um milhão é 20."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Dobras e potências de dois",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2013-discursivo-matematica-06",
+      "examSourceKey": "uerj-2013-exame-discursivo-matematica",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Oito posições de uma fileira recebem exatamente três sinais vermelhos, dois verdes, um amarelo e duas posições apagadas. Cada posição mostra um único estado. Quantos padrões diferentes de sinalização podem ser formados?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Distribuição de estados em oito posições Oito posições de uma fileira recebem exatamente três sinais vermelhos, dois verdes, um amarelo e duas posições apagadas. Cada posição mostra um único estado. Quantos padrões diferentes de sinalização podem ser formados?",
+      "answer": "1.680 padrões.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Matematica.pdf",
+      "page": 8,
+      "metadata": {
+        "topic": "Distribuição de estados em oito posições",
+        "institution": "UERJ",
+        "edition": 2013,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "originalNumber": 6,
+        "sourcePage": 8,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Matematica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Escolha as três posições vermelhas dentre oito e duas verdes dentre as cinco que restaram. Em seguida escolha a posição amarela dentre três; as duas restantes ficam apagadas."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A contagem é \\(\\binom83\\binom52\\binom31=56\\cdot10\\cdot3=1\\,680\\)."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Distribuição de estados em oito posições",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2013-discursivo-matematica-07",
+      "examSourceKey": "uerj-2013-exame-discursivo-matematica",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um polinômio cúbico \\(P\\) tem no gráfico os pontos \\((-1,0)\\) e \\((1,2)\\). Determine o resto da divisão por \\(x^2-1\\)."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Resto de uma divisão polinomial Um polinômio cúbico \\(P\\) tem no gráfico os pontos \\((-1,0)\\) e \\((1,2)\\). Determine o resto da divisão por \\(x^2-1\\).",
+      "answer": "\\(x+1\\).",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Matematica.pdf",
+      "page": 9,
+      "metadata": {
+        "topic": "Resto de uma divisão polinomial",
+        "institution": "UERJ",
+        "edition": 2013,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "originalNumber": 7,
+        "sourcePage": 9,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Matematica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["leitura de evidência visual"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O resto tem grau menor que dois; escreva-o como \\(ax+b\\). Nos pontos em que \\(x^2-1\\) se anula, os valores de P coincidem com os do resto."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Temos \\(-a+b=0\\) e \\(a+b=2\\). Logo, \\(a=b=1\\) e o resto é \\(x+1\\)."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Resto de uma divisão polinomial",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2013-discursivo-matematica-08",
+      "examSourceKey": "uerj-2013-exame-discursivo-matematica",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Os quatro algarismos do dia e do mês de uma data, com dois algarismos para cada campo, são rearranjados para formar um inteiro \\(N\\) de quatro algarismos. Após subtrair 1001 repetidamente até ficar abaixo de 1001, o resultado é 204. Determine o resto da divisão de \\(N\\) por 11."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Resto após subtrações sucessivas Os quatro algarismos do dia e do mês de uma data, com dois algarismos para cada campo, são rearranjados para formar um inteiro \\(N\\) de quatro algarismos. Após subtrair 1001 repetidamente até ficar abaixo de 1001, o resultado é 204. Determine o resto da divisão de \\(N\\) por 11.",
+      "answer": "6.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Matematica.pdf",
+      "page": 10,
+      "metadata": {
+        "topic": "Resto após subtrações sucessivas",
+        "institution": "UERJ",
+        "edition": 2013,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "originalNumber": 8,
+        "sourcePage": 10,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Matematica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As subtrações implicam \\(N=1001k+204\\) para algum inteiro \\(k\\). Como \\(1001=11\\cdot91\\), a primeira parcela não afeta o resto procurado."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Resta dividir 204 por 11. A igualdade \\(204=11\\cdot18+6\\) fornece o resto 6."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Resto após subtrações sucessivas",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2013-discursivo-matematica-09",
+      "examSourceKey": "uerj-2013-exame-discursivo-matematica",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um ponto percorre no sentido anti-horário a circunferência \\(x^2+y^2=25\\). Ao passar por \\((4,3)\\), abandona o movimento circular e passa a seguir a tangente. Escreva a equação cartesiana dessa reta."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Tangente a uma circunferência Um ponto percorre no sentido anti-horário a circunferência \\(x^2+y^2=25\\). Ao passar por \\((4,3)\\), abandona o movimento circular e passa a seguir a tangente. Escreva a equação cartesiana dessa reta.",
+      "answer": "\\(4x+3y=25\\).",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Matematica.pdf",
+      "page": 11,
+      "metadata": {
+        "topic": "Tangente a uma circunferência",
+        "institution": "UERJ",
+        "edition": 2013,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "originalNumber": 9,
+        "sourcePage": 11,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Matematica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O vetor do centro até o ponto de contato é \\((4,3)\\). A tangente é perpendicular a esse vetor; por isso, qualquer ponto \\((x,y)\\) da reta satisfaz \\((4,3)\\cdot(x-4,y-3)=0\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Distribuindo os termos, \\(4x+3y=16+9=25\\). A descrição pede a reta, cuja equação vale independentemente do sentido de percurso."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Tangente a uma circunferência",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2013-discursivo-matematica-10",
+      "examSourceKey": "uerj-2013-exame-discursivo-matematica",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um prisma reto tem bases hexagonais regulares. Os centros de suas seis faces laterais e os centros das duas bases são os vértices de um novo poliedro de doze faces triangulares. Qual é a razão entre o volume desse poliedro e o volume do prisma?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Volume formado pelos centros das faces Um prisma reto tem bases hexagonais regulares. Os centros de suas seis faces laterais e os centros das duas bases são os vértices de um novo poliedro de doze faces triangulares. Qual é a razão entre o volume desse poliedro e o volume do prisma?",
+      "answer": "\\(1/4\\).",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Matematica.pdf",
+      "page": 12,
+      "metadata": {
+        "topic": "Volume formado pelos centros das faces",
+        "institution": "UERJ",
+        "edition": 2013,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "originalNumber": 10,
+        "sourcePage": 12,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nas relações matemáticas da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Matematica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No plano situado à meia altura, os seis centros laterais formam um hexágono regular com vértices nos pontos médios dos lados da seção do prisma. Seu raio é o apótema da base primitiva. A razão linear é \\(\\cos 30^\\circ=\\sqrt3/2\\), e a razão de áreas é \\(3/4\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O novo sólido é a união de duas pirâmides com essa base média. A soma de suas alturas é a altura do prisma. Dividindo os volumes, resta um terço da razão de áreas, isto é, \\((1/3)(3/4)=1/4\\)."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Volume formado pelos centros das faces",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

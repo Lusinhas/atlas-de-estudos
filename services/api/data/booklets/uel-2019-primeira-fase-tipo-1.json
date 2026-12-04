@@ -1,0 +1,689 @@
+{
+  "exam": {
+    "sourceKey": "uel-2019-primeira-fase-tipo-1",
+    "institutionSlug": "uel",
+    "year": 2019,
+    "phase": "1ª fase",
+    "booklet": "Conhecimentos gerais · Tipo 1",
+    "title": "UEL · 2019 · 1ª fase · Conhecimentos gerais · Tipo 1",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmJkOGRjMzYxZTkyMTRkNTdjMDIyZGIwZDI5YzAzZjljODVjODM5Yjg4OTQ0MzU2MTZmZWFhYWFkNzg0ZDQ0N2VlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmY2NmRkNGI2YWU1YTIzMDlmMDQxNzdkMzY2N2VkZmYxMDlhMzFmYWIyYzQyMjI0ZDA5OGM5NmNiM2FhMjI5Mjk5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+    "metadata": {
+      "totalOriginal": 60,
+      "originalQuestionCount": 60,
+      "includedNumbers": [11, 22, 35, 47, 57],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/DivulgacaoProvasGabaritos1FaseVestibularDefinitivo/Selecao/229/Atividade/6054"
+    },
+    "questionCount": 5
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2019-primeira-fase-tipo-1--11",
+      "examSourceKey": "uel-2019-primeira-fase-tipo-1",
+      "number": 11,
+      "code": "11",
+      "subjectSlug": "filosofia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "objetiva",
+      "page": 12,
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmJkOGRjMzYxZTkyMTRkNTdjMDIyZGIwZDI5YzAzZjljODVjODM5Yjg4OTQ0MzU2MTZmZWFhYWFkNzg0ZDQ0N2VlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Leia o texto a seguir. Os corcéis que me transportam, tanto quanto o ânimo me impele, conduzem-me, depois de me terem dirigido pelo caminho famoso da divindade [. . . ] E a deusa acolheu-me de bom grado, mão na mão direita tomando, e com estas palavras se me dirigiu: [. . . ] Vamos, vou dizer-te – e tu escuta e fixa o relato que ouviste – quais os únicos caminhos de investigação que há para pensar, um que é, que não é para não ser, é caminho de confiança (pois acompanha a realidade): o outro que não é, que tem de não ser, esse te indico ser caminho em tudo ignoto, pois não poderás conhecer o não-ser, não é possível, nem indicá-lo [. . . ] pois o mesmo é pensar e ser. PARMÊNIDES. Da Natureza, frags. 1-3. Trad. José Trindade Santos. 2. ed. São Paulo: Loyola, 2009. p. 13-15. Com base no texto e nos conhecimentos sobre a filosofia de Parmênides, assinale a alternativa correta.",
+      "metadata": {
+        "originalNumber": 11,
+        "sourcePage": 12,
+        "answerSourcePage": 1,
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        },
+        "transcription": {
+          "status": "pending"
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "parts": [],
+        "why": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O poema apresenta duas vias. O caminho do que é permite pensar e dizer algo sobre o ser. A outra via exigiria pensar o que não é, que, para Parmênides, não pode ser conhecido ou indicado. É essa ligação entre pensar e ser que sustenta A."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A mudança, a multiplicidade e o movimento percebidos pelos sentidos não caracterizam o ser alcançado pela razão. Por isso, atribuir tais propriedades ao ser ou tomar a aparência sensível como fundamento da verdade distorce a tese do texto."
+          }
+        ],
+        "sourcePage": 1,
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmY2NmRkNGI2YWU1YTIzMDlmMDQxNzdkMzY2N2VkZmYxMDlhMzFmYWIyYzQyMjI0ZDA5OGM5NmNiM2FhMjI5Mjk5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+        "sourceProvider": "COPS / UEL · gabarito definitivo Tipo 1"
+      },
+      "context": null,
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Leia o texto a seguir."
+        },
+        {
+          "type": "quote",
+          "text": "Os corcéis que me transportam, tanto quanto o ânimo me impele, conduzem-me, depois de me terem dirigido pelo caminho famoso da divindade [. . . ] E a deusa acolheu-me de bom grado, mão na mão direita tomando, e com estas palavras se me dirigiu: [. . . ] Vamos, vou dizer-te – e tu escuta e fixa o relato que ouviste – quais os únicos caminhos de investigação que há para pensar, um que é, que não é para não ser, é caminho de confiança (pois acompanha a realidade): o outro que não é, que tem de não ser, esse te indico ser caminho em tudo ignoto, pois não poderás conhecer o não-ser, não é possível, nem indicá-lo [. . . ] pois o mesmo é pensar e ser."
+        },
+        {
+          "type": "source",
+          "text": "PARMÊNIDES. Da Natureza, frags. 1-3. Trad. José Trindade Santos. 2. ed. São Paulo: Loyola, 2009. p. 13-15."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Com base no texto e nos conhecimentos sobre a filosofia de Parmênides, assinale a alternativa correta."
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Pensar e ser se equivalem, por isso o pensamento só pode tratar e expressar o que é, e não o que não é – o não ser."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A percepção sensorial nos possibilita conhecer as coisas como elas verdadeiramente são."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O ser é mutável, eterno, divisível, móvel e, por isso, a razão consegue conhecê-lo e expressá-lo."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A linguagem pode expressar tanto o que é como o que não é, pois ela obedece aos princípios de contradição e de identidade."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O ser é e o não ser não é indica que a realidade sensível é passível de ser conhecida pela razão."
+            }
+          ]
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "sourceKey": "uel-2019-primeira-fase-tipo-1--22",
+      "examSourceKey": "uel-2019-primeira-fase-tipo-1",
+      "number": 22,
+      "code": "22",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "objetiva",
+      "page": 22,
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmJkOGRjMzYxZTkyMTRkNTdjMDIyZGIwZDI5YzAzZjljODVjODM5Yjg4OTQ0MzU2MTZmZWFhYWFkNzg0ZDQ0N2VlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Escândalos recentes sobre a exposição de dados dos usuários do Facebook alimentaram os debates sobre a privacidade nas redes sociais, um tema que se conecta com a questão do poder e suscita preocupações sobre o quanto as pessoas e suas relações tornam-se expostas ou protegidas com o uso das novas tecnologias de informação. Com base nos conhecimentos sociológicos sobre redes sociais e sociedade contemporânea, assinale a alternativa correta.",
+      "metadata": {
+        "originalNumber": 22,
+        "sourcePage": 22,
+        "answerSourcePage": 1,
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        },
+        "transcription": {
+          "status": "pending"
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "parts": [],
+        "why": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma postagem pode começar como troca entre amigos e ser replicada para desconhecidos. Além disso, empresas podem coletar e tratar dados produzidos em interações pessoais. Assim, as redes tornam mais permeável a fronteira entre o privado e o público, como afirma C."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O acesso gratuito para o usuário pode coexistir com receitas de publicidade. A ampliação dos canais de comunicação também não elimina as funções do Estado."
+          }
+        ],
+        "sourcePage": 1,
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmY2NmRkNGI2YWU1YTIzMDlmMDQxNzdkMzY2N2VkZmYxMDlhMzFmYWIyYzQyMjI0ZDA5OGM5NmNiM2FhMjI5Mjk5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+        "sourceProvider": "COPS / UEL · gabarito definitivo Tipo 1"
+      },
+      "context": null,
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Escândalos recentes sobre a exposição de dados dos usuários do Facebook alimentaram os debates sobre a privacidade nas redes sociais, um tema que se conecta com a questão do poder e suscita preocupações sobre o quanto as pessoas e suas relações tornam-se expostas ou protegidas com o uso das novas tecnologias de informação."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Com base nos conhecimentos sociológicos sobre redes sociais e sociedade contemporânea, assinale a alternativa correta."
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A revolução tecnológica atual originou-se da resistência social à reestruturação global do capitalismo e moldou-se pela lógica da liberdade em oposição aos interesses mercantis."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O novo das redes sociais é que, diferentemente das mídias tradicionais, são empreendimentos anticapitalistas por não cobrarem dos usuários o acesso aos serviços de informação."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "As interações via redes sociais tornam mais fluidas as fronteiras entre as esferas pública e privada no mundo contemporâneo."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A força política das fake news, nas recentes eleições presidenciais nos EUA, teve como motor a ausência de medidas estatais e privadas para regular os termos de uso das redes sociais."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Os sistemas de comunicações digitais, ao criarem novos espaços de diálogo sobre os problemas sociais, retiram do Estado sua principal função: o uso do monopólio legítimo da violência."
+            }
+          ]
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "sourceKey": "uel-2019-primeira-fase-tipo-1--35",
+      "examSourceKey": "uel-2019-primeira-fase-tipo-1",
+      "number": 35,
+      "code": "35",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "objetiva",
+      "page": 34,
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmJkOGRjMzYxZTkyMTRkNTdjMDIyZGIwZDI5YzAzZjljODVjODM5Yjg4OTQ0MzU2MTZmZWFhYWFkNzg0ZDQ0N2VlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Leia o texto a seguir. A menos que seja um físico, quem anda num bonde não tem ideia de como o carro se movimenta. E não precisa saber. Basta-lhe poder contar com o comportamento do bonde a orientar sua conduta de acordo com sua expectativa; mas nada sabe sobre o que é necessário para produzir o bonde ou movimentá-lo. O selvagem tem um conhecimento incomparavelmente maior sobre suas ferramentas. WEBER, M. A ciência como vocação. In: GERTH, H.; MILLS, W. Max Weber. Ensaios de Sociologia. Rio de Janeiro: Zahar, 1979. p. 165. Com base no texto e nos conhecimentos sobre a sociedade moderna, conforme Max Weber, assinale a alternativa correta.",
+      "metadata": {
+        "originalNumber": 35,
+        "sourcePage": 34,
+        "answerSourcePage": 1,
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        },
+        "transcription": {
+          "status": "pending"
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "parts": [],
+        "why": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O passageiro usa o bonde com confiança sem dominar sua mecânica. Para Weber, isso ilustra uma sociedade que trata os acontecimentos como explicáveis e calculáveis em princípio, mesmo quando o indivíduo não sabe realizar o cálculo."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Essa confiança em explicações racionais se relaciona à secularização e ao desencantamento do mundo. A alternativa A reúne os conceitos que o exemplo ilustra."
+          }
+        ],
+        "sourcePage": 1,
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmY2NmRkNGI2YWU1YTIzMDlmMDQxNzdkMzY2N2VkZmYxMDlhMzFmYWIyYzQyMjI0ZDA5OGM5NmNiM2FhMjI5Mjk5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+        "sourceProvider": "COPS / UEL · gabarito definitivo Tipo 1"
+      },
+      "context": null,
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Leia o texto a seguir."
+        },
+        {
+          "type": "quote",
+          "text": "A menos que seja um físico, quem anda num bonde não tem ideia de como o carro se movimenta. E não precisa saber. Basta-lhe poder contar com o comportamento do bonde a orientar sua conduta de acordo com sua expectativa; mas nada sabe sobre o que é necessário para produzir o bonde ou movimentá-lo. O selvagem tem um conhecimento incomparavelmente maior sobre suas ferramentas."
+        },
+        {
+          "type": "source",
+          "text": "WEBER, M. A ciência como vocação. In: GERTH, H.; MILLS, W. Max Weber. Ensaios de Sociologia. Rio de Janeiro: Zahar, 1979. p. 165."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Com base no texto e nos conhecimentos sobre a sociedade moderna, conforme Max Weber, assinale a alternativa correta."
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A secularização da vida moderna e o consequente desencantamento do mundo são expressões da racionalização ocidental."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O homem moderno detém menor controle sobre as forças da natureza, em comparação com o domínio que possuía o “selvagem”."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O avanço da racionalidade produz, também, uma maior revitalização da cultura clássica, dado que amplia o alcance das escolhas efetivas disponíveis."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O desencantamento do mundo é um fato social que atua como força coercitiva sobre as vontades individuais, visando à construção da consciência coletiva."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "O desencantamento do mundo destitui o Ocidente de um elemento diferenciador em relação ao Oriente: as ações sociais dotadas de sentido."
+            }
+          ]
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "sourceKey": "uel-2019-primeira-fase-tipo-1--47",
+      "examSourceKey": "uel-2019-primeira-fase-tipo-1",
+      "number": 47,
+      "code": "47",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "objetiva",
+      "page": 50,
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmJkOGRjMzYxZTkyMTRkNTdjMDIyZGIwZDI5YzAzZjljODVjODM5Yjg4OTQ0MzU2MTZmZWFhYWFkNzg0ZDQ0N2VlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "A contaminação de ecossistemas em função do crescimento populacional e da industrialização tem sido cada vez maior ao longo dos anos, mesmo com o advento de tecnologias voltadas à descontaminação ambiental. Um dos efeitos deletérios ao ambiente é a elevada acidez da chuva e de solos. A figura a seguir mostra o efeito que a acidez do solo causa na velocidade de lixiviação de íons \\(\\mathrm{Cd}^{2+}\\).  Dados: Kps para \\(\\mathrm{Cd(OH)_2(s)}\\) = \\(2{,}5\\times10^{-14}\\) Quanto maior a velocidade de lixiviação, maior o transporte de \\(\\mathrm{Cd}^{2+}\\) para os lagos por meio da corrente superficial ou subsuperficial, transferido para os aquíferos ou absorvido pela vegetação, com efeitos tóxicos. Com base na figura e nos conhecimentos sobre solubilidade de metais e equilíbrio químico, é correto afirmar que a lixiviação de cádmio",
+      "metadata": {
+        "originalNumber": 47,
+        "sourcePage": 50,
+        "answerSourcePage": 2,
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        },
+        "transcription": {
+          "status": "pending"
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "parts": [],
+        "why": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O gráfico mostra maior lixiviação nos menores valores de pH. No solo menos ácido, cresce a disponibilidade de íons hidróxido. O equilíbrio de solubilidade favorece a precipitação do hidróxido de cádmio, reduzindo a concentração de íons de cádmio dissolvidos."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O carbonato de cálcio empregado na correção da acidez pode elevar o pH. Com menos cádmio dissolvido, a água transporta menos metal. A relação observada corresponde a E."
+          }
+        ],
+        "sourcePage": 2,
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmY2NmRkNGI2YWU1YTIzMDlmMDQxNzdkMzY2N2VkZmYxMDlhMzFmYWIyYzQyMjI0ZDA5OGM5NmNiM2FhMjI5Mjk5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+        "sourceProvider": "COPS / UEL · gabarito definitivo Tipo 1"
+      },
+      "context": null,
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A contaminação de ecossistemas em função do crescimento populacional e da industrialização tem sido cada vez maior ao longo dos anos, mesmo com o advento de tecnologias voltadas à descontaminação ambiental. Um dos efeitos deletérios ao ambiente é a elevada acidez da chuva e de solos. A figura a seguir mostra o efeito que a acidez do solo causa na velocidade de lixiviação de íons \\(\\mathrm{Cd}^{2+}\\)."
+        },
+        {
+          "type": "figure",
+          "asset": {
+            "key": "media/ad0a18cc83c80303de6a76ca.webp",
+            "alt": "Velocidade de lixiviação do cádmio em função do pH da água do solo. A curva cai entre os pontos de pH 4 e 5 e continua baixa nos valores mais altos. O gráfico indica as faixas de solos urbanos e agrícolas."
+          },
+          "layout": "wide"
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dados: Kps para \\(\\mathrm{Cd(OH)_2(s)}\\) = \\(2{,}5\\times10^{-14}\\)"
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quanto maior a velocidade de lixiviação, maior o transporte de \\(\\mathrm{Cd}^{2+}\\) para os lagos por meio da corrente superficial ou subsuperficial, transferido para os aquíferos ou absorvido pela vegetação, com efeitos tóxicos."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Com base na figura e nos conhecimentos sobre solubilidade de metais e equilíbrio químico, é correto afirmar que a lixiviação de cádmio"
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "em solos agrícolas é menor porque a concentração de íons \\(\\mathrm{H}^{+}\\) na água do solo é maior se comparada à àgua do solo urbano."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "em solos urbanos é maior porque o solo retém mais cádmio na forma de \\(\\mathrm{Cd}^{2+}\\) e porque a concentração de \\(\\mathrm{H}^{+}\\) na água do solo é baixa se comparada ao solo agrícola."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "em solos urbanos é maior porque a concentração de cádmio na forma \\(\\mathrm{Cd(OH)_2(s)}\\) é elevada se comparada ao solo agrícola."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "em solos agrícolas é menor porque usualmente esses solos são tratados com ureia (fertilizante com caráter básico), o que pode reduzir o pH da água do solo e, por consequência, tornar os íons \\(\\mathrm{Cd}^{2+}\\) mais móveis na água do solo."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "em solos agrícolas é menor porque usualmente esses solos são tratados com \\(\\mathrm{CaCO}_3\\), o que pode elevar o pH da água do solo e, por consequência, precipitar os íons \\(\\mathrm{Cd}^{2+}\\) na forma de \\(\\mathrm{Cd(OH)_2(s)}\\), tornando-os menos móveis."
+            }
+          ]
+        }
+      ],
+      "answer": "E"
+    },
+    {
+      "sourceKey": "uel-2019-primeira-fase-tipo-1--57",
+      "examSourceKey": "uel-2019-primeira-fase-tipo-1",
+      "number": 57,
+      "code": "57",
+      "subjectSlug": "sociologia",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "objetiva",
+      "page": 60,
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmJkOGRjMzYxZTkyMTRkNTdjMDIyZGIwZDI5YzAzZjljODVjODM5Yjg4OTQ0MzU2MTZmZWFhYWFkNzg0ZDQ0N2VlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Leia o texto a seguir. O prefixo “des” indica anomalia. “Desemprego” é o nome de uma condição claramente temporária e anormal, e, assim, a natureza transitória e curável da doença é patente. A noção de “desemprego” herdou sua carga semântica da auto consciência de uma sociedade que costumava classificar seus integrantes, antes de tudo, como produtores, e que também acreditava no pleno emprego não apenas como condição desejável e atingível, mas também como seu derradeiro destino. Uma sociedade que, portanto, classificava o emprego como uma chave – a chave – para a solução dos problemas ao mesmo tempo da identidade pessoal socialmente aceitável, da posição social segura, da sobrevivência individual e coletiva, da ordem social e da reprodução sistêmica. BAUMAN, Z. Vidas despedaçadas. Rio de Janeiro: Jorge Zahar, 2005. p. 19. Com base no texto e nos conhecimentos sobre as transformações mais recentes quanto ao tema desemprego no capitalismo, considere as afirmativas a seguir. I. A tendência no capitalismo globalizado é tornar os postos de trabalho mais flexíveis para atender necessidades das grandes corporações, levando a questionamentos do modelo taylorista-fordista. II. A perda de identidade em relação ao emprego no capitalismo contemporâneo confirma o fato de que a categoria trabalho deixou de ser essencial para a produção e reprodução da vida social. III. As políticas antissindicais que acompanham as práticas neoliberais apresentam como resultado a supressão das crises econômicas globais com o restabelecimento do pleno emprego. IV. O desemprego, no capitalismo globalizado, tem a longa duração como seu traço característico, enquanto avança o emprego precário e de alta rotatividade, como nos call centers. Assinale a alternativa correta.",
+      "metadata": {
+        "originalNumber": 57,
+        "sourcePage": 60,
+        "answerSourcePage": 2,
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        },
+        "transcription": {
+          "status": "pending"
+        }
+      },
+      "solution": {
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "title": null,
+        "parts": [],
+        "why": null,
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A flexibilização das jornadas, dos contratos e da produção põe em questão o modelo de emprego estável ligado ao fordismo. Ela pode coexistir com desemprego prolongado e alta rotatividade nos empregos precários. Assim, I e IV são corretas."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A fragilização do vínculo empregatício não elimina a importância do trabalho para a produção e a vida social. Políticas antissindicais também não extinguem crises nem garantem pleno emprego. Isso exclui II e III e leva a B."
+          }
+        ],
+        "sourcePage": 2,
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmY2NmRkNGI2YWU1YTIzMDlmMDQxNzdkMzY2N2VkZmYxMDlhMzFmYWIyYzQyMjI0ZDA5OGM5NmNiM2FhMjI5Mjk5YTk0Y2QzM2Q2ZGQ3YWUzNDc3NDhmNDg2NTIyODFiYQ==",
+        "sourceProvider": "COPS / UEL · gabarito definitivo Tipo 1"
+      },
+      "context": null,
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Leia o texto a seguir."
+        },
+        {
+          "type": "quote",
+          "text": "O prefixo “des” indica anomalia. “Desemprego” é o nome de uma condição claramente temporária e anormal, e, assim, a natureza transitória e curável da doença é patente. A noção de “desemprego” herdou sua carga semântica da auto consciência de uma sociedade que costumava classificar seus integrantes, antes de tudo, como produtores, e que também acreditava no pleno emprego não apenas como condição desejável e atingível, mas também como seu derradeiro destino. Uma sociedade que, portanto, classificava o emprego como uma chave – a chave – para a solução dos problemas ao mesmo tempo da identidade pessoal socialmente aceitável, da posição social segura, da sobrevivência individual e coletiva, da ordem social e da reprodução sistêmica."
+        },
+        {
+          "type": "source",
+          "text": "BAUMAN, Z. Vidas despedaçadas. Rio de Janeiro: Jorge Zahar, 2005. p. 19."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Com base no texto e nos conhecimentos sobre as transformações mais recentes quanto ao tema desemprego no capitalismo, considere as afirmativas a seguir."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "I. A tendência no capitalismo globalizado é tornar os postos de trabalho mais flexíveis para atender necessidades das grandes corporações, levando a questionamentos do modelo taylorista-fordista."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "II. A perda de identidade em relação ao emprego no capitalismo contemporâneo confirma o fato de que a categoria trabalho deixou de ser essencial para a produção e reprodução da vida social."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "III. As políticas antissindicais que acompanham as práticas neoliberais apresentam como resultado a supressão das crises econômicas globais com o restabelecimento do pleno emprego."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "IV. O desemprego, no capitalismo globalizado, tem a longa duração como seu traço característico, enquanto avança o emprego precário e de alta rotatividade, como nos call centers."
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Assinale a alternativa correta."
+        }
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Somente as afirmativas I e II são corretas."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Somente as afirmativas I e IV são corretas."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Somente as afirmativas III e IV são corretas."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Somente as afirmativas I, II e III são corretas."
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Somente as afirmativas II, III e IV são corretas."
+            }
+          ]
+        }
+      ],
+      "answer": "B"
+    }
+  ]
+}

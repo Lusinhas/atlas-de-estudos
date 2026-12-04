@@ -1,0 +1,459 @@
+{
+  "exam": {
+    "sourceKey": "uel-2023-segunda-fase-historia",
+    "institutionSlug": "uel",
+    "year": 2023,
+    "phase": "2ª fase",
+    "booklet": "História",
+    "title": "UEL · 2023 · 2ª fase · História",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjJiZTcwNmFmMmRkNTgwY2Q1OTk5NTc5ZGFmM2UwYmMwZDY2MGRhYzI4MmVjODAyOGE2ZTdjZjc4NTk2ZmRjYjRlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjJiZTcwNmFmMmRkNTgwY2Q1OTk5NTc5ZGFmM2UwYmMwZDY2MGRhYzI4MmVjODAyOGE2ZTdjZjc4NTk2ZmRjYjRlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+    "questionCount": 4,
+    "metadata": {
+      "totalOriginal": 4,
+      "questionCount": 4,
+      "includedNumbers": [1, 2, 3, 4],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/296/Fase/2/Atividade/18868",
+      "sourceSha256": "6e6d9fb530e9670cbc50d65e7dbeef1c606596d6c1c3700ce5310da606f91e4e",
+      "nativeCoverage": "Bloco disciplinar completo, com 4 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2023-segunda-fase-historia--1",
+      "examSourceKey": "uel-2023-segunda-fase-historia",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere a construção do mito bandeirante e o protesto contra o monumento a Borba Gato em São Paulo retratado na questão."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Que relação há entre essa figura e a mobilização constitucionalista paulista de 1932?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Interprete historicamente o episódio do incêndio da estátua."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Monumentos e disputa pela memória bandeirante Considere a construção do mito bandeirante e o protesto contra o monumento a Borba Gato em São Paulo retratado na questão. Que relação há entre essa figura e a mobilização constitucionalista paulista de 1932? Interprete historicamente o episódio do incêndio da estátua.",
+      "answer": "Elites paulistas já haviam transformado os bandeirantes em símbolos de coragem e expansão territorial. Em 1932, a mobilização contra o governo provisório de Vargas retomou essa imagem para legitimar uma identidade regional. O Estado Novo começou depois, em 1937. O protesto contestou o lugar de homenagem concedido a agentes da expansão colonial envolvidos na captura e violência contra indígenas. O monumento, inaugurado em 1963, revela tanto escolhas de memória de quem o ergueu quanto os conflitos dos que hoje as questionam.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjJiZTcwNmFmMmRkNTgwY2Q1OTk5NTc5ZGFmM2UwYmMwZDY2MGRhYzI4MmVjODAyOGE2ZTdjZjc4NTk2ZmRjYjRlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 1,
+      "metadata": {
+        "topic": "Monumentos e disputa pela memória bandeirante",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2023,
+        "sourcePage": 1,
+        "answerSourcePage": 1,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/296/Fase/2/Atividade/18868",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjJiZTcwNmFmMmRkNTgwY2Q1OTk5NTc5ZGFmM2UwYmMwZDY2MGRhYzI4MmVjODAyOGE2ZTdjZjc4NTk2ZmRjYjRlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=1",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Monumentos e disputa pela memória bandeirante",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Elites paulistas já haviam transformado os bandeirantes em símbolos de coragem e expansão territorial. Em 1932, a mobilização contra o governo provisório de Vargas retomou essa imagem para legitimar uma identidade regional. O Estado Novo começou depois, em 1937."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O protesto contestou o lugar de homenagem concedido a agentes da expansão colonial envolvidos na captura e violência contra indígenas. O monumento, inaugurado em 1963, revela tanto escolhas de memória de quem o ergueu quanto os conflitos dos que hoje as questionam."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjJiZTcwNmFmMmRkNTgwY2Q1OTk5NTc5ZGFmM2UwYmMwZDY2MGRhYzI4MmVjODAyOGE2ZTdjZjc4NTk2ZmRjYjRlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=1",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uel-2023-segunda-fase-historia--2",
+      "examSourceKey": "uel-2023-segunda-fase-historia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Compare o documento colonial e o quadro contemporâneo apresentados na questão."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Caracterize os contextos políticos e sociais de cada um."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O racismo religioso posterior à Constituição de 1988 se reproduz exatamente como sob a colonização? Justifique."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Racismo religioso e liberdade de culto Compare o documento colonial e o quadro contemporâneo apresentados na questão. Caracterize os contextos políticos e sociais de cada um. O racismo religioso posterior à Constituição de 1988 se reproduz exatamente como sob a colonização? Justifique.",
+      "answer": "No período colonial da América portuguesa, escravidão e religião católica oficial articulavam hierarquias sociais e repressão a práticas religiosas. O outro registro se situa na República sob uma Constituição que garante liberdade religiosa e igualdade jurídica. Há continuidade da perseguição a religiões de matrizes africanas, mas o estatuto jurídico mudou. A repressão legitimada pelo Estado confessional colonial não equivale às agressões e discriminações que persistem apesar das garantias constitucionais contemporâneas.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjJiZTcwNmFmMmRkNTgwY2Q1OTk5NTc5ZGFmM2UwYmMwZDY2MGRhYzI4MmVjODAyOGE2ZTdjZjc4NTk2ZmRjYjRlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 2,
+      "metadata": {
+        "topic": "Racismo religioso e liberdade de culto",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2023,
+        "sourcePage": 2,
+        "answerSourcePage": 2,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/296/Fase/2/Atividade/18868",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjJiZTcwNmFmMmRkNTgwY2Q1OTk5NTc5ZGFmM2UwYmMwZDY2MGRhYzI4MmVjODAyOGE2ZTdjZjc4NTk2ZmRjYjRlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=2",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Racismo religioso e liberdade de culto",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "No período colonial da América portuguesa, escravidão e religião católica oficial articulavam hierarquias sociais e repressão a práticas religiosas. O outro registro se situa na República sob uma Constituição que garante liberdade religiosa e igualdade jurídica."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Há continuidade da perseguição a religiões de matrizes africanas, mas o estatuto jurídico mudou. A repressão legitimada pelo Estado confessional colonial não equivale às agressões e discriminações que persistem apesar das garantias constitucionais contemporâneas."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjJiZTcwNmFmMmRkNTgwY2Q1OTk5NTc5ZGFmM2UwYmMwZDY2MGRhYzI4MmVjODAyOGE2ZTdjZjc4NTk2ZmRjYjRlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=2",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "uel-2023-segunda-fase-historia--3",
+      "examSourceKey": "uel-2023-segunda-fase-historia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Examine a miniatura do manuscrito das Riquíssimas horas do duque de Berry e o texto da questão."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Caracterize a economia feudal e indique na imagem elementos que a representam."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Relacione dois modos medievais de contagem do tempo aos documentos."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Calendário e trabalho no senhorio medieval Examine a miniatura do manuscrito das Riquíssimas horas do duque de Berry e o texto da questão. Caracterize a economia feudal e indique na imagem elementos que a representam. Relacione dois modos medievais de contagem do tempo aos documentos.",
+      "answer": "Predominavam trabalho agrário, produção para consumo local e obrigações servis, embora existissem mercados. Terrenos cultivados, lavradores, animais e o castelo associam produção e autoridade senhorial. O tempo da natureza acompanha estações, plantio e colheita. O tempo da Igreja se organiza por horas de oração e festas religiosas. Um livro de horas que incorpora meses e cenas agrícolas mostra a convivência das duas ordenações do cotidiano.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjJiZTcwNmFmMmRkNTgwY2Q1OTk5NTc5ZGFmM2UwYmMwZDY2MGRhYzI4MmVjODAyOGE2ZTdjZjc4NTk2ZmRjYjRlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 3,
+      "metadata": {
+        "topic": "Calendário e trabalho no senhorio medieval",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2023,
+        "sourcePage": 3,
+        "answerSourcePage": 3,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/296/Fase/2/Atividade/18868",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjJiZTcwNmFmMmRkNTgwY2Q1OTk5NTc5ZGFmM2UwYmMwZDY2MGRhYzI4MmVjODAyOGE2ZTdjZjc4NTk2ZmRjYjRlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=3",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Calendário e trabalho no senhorio medieval",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Predominavam trabalho agrário, produção para consumo local e obrigações servis, embora existissem mercados. Terrenos cultivados, lavradores, animais e o castelo associam produção e autoridade senhorial."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O tempo da natureza acompanha estações, plantio e colheita. O tempo da Igreja se organiza por horas de oração e festas religiosas. Um livro de horas que incorpora meses e cenas agrícolas mostra a convivência das duas ordenações do cotidiano."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjJiZTcwNmFmMmRkNTgwY2Q1OTk5NTc5ZGFmM2UwYmMwZDY2MGRhYzI4MmVjODAyOGE2ZTdjZjc4NTk2ZmRjYjRlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=3",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "uel-2023-segunda-fase-historia--4",
+      "examSourceKey": "uel-2023-segunda-fase-historia",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere a declaração de Anitta sobre sua estátua de cera, a lei e o texto historiográfico reproduzidos no caderno."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Diferencie os modos de fazer história presentes nos três documentos."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O que a fala da artista expressa e como objetos materiais entram no conhecimento histórico?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "História vivida, profissão e fontes Considere a declaração de Anitta sobre sua estátua de cera, a lei e o texto historiográfico reproduzidos no caderno. Diferencie os modos de fazer história presentes nos três documentos. O que a fala da artista expressa e como objetos materiais entram no conhecimento histórico?",
+      "answer": "A cantora fala da participação nos acontecimentos e na memória pública. A lei delimita o exercício profissional do historiador. Já a reflexão historiográfica aborda a investigação crítica que produz conhecimento sobre outros tempos. Viver um acontecimento e pesquisá-lo são atividades distintas. A inclusão de sua imagem no museu pode significar reconhecimento e alcance de sua trajetória. Estátuas, instrumentos ou veículos podem tornar-se fontes quando se examinam sua produção, circulação, uso e preservação, em vez de supor que falem por si.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjJiZTcwNmFmMmRkNTgwY2Q1OTk5NTc5ZGFmM2UwYmMwZDY2MGRhYzI4MmVjODAyOGE2ZTdjZjc4NTk2ZmRjYjRlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 4,
+      "metadata": {
+        "topic": "História vivida, profissão e fontes",
+        "originalNumber": 4,
+        "institution": "UEL",
+        "edition": 2023,
+        "sourcePage": 4,
+        "answerSourcePage": 5,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/296/Fase/2/Atividade/18868",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjJiZTcwNmFmMmRkNTgwY2Q1OTk5NTc5ZGFmM2UwYmMwZDY2MGRhYzI4MmVjODAyOGE2ZTdjZjc4NTk2ZmRjYjRlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=5",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "História vivida, profissão e fontes",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A cantora fala da participação nos acontecimentos e na memória pública. A lei delimita o exercício profissional do historiador. Já a reflexão historiográfica aborda a investigação crítica que produz conhecimento sobre outros tempos. Viver um acontecimento e pesquisá-lo são atividades distintas."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A inclusão de sua imagem no museu pode significar reconhecimento e alcance de sua trajetória. Estátuas, instrumentos ou veículos podem tornar-se fontes quando se examinam sua produção, circulação, uso e preservação, em vez de supor que falem por si."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjJiZTcwNmFmMmRkNTgwY2Q1OTk5NTc5ZGFmM2UwYmMwZDY2MGRhYzI4MmVjODAyOGE2ZTdjZjc4NTk2ZmRjYjRlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=5",
+        "sourcePage": 5
+      }
+    }
+  ]
+}

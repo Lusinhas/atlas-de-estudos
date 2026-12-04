@@ -1,0 +1,86 @@
+.deskWorkspace {
+  display: grid;
+  min-width: 0;
+  gap: var(--surface-gap);
+}
+.deskLedger {
+  margin: 0;
+  padding: 0 0.95rem;
+  border: 1px solid #b7c9df;
+  border-radius: 12px;
+  background: white;
+  box-shadow: var(--panel-shadow);
+  list-style: none;
+}
+.deskLedger li {
+  display: grid;
+  grid-template-columns: minmax(7rem, 0.43fr) minmax(0, 1fr);
+  gap: 0.22rem 1rem;
+  align-items: baseline;
+  padding: 0.65rem 0;
+  color: #435a75;
+  overflow-wrap: anywhere;
+}
+.auditLedger li {
+  grid-template-columns: minmax(7rem, 0.45fr) minmax(0, 1fr) auto;
+}
+.deskLedger li + li {
+  border-top: 1px solid #dce5ee;
+}
+.deskLedger strong {
+  color: #294664;
+  font: 650 0.95rem / 1.4 var(--text);
+}
+.deskLedger :is(span, time) {
+  font: 460 0.9rem / 1.45 var(--text);
+}
+.auditLedger time {
+  grid-column: -2 / -1;
+  color: #576c82;
+  font-variant-numeric: tabular-nums;
+}
+.boardCreate.disclosure {
+  border: 1px solid #b8cbe1;
+  border-radius: 10px;
+  box-shadow: var(--panel-shadow);
+}
+.boardCreate.disclosure > summary {
+  min-height: 44px;
+  padding: 0.62rem 0.95rem;
+  background: #f0f5fc;
+}
+.deskFinder.finder {
+  align-items: end;
+  padding: 0.9rem 1rem;
+  border: 1px solid #bdcde1;
+  border-radius: 10px;
+  box-shadow: var(--panel-shadow);
+}
+.deskFinder :is(input, .button) {
+  min-height: 44px;
+}
+.deskWorkspace .section:has(> .deskFinder) {
+  row-gap: 0.75rem;
+}
+.deskResults {
+  display: grid;
+  gap: 1.15rem;
+  min-width: 0;
+}
+.deskResults .lessonRows:empty {
+  display: none;
+}
+.deskCount {
+  margin: 0;
+  color: #4b607e;
+  font: 590 0.88rem / 1.5 var(--text);
+}
+@media (max-width: 32rem) {
+  .deskLedger li,
+  .auditLedger li {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .auditLedger time {
+    grid-column: 1;
+  }
+}

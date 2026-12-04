@@ -1,0 +1,783 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2020-exame-discursivo-biologia",
+    "institutionSlug": "uerj",
+    "year": 2020,
+    "phase": "2ª fase",
+    "booklet": "Biologia",
+    "kind": "vestibular",
+    "title": "UERJ 2020 · Exame Discursivo · Biologia",
+    "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_Biologia.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Biologia.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "questionCount": 10,
+      "originalQuestionCount": 10,
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+      "coverage": "Caderno integral de Biologia, questões 01 a 10.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2020-discursivo-biologia-01",
+      "examSourceKey": "uerj-2020-exame-discursivo-biologia",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Aponte duas vantagens das micorrizas para a planta e outra contribuição dos fungos para a agricultura."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Associação de fungos com raízes em plantações. Consulte o material na página 3 do caderno.",
+          "url": "https://www.vestibular.uerj.br/2020_ED_Biologia.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Micorrizas e fertilidade Aponte duas vantagens das micorrizas para a planta e outra contribuição dos fungos para a agricultura.",
+      "answer": "As micorrizas ampliam a absorção de água e de sais minerais. Fungos decompositores também reciclam nutrientes no solo.",
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_Biologia.pdf",
+      "page": 3,
+      "metadata": {
+        "topic": "Micorrizas e fertilidade",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "sourcePage": 3,
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Biologia.pdf",
+        "originalNumber": 1,
+        "institution": "UERJ",
+        "edition": 2020,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Micorrizas e fertilidade",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As hifas exploram uma região de solo maior que a das raízes isoladas. Na decomposição, a matéria orgânica retorna aos ciclos de nutrientes."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Biologia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-discursivo-biologia-02",
+      "examSourceKey": "uerj-2020-exame-discursivo-biologia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que curva mostra resposta a uma dose inicial seguida de reforço? Justifique e identifique as células que produzem os anticorpos."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Gráfico com curvas X e Y de concentração de anticorpos ao longo do tempo, após contatos com antígenos. Consulte o material na página 4 do caderno.",
+          "url": "https://www.vestibular.uerj.br/2020_ED_Biologia.pdf#page=4",
+          "page": 4,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Memória imunológica Que curva mostra resposta a uma dose inicial seguida de reforço? Justifique e identifique as células que produzem os anticorpos.",
+      "answer": "X. Há dois picos, com resposta secundária mais intensa, compatível com nova exposição. Os anticorpos são secretados por plasmócitos, diferenciados de linfócitos B.",
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_Biologia.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "Memória imunológica",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "sourcePage": 4,
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Biologia.pdf",
+        "originalNumber": 2,
+        "institution": "UERJ",
+        "edition": 2020,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Memória imunológica",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Após o primeiro contato permanecem células de memória que tornam a resposta seguinte mais rápida e intensa."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Biologia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-discursivo-biologia-03",
+      "examSourceKey": "uerj-2020-exame-discursivo-biologia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Nomeie a verminose adquirida pela carne e um hospedeiro intermediário. Distinga a condição que pode atingir o sistema nervoso e indique uma medida preventiva relacionada à carne."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto sobre inspeção sanitária de carnes e formas da parasitose com comprometimento neurológico. Consulte o material na página 5 do caderno.",
+          "url": "https://www.vestibular.uerj.br/2020_ED_Biologia.pdf#page=5",
+          "page": 5,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Teníase e cisticercose Nomeie a verminose adquirida pela carne e um hospedeiro intermediário. Distinga a condição que pode atingir o sistema nervoso e indique uma medida preventiva relacionada à carne.",
+      "answer": "Teníase. Porcos são hospedeiros intermediários de Taenia solium. A ingestão de ovos dessa espécie pode levar à cisticercose e atingir o sistema nervoso. Cozinhar bem a carne reduz o risco de teníase.",
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_Biologia.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Teníase e cisticercose",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "sourcePage": 5,
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Biologia.pdf",
+        "originalNumber": 3,
+        "institution": "UERJ",
+        "edition": 2020,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Teníase e cisticercose",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Cisticercos na carne e ovos presentes em água ou alimentos contaminados correspondem a vias distintas. Na primeira o ser humano abriga a tênia adulta. Na segunda podem desenvolver-se larvas nos tecidos."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Biologia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-discursivo-biologia-04",
+      "examSourceKey": "uerj-2020-exame-discursivo-biologia",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Ele pode transmitir o alelo a descendentes? Por que a doença aumenta o risco de obstrução vascular?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Um paciente recebeu transplante de células-tronco hematopoiéticas e deixou de apresentar os sintomas descritos. Consulte o material na página 6 do caderno.",
+          "url": "https://www.vestibular.uerj.br/2020_ED_Biologia.pdf#page=6",
+          "page": 6,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Herança da anemia falciforme Ele pode transmitir o alelo a descendentes? Por que a doença aumenta o risco de obstrução vascular?",
+      "answer": "Sim. O transplante altera a linhagem formadora do sangue, mas preserva o genótipo dos gametas. Hemácias falcizadas, rígidas e aderentes, podem obstruir pequenos vasos.",
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_Biologia.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "Herança da anemia falciforme",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "sourcePage": 6,
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Biologia.pdf",
+        "originalNumber": 4,
+        "institution": "UERJ",
+        "edition": 2020,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Herança da anemia falciforme",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Diferencie células germinativas das células somáticas repostas pelo transplante. A forma e a deformabilidade da hemácia afetam seu trânsito pelos capilares."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Biologia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-discursivo-biologia-05",
+      "examSourceKey": "uerj-2020-exame-discursivo-biologia",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual alimento apresenta a melhor combinação dos dois indicadores e qual apresenta o maior impacto? Dê dois exemplos de impactos associados a este último."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Os gráficos comparam energia produzida e área de produção para ovo, frango, porco, leite e boi. Consulte o material na página 7 do caderno.",
+          "url": "https://www.vestibular.uerj.br/2020_ED_Biologia.pdf#page=7",
+          "page": 7,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Produção de alimentos e ambiente Qual alimento apresenta a melhor combinação dos dois indicadores e qual apresenta o maior impacto? Dê dois exemplos de impactos associados a este último.",
+      "answer": "O ovo oferece a melhor combinação no conjunto comparado. A carne bovina exige maior área de produção e está associada a emissões de gases de efeito estufa.",
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_Biologia.pdf",
+      "page": 7,
+      "metadata": {
+        "topic": "Produção de alimentos e ambiente",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "sourcePage": 7,
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Biologia.pdf",
+        "originalNumber": 5,
+        "institution": "UERJ",
+        "edition": 2020,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "leitura de evidência visual"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Produção de alimentos e ambiente",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Compare o gráfico energético com o gráfico de uso do solo para a mesma quantidade de alimento. A expansão de pastagens também pode pressionar áreas de vegetação nativa."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Biologia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-discursivo-biologia-06",
+      "examSourceKey": "uerj-2020-exame-discursivo-biologia",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual espécie está mais próxima da humana segundo os dados? Nomeie o hormônio de efeito oposto ao da insulina e um órgão em que atua."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Híbridos de DNA correspondentes ao gene da insulina separam suas fitas a 30 °C em W, 42 °C em X, 65 °C em Y e 81 °C em Z. Consulte o material na página 8 do caderno.",
+          "url": "https://www.vestibular.uerj.br/2020_ED_Biologia.pdf#page=8",
+          "page": 8,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Parentesco entre mamíferos Qual espécie está mais próxima da humana segundo os dados? Nomeie o hormônio de efeito oposto ao da insulina e um órgão em que atua.",
+      "answer": "Z. Seu híbrido é o mais estável, compatível com maior complementaridade das sequências nas condições da comparação. O glucagon atua no fígado.",
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_Biologia.pdf",
+      "page": 8,
+      "metadata": {
+        "topic": "Parentesco entre mamíferos",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "sourcePage": 8,
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Biologia.pdf",
+        "originalNumber": 6,
+        "institution": "UERJ",
+        "edition": 2020,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Parentesco entre mamíferos",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O híbrido que exige mais calor para separar as fitas tem pareamento mais estável. O glucagon promove liberação hepática de glicose."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Biologia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-discursivo-biologia-07",
+      "examSourceKey": "uerj-2020-exame-discursivo-biologia",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Explique por que as plaquetas beneficiam fêmeas e filhotes após o parto placentário e por que a vantagem específica não se aplicava aos mamíferos ancestrais."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "O texto situa a origem das plaquetas antes da origem dos mamíferos placentários. Consulte o material na página 9 do caderno.",
+          "url": "https://www.vestibular.uerj.br/2020_ED_Biologia.pdf#page=9",
+          "page": 9,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Coagulação e evolução do parto Explique por que as plaquetas beneficiam fêmeas e filhotes após o parto placentário e por que a vantagem específica não se aplicava aos mamíferos ancestrais.",
+      "answer": "As plaquetas participam da coagulação e reduzem a perda de sangue associada ao desprendimento da placenta. Os primeiros mamíferos eram ovíparos e não apresentavam esse tipo de parto.",
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_Biologia.pdf",
+      "page": 9,
+      "metadata": {
+        "topic": "Coagulação e evolução do parto",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "sourcePage": 9,
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Biologia.pdf",
+        "originalNumber": 7,
+        "institution": "UERJ",
+        "edition": 2020,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Coagulação e evolução do parto",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A coagulação já tinha outras funções. Uma característica preexistente passou a ter importância adicional na reprodução dos eutérios."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Biologia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-discursivo-biologia-08",
+      "examSourceKey": "uerj-2020-exame-discursivo-biologia",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Determine os três genótipos. Quantos indivíduos coloridos são esperados entre 112 descendentes de AaBb × AaBb com segregação independente?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Há cor apenas em A_bb. Uma fêmea branca cruzada com um macho colorido I teve só filhos coloridos. Com outro macho colorido II, metade foi branca. Consulte o material na página 10 do caderno.",
+          "url": "https://www.vestibular.uerj.br/2020_ED_Biologia.pdf#page=10",
+          "page": 10,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Epistasia na cor de borboletas Determine os três genótipos. Quantos indivíduos coloridos são esperados entre 112 descendentes de AaBb × AaBb com segregação independente?",
+      "answer": "Fêmea aabb, macho I AAbb e macho II Aabb. No novo cruzamento são esperados 21 indivíduos coloridos.",
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_Biologia.pdf",
+      "page": 10,
+      "metadata": {
+        "topic": "Epistasia na cor de borboletas",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "sourcePage": 10,
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Biologia.pdf",
+        "originalNumber": 8,
+        "institution": "UERJ",
+        "edition": 2020,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["integração de conceitos avançados"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Epistasia na cor de borboletas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para que toda a primeira prole tenha bb, a fêmea também é bb. Sendo branca, deve ser aa. Para AaBb × AaBb, P(A_bb) = 3/4 × 1/4 = 3/16. Multiplicar essa fração por 112 dá 21."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Biologia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-discursivo-biologia-09",
+      "examSourceKey": "uerj-2020-exame-discursivo-biologia",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Com qual substrato a enzima tem maior afinidade segundo o modelo? Como a presença de um inibidor competitivo afeta o Km aparente?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Valores de Km para três substratos: 1,3 × 10⁻⁴, 6,1 × 10⁻³ e 1,9 × 10⁻², respectivamente. Consulte o material na página 11 do caderno.",
+          "url": "https://www.vestibular.uerj.br/2020_ED_Biologia.pdf#page=11",
+          "page": 11,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Afinidade de enzimas Com qual substrato a enzima tem maior afinidade segundo o modelo? Como a presença de um inibidor competitivo afeta o Km aparente?",
+      "answer": "Substrato 1, de menor Km. A competição aumenta o Km aparente.",
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_Biologia.pdf",
+      "page": 11,
+      "metadata": {
+        "topic": "Afinidade de enzimas",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "sourcePage": 11,
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Biologia.pdf",
+        "originalNumber": 9,
+        "institution": "UERJ",
+        "edition": 2020,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Afinidade de enzimas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O menor Km significa que se alcança metade da velocidade máxima com menor concentração do substrato. A competição pelo sítio ativo exige mais substrato para obter a mesma fração da velocidade máxima."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Biologia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2020-discursivo-biologia-10",
+      "examSourceKey": "uerj-2020-exame-discursivo-biologia",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual curva representa a câmara iluminada continuamente? Justifique e nomeie um carboidrato formado a partir do carbono assimilado."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Gráfico da concentração de CO₂ em duas câmaras com plantas da mesma espécie sob regimes de iluminação diferentes. Consulte o material na página 12 do caderno.",
+          "url": "https://www.vestibular.uerj.br/2020_ED_Biologia.pdf#page=12",
+          "page": 12,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Iluminação e consumo de CO₂ Qual curva representa a câmara iluminada continuamente? Justifique e nomeie um carboidrato formado a partir do carbono assimilado.",
+      "answer": "B, na qual a concentração de CO₂ cai mais rapidamente. Um carboidrato produzido a partir desse carbono é a glicose.",
+      "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_Biologia.pdf",
+      "page": 12,
+      "metadata": {
+        "topic": "Iluminação e consumo de CO₂",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=9245",
+        "sourcePage": 12,
+        "answerUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Biologia.pdf",
+        "originalNumber": 10,
+        "institution": "UERJ",
+        "edition": 2020,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Iluminação e consumo de CO₂",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na presença de luz, a fixação de carbono pode superar a liberação de CO₂ pela respiração. A diferença líquida aparece na concentração do gás da câmara."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/2020_ED_PR_Biologia.pdf"
+      }
+    }
+  ]
+}

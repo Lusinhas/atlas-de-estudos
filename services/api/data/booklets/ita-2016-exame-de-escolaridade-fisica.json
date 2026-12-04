@@ -1,0 +1,3310 @@
+{
+  "exam": {
+    "sourceKey": "ita-2016-exame-de-escolaridade-fisica",
+    "institutionSlug": "ita",
+    "year": 2016,
+    "phase": "Exame de escolaridade",
+    "booklet": "Física",
+    "title": "ITA 2016 · Exame de escolaridade · Física",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2016.pdf",
+    "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2016.pdf",
+    "questionCount": 30,
+    "metadata": {
+      "originalQuestionCount": 30,
+      "includedNumbers": [
+        1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22,
+        23, 24, 25, 26, 27, 28, 29, 30
+      ],
+      "pendingNumbers": [],
+      "coverage": "Caderno completo, com 20 questões objetivas e dez discursivas, conservadas a ordem e a identificação originais.",
+      "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+      "sourceSha256": "da55d083af6e81e3e65302f59c36345a2701b04a94140605ed12a4aa315d20fd",
+      "totalOriginal": 30
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "ita-2016-exame-de-escolaridade-fisica--1",
+      "examSourceKey": "ita-2016-exame-de-escolaridade-fisica",
+      "number": 1,
+      "code": "1",
+      "kind": "objetiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Pela lei de Stokes, uma esfera de raio r movendo-se a v num líquido sofre arrasto de módulo 6πηrv. Qual a unidade SI de η?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "m/s"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "m/s²"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "kg·m/s²"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "kg·m/s³"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "kg/(m·s)"
+            }
+          ]
+        }
+      ],
+      "answer": "E",
+      "hasSolution": true,
+      "page": 1,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2016.pdf",
+      "metadata": {
+        "originalNumber": 1,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2016.pdf",
+        "originalAnswer": "E",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "6f875c43f52a9eaa727ce5a900904b73b0b19ab562830683c211880b76f12051",
+            "skill": "Unidade da viscosidade dinâmica"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Unidade da viscosidade dinâmica Pela lei de Stokes, uma esfera de raio r movendo-se a v num líquido sofre arrasto de módulo 6πηrv. Qual a unidade SI de η?",
+      "aliases": [],
+      "solution": {
+        "title": "Unidade da viscosidade dinâmica",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Dividir a força por rv fornece (kg·m/s²)/(m²/s)=kg/(m·s), equivalente a Pa·s."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2016-exame-de-escolaridade-fisica--2",
+      "examSourceKey": "ita-2016-exame-de-escolaridade-fisica",
+      "number": 2,
+      "code": "2",
+      "kind": "objetiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma treliça isósceles de base 6,0 m, altura 4,0 m e barras leves sustenta massa M no vértice superior central. Os limites por barra são 15.000 N de tração e 5000 N de compressão. Os apoios são articulação e rolete. Para g=10 m/s², qual M máximo?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "300 kg"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "400 kg"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "800 kg"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2400 kg"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "4000 kg"
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "hasSolution": true,
+      "page": 1,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2016.pdf",
+      "metadata": {
+        "originalNumber": 2,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2016.pdf",
+        "originalAnswer": "C",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "91dea96feb8c884e7842d1d5b19dbdf98389b1c4ffc813e0231db6c75640859f",
+            "skill": "Limites de esforço em uma treliça triangular"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Limites de esforço em uma treliça triangular Uma treliça isósceles de base 6,0 m, altura 4,0 m e barras leves sustenta massa M no vértice superior central. Os limites por barra são 15.000 N de tração e 5000 N de compressão. Os apoios são articulação e rolete. Para g=10 m/s², qual M máximo?",
+      "aliases": [],
+      "solution": {
+        "title": "Limites de esforço em uma treliça triangular",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As pernas formam triângulos 3–4–5 e comprimem para sustentar M. Se C é a compressão, 2C×4/5=Mg, logo C=5Mg/8. A base tem tração C×3/5. Quando C atinge 5000 N, M=800 kg e a base suporta apenas 3000 N, abaixo de seu limite."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2016-exame-de-escolaridade-fisica--3",
+      "examSourceKey": "ita-2016-exame-de-escolaridade-fisica",
+      "number": 3,
+      "code": "3",
+      "kind": "objetiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um sistema mostra sucessivamente as indicações discretas 45, 50 e 60 km/h para chegar a um mesmo semáforo antes do fechamento. A indicação de 50 km/h permanece por 8 s. Segundo a interpretação da banca, qual a distância entre os sinais?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "0,10 km"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "0,20 km"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "0,40 km"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1,0 km"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1,2 km"
+            }
+          ]
+        }
+      ],
+      "answer": "D",
+      "hasSolution": true,
+      "page": 1,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2016.pdf",
+      "metadata": {
+        "originalNumber": 3,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2016.pdf",
+        "originalAnswer": "D",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "5353492e143020968cfa091116843e660f0016cee18d5355835c270a215f3170",
+            "skill": "Painel que informa a velocidade de passagem"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Painel que informa a velocidade de passagem Um sistema mostra sucessivamente as indicações discretas 45, 50 e 60 km/h para chegar a um mesmo semáforo antes do fechamento. A indicação de 50 km/h permanece por 8 s. Segundo a interpretação da banca, qual a distância entre os sinais?",
+      "aliases": [],
+      "solution": {
+        "title": "Painel que informa a velocidade de passagem",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Ao começar a indicação de 50 km/h, a opção anterior, de 45 km/h, acaba de deixar de bastar. O intervalo indicado acaba quando também 50 km/h já não basta. Para a mesma distância d, a diferença entre os dois tempos de percurso é 8 s: d(1/45−1/50)=8/3600 em km e horas. Assim d=1 km."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2016-exame-de-escolaridade-fisica--4",
+      "examSourceKey": "ita-2016-exame-de-escolaridade-fisica",
+      "number": 4,
+      "code": "4",
+      "kind": "objetiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma plataforma sobre mola sustenta inicialmente um bloco m. Ao subir uma pessoa M, a plataforma abaixa d. A pessoa ergue o bloco h sobre a plataforma e o solta; ao final de um período a peça se prende à plataforma em choque inelástico. Qual a razão entre as amplitudes antes e depois? A questão foi anulada."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "√(m+M)/√(2πM)"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "√[(M−m)h/(2dM)]"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "√[(M+m)h/(2dM)]"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "√[(M−m)d/(2hM)]"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "√[(M+m)d/(hM)]"
+            }
+          ]
+        }
+      ],
+      "answer": null,
+      "hasSolution": true,
+      "page": 1,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2016.pdf",
+      "metadata": {
+        "originalNumber": 4,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2016.pdf",
+        "originalAnswer": null,
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "annulled": true,
+        "officialStatus": "anulada",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "06ba0cf3cfe262f7841c689f00424386117399182e56f18a4a8c66b42bef69e1",
+            "skill": "Amplitude antes e depois da queda de um bloco"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Amplitude antes e depois da queda de um bloco Uma plataforma sobre mola sustenta inicialmente um bloco m. Ao subir uma pessoa M, a plataforma abaixa d. A pessoa ergue o bloco h sobre a plataforma e o solta; ao final de um período a peça se prende à plataforma em choque inelástico. Qual a razão entre as amplitudes antes e depois? A questão foi anulada.",
+      "aliases": [],
+      "solution": {
+        "title": "Amplitude antes e depois da queda de um bloco",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Se desprezarmos a massa da plataforma, a entrada de M dá k=Mg/d. Soltar m desloca o equilíbrio em mg/k, amplitude A₁. Um período depois a plataforma está instantaneamente em repouso na posição que será o equilíbrio da configuração com o bloco. O impacto fornece velocidade m√(2gh)/(M+m)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A segunda amplitude é essa velocidade vezes √[(M+m)/k]. A razão calculada é √[(M+m)d/(2Mh)], diferente das opções dadas sob essas hipóteses. O ITA confirma a anulação por imprecisão do enunciado."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2016-exame-de-escolaridade-fisica--5",
+      "examSourceKey": "ita-2016-exame-de-escolaridade-fisica",
+      "number": 5,
+      "code": "5",
+      "kind": "objetiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um foguete de brinquedo parte do chão e recebe aceleração vertical resultante de 5,00 m/s² por 10,0 s. Depois fica em voo livre sob g=10 m/s². Qual a altura máxima e o tempo total até o chão?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "375 m e 23,7 s"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "375 m e 30,0 s"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "375 m e 34,1 s"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "500 m e 23,7 s"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "500 m e 34,1 s"
+            }
+          ]
+        }
+      ],
+      "answer": "A",
+      "hasSolution": true,
+      "page": 2,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2016.pdf",
+      "metadata": {
+        "originalNumber": 5,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2016.pdf",
+        "originalAnswer": "A",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "1b9cf6b07079649c7d81ce3b0a5afbe500fa406bc0ee9c183c81556058323ce8",
+            "skill": "Subida e retorno de um brinquedo"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Subida e retorno de um brinquedo Um foguete de brinquedo parte do chão e recebe aceleração vertical resultante de 5,00 m/s² por 10,0 s. Depois fica em voo livre sob g=10 m/s². Qual a altura máxima e o tempo total até o chão?",
+      "aliases": [],
+      "solution": {
+        "title": "Subida e retorno de um brinquedo",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A etapa acelerada termina a 250 m e 50 m/s para cima. A subida livre acrescenta 50²/(2×10)=125 m em 5 s. Do alto são √(2×375/10)≈8,66 s de queda. Total de 375 m e cerca de 23,7 s."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2016-exame-de-escolaridade-fisica--6",
+      "examSourceKey": "ita-2016-exame-de-escolaridade-fisica",
+      "number": 6,
+      "code": "6",
+      "kind": "objetiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um caminhão tem largura de apoio de 2,00 m e centro de gravidade a 3,00 m do chão. A curva tem raio 76,8 m. Sem derrapar, qual a máxima rapidez antes do tombamento?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "5,06 m/s"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "11,3 m/s"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "16,0 m/s"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "19,6 m/s"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "22,3 m/s"
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "hasSolution": true,
+      "page": 2,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2016.pdf",
+      "metadata": {
+        "originalNumber": 6,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2016.pdf",
+        "originalAnswer": "C",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "d1dca666d22e4c4b19ba6d9877aa51b7495bc9c7c95e04a96f302490a646ce46",
+            "skill": "Tombamento em uma curva horizontal"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Tombamento em uma curva horizontal Um caminhão tem largura de apoio de 2,00 m e centro de gravidade a 3,00 m do chão. A curva tem raio 76,8 m. Sem derrapar, qual a máxima rapidez antes do tombamento?",
+      "aliases": [],
+      "solution": {
+        "title": "Tombamento em uma curva horizontal",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em relação à borda externa da base, os torques no limiar são mg×1,0 e (mv²/76,8)×3,0. Com g=10 m/s², v²=256 e v=16 m/s."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2016-exame-de-escolaridade-fisica--7",
+      "examSourceKey": "ita-2016-exame-de-escolaridade-fisica",
+      "number": 7,
+      "code": "7",
+      "kind": "objetiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Duas estrelas descrevem órbitas circulares em torno do centro de massa do par. I. Seus períodos são iguais. II. O período só depende de G, da soma das massas e da separação. III. Em tempos iguais as duas varreriam áreas necessariamente iguais em torno do centro de massa. Quais procedem?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "II"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "III"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I e II"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "I e III"
+            }
+          ]
+        }
+      ],
+      "answer": "D",
+      "hasSolution": true,
+      "page": 2,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2016.pdf",
+      "metadata": {
+        "originalNumber": 7,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2016.pdf",
+        "originalAnswer": "D",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "b235fbc396b5757f7484290a9391652113aa17ef401059a508edd01a7a6bd14d",
+            "skill": "Período comum de duas estrelas"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Período comum de duas estrelas Duas estrelas descrevem órbitas circulares em torno do centro de massa do par. I. Seus períodos são iguais. II. O período só depende de G, da soma das massas e da separação. III. Em tempos iguais as duas varreriam áreas necessariamente iguais em torno do centro de massa. Quais procedem?",
+      "aliases": [],
+      "solution": {
+        "title": "Período comum de duas estrelas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os vetores que partem do centro de massa se mantêm opostos; ambos giram com a mesma frequência. A separação d segue ω²=G(M₁+M₂)/d³. A área varrida é proporcional ao quadrado do raio orbital, que pode diferir entre as estrelas se as massas não forem iguais."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2016-exame-de-escolaridade-fisica--8",
+      "examSourceKey": "ita-2016-exame-de-escolaridade-fisica",
+      "number": 8,
+      "code": "8",
+      "kind": "objetiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um cubo de material de densidade ρ₁, com cavidade interna fechada, pesa P₁ no ar e tem peso aparente P₂ no líquido de densidade ρ₂. Qual seu volume vazio?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "(P₁−P₂)/(gρ₂)−P₁/(gρ₁)"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "(P₁−P₂)/(gρ₁)−P₁/(gρ₂)"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "(P₁−P₂)/(gρ₂)−P₂/(gρ₂)"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "(P₂−P₁)/(gρ₁)−P₂/(gρ₁)"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "(P₂−P₁)/(gρ₁)−P₂/(gρ₂)"
+            }
+          ]
+        }
+      ],
+      "answer": "A",
+      "hasSolution": true,
+      "page": 2,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2016.pdf",
+      "metadata": {
+        "originalNumber": 8,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2016.pdf",
+        "originalAnswer": "A",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "4941fda2468524c9468825c59afcf574898de684dae29fef2144dff4859ac1ca",
+            "skill": "Volume de um vazio por pesagem hidrostática"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Volume de um vazio por pesagem hidrostática Um cubo de material de densidade ρ₁, com cavidade interna fechada, pesa P₁ no ar e tem peso aparente P₂ no líquido de densidade ρ₂. Qual seu volume vazio?",
+      "aliases": [],
+      "solution": {
+        "title": "Volume de um vazio por pesagem hidrostática",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O empuxo mede o volume externo: Vexterno=(P₁−P₂)/(ρ₂g). O volume material é a massa P₁/g dividida por ρ₁. O vazio é a diferença."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2016-exame-de-escolaridade-fisica--9",
+      "examSourceKey": "ita-2016-exame-de-escolaridade-fisica",
+      "number": 9,
+      "code": "9",
+      "kind": "objetiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em um dia de amplitude térmica de 20 °C, o tempo total de dez oscilações do mesmo pêndulo varia de cerca de 80,0 a 80,5 s. Qual coeficiente de dilatação linear do fio melhor corresponde às medidas?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2×10⁻⁴ °C⁻¹"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "4×10⁻⁴ °C⁻¹"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "6×10⁻⁴ °C⁻¹"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "8×10⁻⁴ °C⁻¹"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "10×10⁻⁴ °C⁻¹"
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "hasSolution": true,
+      "page": 3,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2016.pdf",
+      "metadata": {
+        "originalNumber": 9,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2016.pdf",
+        "originalAnswer": "C",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "da60bc74f3ddc187af4724d726fc2dc25b283e77128d2abb5ab53c2e704e0272",
+            "skill": "Dilatação a partir do tempo de dez oscilações"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Dilatação a partir do tempo de dez oscilações Em um dia de amplitude térmica de 20 °C, o tempo total de dez oscilações do mesmo pêndulo varia de cerca de 80,0 a 80,5 s. Qual coeficiente de dilatação linear do fio melhor corresponde às medidas?",
+      "aliases": [],
+      "solution": {
+        "title": "Dilatação a partir do tempo de dez oscilações",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O fator dez não altera a variação relativa do período, que é 0,5/80. Como T∝√L, a variação relativa de comprimento é cerca de duas vezes esse valor. Dividir por 20 °C resulta em α≈6,25×10⁻⁴ °C⁻¹."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2016-exame-de-escolaridade-fisica--10",
+      "examSourceKey": "ita-2016-exame-de-escolaridade-fisica",
+      "number": 10,
+      "code": "10",
+      "kind": "objetiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um pêndulo alcança 60° com a vertical no extremo do movimento, onde a tração vale 10 N. Quanto vale a tração no ponto de maior rapidez?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "10 N"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "20 N"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "30 N"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "40 N"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "50 N"
+            }
+          ]
+        }
+      ],
+      "answer": "D",
+      "hasSolution": true,
+      "page": 3,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2016.pdf",
+      "metadata": {
+        "originalNumber": 10,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2016.pdf",
+        "originalAnswer": "D",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "6b131d27c241fbecc26a627b327c18917f939570875b06ff4680dfde23e9fdcf",
+            "skill": "Tensão no ponto mais baixo de um pêndulo"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Tensão no ponto mais baixo de um pêndulo Um pêndulo alcança 60° com a vertical no extremo do movimento, onde a tração vale 10 N. Quanto vale a tração no ponto de maior rapidez?",
+      "aliases": [],
+      "solution": {
+        "title": "Tensão no ponto mais baixo de um pêndulo",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No extremo, T=mg cos 60° e, assim, mg=20 N. A queda de altura ℓ(1−cos 60°)=ℓ/2 dá v²=gℓ. No ponto inferior T=mg+mv²/ℓ=2mg=40 N."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2016-exame-de-escolaridade-fisica--11",
+      "examSourceKey": "ita-2016-exame-de-escolaridade-fisica",
+      "number": 11,
+      "code": "11",
+      "kind": "objetiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um metal líquido escoa em um campo de 0,01 T perpendicular à velocidade. Duas chapas distantes 2,0 cm medem 0,40 mV na direção da separação de cargas. Qual a rapidez do líquido?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2 cm/s"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "3 cm/s"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1 m/s"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2 m/s"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "5 m/s"
+            }
+          ]
+        }
+      ],
+      "answer": "D",
+      "hasSolution": true,
+      "page": 3,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2016.pdf",
+      "metadata": {
+        "originalNumber": 11,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2016.pdf",
+        "originalAnswer": "D",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "428feb88b79617c3316d8e16f4cd6cb44236cdf7decaa7d2768863a8e44170b5",
+            "skill": "Tensão induzida num líquido condutor"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Tensão induzida num líquido condutor Um metal líquido escoa em um campo de 0,01 T perpendicular à velocidade. Duas chapas distantes 2,0 cm medem 0,40 mV na direção da separação de cargas. Qual a rapidez do líquido?",
+      "aliases": [],
+      "solution": {
+        "title": "Tensão induzida num líquido condutor",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em equilíbrio elétrico transversal, o campo motional de módulo vB é contrabalançado pela separação de cargas. A tensão mede vBd; logo v=0,00040/(0,01×0,020)=2 m/s."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2016-exame-de-escolaridade-fisica--12",
+      "examSourceKey": "ita-2016-exame-de-escolaridade-fisica",
+      "number": 12,
+      "code": "12",
+      "kind": "objetiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um manômetro com líquido de densidade 1,2×10⁴ kg/m³ mostra desnível 10 cm num tubo de Pitot em ar de densidade 1,2 kg/m³. Qual a rapidez aproximada, desprezando compressibilidade?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1,4 m/s"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "14 m/s"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1,4×10² m/s"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1,4×10³ m/s"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1,4×10⁴ m/s"
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "hasSolution": true,
+      "page": 3,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2016.pdf",
+      "metadata": {
+        "originalNumber": 12,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2016.pdf",
+        "originalAnswer": "C",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "9b0ec8ccd488fb37fe880b5cdb4d79b31d41c8bbd9e4bcafcfbbdf3322b1ae25",
+            "skill": "Velocidade de um túnel de vento por tubo de Pitot"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Velocidade de um túnel de vento por tubo de Pitot Um manômetro com líquido de densidade 1,2×10⁴ kg/m³ mostra desnível 10 cm num tubo de Pitot em ar de densidade 1,2 kg/m³. Qual a rapidez aproximada, desprezando compressibilidade?",
+      "aliases": [],
+      "solution": {
+        "title": "Velocidade de um túnel de vento por tubo de Pitot",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O Pitot mede pressão de estagnação menos pressão estática: ρar v²/2≈ρlíq gh. Assim v≈√[2×1,2×10⁴×10×0,10/1,2]≈141 m/s."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2016-exame-de-escolaridade-fisica--13",
+      "examSourceKey": "ita-2016-exame-de-escolaridade-fisica",
+      "number": 13,
+      "code": "13",
+      "kind": "objetiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um balão flexível com hélio sobe de 27 °C e 1,0 atm até −23 °C e 0,33 atm. Pressão e temperatura do gás acompanham o exterior e g não varia. Qual a razão entre os empuxos nas duas posições?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "0,33"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "0,40"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1,0"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2,5"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "3,0"
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "hasSolution": true,
+      "page": 3,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2016.pdf",
+      "metadata": {
+        "originalNumber": 13,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2016.pdf",
+        "originalAnswer": "C",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "555ddb2838b0a93cfcc85dd43dce02909cffc3927cd47c9a7a2e5a5f73b716d7",
+            "skill": "Empuxo durante a ascensão de um balão"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Empuxo durante a ascensão de um balão Um balão flexível com hélio sobe de 27 °C e 1,0 atm até −23 °C e 0,33 atm. Pressão e temperatura do gás acompanham o exterior e g não varia. Qual a razão entre os empuxos nas duas posições?",
+      "aliases": [],
+      "solution": {
+        "title": "Empuxo durante a ascensão de um balão",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para massa fixa de hélio ideal V∝T/P. A densidade do ar ideal de composição constante varia como P/T. O produto ρarV, e portanto o empuxo ρarVg, permanece o mesmo."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2016-exame-de-escolaridade-fisica--14",
+      "examSourceKey": "ita-2016-exame-de-escolaridade-fisica",
+      "number": 14,
+      "code": "14",
+      "kind": "objetiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um corpo tem um terço do volume em ar, um terço em líquido de densidade ρ e um terço em líquido de densidade 2ρ. Removendo-se inteiramente o líquido mais leve, que fração do volume ficará imersa no restante?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1/2"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1/4"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "3/4"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2/5"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "3/5"
+            }
+          ]
+        }
+      ],
+      "answer": "A",
+      "hasSolution": true,
+      "page": 4,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2016.pdf",
+      "metadata": {
+        "originalNumber": 14,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2016.pdf",
+        "originalAnswer": "A",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "a28b54b509901cb5950e9818843925b16684f664911317a24970c18a92b2408a",
+            "skill": "Flutuação entre líquidos imiscíveis"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Flutuação entre líquidos imiscíveis Um corpo tem um terço do volume em ar, um terço em líquido de densidade ρ e um terço em líquido de densidade 2ρ. Removendo-se inteiramente o líquido mais leve, que fração do volume ficará imersa no restante?",
+      "aliases": [],
+      "solution": {
+        "title": "Flutuação entre líquidos imiscíveis",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Inicialmente o peso vale gV(ρ/3+2ρ/3)=ρgV, desprezando o empuxo do ar. Depois 2ρgVimerso=ρgV; o volume imerso é V/2."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2016-exame-de-escolaridade-fisica--15",
+      "examSourceKey": "ita-2016-exame-de-escolaridade-fisica",
+      "number": 15,
+      "code": "15",
+      "kind": "objetiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma placa fina homogênea dobrada em L toca uma esfera fixa de raio a no topo e na lateral. As duas abas, de igual comprimento 2a, são tangentes conforme a figura. Qual o menor coeficiente de atrito para equilíbrio?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O diagrama original integra a questão."
+        },
+        {
+          "type": "source",
+          "provider": "ITA",
+          "text": "Enunciado e figuras no caderno, página 4.",
+          "url": "https://www.vestibular.ita.br/provas/fisica_2016.pdf#page=4"
+        }
+      ],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1/2"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "√2−1"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "√3−1"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "(√5−1)/2"
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "hasSolution": true,
+      "page": 4,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2016.pdf",
+      "metadata": {
+        "originalNumber": 15,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2016.pdf",
+        "originalAnswer": "C",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "sourceMaterialRequired": true,
+        "sourcePages": [4],
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "6eccba8525dee01e2ea43c0e5777566eb48f45cd52a9c0519af65365853af9d8",
+            "skill": "Atrito para uma placa dobrada sobre esfera"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Atrito para uma placa dobrada sobre esfera Uma placa fina homogênea dobrada em L toca uma esfera fixa de raio a no topo e na lateral. As duas abas, de igual comprimento 2a, são tangentes conforme a figura. Qual o menor coeficiente de atrito para equilíbrio?",
+      "aliases": [],
+      "solution": {
+        "title": "Atrito para uma placa dobrada sobre esfera",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Com o centro da esfera na origem, a placa tem centro de massa a meia unidade de raio para a esquerda. No limite, no topo atua atrito horizontal f₁=μN₁, e na lateral atrito vertical f₂=μN₂. O equilíbrio horizontal pede N₂=f₁ e o vertical N₁+f₂=P."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os torques em torno do centro dão f₁+f₂=P/2. Das anteriores N₁=P/(1+μ²); então (μ+μ²)/(1+μ²)=1/2. A raiz positiva é √2−1."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2016-exame-de-escolaridade-fisica--16",
+      "examSourceKey": "ita-2016-exame-de-escolaridade-fisica",
+      "number": 16,
+      "code": "16",
+      "kind": "objetiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Cordas de cobre e de ferro, de igual comprimento, têm raios rC e rF e vibram na mesma fundamental. Suas tensões são T e T/3. Se ρC/ρF=1,15, quanto vale aproximadamente rC/rF?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1,2"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "0,6"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "0,8"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1,6"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "3,2"
+            }
+          ]
+        }
+      ],
+      "answer": "D",
+      "hasSolution": true,
+      "page": 4,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2016.pdf",
+      "metadata": {
+        "originalNumber": 16,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2016.pdf",
+        "originalAnswer": "D",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "544b588e7a1e19f8555887a2d924e9c9efa4c9bcaad08f96944cc3ffdd4690e8",
+            "skill": "Duas cordas com a mesma frequência fundamental"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Duas cordas com a mesma frequência fundamental Cordas de cobre e de ferro, de igual comprimento, têm raios rC e rF e vibram na mesma fundamental. Suas tensões são T e T/3. Se ρC/ρF=1,15, quanto vale aproximadamente rC/rF?",
+      "aliases": [],
+      "solution": {
+        "title": "Duas cordas com a mesma frequência fundamental",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Igualar f=(1/2L)√[T/(ρπr²)] nos dois fios resulta em rC²/rF²=3ρF/ρC=3/1,15. A raiz é aproximadamente 1,62."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2016-exame-de-escolaridade-fisica--17",
+      "examSourceKey": "ita-2016-exame-de-escolaridade-fisica",
+      "number": 17,
+      "code": "17",
+      "kind": "objetiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma fibra cilíndrica de diâmetro d e índice n está no ar. A curva começa com luz paralela ao eixo. Para que o raio inicialmente mais junto da borda interna também sofra reflexão total, qual o menor raio interno R no limite geométrico?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "nd"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "d/n"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "d/(n−1)"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "nd/(n−1)"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "√n d/(√n−1)"
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "hasSolution": true,
+      "page": 4,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2016.pdf",
+      "metadata": {
+        "originalNumber": 17,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2016.pdf",
+        "originalAnswer": "C",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "578cc313e57fdb958157d868ad9f5cf20590e0ee28e83375d10431200ea228f2",
+            "skill": "Curvatura-limite para guiar a luz"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Curvatura-limite para guiar a luz Uma fibra cilíndrica de diâmetro d e índice n está no ar. A curva começa com luz paralela ao eixo. Para que o raio inicialmente mais junto da borda interna também sofra reflexão total, qual o menor raio interno R no limite geométrico?",
+      "aliases": [],
+      "solution": {
+        "title": "Curvatura-limite para guiar a luz",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O caso mais desfavorável tem parâmetro de impacto R em relação ao centro da curva. Na face externa, de raio R+d, seu seno de incidência é R/(R+d). No limite crítico vale 1/n. Rearranjando nR=R+d, obtemos R=d/(n−1)."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2016-exame-de-escolaridade-fisica--18",
+      "examSourceKey": "ita-2016-exame-de-escolaridade-fisica",
+      "number": 18,
+      "code": "18",
+      "kind": "objetiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A figura da prova mostra dois capacitores de 1000 μF ligados em série durante a descarga por R, com tensão total inicial de 24 V. O texto impresso menciona três capacitores. Segundo o circuito efetivamente desenhado, qual carga atravessa R em cada descarga completa?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O diagrama original integra a questão."
+        },
+        {
+          "type": "source",
+          "provider": "ITA",
+          "text": "Enunciado e figuras no caderno, página 5.",
+          "url": "https://www.vestibular.ita.br/provas/fisica_2016.pdf#page=5"
+        }
+      ],
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "4,8×10⁻² C"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2,4×10⁻² C"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1,2×10⁻² C"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "0,6×10⁻² C"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "0,3×10⁻² C"
+            }
+          ]
+        }
+      ],
+      "answer": "C",
+      "hasSolution": true,
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2016.pdf",
+      "metadata": {
+        "originalNumber": 18,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2016.pdf",
+        "originalAnswer": "C",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "sourceMaterialRequired": true,
+        "sourcePages": [5],
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "9db47c8349f2b1ac1bfae7c59f6e25c6d6abfd2300946b79a372414e11ea950f",
+            "skill": "Carga em capacitores com ligações comutadas"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Carga em capacitores com ligações comutadas A figura da prova mostra dois capacitores de 1000 μF ligados em série durante a descarga por R, com tensão total inicial de 24 V. O texto impresso menciona três capacitores. Segundo o circuito efetivamente desenhado, qual carga atravessa R em cada descarga completa?",
+      "aliases": [],
+      "solution": {
+        "title": "Carga em capacitores com ligações comutadas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para os dois capacitores idênticos que aparecem após a fonte no esquema, Ceq=C/2=500 μF. A carga que passa pelo circuito externo é CeqΔV=500×10⁻⁶×24=0,012 C. Não se somam duas vezes as cargas das placas em série. Esse cálculo segue o desenho e a letra oficial, apesar da divergência com a contagem textual."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2016-exame-de-escolaridade-fisica--19",
+      "examSourceKey": "ita-2016-exame-de-escolaridade-fisica",
+      "number": 19,
+      "code": "19",
+      "kind": "objetiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma bobina circular de raio r, N espiras e resistência R é atravessada por campo uniforme B. Seu raio aumenta Δr≪r em Δt. Para a orientação que maximiza a variação de fluxo e taxa radial uniforme, qual a aproximação para a corrente?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2πNBrΔr/(RΔt)"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2πNBrΔr²/(RΔt)"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2πNB²rΔr/(RΔt)"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2πNBrΔr/(R²Δt)"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2πNBrΔr/(RΔt²)"
+            }
+          ]
+        }
+      ],
+      "answer": "A",
+      "hasSolution": true,
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2016.pdf",
+      "metadata": {
+        "originalNumber": 19,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2016.pdf",
+        "originalAnswer": "A",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "a1aa859cff64579a23cbe89bff5e2802076e538ecb8dd31b254531ad1bcff077",
+            "skill": "Variação do raio e indução"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Variação do raio e indução Uma bobina circular de raio r, N espiras e resistência R é atravessada por campo uniforme B. Seu raio aumenta Δr≪r em Δt. Para a orientação que maximiza a variação de fluxo e taxa radial uniforme, qual a aproximação para a corrente?",
+      "aliases": [],
+      "solution": {
+        "title": "Variação do raio e indução",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Com o campo normal à bobina, a área cresce aproximadamente 2πrΔr. Assim a variação de fluxo concatenado é NB×2πrΔr. Dividir por Δt e R produz a corrente induzida em módulo."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2016-exame-de-escolaridade-fisica--20",
+      "examSourceKey": "ita-2016-exame-de-escolaridade-fisica",
+      "number": 20,
+      "code": "20",
+      "kind": "objetiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Ao acelerar rumo a uma estrela, o astronauta observa o comprimento de onda característico passar de 600 para 400 nm. Qual é a razão v/c para o efeito Doppler relativístico longitudinal?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "position": 0,
+          "letter": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1/3"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "letter": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2/3"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "letter": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "4/9"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "letter": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "5/9"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "letter": "E",
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "5/13"
+            }
+          ]
+        }
+      ],
+      "answer": "E",
+      "hasSolution": true,
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2016.pdf",
+      "metadata": {
+        "originalNumber": 20,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": "https://www.vestibular.ita.br/provas/gabarito_2016.pdf",
+        "originalAnswer": "E",
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Gabarito oficial do ITA.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "63df0a56a1767e09e8625d938f300b1d2481042b6b934d578051321e44e5fef3",
+            "skill": "Desvio para o violeta em uma nave"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Desvio para o violeta em uma nave Ao acelerar rumo a uma estrela, o astronauta observa o comprimento de onda característico passar de 600 para 400 nm. Qual é a razão v/c para o efeito Doppler relativístico longitudinal?",
+      "aliases": [],
+      "solution": {
+        "title": "Desvio para o violeta em uma nave",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para aproximação, (λobs/λ₀)²=(1−β)/(1+β). Como λobs/λ₀=2/3, 4(1+β)=9(1−β). Logo 13β=5."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2016-exame-de-escolaridade-fisica--21",
+      "examSourceKey": "ita-2016-exame-de-escolaridade-fisica",
+      "number": 21,
+      "code": "21",
+      "kind": "discursiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dois resistores de 10 Ω e um voltímetro real estão em paralelo, com um resistor de 5 Ω e um amperímetro real em série antes da divisão. A fonte tem 12 V, o amperímetro marca 0,8 A e o voltímetro 3,0 V. Determine a resistência interna do voltímetro."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [],
+      "answer": null,
+      "hasSolution": true,
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2016.pdf",
+      "metadata": {
+        "originalNumber": 21,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "originalAnswer": null,
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Resolução discursiva autoral do Atlas de Estudos.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "bc9f93d5582754e3cf76c42707de118f7ea597dfc6a4562c261ea3c62e35298c",
+            "skill": "Resistência interna do voltímetro"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Resistência interna do voltímetro Dois resistores de 10 Ω e um voltímetro real estão em paralelo, com um resistor de 5 Ω e um amperímetro real em série antes da divisão. A fonte tem 12 V, o amperímetro marca 0,8 A e o voltímetro 3,0 V. Determine a resistência interna do voltímetro.",
+      "aliases": [],
+      "solution": {
+        "title": "Resistência interna do voltímetro",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os resistores em paralelo têm 3,0 V cada e conduzem 0,30 A cada. Pela conservação de corrente, sobram 0,80−0,30−0,30=0,20 A para o instrumento. Portanto RV=3,0/0,20=15 Ω. A resistência do amperímetro afeta a alimentação do conjunto mas não a divisão já medida."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2016-exame-de-escolaridade-fisica--22",
+      "examSourceKey": "ita-2016-exame-de-escolaridade-fisica",
+      "number": 22,
+      "code": "22",
+      "kind": "discursiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um motorista mantém distância d=v₀×3 s do veículo à frente. No modelo da questão, este último para instantaneamente e o de trás começa a frear sem atraso, com aceleração constante. Determine o tempo para parar exatamente ao fim de d, descreva o gráfico |a| versus v₀ e encontre a velocidade limite para μ=0,6 e g=10 m/s²."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [],
+      "answer": null,
+      "hasSolution": true,
+      "page": 6,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2016.pdf",
+      "metadata": {
+        "originalNumber": 22,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "originalAnswer": null,
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Resolução discursiva autoral do Atlas de Estudos.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "e430d77f88776cf0d13c4f0a87fbbf3451800a15ca322fbafccbe9531d20dbce",
+            "skill": "A regra dos três segundos e a frenagem ideal"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "A regra dos três segundos e a frenagem ideal Um motorista mantém distância d=v₀×3 s do veículo à frente. No modelo da questão, este último para instantaneamente e o de trás começa a frear sem atraso, com aceleração constante. Determine o tempo para parar exatamente ao fim de d, descreva o gráfico |a| versus v₀ e encontre a velocidade limite para μ=0,6 e g=10 m/s².",
+      "aliases": [],
+      "solution": {
+        "title": "A regra dos três segundos e a frenagem ideal",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A velocidade média durante a frenagem uniforme é v₀/2. Usando d=(v₀/2)T=v₀×3 s, T=6 s. O módulo da aceleração exigida é |a|=v₀/(6 s), uma reta pela origem."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No gráfico, a interseção da reta com |a|=μg dá vₘ=6μg=36 m/s, aproximadamente 130 km/h. Esse é o limite do modelo sem tempo de reação, não uma recomendação de velocidade real."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2016-exame-de-escolaridade-fisica--23",
+      "examSourceKey": "ita-2016-exame-de-escolaridade-fisica",
+      "number": 23,
+      "code": "23",
+      "kind": "discursiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em um cilindro sobre carrinho sem atrito, o gás sobre a água está à pressão p. Uma abertura lateral de área A₂ fica a profundidade h; o cilindro tem seção A₁. A massa da água é Mₐ e a do restante M. Determine a aceleração horizontal instantânea com um pequeno orifício e pressão externa p₀."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [],
+      "answer": null,
+      "hasSolution": true,
+      "page": 6,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2016.pdf",
+      "metadata": {
+        "originalNumber": 23,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "originalAnswer": null,
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Resolução discursiva autoral do Atlas de Estudos.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "fad97dbc21696600d5e2cba5c0516e486d9cfcb6bde1e0c4ab03ced57f2b1148",
+            "skill": "Recuo de um reservatório que ejeta água"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Recuo de um reservatório que ejeta água Em um cilindro sobre carrinho sem atrito, o gás sobre a água está à pressão p. Uma abertura lateral de área A₂ fica a profundidade h; o cilindro tem seção A₁. A massa da água é Mₐ e a do restante M. Determine a aceleração horizontal instantânea com um pequeno orifício e pressão externa p₀.",
+      "aliases": [],
+      "solution": {
+        "title": "Recuo de um reservatório que ejeta água",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Com ρ para a densidade da água e A₂≪A₁, a velocidade de descida do nível pode ser desprezada. Bernoulli fornece u²≈2[(p−p₀)/ρ+gh] para a velocidade relativa do jato. A taxa de saída de massa é ρA₂u."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O jato carrega momento horizontal por unidade de tempo ρA₂u² em relação ao carrinho. A aceleração tem sentido oposto ao jato e módulo a≈2A₂[(p−p₀)+ρgh]/(M+Mₐ). Se a velocidade vertical da superfície for relevante na aproximação unidimensional estacionária, o resultado de Bernoulli recebe o divisor 1−(A₂/A₁)²."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2016-exame-de-escolaridade-fisica--24",
+      "examSourceKey": "ita-2016-exame-de-escolaridade-fisica",
+      "number": 24,
+      "code": "24",
+      "kind": "discursiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma fonte emite frequência fixa f₀ ao cair do repouso em direção a um ouvinte no chão. O gráfico de 1/f contra o tempo usado pela questão tem inclinação −3,00×10⁻⁵. Estime f₀, desprezando o arrasto, com som a 340 m/s."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [],
+      "answer": null,
+      "hasSolution": true,
+      "page": 6,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2016.pdf",
+      "metadata": {
+        "originalNumber": 24,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "originalAnswer": null,
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Resolução discursiva autoral do Atlas de Estudos.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "64921e02efc55fc972caed69621845afbc4ae7bb1f6b3c48cbf2e4a60d4a5bca",
+            "skill": "Frequência de uma fonte sonora em queda"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Frequência de uma fonte sonora em queda Uma fonte emite frequência fixa f₀ ao cair do repouso em direção a um ouvinte no chão. O gráfico de 1/f contra o tempo usado pela questão tem inclinação −3,00×10⁻⁵. Estime f₀, desprezando o arrasto, com som a 340 m/s.",
+      "aliases": [],
+      "solution": {
+        "title": "Frequência de uma fonte sonora em queda",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para fonte que se aproxima a u e ouvinte parado, f=f₀c/(c−u). Em função do tempo de queda no momento da emissão, u=gt e 1/f=1/f₀−gt/(cf₀). Logo 10/(340 f₀)=3,00×10⁻⁵, fornecendo f₀≈9,80×10² Hz."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A linearização usa o tempo de emissão, ou despreza a variação do atraso de propagação. Se o eixo temporal fosse estritamente o instante de recepção e as velocidades não fossem pequenas, seria preciso corrigir esse atraso para a reta ser exata."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2016-exame-de-escolaridade-fisica--25",
+      "examSourceKey": "ita-2016-exame-de-escolaridade-fisica",
+      "number": 25,
+      "code": "25",
+      "kind": "discursiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dois garotos sobre patins idênticos e numa superfície horizontal com atrito têm apenas uma fita métrica. Descreva como podem estimar a razão entre seus pesos por uma interação e quais princípios permitem o cálculo."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [],
+      "answer": null,
+      "hasSolution": true,
+      "page": 6,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2016.pdf",
+      "metadata": {
+        "originalNumber": 25,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "originalAnswer": null,
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Resolução discursiva autoral do Atlas de Estudos.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio",
+          "evidence": {
+            "source": "solution",
+            "sha256": "6428f99a160eb631fb6a08ed516085b9ef559dec9db052293178ed2840fba0d1",
+            "skill": "Razão entre massas a partir das distâncias de parada"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Razão entre massas a partir das distâncias de parada Dois garotos sobre patins idênticos e numa superfície horizontal com atrito têm apenas uma fita métrica. Descreva como podem estimar a razão entre seus pesos por uma interação e quais princípios permitem o cálculo.",
+      "aliases": [],
+      "solution": {
+        "title": "Razão entre massas a partir das distâncias de parada",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Comecem em repouso, empurrem-se brevemente e marquem a posição de separação e as duas paradas. Se o impulso de atrito durante o breve empurrão é desprezível, m₁v₁=m₂v₂ em módulo."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Assumindo mesmo coeficiente efetivo nos patins e atrito proporcional ao peso, ambos desaceleram com o mesmo módulo μg. Então v₁²/v₂²=d₁/d₂. O quociente dos pesos é P₁/P₂=m₁/m₂=√(d₂/d₁). É indispensável comparar patins e superfície nas mesmas condições."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2016-exame-de-escolaridade-fisica--26",
+      "examSourceKey": "ita-2016-exame-de-escolaridade-fisica",
+      "number": 26,
+      "code": "26",
+      "kind": "discursiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Água a 20 °C em garrafa térmica cai 42 cm a cada movimento, 100 vezes por minuto. Admitindo 100% de conversão da energia da queda em calor na água, em quanto tempo ela atinge o ponto de ebulição normal? Use g=10 m/s² e c=4,2 kJ/(kg·K)."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [],
+      "answer": null,
+      "hasSolution": true,
+      "page": 6,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2016.pdf",
+      "metadata": {
+        "originalNumber": 26,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "originalAnswer": null,
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Resolução discursiva autoral do Atlas de Estudos.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "facil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "1d0bfa372c303519968fcbb444dcee840c93a079d0cee4a19ac107b309a7a5d3",
+            "skill": "Aquecimento por quedas repetidas"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Aquecimento por quedas repetidas Água a 20 °C em garrafa térmica cai 42 cm a cada movimento, 100 vezes por minuto. Admitindo 100% de conversão da energia da queda em calor na água, em quanto tempo ela atinge o ponto de ebulição normal? Use g=10 m/s² e c=4,2 kJ/(kg·K).",
+      "aliases": [],
+      "solution": {
+        "title": "Aquecimento por quedas repetidas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Cada movimento rende 4,2 J por quilograma e cada minuto rende 420 J/kg. Para subir 80 K é preciso 4200×80=336.000 J/kg. O tempo é 336.000/420=800 min, ou 13 h 20 min. A conta aquece até 100 °C; vaporizar toda a massa exigiria o calor latente adicional, que não foi fornecido."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2016-exame-de-escolaridade-fisica--27",
+      "examSourceKey": "ita-2016-exame-de-escolaridade-fisica",
+      "number": 27,
+      "code": "27",
+      "kind": "discursiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Três barras de grafite de comprimento L=15 cm, seção S=(2,0 cm)² e resistividade 10⁻⁴ Ω·m têm inicialmente as extremidades alinhadas à placa A. A barra central, com contato B na extremidade oposta, avança a 1,0 cm/s. Modele o contato entre as faces como ideal. Descreva R(t) e o gráfico enquanto há sobreposição."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O diagrama original integra a questão."
+        },
+        {
+          "type": "source",
+          "provider": "ITA",
+          "text": "Enunciado e figuras no caderno, página 6.",
+          "url": "https://www.vestibular.ita.br/provas/fisica_2016.pdf#page=6"
+        }
+      ],
+      "choices": [],
+      "answer": null,
+      "hasSolution": true,
+      "page": 6,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2016.pdf",
+      "metadata": {
+        "originalNumber": 27,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "originalAnswer": null,
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Resolução discursiva autoral do Atlas de Estudos.",
+        "sourceMaterialRequired": true,
+        "sourcePages": [6],
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "9d38fbbc62d5b542acc8a557c083ae3aaafda42eb0bce499438527e7e5ed1583",
+            "skill": "Resistência de três barras parcialmente sobrepostas"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Resistência de três barras parcialmente sobrepostas Três barras de grafite de comprimento L=15 cm, seção S=(2,0 cm)² e resistividade 10⁻⁴ Ω·m têm inicialmente as extremidades alinhadas à placa A. A barra central, com contato B na extremidade oposta, avança a 1,0 cm/s. Modele o contato entre as faces como ideal. Descreva R(t) e o gráfico enquanto há sobreposição.",
+      "aliases": [],
+      "solution": {
+        "title": "Resistência de três barras parcialmente sobrepostas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para avanço x=vt, a corrente primeiro atravessa x com duas barras em paralelo, depois L−x com as três em paralelo e por fim x apenas na barra que deslizou. No modelo unidimensional de seções equipotenciais, R=(ρ/S)[x/2+(L−x)/3+x]."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Com metros e segundos, R≈0,0125+0,002917t Ω para 0≤t<15 s. O trecho é uma reta crescente de 0,0125 Ω até o limite 0,05625 Ω. Ao perder integralmente o contato o circuito se abre; não se deve prolongar essa reta indefinidamente."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2016-exame-de-escolaridade-fisica--28",
+      "examSourceKey": "ita-2016-exame-de-escolaridade-fisica",
+      "number": 28,
+      "code": "28",
+      "kind": "discursiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "As esferas condutoras A, B, C têm raios iguais e massas m, m e 2m. A tem carga Q e velocidade v para a direita; B e C estão inicialmente paradas e neutras. Todas as colisões são centrais e elásticas e a força eletrostática entre choques é desprezível. Quais as cargas finais?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "choices": [],
+      "answer": null,
+      "hasSolution": true,
+      "page": 6,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2016.pdf",
+      "metadata": {
+        "originalNumber": 28,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "originalAnswer": null,
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Resolução discursiva autoral do Atlas de Estudos.",
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "a22c0596dc23081c683bd93e5e621b007fc7a7d2f4916159c344597c2509aa02",
+            "skill": "Colisões e partilha de carga em esferas iguais"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Colisões e partilha de carga em esferas iguais As esferas condutoras A, B, C têm raios iguais e massas m, m e 2m. A tem carga Q e velocidade v para a direita; B e C estão inicialmente paradas e neutras. Todas as colisões são centrais e elásticas e a força eletrostática entre choques é desprezível. Quais as cargas finais?",
+      "aliases": [],
+      "solution": {
+        "title": "Colisões e partilha de carga em esferas iguais",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No choque A–B as massas iguais trocam velocidades e partilham Q/2 cada. B atinge C; ao separarem-se ambas têm Q/4. A colisão com massa 2m envia B de volta a −v/3 e leva C a 2v/3 para a direita."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "B encontra a esfera A que estava parada. Elas têm massas iguais e, nessa colisão, a carga total 3Q/4 se divide igualmente. A anda para a esquerda, B fica parada e C continua se afastando, encerrando os choques. Logo qA=qB=3Q/8 e qC=Q/4."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2016-exame-de-escolaridade-fisica--29",
+      "examSourceKey": "ita-2016-exame-de-escolaridade-fisica",
+      "number": 29,
+      "code": "29",
+      "kind": "discursiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Duas massas m deslizam em barras simétricas que fazem ângulo α com a vertical. Uma mola horizontal k as une com comprimento natural 2ℓ₀. Determine a frequência angular do movimento simétrico e a compressão no equilíbrio, distinguindo o comprimento total de sua metade."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O diagrama original integra a questão."
+        },
+        {
+          "type": "source",
+          "provider": "ITA",
+          "text": "Enunciado e figuras no caderno, página 7.",
+          "url": "https://www.vestibular.ita.br/provas/fisica_2016.pdf#page=7"
+        }
+      ],
+      "choices": [],
+      "answer": null,
+      "hasSolution": true,
+      "page": 7,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2016.pdf",
+      "metadata": {
+        "originalNumber": 29,
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "originalAnswer": null,
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Resolução discursiva autoral do Atlas de Estudos.",
+        "sourceMaterialRequired": true,
+        "sourcePages": [7],
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "019b5734d80eee6c7fd8f6e21e74d5e2223347f673e9fda2e2e26702d4a715d0",
+            "skill": "Mola horizontal entre massas em duas guias"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Mola horizontal entre massas em duas guias Duas massas m deslizam em barras simétricas que fazem ângulo α com a vertical. Uma mola horizontal k as une com comprimento natural 2ℓ₀. Determine a frequência angular do movimento simétrico e a compressão no equilíbrio, distinguindo o comprimento total de sua metade.",
+      "aliases": [],
+      "solution": {
+        "title": "Mola horizontal entre massas em duas guias",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Se s é a distância ao vértice ao longo da guia, o comprimento da mola é 2s sen α. A energia cinética é ms′² e o potencial é 2mgs cos α + k(2s sen α−2ℓ₀)²/2. Diferenciando, a constante efetiva vale 4k sen²α e a massa efetiva é 2m. Logo ω=sen α√(2k/m)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No equilíbrio, a compressão total 2ℓ₀−Leq=mg cot α/k. Se ℓ₁ designa a meia-extensão de equilíbrio, ℓ₀−ℓ₁=mg cot α/(2k). O texto chama ℓ₁ de comprimento da mola; tomado literalmente como comprimento total, ℓ₀−ℓ₁=mg cot α/k−ℓ₀. As duas convenções se distinguem pela definição impressa do comprimento natural como 2ℓ₀."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "ita-2016-exame-de-escolaridade-fisica--30",
+      "examSourceKey": "ita-2016-exame-de-escolaridade-fisica",
+      "number": 30,
+      "code": "30",
+      "kind": "discursiva",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma fonte ideal V alimenta um resistor R em série com a associação paralela de outro R e um capacitor C inicialmente descarregado. Qual a corrente da fonte imediatamente após fechar a chave e depois da carga completa?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O diagrama original integra a questão."
+        },
+        {
+          "type": "source",
+          "provider": "ITA",
+          "text": "Enunciado e figuras no caderno, página 7.",
+          "url": "https://www.vestibular.ita.br/provas/fisica_2016.pdf#page=7"
+        }
+      ],
+      "choices": [],
+      "answer": null,
+      "hasSolution": true,
+      "page": 7,
+      "sourceUrl": "https://www.vestibular.ita.br/provas/fisica_2016.pdf",
+      "metadata": {
+        "originalNumber": 30,
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://www.vestibular.ita.br/provas.htm",
+        "answerUrl": null,
+        "originalAnswer": null,
+        "wording": "Adaptação independente dos dados e alternativas do caderno oficial.",
+        "answerProvenance": "Resolução discursiva autoral do Atlas de Estudos.",
+        "sourceMaterialRequired": true,
+        "sourcePages": [7],
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "dificil",
+          "evidence": {
+            "source": "solution",
+            "sha256": "19eebc92b56bffb39a1c513ebd79eb44fc1ee14ea09228856d8993b0d4658ce0",
+            "skill": "Instantes inicial e final da carga de um capacitor"
+          }
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "searchText": "Instantes inicial e final da carga de um capacitor Uma fonte ideal V alimenta um resistor R em série com a associação paralela de outro R e um capacitor C inicialmente descarregado. Qual a corrente da fonte imediatamente após fechar a chave e depois da carga completa?",
+      "aliases": [],
+      "solution": {
+        "title": "Instantes inicial e final da carga de um capacitor",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Imediatamente após a ligação, a tensão do capacitor ainda é zero, anulando a queda na associação paralela. O primeiro resistor recebe toda a tensão e a corrente é V/R."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em regime estacionário o capacitor se comporta como circuito aberto para corrente contínua. Restam os dois resistores em série e a corrente é V/(2R)."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourceUrl": null,
+        "sourcePage": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,783 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2013-exame-discursivo-biologia",
+    "institutionSlug": "uerj",
+    "year": 2013,
+    "phase": "2ª fase",
+    "booklet": "Biologia",
+    "kind": "vestibular",
+    "title": "UERJ 2013 · Exame Discursivo · Biologia",
+    "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Biologia.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Biologia.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "questionCount": 10,
+      "originalQuestionCount": 10,
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+      "coverage": "Caderno integral de Biologia, questões 01 a 10.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2013-discursivo-biologia-01",
+      "examSourceKey": "uerj-2013-exame-discursivo-biologia",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Indique uma via natural de transmissão da malária e uma medida profilática, além da vacinação, que ajude a reduzir a doença."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Questão epidemiológica e notícia histórica sobre pesquisa de vacina. Consulte o material na página 3 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Biologia.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Proteção contra a malária Indique uma via natural de transmissão da malária e uma medida profilática, além da vacinação, que ajude a reduzir a doença.",
+      "answer": "A picada de uma fêmea infectada de mosquito do gênero Anopheles pode transmitir protozoários Plasmodium. O uso de mosquiteiros e telas de proteção reduz o contato com o vetor.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Biologia.pdf",
+      "page": 3,
+      "metadata": {
+        "topic": "Proteção contra a malária",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 3,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Biologia.pdf",
+        "originalNumber": 1,
+        "institution": "UERJ",
+        "edition": 2013,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Proteção contra a malária",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A medida atinge a transmissão vetorial. Proteção da população e atendimento de saúde são distintos de conferir imunidade por vacinação."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Biologia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2013-discursivo-biologia-02",
+      "examSourceKey": "uerj-2013-exame-discursivo-biologia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Como o bloqueio da liberação de acetilcolina afeta temporariamente músculos faciais? Por que uma conserva com a embalagem estufada é um sinal de alerta?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Enunciado sobre a ação da toxina botulínica na junção neuromuscular e o sinal de deterioração em conservas. Consulte o material na página 4 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Biologia.pdf#page=4",
+          "page": 4,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Contração muscular e segurança alimentar Como o bloqueio da liberação de acetilcolina afeta temporariamente músculos faciais? Por que uma conserva com a embalagem estufada é um sinal de alerta?",
+      "answer": "Sem a transmissão normal do sinal à fibra, a contração local diminui e o músculo relaxa. Gases produzidos pela atividade microbiana podem distender uma lata e indicar deterioração.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Biologia.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "Contração muscular e segurança alimentar",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 4,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Biologia.pdf",
+        "originalNumber": 2,
+        "institution": "UERJ",
+        "edition": 2013,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Contração muscular e segurança alimentar",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O primeiro fenômeno é neuromuscular; o segundo se refere à segurança do alimento. O estufamento não identifica uma espécie específica, e a ausência de estufamento tampouco certifica segurança."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Biologia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2013-discursivo-biologia-03",
+      "examSourceKey": "uerj-2013-exame-discursivo-biologia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Indique duas ações dos macrófagos ativados relacionadas à defesa do organismo."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto sobre resposta imune intestinal e macrófagos no material da UERJ. Consulte o material na página 5 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Biologia.pdf#page=5",
+          "page": 5,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Dois papéis dos macrófagos Indique duas ações dos macrófagos ativados relacionadas à defesa do organismo.",
+      "answer": "Fagocitar microrganismos e apresentar antígenos a linfócitos, ajudando a coordenar a resposta adaptativa.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Biologia.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Dois papéis dos macrófagos",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 5,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Biologia.pdf",
+        "originalNumber": 3,
+        "institution": "UERJ",
+        "edition": 2013,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Dois papéis dos macrófagos",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma função remove partículas ou células estranhas; a outra permite o reconhecimento específico por outras células de defesa."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Biologia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2013-discursivo-biologia-04",
+      "examSourceKey": "uerj-2013-exame-discursivo-biologia",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quais duas funções desempenham os carboidratos liberados das reservas? Que organela contribui para o aumento do consumo de oxigênio e de ATP?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Gráfico da mobilização de reservas e aumento do consumo de O₂ durante a germinação. Consulte o material na página 6 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Biologia.pdf#page=6",
+          "page": 6,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Reservas de uma semente Quais duas funções desempenham os carboidratos liberados das reservas? Que organela contribui para o aumento do consumo de oxigênio e de ATP?",
+      "answer": "Os carboidratos fornecem combustível para respiração e matéria-prima para novas estruturas do embrião. A organela é a mitocôndria.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Biologia.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "Reservas de uma semente",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 6,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Biologia.pdf",
+        "originalNumber": 4,
+        "institution": "UERJ",
+        "edition": 2013,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Reservas de uma semente",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A hidratação reativa o metabolismo. A reserva precisa contribuir tanto com energia quanto com parte dos constituintes usados no crescimento."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Biologia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2013-discursivo-biologia-05",
+      "examSourceKey": "uerj-2013-exame-discursivo-biologia",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quem pode realizar os dois conjuntos de atividades A e B e por quê?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Esquema sobre trocas de O₂, CO₂ e matéria orgânica num ecossistema com animais e cianobactérias. Consulte o material na página 7 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Biologia.pdf#page=7",
+          "page": 7,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Dois metabolismos em um organismo Quem pode realizar os dois conjuntos de atividades A e B e por quê?",
+      "answer": "As cianobactérias. Além da respiração, realizam fotossíntese, que assimila CO₂, utiliza água e pode liberar O₂ enquanto forma matéria orgânica.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Biologia.pdf",
+      "page": 7,
+      "metadata": {
+        "topic": "Dois metabolismos em um organismo",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 7,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Biologia.pdf",
+        "originalNumber": 5,
+        "institution": "UERJ",
+        "edition": 2013,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Dois metabolismos em um organismo",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O animal participa da respiração, mas não fixa carbono fotossinteticamente. A combinação das duas vias distingue os organismos pedidos."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Biologia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2013-discursivo-biologia-06",
+      "examSourceKey": "uerj-2013-exame-discursivo-biologia",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Como Lamarck explicaria a adaptação? Como a síntese evolutiva moderna explica mudanças numa população?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Mudanças nos organismos em ambiente sujeito a alterações climáticas, segundo duas teorias. Consulte o material na página 8 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Biologia.pdf#page=8",
+          "page": 8,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Duas explicações para adaptação Como Lamarck explicaria a adaptação? Como a síntese evolutiva moderna explica mudanças numa população?",
+      "answer": "Na interpretação lamarckista, uso e desuso alterariam características durante a vida e essas modificações seriam herdadas. Na síntese moderna, a seleção altera frequências de variantes hereditárias, geradas sem finalidade adaptativa prévia.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Biologia.pdf",
+      "page": 8,
+      "metadata": {
+        "topic": "Duas explicações para adaptação",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 8,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Biologia.pdf",
+        "originalNumber": 6,
+        "institution": "UERJ",
+        "edition": 2013,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Duas explicações para adaptação",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O contraste central é entre aquisição orientada no indivíduo e sobrevivência e reprodução diferenciais de variantes numa população."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Biologia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2013-discursivo-biologia-07",
+      "examSourceKey": "uerj-2013-exame-discursivo-biologia",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que modificação explica o aumento da produção de calor nas mitocôndrias dessas células? Cite outro hormônio de efeito termogênico."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Situação sobre irisina e metabolismo energético do tecido adiposo no enunciado. Consulte o material na página 9 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Biologia.pdf#page=9",
+          "page": 9,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Produção de calor nas mitocôndrias Que modificação explica o aumento da produção de calor nas mitocôndrias dessas células? Cite outro hormônio de efeito termogênico.",
+      "answer": "Desacoplamento da fosforilação oxidativa. Hormônios tireoidianos como a tiroxina também estimulam o metabolismo e a produção de calor.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Biologia.pdf",
+      "page": 9,
+      "metadata": {
+        "topic": "Produção de calor nas mitocôndrias",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 9,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Biologia.pdf",
+        "originalNumber": 7,
+        "institution": "UERJ",
+        "edition": 2013,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Produção de calor nas mitocôndrias",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Parte da energia que poderia alimentar a síntese de ATP se dissipa como calor. Calcitonina, embora produzida na tireoide, não é o hormônio com esse papel."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Biologia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2013-discursivo-biologia-08",
+      "examSourceKey": "uerj-2013-exame-discursivo-biologia",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual ecossistema é a floresta tropical perenifólia, e por quê? Qual é A e como a luz limita sua produtividade média?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Gráfico comparativo de ecossistemas A, B e C e dados de produtividade primária líquida. Consulte o material na página 10 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Biologia.pdf#page=10",
+          "page": 10,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Produtividade por unidade de área Qual ecossistema é a floresta tropical perenifólia, e por quê? Qual é A e como a luz limita sua produtividade média?",
+      "answer": "C é a floresta tropical, com elevada disponibilidade de água e área foliar que permitem alta produção por metro quadrado. A é o mar aberto, onde a fotossíntese se restringe à faixa iluminada.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Biologia.pdf",
+      "page": 10,
+      "metadata": {
+        "topic": "Produtividade por unidade de área",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 10,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Biologia.pdf",
+        "originalNumber": 8,
+        "institution": "UERJ",
+        "edition": 2013,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Produtividade por unidade de área",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Diferencie a contribuição global de um ecossistema extenso da produtividade por unidade de área. Grande volume de água oceânica fica abaixo da zona fótica."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Biologia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2013-discursivo-biologia-09",
+      "examSourceKey": "uerj-2013-exame-discursivo-biologia",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Como a curva sustenta a classificação do animal como endotérmico? Qual faixa representa menor custo térmico e por quê?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Curva de taxa metabólica em função da temperatura do ambiente. Consulte o material na página 11 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Biologia.pdf#page=11",
+          "page": 11,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Um animal endotérmico no gráfico Como a curva sustenta a classificação do animal como endotérmico? Qual faixa representa menor custo térmico e por quê?",
+      "answer": "No frio, o metabolismo aumenta para gerar calor interno. Entre aproximadamente 25 °C e 35 °C há mínimo na curva, com menor exigência de ajustes metabólicos para manter a temperatura.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Biologia.pdf",
+      "page": 11,
+      "metadata": {
+        "topic": "Um animal endotérmico no gráfico",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 11,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Biologia.pdf",
+        "originalNumber": 9,
+        "institution": "UERJ",
+        "edition": 2013,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["leitura de evidência visual"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Um animal endotérmico no gráfico",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A faixa não é definida pelo máximo de metabolismo. O indicador relevante é o menor custo de regulação, a zona termoneutra do modelo."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Biologia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2013-discursivo-biologia-10",
+      "examSourceKey": "uerj-2013-exame-discursivo-biologia",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Ordene as meias-vidas dos RNAm de A, B e C e compare as meias-vidas das três proteínas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Curvas de concentração de três mensageiros e de seus produtos quando a transcrição é interrompida. Consulte o material na página 12 do caderno.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Biologia.pdf#page=12",
+          "page": 12,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Meias-vidas de proteínas e mensageiros Ordene as meias-vidas dos RNAm de A, B e C e compare as meias-vidas das três proteínas.",
+      "answer": "Mensageiros, da maior para a menor: C, B e A. Para as proteínas, as meias-vidas indicadas são iguais.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_Biologia.pdf",
+      "page": 12,
+      "metadata": {
+        "topic": "Meias-vidas de proteínas e mensageiros",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourcePage": 12,
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Biologia.pdf",
+        "originalNumber": 10,
+        "institution": "UERJ",
+        "edition": 2013,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Meias-vidas de proteínas e mensageiros",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Compare intervalos relativos de queda à metade, não concentrações absolutas. As duas famílias de curvas descrevem moléculas diferentes."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2013_ED_PR_Biologia.pdf"
+      }
+    }
+  ]
+}

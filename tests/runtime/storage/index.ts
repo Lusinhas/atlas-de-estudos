@@ -1,0 +1,1 @@
+export { nativeStorage } from "./native";

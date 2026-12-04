@@ -1,0 +1,566 @@
+{
+  "exam": {
+    "sourceKey": "comvest-2022-vagas-remanescentes-c6736883e98c0e",
+    "institutionSlug": "unicamp",
+    "year": 2022,
+    "phase": "Vagas Remanescentes",
+    "booklet": "Ciências Exatas e Tecnológicas · Dissertativa",
+    "title": "Unicamp 2022 · Vagas Remanescentes · Ciências Exatas e Tecnológicas · Dissertativa",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2021/10/CEXATAS_TEC-dissertativas.pdf",
+    "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2021/10/Resposta-Esperada_CE_VR2021.pdf",
+    "questionCount": 5,
+    "metadata": {
+      "modality": "Vagas Remanescentes",
+      "sourceIndexUrl": "https://www.comvest.unicamp.br/ingresso-2022/vagas-remanescentes-2022/provas-e-gabaritos/",
+      "originalQuestionCount": 5,
+      "questionCount": 5,
+      "includedNumbers": [1, 2, 3, 4, 5],
+      "pageCount": 7,
+      "totalOriginal": 5
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "comvest-2022-vagas-remanescentes-c6736883e98c0e--1",
+      "examSourceKey": "comvest-2022-vagas-remanescentes-c6736883e98c0e",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere \\(f(x)=2x-x^2\\) e \\(g(x)=x^2-4\\)."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Esboce a região limitada pelas curvas."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule o volume geométrico obtido ao girar a região em torno do eixo x."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Rotação de duas parábolas que atravessam o eixo Considere f(x)=2x-x^2 e g(x)=x^2-4. Esboce a região limitada pelas curvas. Calcule o volume geométrico obtido ao girar a região em torno do eixo x.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2021/10/CEXATAS_TEC-dissertativas.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 1,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/ingresso-2022/vagas-remanescentes-2022/provas-e-gabaritos/",
+        "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2021/10/Resposta-Esperada_CE_VR2021.pdf",
+        "wording": "Comando adaptado pelo Atlas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Rotação de duas parábolas que atravessam o eixo",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "As interseções são (−1,−3) e (2,0). Entre as duas, f fica acima de g. No esboço, f cruza o eixo em 0 e 2, enquanto g fica abaixo do eixo até x=2."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "De −1 a 0 há arruelas de raios −g e −f. De 0 a 2, a região atravessa o eixo e a seção é um disco de raio −g, pois −g≥f. Logo \\(V=\\pi[\\int_{-1}^{0}(g^2-f^2)\\,dx+\\int_0^2g^2\\,dx]=421\\pi/15\\). O espelho apresenta \\(27\\pi\\) ao descontar \\(\\pi f^2\\) também onde não existe furo; a diferença é \\(\\pi\\int_0^2 f^2\\,dx=16\\pi/15\\)."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "sourceProvider": "Comvest · respostas esperadas",
+        "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2021/10/Resposta-Esperada_CE_VR2021.pdf",
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "comvest-2022-vagas-remanescentes-c6736883e98c0e--2",
+      "examSourceKey": "comvest-2022-vagas-remanescentes-c6736883e98c0e",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Seja \\(f(x)=(x^2+9)/x\\), com x diferente de zero."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Determine os pontos críticos."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Classifique-os como máximos, mínimos ou pontos de inflexão."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Extremos de uma função racional Seja f(x)=(x^2+9)/x, com x diferente de zero. Determine os pontos críticos. Classifique-os como máximos, mínimos ou pontos de inflexão.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2021/10/CEXATAS_TEC-dissertativas.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 2,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/ingresso-2022/vagas-remanescentes-2022/provas-e-gabaritos/",
+        "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2021/10/Resposta-Esperada_CE_VR2021.pdf",
+        "wording": "Comando adaptado pelo Atlas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Extremos de uma função racional",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Escreva \\(f=x+9/x\\). A derivada \\(1-9/x^2\\) se anula em x=−3 e x=3. Os pontos no gráfico são (−3,−6) e (3,6). A origem não está no domínio."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A segunda derivada é \\(18/x^3\\). Seu sinal é negativo em −3 e positivo em 3. Portanto o primeiro ponto é um máximo local e o segundo, um mínimo local."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "sourceProvider": "Comvest · respostas esperadas",
+        "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2021/10/Resposta-Esperada_CE_VR2021.pdf",
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "comvest-2022-vagas-remanescentes-c6736883e98c0e--3",
+      "examSourceKey": "comvest-2022-vagas-remanescentes-c6736883e98c0e",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A transformação \\(R_\\theta(x,y)=(x\\cos\\theta-y\\sin\\theta,x\\sin\\theta+y\\cos\\theta)\\) gira o plano em torno da origem."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Qual é a matriz canônica dessa transformação?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Interprete geometricamente a potência de ordem n dessa matriz."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Potências de uma rotação A transformação R_\\theta(x,y)=(x\\cos\\theta-y\\sin\\theta,x\\sin\\theta+y\\cos\\theta) gira o plano em torno da origem. Qual é a matriz canônica dessa transformação? Interprete geometricamente a potência de ordem n dessa matriz.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2021/10/CEXATAS_TEC-dissertativas.pdf",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 3,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/ingresso-2022/vagas-remanescentes-2022/provas-e-gabaritos/",
+        "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2021/10/Resposta-Esperada_CE_VR2021.pdf",
+        "wording": "Comando adaptado pelo Atlas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Potências de uma rotação",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "As imagens dos dois vetores canônicos dão as colunas \\((\\cos\\theta,\\sin\\theta)\\) e \\((-\\sin\\theta,\\cos\\theta)\\)."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Multiplicar as matrizes corresponde a compor as transformações. Como o centro é sempre o mesmo, cada aplicação soma θ ao ângulo. A potência é uma rotação de ângulo nθ, equivalente a esse ângulo módulo \\(2\\pi\\)."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "sourceProvider": "Comvest · respostas esperadas",
+        "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2021/10/Resposta-Esperada_CE_VR2021.pdf",
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "comvest-2022-vagas-remanescentes-c6736883e98c0e--4",
+      "examSourceKey": "comvest-2022-vagas-remanescentes-c6736883e98c0e",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em \\(\\mathbb R^3\\), tome \\(T(x,y,z)=(2x+y,5y+3z,8z)\\)."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Encontre uma base em que T seja diagonal."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Justifique a independência linear dos vetores dessa base."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Três autovalores e uma base diagonal Em \\mathbb R^3, tome T(x,y,z)=(2x+y,5y+3z,8z). Encontre uma base em que T seja diagonal. Justifique a independência linear dos vetores dessa base.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2021/10/CEXATAS_TEC-dissertativas.pdf",
+      "page": 6,
+      "metadata": {
+        "originalNumber": 4,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/ingresso-2022/vagas-remanescentes-2022/provas-e-gabaritos/",
+        "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2021/10/Resposta-Esperada_CE_VR2021.pdf",
+        "wording": "Comando adaptado pelo Atlas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Três autovalores e uma base diagonal",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A matriz canônica é triangular e tem autovalores 2, 5 e 8. Resolvendo os três sistemas homogêneos, podemos escolher (1,0,0), (1,3,0) e (1,6,6), respectivamente. A diagonal na ordem indicada é (2,5,8)."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A matriz que tem esses vetores como colunas é triangular com diagonal (1,3,6). O determinante é 18, logo nenhuma combinação linear não trivial dessas colunas é zero."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "sourceProvider": "Comvest · respostas esperadas",
+        "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2021/10/Resposta-Esperada_CE_VR2021.pdf",
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "comvest-2022-vagas-remanescentes-c6736883e98c0e--5",
+      "examSourceKey": "comvest-2022-vagas-remanescentes-c6736883e98c0e",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere \\(y+4z=a\\), \\(3x-y+2z=b\\) e \\(x+y+6z=c\\), com parâmetros reais."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Que condição sobre a, b e c permite que o sistema tenha solução?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Quantas soluções existem quando a condição é satisfeita?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Condição de compatibilidade de um sistema Considere y+4z=a, 3x-y+2z=b e x+y+6z=c, com parâmetros reais. Que condição sobre a, b e c permite que o sistema tenha solução? Quantas soluções existem quando a condição é satisfeita?",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2021/10/CEXATAS_TEC-dissertativas.pdf",
+      "page": 7,
+      "metadata": {
+        "originalNumber": 5,
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/ingresso-2022/vagas-remanescentes-2022/provas-e-gabaritos/",
+        "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2021/10/Resposta-Esperada_CE_VR2021.pdf",
+        "wording": "Comando adaptado pelo Atlas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Condição de compatibilidade de um sistema",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Somar quatro vezes a primeira equação à segunda produz \\(3x+3y+18z=4a+b\\). O lado esquerdo também vale 3c pela terceira. Assim é necessário \\(4a+b=3c\\)."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Essa condição também é suficiente. Para qualquer \\(z=t\\), tome \\(y=a-4t\\) e \\(x=(a+b-6t)/3\\). A terceira equação passa a ser consequência das duas primeiras; há infinitas soluções."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "sourceProvider": "Comvest · respostas esperadas",
+        "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2021/10/Resposta-Esperada_CE_VR2021.pdf",
+        "sourcePage": null
+      }
+    }
+  ]
+}

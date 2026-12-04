@@ -1,0 +1,937 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2022-exame-unico-espanhol",
+    "institutionSlug": "uerj",
+    "year": 2022,
+    "phase": "Exame único",
+    "booklet": "Espanhol · seção alternativa",
+    "kind": "vestibular",
+    "title": "UERJ · 2022 · Exame Único · Espanhol · seção alternativa",
+    "sourceUrl": "https://www.vestibular.uerj.br/anexos/223/prova_2022.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/anexos/223/gabarito_2022.pdf",
+    "questionCount": 7,
+    "metadata": {
+      "questionCount": 7,
+      "totalOriginal": 60,
+      "originalQuestionCount": 60,
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=12028",
+      "nativeCoverage": "Questões 12 a 18, seção alternativa de Espanhol. As 53 questões comuns estão no caderno principal da edição.",
+      "languageOption": "Espanhol",
+      "languageRange": [12, 18],
+      "includedNumbers": [12, 13, 14, 15, 16, 17, 18],
+      "relatedExamSourceKey": "uerj-2022-exame-unico-ingles"
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2022-exame-unico-espanhol-12",
+      "examSourceKey": "uerj-2022-exame-unico-espanhol",
+      "number": 12,
+      "code": "12",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "¿Cómo valora la esposa del coronel la decisión de conservar el gallo?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Gabriel García Márquez, El coronel no tiene quien le escriba. Caderno oficial, página 8.",
+          "url": "https://www.vestibular.uerj.br/anexos/223/prova_2022.pdf#page=8",
+          "provider": "UERJ",
+          "page": 8
+        },
+        {
+          "type": "source",
+          "text": "Material e alternativas da questão 12. Caderno oficial, página 9.",
+          "url": "https://www.vestibular.uerj.br/anexos/223/prova_2022.pdf#page=9",
+          "provider": "UERJ",
+          "page": 9
+        }
+      ],
+      "searchText": "El gallo de la familia ¿Cómo valora la esposa del coronel la decisión de conservar el gallo?",
+      "answer": "B",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/223/prova_2022.pdf",
+      "page": 9,
+      "metadata": {
+        "topic": "El gallo de la familia",
+        "edition": 2022,
+        "institution": "UERJ",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=12028",
+        "sourcePage": 9,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/223/gabarito_2022.pdf",
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/40.pdf",
+        "originalNumber": 12,
+        "wording": "Enunciado adaptado pelo Atlas; para obras, figuras e dados, ver o material oficial vinculado.",
+        "answerProvenance": "Gabarito oficial da UERJ, confrontado com a questão e a fundamentação da banca.",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "dificil",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/40.pdf",
+          "sourcePage": 13,
+          "percentCorrect": 15.01,
+          "sourceSha256": "ff08de2d929ff7a9a86b7ef2956407afd860433a4153374d6bb24fc85e6ba81b"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Un prejuicio."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Una falta de sensatez."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Una esperanza."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Un remordimiento."
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "hasSolution": true,
+      "solution": {
+        "title": "El gallo de la familia",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/223/gabarito_2022.pdf",
+        "sourcePage": 1,
+        "sourceProvider": "UERJ",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As dificuldades financeiras da família e as críticas da mulher ao animal mostram que, para ela, mantê-lo é uma insensatez."
+          }
+        ],
+        "parts": [],
+        "why": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2022-exame-unico-espanhol-13",
+      "examSourceKey": "uerj-2022-exame-unico-espanhol",
+      "number": 13,
+      "code": "13",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "¿Qué pasaje indica que dos acciones transcurren a la vez?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Gabriel García Márquez, El coronel no tiene quien le escriba. Caderno oficial, página 8.",
+          "url": "https://www.vestibular.uerj.br/anexos/223/prova_2022.pdf#page=8",
+          "provider": "UERJ",
+          "page": 8
+        },
+        {
+          "type": "source",
+          "text": "Material e alternativas da questão 13. Caderno oficial, página 9.",
+          "url": "https://www.vestibular.uerj.br/anexos/223/prova_2022.pdf#page=9",
+          "provider": "UERJ",
+          "page": 9
+        }
+      ],
+      "searchText": "Dos acciones simultáneas ¿Qué pasaje indica que dos acciones transcurren a la vez?",
+      "answer": "A",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/223/prova_2022.pdf",
+      "page": 9,
+      "metadata": {
+        "topic": "Dos acciones simultáneas",
+        "edition": 2022,
+        "institution": "UERJ",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=12028",
+        "sourcePage": 9,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/223/gabarito_2022.pdf",
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/40.pdf",
+        "originalNumber": 13,
+        "wording": "Enunciado adaptado pelo Atlas; para obras, figuras e dados, ver o material oficial vinculado.",
+        "answerProvenance": "Gabarito oficial da UERJ, confrontado com a questão e a fundamentação da banca.",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "medio",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/40.pdf",
+          "sourcePage": 13,
+          "percentCorrect": 41.71,
+          "sourceSha256": "ff08de2d929ff7a9a86b7ef2956407afd860433a4153374d6bb24fc85e6ba81b"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "La oración con mientras, línea 6."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "La oración con sólo entonces, línea 17."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "La oración sobre el final del maíz, línea 29."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "La oración con después, línea 32."
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "hasSolution": true,
+      "solution": {
+        "title": "Dos acciones simultáneas",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/223/gabarito_2022.pdf",
+        "sourcePage": 1,
+        "sourceProvider": "UERJ",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Mientras apresenta uma ação como quadro temporal de outra que ocorre durante o mesmo intervalo."
+          }
+        ],
+        "parts": [],
+        "why": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2022-exame-unico-espanhol-14",
+      "examSourceKey": "uerj-2022-exame-unico-espanhol",
+      "number": 14,
+      "code": "14",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "¿Qué pasaje ofrece el indicio más directo de la enfermedad respiratoria de la esposa?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Gabriel García Márquez, El coronel no tiene quien le escriba. Caderno oficial, página 8.",
+          "url": "https://www.vestibular.uerj.br/anexos/223/prova_2022.pdf#page=8",
+          "provider": "UERJ",
+          "page": 8
+        },
+        {
+          "type": "source",
+          "text": "Material e alternativas da questão 14. Caderno oficial, página 9.",
+          "url": "https://www.vestibular.uerj.br/anexos/223/prova_2022.pdf#page=9",
+          "provider": "UERJ",
+          "page": 9
+        }
+      ],
+      "searchText": "Indicios sobre la salud ¿Qué pasaje ofrece el indicio más directo de la enfermedad respiratoria de la esposa?",
+      "answer": "C",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/223/prova_2022.pdf",
+      "page": 9,
+      "metadata": {
+        "topic": "Indicios sobre la salud",
+        "edition": 2022,
+        "institution": "UERJ",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=12028",
+        "sourcePage": 9,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/223/gabarito_2022.pdf",
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/40.pdf",
+        "originalNumber": 14,
+        "wording": "Enunciado adaptado pelo Atlas; para obras, figuras e dados, ver o material oficial vinculado.",
+        "answerProvenance": "Gabarito oficial da UERJ, confrontado com a questão e a fundamentação da banca.",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "medio",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/40.pdf",
+          "sourcePage": 14,
+          "percentCorrect": 52.41,
+          "sourceSha256": "ff08de2d929ff7a9a86b7ef2956407afd860433a4153374d6bb24fc85e6ba81b"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "La descripción de los cartílagos, líneas 10–11."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "La imagen de las vísceras, línea 19."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Los silbidos de los pulmones y la mención del asma, líneas 19–20."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "La afirmación sobre estar en forma, línea 21."
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "hasSolution": true,
+      "solution": {
+        "title": "Indicios sobre la salud",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/223/gabarito_2022.pdf",
+        "sourcePage": 1,
+        "sourceProvider": "UERJ",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A referência ao ruído da respiração é acompanhada da identificação da personagem como asmática. O trecho descreve diretamente a condição solicitada."
+          }
+        ],
+        "parts": [],
+        "why": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2022-exame-unico-espanhol-15",
+      "examSourceKey": "uerj-2022-exame-unico-espanhol",
+      "number": 15,
+      "code": "15",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "¿Qué tipo de uso se hace del adjetivo que relaciona la respiración con piedras en la línea 10?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Gabriel García Márquez, El coronel no tiene quien le escriba. Caderno oficial, página 8.",
+          "url": "https://www.vestibular.uerj.br/anexos/223/prova_2022.pdf#page=8",
+          "provider": "UERJ",
+          "page": 8
+        },
+        {
+          "type": "source",
+          "text": "Material e alternativas da questão 15. Caderno oficial, página 9.",
+          "url": "https://www.vestibular.uerj.br/anexos/223/prova_2022.pdf#page=9",
+          "provider": "UERJ",
+          "page": 9
+        }
+      ],
+      "searchText": "La respiración pedregosa ¿Qué tipo de uso se hace del adjetivo que relaciona la respiración con piedras en la línea 10?",
+      "answer": "D",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/223/prova_2022.pdf",
+      "page": 9,
+      "metadata": {
+        "topic": "La respiración pedregosa",
+        "edition": 2022,
+        "institution": "UERJ",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=12028",
+        "sourcePage": 9,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/223/gabarito_2022.pdf",
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/40.pdf",
+        "originalNumber": 15,
+        "wording": "Enunciado adaptado pelo Atlas; para obras, figuras e dados, ver o material oficial vinculado.",
+        "answerProvenance": "Gabarito oficial da UERJ, confrontado com a questão e a fundamentação da banca.",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "medio",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/40.pdf",
+          "sourcePage": 14,
+          "percentCorrect": 56.98,
+          "sourceSha256": "ff08de2d929ff7a9a86b7ef2956407afd860433a4153374d6bb24fc85e6ba81b"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Irónico"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Metonímico"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Eufemístico"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Metafórico"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "hasSolution": true,
+      "solution": {
+        "title": "La respiración pedregosa",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/223/gabarito_2022.pdf",
+        "sourcePage": 1,
+        "sourceProvider": "UERJ",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A irregularidade e a aspereza associadas a um terreno pedregoso são transferidas para o ritmo da respiração."
+          }
+        ],
+        "parts": [],
+        "why": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2022-exame-unico-espanhol-16",
+      "examSourceKey": "uerj-2022-exame-unico-espanhol",
+      "number": 16,
+      "code": "16",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "En la línea 13, ¿a qué se refiere le en la expresión sobre no prestar atención?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Gabriel García Márquez, El coronel no tiene quien le escriba. Caderno oficial, página 8.",
+          "url": "https://www.vestibular.uerj.br/anexos/223/prova_2022.pdf#page=8",
+          "provider": "UERJ",
+          "page": 8
+        },
+        {
+          "type": "source",
+          "text": "Material e alternativas da questão 16. Caderno oficial, página 9.",
+          "url": "https://www.vestibular.uerj.br/anexos/223/prova_2022.pdf#page=9",
+          "provider": "UERJ",
+          "page": 9
+        }
+      ],
+      "searchText": "El referente de le En la línea 13, ¿a qué se refiere le en la expresión sobre no prestar atención?",
+      "answer": "B",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/223/prova_2022.pdf",
+      "page": 9,
+      "metadata": {
+        "topic": "El referente de le",
+        "edition": 2022,
+        "institution": "UERJ",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=12028",
+        "sourcePage": 9,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/223/gabarito_2022.pdf",
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/40.pdf",
+        "originalNumber": 16,
+        "wording": "Enunciado adaptado pelo Atlas; para obras, figuras e dados, ver o material oficial vinculado.",
+        "answerProvenance": "Gabarito oficial da UERJ, confrontado com a questão e a fundamentação da banca.",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "facil",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/40.pdf",
+          "sourcePage": 15,
+          "percentCorrect": 72.71,
+          "sourceSha256": "ff08de2d929ff7a9a86b7ef2956407afd860433a4153374d6bb24fc85e6ba81b"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Al café."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A la mujer."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "A la espina."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Al muerto."
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "hasSolution": true,
+      "solution": {
+        "title": "El referente de le",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/223/gabarito_2022.pdf",
+        "sourcePage": 1,
+        "sourceProvider": "UERJ",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Reconstrua quem, no diálogo, poderia ter recebido a atenção do personagem. O pronome retoma a esposa, não um objeto mencionado nas proximidades."
+          }
+        ],
+        "parts": [],
+        "why": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2022-exame-unico-espanhol-17",
+      "examSourceKey": "uerj-2022-exame-unico-espanhol",
+      "number": 17,
+      "code": "17",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "¿Cómo presenta la construcción volvió a sentir el hecho narrado en la línea 15?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Gabriel García Márquez, El coronel no tiene quien le escriba. Caderno oficial, página 8.",
+          "url": "https://www.vestibular.uerj.br/anexos/223/prova_2022.pdf#page=8",
+          "provider": "UERJ",
+          "page": 8
+        },
+        {
+          "type": "source",
+          "text": "Material e alternativas da questão 17. Caderno oficial, página 10.",
+          "url": "https://www.vestibular.uerj.br/anexos/223/prova_2022.pdf#page=10",
+          "provider": "UERJ",
+          "page": 10
+        }
+      ],
+      "searchText": "El valor de volver a ¿Cómo presenta la construcción volvió a sentir el hecho narrado en la línea 15?",
+      "answer": "C",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/223/prova_2022.pdf",
+      "page": 10,
+      "metadata": {
+        "topic": "El valor de volver a",
+        "edition": 2022,
+        "institution": "UERJ",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=12028",
+        "sourcePage": 10,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/223/gabarito_2022.pdf",
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/40.pdf",
+        "originalNumber": 17,
+        "wording": "Enunciado adaptado pelo Atlas; para obras, figuras e dados, ver o material oficial vinculado.",
+        "answerProvenance": "Gabarito oficial da UERJ, confrontado com a questão e a fundamentação da banca.",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "medio",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/40.pdf",
+          "sourcePage": 15,
+          "percentCorrect": 58.65,
+          "sourceSha256": "ff08de2d929ff7a9a86b7ef2956407afd860433a4153374d6bb24fc85e6ba81b"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Como efecto consecutivo."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Como acción anterior a otra."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Como una acción repetida."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Como acciones simultáneas."
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "hasSolution": true,
+      "solution": {
+        "title": "El valor de volver a",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/223/gabarito_2022.pdf",
+        "sourcePage": 1,
+        "sourceProvider": "UERJ",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A perífrase volver a mais infinitivo indica que a experiência de sentir já havia ocorrido e se repete."
+          }
+        ],
+        "parts": [],
+        "why": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2022-exame-unico-espanhol-18",
+      "examSourceKey": "uerj-2022-exame-unico-espanhol",
+      "number": 18,
+      "code": "18",
+      "subjectSlug": "espanhol",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "La esposa se pregunta qué podrán haberle visto a un gallo tan feo. ¿Qué pretende con esa pregunta indirecta?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Gabriel García Márquez, El coronel no tiene quien le escriba. Caderno oficial, página 8.",
+          "url": "https://www.vestibular.uerj.br/anexos/223/prova_2022.pdf#page=8",
+          "provider": "UERJ",
+          "page": 8
+        },
+        {
+          "type": "source",
+          "text": "Material e alternativas da questão 18. Caderno oficial, página 10.",
+          "url": "https://www.vestibular.uerj.br/anexos/223/prova_2022.pdf#page=10",
+          "provider": "UERJ",
+          "page": 10
+        }
+      ],
+      "searchText": "El juicio sobre el gallo La esposa se pregunta qué podrán haberle visto a un gallo tan feo. ¿Qué pretende con esa pregunta indirecta?",
+      "answer": "D",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/223/prova_2022.pdf",
+      "page": 10,
+      "metadata": {
+        "topic": "El juicio sobre el gallo",
+        "edition": 2022,
+        "institution": "UERJ",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=12028",
+        "sourcePage": 10,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/223/gabarito_2022.pdf",
+        "commentaryUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/40.pdf",
+        "originalNumber": 18,
+        "wording": "Enunciado adaptado pelo Atlas; para obras, figuras e dados, ver o material oficial vinculado.",
+        "answerProvenance": "Gabarito oficial da UERJ, confrontado com a questão e a fundamentação da banca.",
+        "difficultyReview": {
+          "basis": "official",
+          "label": "facil",
+          "sourceUrl": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/40.pdf",
+          "sourcePage": 16,
+          "percentCorrect": 71.1,
+          "sourceSha256": "ff08de2d929ff7a9a86b7ef2956407afd860433a4153374d6bb24fc85e6ba81b"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Pedir un dato objetivo."
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Aclarar un hecho."
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Refutar una tesis formal."
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "Quitar valor a la idea de que el gallo sea valioso."
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "hasSolution": true,
+      "solution": {
+        "title": "El juicio sobre el gallo",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/223/gabarito_2022.pdf",
+        "sourcePage": 1,
+        "sourceProvider": "UERJ",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O adjetivo depreciativo e o contexto de oposição ao gasto com o animal mostram que a mulher manifesta desprezo; não espera uma informação neutra."
+          }
+        ],
+        "parts": [],
+        "why": null
+      }
+    }
+  ]
+}

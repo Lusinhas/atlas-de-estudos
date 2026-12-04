@@ -1,0 +1,336 @@
+{
+  "exam": {
+    "sourceKey": "uel-2019-segunda-fase-arte",
+    "institutionSlug": "uel",
+    "year": 2019,
+    "phase": "2ª fase",
+    "booklet": "Artes",
+    "title": "UEL · 2019 · 2ª fase · Artes",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmM3MzAwOGViNzFiN2MwOWIwMjY1OTYxM2RlYmRhZmU0NzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmM3MzAwOGViNzFiN2MwOWIwMjY1OTYxM2RlYmRhZmU0NzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==",
+    "questionCount": 4,
+    "metadata": {
+      "totalOriginal": 4,
+      "questionCount": 4,
+      "includedNumbers": [1, 2, 3, 4],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/229/Fase/2/Atividade/6072",
+      "sourceSha256": "2b5da76c37df514140a2ce8c9a6773e72ff9fd9cff43e83489d50f345fb7ebb3",
+      "nativeCoverage": "Bloco disciplinar completo, com 4 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2019-segunda-fase-arte--1",
+      "examSourceKey": "uel-2019-segunda-fase-arte",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Examine o parangolé de Hélio Oiticica e a canção citada na questão."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Descreva os elementos visuais e sua relação com o corpo."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Compare performance e happening, apontando semelhanças e diferenças."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Parangolé, performance e happening Examine o parangolé de Hélio Oiticica e a canção citada na questão. Descreva os elementos visuais e sua relação com o corpo. Compare performance e happening, apontando semelhanças e diferenças.",
+      "answer": "Capas, tecidos, camadas e cores mudam de aspecto quando a pessoa os veste, gira ou dança. O corpo e o movimento fazem parte da obra, que não se esgota como objeto exposto. Ambos transformam ações no tempo e no espaço em material artístico e podem combinar linguagens. Performance pode centrar-se numa ação planejada do artista; happening costuma atribuir maior importância à participação e ao desenrolar imprevisível do acontecimento. A separação não é absoluta.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmM3MzAwOGViNzFiN2MwOWIwMjY1OTYxM2RlYmRhZmU0NzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==",
+      "page": 1,
+      "metadata": {
+        "topic": "Parangolé, performance e happening",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2019,
+        "sourcePage": 1,
+        "answerSourcePage": 1,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/229/Fase/2/Atividade/6072",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmM3MzAwOGViNzFiN2MwOWIwMjY1OTYxM2RlYmRhZmU0NzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==#page=1",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Parangolé, performance e happening",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Capas, tecidos, camadas e cores mudam de aspecto quando a pessoa os veste, gira ou dança. O corpo e o movimento fazem parte da obra, que não se esgota como objeto exposto."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Ambos transformam ações no tempo e no espaço em material artístico e podem combinar linguagens. Performance pode centrar-se numa ação planejada do artista; happening costuma atribuir maior importância à participação e ao desenrolar imprevisível do acontecimento. A separação não é absoluta."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmM3MzAwOGViNzFiN2MwOWIwMjY1OTYxM2RlYmRhZmU0NzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==#page=1",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uel-2019-segunda-fase-arte--2",
+      "examSourceKey": "uel-2019-segunda-fase-arte",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Identifique um movimento presente no século XVIII e outro no XIX em que a luz ocupa papel decisivo. Cite quatro características de cada um."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "A luz em dois movimentos da pintura Identifique um movimento presente no século XVIII e outro no XIX em que a luz ocupa papel decisivo. Cite quatro características de cada um.",
+      "answer": "No barroco observam-se contrastes intensos de claro-escuro, foco de luz direcionado, composições diagonais e gestos dramáticos que guiam a emoção do observador. No impressionismo destacam-se a observação das mudanças da luz natural, pintura ao ar livre, pinceladas curtas e justaposição de cores que se combinam na percepção, sem depender de contornos rígidos.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmM3MzAwOGViNzFiN2MwOWIwMjY1OTYxM2RlYmRhZmU0NzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==",
+      "page": 2,
+      "metadata": {
+        "topic": "A luz em dois movimentos da pintura",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2019,
+        "sourcePage": 2,
+        "answerSourcePage": 2,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/229/Fase/2/Atividade/6072",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmM3MzAwOGViNzFiN2MwOWIwMjY1OTYxM2RlYmRhZmU0NzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==#page=2",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A luz em dois movimentos da pintura",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No barroco observam-se contrastes intensos de claro-escuro, foco de luz direcionado, composições diagonais e gestos dramáticos que guiam a emoção do observador. No impressionismo destacam-se a observação das mudanças da luz natural, pintura ao ar livre, pinceladas curtas e justaposição de cores que se combinam na percepção, sem depender de contornos rígidos."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmM3MzAwOGViNzFiN2MwOWIwMjY1OTYxM2RlYmRhZmU0NzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==#page=2",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "uel-2019-segunda-fase-arte--3",
+      "examSourceKey": "uel-2019-segunda-fase-arte",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Situe A criação de Adão no seu período histórico e descreva-a empregando os termos perspectiva e volume."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Espaço e corpo em Michelangelo Situe A criação de Adão no seu período histórico e descreva-a empregando os termos perspectiva e volume.",
+      "answer": "O afresco da Capela Sistina participa do Renascimento italiano. O estudo anatômico e a modelagem por luz e sombra conferem volume aos corpos de Adão e Deus. A perspectiva e o escorço organizam profundidade na superfície pintada, e a quase união das mãos concentra a ação. O tema bíblico convive com a valorização humanista da figura humana.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmM3MzAwOGViNzFiN2MwOWIwMjY1OTYxM2RlYmRhZmU0NzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==",
+      "page": 3,
+      "metadata": {
+        "topic": "Espaço e corpo em Michelangelo",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2019,
+        "sourcePage": 3,
+        "answerSourcePage": 3,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/229/Fase/2/Atividade/6072",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmM3MzAwOGViNzFiN2MwOWIwMjY1OTYxM2RlYmRhZmU0NzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==#page=3",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["modelagem com restrições"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Espaço e corpo em Michelangelo",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O afresco da Capela Sistina participa do Renascimento italiano. O estudo anatômico e a modelagem por luz e sombra conferem volume aos corpos de Adão e Deus. A perspectiva e o escorço organizam profundidade na superfície pintada, e a quase união das mãos concentra a ação. O tema bíblico convive com a valorização humanista da figura humana."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmM3MzAwOGViNzFiN2MwOWIwMjY1OTYxM2RlYmRhZmU0NzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==#page=3",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "uel-2019-segunda-fase-arte--4",
+      "examSourceKey": "uel-2019-segunda-fase-arte",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Identifique o movimento artístico de Vega-Nor e contextualize-o. Descreva quatro características presentes nessa linguagem."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Ilusão de movimento em Vasarely Identifique o movimento artístico de Vega-Nor e contextualize-o. Descreva quatro características presentes nessa linguagem.",
+      "answer": "A obra pertence à op art, que ganhou projeção nos anos 1960 ao investigar a percepção visual. Emprega formas geométricas repetidas, contrastes cromáticos, variações sistemáticas de escala e deformações de uma malha que sugerem volume ou movimento. A superfície permanece imóvel enquanto o observador percebe expansão, ondulação ou vibração.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmM3MzAwOGViNzFiN2MwOWIwMjY1OTYxM2RlYmRhZmU0NzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==",
+      "page": 4,
+      "metadata": {
+        "topic": "Ilusão de movimento em Vasarely",
+        "originalNumber": 4,
+        "institution": "UEL",
+        "edition": 2019,
+        "sourcePage": 4,
+        "answerSourcePage": 4,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/229/Fase/2/Atividade/6072",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmM3MzAwOGViNzFiN2MwOWIwMjY1OTYxM2RlYmRhZmU0NzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==#page=4",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Ilusão de movimento em Vasarely",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A obra pertence à op art, que ganhou projeção nos anos 1960 ao investigar a percepção visual. Emprega formas geométricas repetidas, contrastes cromáticos, variações sistemáticas de escala e deformações de uma malha que sugerem volume ou movimento. A superfície permanece imóvel enquanto o observador percebe expansão, ondulação ou vibração."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmM3MzAwOGViNzFiN2MwOWIwMjY1OTYxM2RlYmRhZmU0NzA3Y2YxNTg5ODA3MGU4ZjY4MTE2NTk4YTlhODI4ZGFkMGU1MTAxOTYwZThhNjBmN2I1MzE4NzI2ZDIxZDk4YQ==#page=4",
+        "sourcePage": 4
+      }
+    }
+  ]
+}

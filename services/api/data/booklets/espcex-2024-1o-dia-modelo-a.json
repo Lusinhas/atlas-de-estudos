@@ -1,0 +1,295 @@
+{
+  "exam": {
+    "sourceKey": "espcex-2024-1o-dia-modelo-a",
+    "institutionSlug": "espcex",
+    "year": 2024,
+    "phase": "1º dia",
+    "booklet": "Modelo A",
+    "title": "EsPCEx 2024/2025 · 1º dia · Modelo A",
+    "kind": "vestibular",
+    "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/provas_2024.zip",
+    "answerUrl": "https://espcex.eb.mil.br/images/concurso/provas/provas_2024.zip",
+    "metadata": {
+      "sourceIndexUrl": "https://espcex.eb.mil.br/index.php/concurso/provas-anteriores",
+      "archiveMember": "provas_2024/2024 PROVA MODELO A.pdf",
+      "yearType": "concurso",
+      "includedNumbers": [24, 27]
+    },
+    "questionCount": 2
+  },
+  "questions": [
+    {
+      "sourceKey": "espcex-2024-1o-dia-modelo-a--24",
+      "examSourceKey": "espcex-2024-1o-dia-modelo-a",
+      "number": 24,
+      "code": "24",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Duas calotas esféricas idênticas são espelhadas em lados diferentes de modo a formarem o espelho convexo (\\(\\alpha_1\\)), e o espelho côncavo (\\(\\alpha_2\\)), ambos gaussianos. Eles são dispostos com seus respectivos eixos principais sobre a reta \\(r\\), conforme representado no desenho a seguir. Entre os espelhos, no centro de curvatura de \\(\\alpha_2\\) e a 2,0 mm do vértice de \\(\\alpha_1\\), é colocado um ponto luminoso O sobre a reta \\(r\\). Sabendo que a distância focal de \\(\\alpha_1\\) é 1,0 mm, a distância entre a primeira imagem do ponto luminoso formada por \\(\\alpha_1\\) e a primeira imagem do ponto luminoso formada por \\(\\alpha_2\\) é de, aproximadamente:"
+        },
+        {
+          "type": "figure",
+          "layout": "wide",
+          "asset": {
+            "key": "media/1da55f8290de7429c84b090c.webp",
+            "alt": "Espelhos esféricos sobre o eixo r, com a fonte O entre o espelho convexo e o côncavo."
+          }
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "0,7 mm"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "1,4 mm"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2,0 mm"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2,5 mm"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "2,7 mm"
+            }
+          ]
+        }
+      ],
+      "answer": "E",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/provas_2024.zip",
+      "page": 9,
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "kind": "editorial",
+        "title": "Localize cada imagem em relação ao objeto",
+        "author": "Atlas de Estudos",
+        "parts": [],
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O ponto O ocupa o centro de curvatura do espelho côncavo. Os raios emitidos por esse ponto incidem perpendicularmente no espelho e retornam ao ponto de partida. Portanto, a primeira imagem nesse espelho coincide com O."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No espelho convexo, a distância focal tem sinal negativo. Usando milímetros como unidade, temos \\(f=-1\\) e distância do objeto \\(p=2\\). A equação de Gauss dá"
+          },
+          {
+            "type": "formula",
+            "display": true,
+            "tex": "\\frac1{p'}=\\frac1f-\\frac1p=-1-\\frac12=-\\frac32\\quad\\Longrightarrow\\quad p'=-\\frac23\\,\\mathrm{mm}."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A imagem virtual fica atrás do espelho convexo, enquanto O está 2 mm à frente dele. A distância entre as duas imagens é \\(2+2/3\\approx2{,}7\\,\\mathrm{mm}\\), alternativa E."
+          }
+        ],
+        "why": null,
+        "sourceProvider": "ESPCEX · gabarito definitivo",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/provas_2024.zip",
+        "sourcePage": 1
+      },
+      "metadata": {
+        "originalNumber": 24,
+        "sourcePage": 9,
+        "difficultySource": "Estimativa editorial do Atlas",
+        "originalAnswer": "E",
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "searchText": "Duas calotas esféricas idênticas são espelhadas em lados diferentes de modo a formarem o espelho convexo (\\(\\alpha_1\\)), e o espelho côncavo (\\(\\alpha_2\\)), ambos gaussianos. Eles são dispostos com seus respectivos eixos principais sobre a reta \\(r\\), conforme representado no desenho a seguir. Entre os espelhos, no centro de curvatura de \\(\\alpha_2\\) e a 2,0 mm do vértice de \\(\\alpha_1\\), é colocado um ponto luminoso O sobre a reta \\(r\\). Sabendo que a distância focal de \\(\\alpha_1\\) é 1,0 mm, a distância entre a primeira imagem do ponto luminoso formada por \\(\\alpha_1\\) e a primeira imagem do ponto luminoso formada por \\(\\alpha_2\\) é de, aproximadamente: "
+    },
+    {
+      "sourceKey": "espcex-2024-1o-dia-modelo-a--27",
+      "examSourceKey": "espcex-2024-1o-dia-modelo-a",
+      "number": 27,
+      "code": "27",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "objetiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O desenho a seguir representa um retângulo formado por duas hastes paralelas, condutoras, sendo uma ideal e a outra com resistência R constante e, ainda, dois fios condutores, paralelos e ideais. Os fios, de comprimento L, deslocam-se com as extremidades sobre as hastes com velocidades constantes, paralelas às hastes e respectivamente iguais a \\(\\vec v_1\\) e \\(\\vec v_2\\). Na região do retângulo há um campo magnético uniforme \\(\\vec B\\), perpendicular ao plano da folha desta prova e saindo dela."
+        },
+        {
+          "type": "figure",
+          "layout": "wide",
+          "asset": {
+            "key": "media/db2efe632251050b0c4d4c11.webp",
+            "alt": "Duas hastes paralelas e dois fios que se afastam em campo magnético perpendicular à folha."
+          }
+        },
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Podemos afirmar que, no instante em que o desenho é representado, a intensidade da corrente elétrica circulando no retângulo é de:"
+        }
+      ],
+      "context": null,
+      "choices": [
+        {
+          "letter": "A",
+          "position": 0,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(\\dfrac{BL}{R}\\left(\\left|\\vec v_1-\\vec v_2\\right|\\right)\\)"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "position": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(\\dfrac{BL}{R}\\left(\\left|2\\vec v_2-\\vec v_1\\right|\\right)\\)"
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "position": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(\\dfrac{BL}{R}\\left(\\left|\\vec v_1+\\vec v_2\\right|\\right)\\)"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "position": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(\\dfrac{BL}{2R}\\left(\\left|\\vec v_1-\\vec v_2\\right|\\right)\\)"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "position": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "role": "body",
+              "text": "\\(\\dfrac{BL}{2R}\\left(\\left|2\\vec v_1+\\vec v_2\\right|\\right)\\)"
+            }
+          ]
+        }
+      ],
+      "answer": "A",
+      "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/provas_2024.zip",
+      "page": 11,
+      "hasSolution": true,
+      "aliases": [],
+      "solution": {
+        "kind": "editorial",
+        "title": "A variação da área produz a corrente induzida",
+        "author": "Atlas de Estudos",
+        "parts": [],
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Chame de \\(d\\) a distância entre os fios. A área da espira é \\(Ld\\). Como o campo é uniforme e perpendicular ao circuito, a variação do fluxo acompanha a variação dessa distância."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O desenho mostra os fios deslocando-se em sentidos opostos. A rapidez com que a separação cresce é a rapidez relativa \\(|\\vec v_2-\\vec v_1|\\), que aqui coincide com a soma dos módulos."
+          },
+          {
+            "type": "formula",
+            "display": true,
+            "tex": "|\\mathcal E|=\\left|\\frac{d\\Phi}{dt}\\right|=BL\\left|\\vec v_2-\\vec v_1\\right|."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A única resistência indicada para o circuito é \\(R\\). Pela lei de Ohm, \\(I=|\\mathcal E|/R\\). A ordem dos dois vetores na diferença não altera seu módulo, o que dá a alternativa A."
+          }
+        ],
+        "why": null,
+        "sourceProvider": "ESPCEX · gabarito definitivo",
+        "sourceUrl": "https://espcex.eb.mil.br/images/concurso/provas/provas_2024.zip",
+        "sourcePage": 1
+      },
+      "metadata": {
+        "originalNumber": 27,
+        "sourcePage": 11,
+        "difficultySource": "Estimativa editorial do Atlas",
+        "originalAnswer": "A",
+        "transcription": {
+          "status": "pending"
+        },
+        "difficultyReview": {
+          "basis": "editorial-estimate",
+          "label": "medio"
+        }
+      },
+      "searchText": "O desenho a seguir representa um retângulo formado por duas hastes paralelas, condutoras, sendo uma ideal e a outra com resistência R constante e, ainda, dois fios condutores, paralelos e ideais. Os fios, de comprimento L, deslocam-se com as extremidades sobre as hastes com velocidades constantes, paralelas às hastes e respectivamente iguais a \\(\\vec v_1\\) e \\(\\vec v_2\\). Na região do retângulo há um campo magnético uniforme \\(\\vec B\\), perpendicular ao plano da folha desta prova e saindo dela.  Podemos afirmar que, no instante em que o desenho é representado, a intensidade da corrente elétrica circulando no retângulo é de:"
+    }
+  ]
+}

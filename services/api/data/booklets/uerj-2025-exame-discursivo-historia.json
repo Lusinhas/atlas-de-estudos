@@ -1,0 +1,783 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2025-exame-discursivo-historia",
+    "institutionSlug": "uerj",
+    "year": 2025,
+    "phase": "2ª fase",
+    "booklet": "História",
+    "kind": "vestibular",
+    "title": "UERJ 2025 · Exame Discursivo · História",
+    "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/provas/Historia.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Historia.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "questionCount": 10,
+      "originalQuestionCount": 10,
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=15203",
+      "coverage": "Caderno integral de História, questões 01 a 10.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2025-discursivo-historia-01",
+      "examSourceKey": "uerj-2025-exame-discursivo-historia",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "facil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que significado histórico a restituição do manto tem para o povo Tupinambá? Por que parte dos museus europeus do século XVIII formou coleções por saques e pilhagens?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Fotografia do manto e reportagem da Agência Brasil sobre sua restituição, julho de 2024. Consulte o material na página 3 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/253/provas/Historia.pdf#page=3",
+          "page": 3,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "A devolução do manto tupinambá Que significado histórico a restituição do manto tem para o povo Tupinambá? Por que parte dos museus europeus do século XVIII formou coleções por saques e pilhagens?",
+      "answer": "A restituição reconhece o vínculo de um objeto sagrado com a ancestralidade e a identidade de seu povo. O domínio colonial permitia apropriar-se de objetos e exibi-los em coleções que exaltavam o poder imperial ou o suposto exotismo dos povos conquistados.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/provas/Historia.pdf",
+      "page": 3,
+      "metadata": {
+        "topic": "A devolução do manto tupinambá",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=15203",
+        "sourcePage": 3,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Historia.pdf",
+        "originalNumber": 1,
+        "institution": "UERJ",
+        "edition": 2025,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A devolução do manto tupinambá",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Observe a mudança de contexto: um bem dotado de função ritual passa a ser propriedade de uma instituição estrangeira. Reivindicar sua volta também contesta as condições desiguais em que ocorreu essa transformação."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Historia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2025-discursivo-historia-02",
+      "examSourceKey": "uerj-2025-exame-discursivo-historia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Indique um fator histórico na formação das congadas no Brasil e cite duas outras tradições de matrizes africanas presentes no país."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Arsênio da Silva, fotografia de congada no Rio de Janeiro, 1865; Enciclopédia Itaú Cultural. Consulte o material na página 4 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/253/provas/Historia.pdf#page=4",
+          "page": 4,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "As congadas e as heranças africanas Indique um fator histórico na formação das congadas no Brasil e cite duas outras tradições de matrizes africanas presentes no país.",
+      "answer": "A diáspora africana e a reelaboração de tradições de reinos do Congo em contato com celebrações católicas contribuíram para as congadas. Capoeira e candomblé são outros exemplos.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/provas/Historia.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "As congadas e as heranças africanas",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=15203",
+        "sourcePage": 4,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Historia.pdf",
+        "originalNumber": 2,
+        "institution": "UERJ",
+        "edition": 2025,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "As congadas e as heranças africanas",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As irmandades, festas e coroações permitiram a pessoas africanas e afrodescendentes reconstruir práticas em condições coloniais. As tradições não chegaram como um repertório único e imutável."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Historia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2025-discursivo-historia-03",
+      "examSourceKey": "uerj-2025-exame-discursivo-historia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que aspecto da temática de A festa dos deuses retoma o legado renascentista? Com base em A última ceia, explique a mudança na representação dos personagens sagrados."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Reproduções de A festa dos deuses e A última ceia no caderno de História. Consulte o material na página 5 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/253/provas/Historia.pdf#page=5",
+          "page": 5,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Temas e figuras do Renascimento Que aspecto da temática de A festa dos deuses retoma o legado renascentista? Com base em A última ceia, explique a mudança na representação dos personagens sagrados.",
+      "answer": "A festa se inspira na mitologia da Antiguidade clássica. A ceia apresenta figuras sagradas com traços e reações humanos, em espaço construído segundo recursos naturalistas.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/provas/Historia.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Temas e figuras do Renascimento",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=15203",
+        "sourcePage": 5,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Historia.pdf",
+        "originalNumber": 3,
+        "institution": "UERJ",
+        "edition": 2025,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Temas e figuras do Renascimento",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na primeira obra, o critério é a origem dos personagens e do tema. Na segunda, observe como gestos, expressões e organização do espaço aproximam a cena religiosa da experiência humana."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Historia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2025-discursivo-historia-04",
+      "examSourceKey": "uerj-2025-exame-discursivo-historia",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que duas características do projeto de Estado ajudam a explicar por que dirigentes descreviam a Regência como caótica? Cite duas revoltas do período que confrontaram a ordem defendida por eles."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Texto historiográfico sobre as avaliações da Regência no Brasil. Consulte o material na página 6 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/253/provas/Historia.pdf#page=6",
+          "page": 6,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "A Regência vista por seus críticos Que duas características do projeto de Estado ajudam a explicar por que dirigentes descreviam a Regência como caótica? Cite duas revoltas do período que confrontaram a ordem defendida por eles.",
+      "answer": "Defendiam a monarquia e a centralização do poder, associadas à integridade territorial e à preservação da ordem social. Cabanagem e Balaiada foram duas revoltas regenciais.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/provas/Historia.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "A Regência vista por seus críticos",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=15203",
+        "sourcePage": 6,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Historia.pdf",
+        "originalNumber": 4,
+        "institution": "UERJ",
+        "edition": 2025,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A Regência vista por seus críticos",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Chamar o período de caos não era descrição neutra. As disputas provinciais questionavam a autoridade dos dirigentes. O exemplo de duas revoltas não exige atribuir a ambas um programa idêntico."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Historia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2025-discursivo-historia-05",
+      "examSourceKey": "uerj-2025-exame-discursivo-historia",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que elemento do material ajuda a explicar o agravamento dos efeitos da gripe de 1918 no Brasil? Indique um fator que levou o país a entrar na Primeira Guerra em 1917."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "A Careta, edição de 5 de outubro de 1918, e texto sobre a pandemia no Brasil. Consulte o material na página 7 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/253/provas/Historia.pdf#page=7",
+          "page": 7,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "A circulação das notícias e a guerra Que elemento do material ajuda a explicar o agravamento dos efeitos da gripe de 1918 no Brasil? Indique um fator que levou o país a entrar na Primeira Guerra em 1917.",
+      "answer": "A difusão de notícias falsas e o desconhecimento sobre a doença dificultavam a reação pública. O ataque de submarinos alemães a navios brasileiros contribuiu para o abandono da neutralidade.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/provas/Historia.pdf",
+      "page": 7,
+      "metadata": {
+        "topic": "A circulação das notícias e a guerra",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=15203",
+        "sourcePage": 7,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Historia.pdf",
+        "originalNumber": 5,
+        "institution": "UERJ",
+        "edition": 2025,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A circulação das notícias e a guerra",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O texto satírico registra como rumores de guerra eram aplicados à epidemia, sem servir de evidência de sua origem. Para o ingresso na guerra, identifique uma causa política e militar do ano anterior."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 1,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Historia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2025-discursivo-historia-06",
+      "examSourceKey": "uerj-2025-exame-discursivo-historia",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Cite duas características ditatoriais do franquismo. Como a orientação do partido Vox ajuda a entender sua posição na disputa sobre a homenagem ao ditador?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Reportagem e fotografia sobre a retirada de uma estátua de Franco na Espanha, fevereiro de 2021. Consulte o material na página 8 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/253/provas/Historia.pdf#page=8",
+          "page": 8,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "O que se disputa na memória de Franco Cite duas características ditatoriais do franquismo. Como a orientação do partido Vox ajuda a entender sua posição na disputa sobre a homenagem ao ditador?",
+      "answer": "O regime censurou a expressão pública e reprimiu violentamente opositores, com especial perseguição às esquerdas. O nacionalismo de extrema direita de Vox ajuda a explicar sua oposição à remoção do monumento.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/provas/Historia.pdf",
+      "page": 8,
+      "metadata": {
+        "topic": "O que se disputa na memória de Franco",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=15203",
+        "sourcePage": 8,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Historia.pdf",
+        "originalNumber": 6,
+        "institution": "UERJ",
+        "edition": 2025,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "O que se disputa na memória de Franco",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A pergunta pede relacionar memória pública e projeto político. A permanência de uma estátua não é apenas uma questão de conservação material: exprime quem recebe homenagem num espaço comum."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Historia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2025-discursivo-historia-07",
+      "examSourceKey": "uerj-2025-exame-discursivo-historia",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que guerra consolidou a separação das Coreias e em que contexto ocorreu? Por que o Norte pode apresentar a cultura do Sul como infiltração ideológica?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Reportagem sobre a política norte-coreana em relação ao K-pop e a outros produtos culturais do Sul. Consulte o material na página 9 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/253/provas/Historia.pdf#page=9",
+          "page": 9,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "A fronteira entre as Coreias Que guerra consolidou a separação das Coreias e em que contexto ocorreu? Por que o Norte pode apresentar a cultura do Sul como infiltração ideológica?",
+      "answer": "A Guerra da Coreia, de 1950 a 1953, consolidou no contexto da Guerra Fria a fronteira entre dois Estados de regimes opostos. As autoridades do Norte veem hábitos e produtos do Sul capitalista como possível influência sobre a população, particularmente a juventude.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/provas/Historia.pdf",
+      "page": 9,
+      "metadata": {
+        "topic": "A fronteira entre as Coreias",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=15203",
+        "sourcePage": 9,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Historia.pdf",
+        "originalNumber": 7,
+        "institution": "UERJ",
+        "edition": 2025,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A fronteira entre as Coreias",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Diferencie a divisão da península após a derrota japonesa em 1945 do conflito que a consolidou. A circulação de entretenimento passa a ser interpretada como disputa entre modelos de sociedade."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Historia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2025-discursivo-historia-08",
+      "examSourceKey": "uerj-2025-exame-discursivo-historia",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Cite um episódio de terrorismo de extrema direita no Brasil no fim dos anos 1970 ou início dos 1980. Qual era o objetivo político de tais ações?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Documento e reprodução do acervo História da Ditadura sobre a abertura política. Consulte o material na página 10 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/253/provas/Historia.pdf#page=10",
+          "page": 10,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "A extrema direita e a abertura Cite um episódio de terrorismo de extrema direita no Brasil no fim dos anos 1970 ou início dos 1980. Qual era o objetivo político de tais ações?",
+      "answer": "O episódio do Riocentro, em 1981, é um exemplo. Setores contrários à abertura procuravam desacreditá-la e criar justificativas para a continuidade da repressão.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/provas/Historia.pdf",
+      "page": 10,
+      "metadata": {
+        "topic": "A extrema direita e a abertura",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=15203",
+        "sourcePage": 10,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Historia.pdf",
+        "originalNumber": 8,
+        "institution": "UERJ",
+        "edition": 2025,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A extrema direita e a abertura",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Contextualize o episódio em meio ao avanço da mobilização civil e da liberalização do regime. O alvo político mais amplo era a transição para um governo democrático."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Historia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2025-discursivo-historia-09",
+      "examSourceKey": "uerj-2025-exame-discursivo-historia",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Por que os governos militares incentivaram a exploração mineral na região de Carajás? Cite duas consequências para a população ou o ambiente local."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Fotografias de Sebastião Salgado e texto sobre mineração e o Projeto Grande Carajás. Consulte o material na página 11 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/253/provas/Historia.pdf#page=11",
+          "page": 11,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Mineração e condições de vida em Carajás Por que os governos militares incentivaram a exploração mineral na região de Carajás? Cite duas consequências para a população ou o ambiente local.",
+      "answer": "Entre os objetivos estavam ampliar as exportações de minérios e integrar economicamente a Amazônia. A ocupação intensificou a degradação ambiental e conflitos fundiários, afetando populações locais.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/provas/Historia.pdf",
+      "page": 11,
+      "metadata": {
+        "topic": "Mineração e condições de vida em Carajás",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=15203",
+        "sourcePage": 11,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Historia.pdf",
+        "originalNumber": 9,
+        "institution": "UERJ",
+        "edition": 2025,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Mineração e condições de vida em Carajás",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma política de expansão de exportações opera na escala nacional, mas desloca custos para o território explorado. A migração e a pressão sobre terras e serviços ajudam a explicar por que renda mineral não equivale automaticamente a melhores condições locais."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Historia.pdf"
+      }
+    },
+    {
+      "sourceKey": "uerj-2025-discursivo-historia-10",
+      "examSourceKey": "uerj-2025-exame-discursivo-historia",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que tema da distopia mencionado na reportagem ajuda a entender as contestações à obra em escolas dos EUA? Cite um caso de queima de livros por razões políticas no século XX."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Reportagem sobre Margaret Atwood e a edição resistente ao fogo de O conto da aia. Consulte o material na página 12 do caderno.",
+          "url": "https://www.vestibular.uerj.br/anexos/253/provas/Historia.pdf#page=12",
+          "page": 12,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Uma distopia e a censura de livros Que tema da distopia mencionado na reportagem ajuda a entender as contestações à obra em escolas dos EUA? Cite um caso de queima de livros por razões políticas no século XX.",
+      "answer": "A obra aborda dominação sexual e controle dos corpos das mulheres em um regime teocrático, temas contestados por setores conservadores. Um exemplo de queima política de livros são as fogueiras organizadas pelos nazistas na Alemanha em 1933.",
+      "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/provas/Historia.pdf",
+      "page": 12,
+      "metadata": {
+        "topic": "Uma distopia e a censura de livros",
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=15203",
+        "sourcePage": 12,
+        "answerUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Historia.pdf",
+        "originalNumber": 10,
+        "institution": "UERJ",
+        "edition": 2025,
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado, com referência ao material de apoio integral.",
+        "answerProvenance": "Resolução do Atlas aferida pelo padrão oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Uma distopia e a censura de livros",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A crítica à censura aproxima a disputa contemporânea por acesso a livros de práticas anteriores de exclusão de obras e autores. A comparação não torna os contextos históricos idênticos."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "UERJ",
+        "sourcePage": 2,
+        "sourceUrl": "https://www.vestibular.uerj.br/anexos/253/padroes/Historia.pdf"
+      }
+    }
+  ]
+}

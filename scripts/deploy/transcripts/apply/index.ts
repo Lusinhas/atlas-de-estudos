@@ -1,0 +1,1 @@
+export { applyReadings } from "./tables";

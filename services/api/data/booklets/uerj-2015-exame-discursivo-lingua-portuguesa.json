@@ -1,0 +1,847 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2015-exame-discursivo-lingua-portuguesa",
+    "institutionSlug": "uerj",
+    "year": 2015,
+    "phase": "2ª fase",
+    "booklet": "Língua Portuguesa e Literaturas",
+    "title": "UERJ 2015 · Exame Discursivo · Língua Portuguesa e Literaturas",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_LP_LB.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_LP_LB.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "questionCount": 10,
+      "originalQuestionCount": 10,
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+      "coverage": "Questões 01–10 da prova específica de Língua Portuguesa e Literaturas (integral).",
+      "sectionPages": [2, 10],
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2015-discursivo-lingua-portuguesa-01",
+      "examSourceKey": "uerj-2015-exame-discursivo-lingua-portuguesa",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que frase introduz os efeitos imprevistos da procura entre os papéis e qual a ironia de com rigoroso carinho?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Rubem Braga, A secretária. Caderno oficial, página 2.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_LP_LB.pdf#page=2",
+          "page": 2,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 1 e trechos destacados, página 3.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_LP_LB.pdf#page=3",
+          "page": 3
+        }
+      ],
+      "searchText": "O carinho rigoroso Que frase introduz os efeitos imprevistos da procura entre os papéis e qual a ironia de com rigoroso carinho?",
+      "answer": "“Isso me fornece algumas emoções líricas inesperadas”. A expressão sobre o carinho simula elogio para criticar a maneira como os documentos foram organizados.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 3,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_LP_LB.pdf",
+      "metadata": {
+        "topic": "O carinho rigoroso",
+        "originalNumber": 1,
+        "edition": 2015,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [2],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_LP_LB.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "O carinho rigoroso",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A leitura irônica depende do contraste entre a forma cortês e a dificuldade efetiva que o cronista enfrenta."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_LP_LB.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-discursivo-lingua-portuguesa-02",
+      "examSourceKey": "uerj-2015-exame-discursivo-lingua-portuguesa",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que expressão dá tom coloquial à pergunta indicada? Identifique a enumeração que enfatiza atributos e explique seu recurso expressivo."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Rubem Braga, A secretária. Caderno oficial, página 2.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_LP_LB.pdf#page=2",
+          "page": 2,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 2 e trechos destacados, página 3.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_LP_LB.pdf#page=3",
+          "page": 3
+        }
+      ],
+      "searchText": "Emoção e repetição na crônica Que expressão dá tom coloquial à pergunta indicada? Identifique a enumeração que enfatiza atributos e explique seu recurso expressivo.",
+      "answer": "“Para que diabo”; “tão afetuosa, tão cheia de histórias e tão longa”. A repetição de tão produz ritmo e intensifica a avaliação.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 3,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_LP_LB.pdf",
+      "metadata": {
+        "topic": "Emoção e repetição na crônica",
+        "originalNumber": 2,
+        "edition": 2015,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [2],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_LP_LB.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Emoção e repetição na crônica",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma marca aproxima a escrita da fala espontânea. A outra encadeia atributos sob a mesma estrutura sonora."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_LP_LB.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-discursivo-lingua-portuguesa-03",
+      "examSourceKey": "uerj-2015-exame-discursivo-lingua-portuguesa",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual frase anterior antecipa o encanto da desordem? Quais quatro palavras da mesma família aproximam os dois parágrafos?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Rubem Braga, A secretária. Caderno oficial, página 2.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_LP_LB.pdf#page=2",
+          "page": 2,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 3 e trechos destacados, página 4.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_LP_LB.pdf#page=4",
+          "page": 4
+        }
+      ],
+      "searchText": "A desordem reaparece Qual frase anterior antecipa o encanto da desordem? Quais quatro palavras da mesma família aproximam os dois parágrafos?",
+      "answer": "“Isso é que dá encanto ao costume da gente ter tudo desarrumado”. O campo lexical inclui desarrumado, desordem, desordenada e desarrumação.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 4,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_LP_LB.pdf",
+      "metadata": {
+        "topic": "A desordem reaparece",
+        "originalNumber": 3,
+        "edition": 2015,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [2],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_LP_LB.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "A desordem reaparece",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A recorrência dos termos liga a organização material dos arquivos à avaliação da própria vida."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_LP_LB.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-discursivo-lingua-portuguesa-04",
+      "examSourceKey": "uerj-2015-exame-discursivo-lingua-portuguesa",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Compare os valores do presente e do passado no texto e reescreva no presente o episódio sobre a visita de D. Camila."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Machado de Assis, episódio de D. Camila. Caderno oficial, página 5.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_LP_LB.pdf#page=5",
+          "page": 5,
+          "provider": "UERJ"
+        }
+      ],
+      "searchText": "Presente e passado em Machado Compare os valores do presente e do passado no texto e reescreva no presente o episódio sobre a visita de D. Camila.",
+      "answer": "O presente enuncia ideias gerais; o passado situa acontecimentos anteriores à narração. Na reescrita, não há castelo mais vasto, os amigos sabem acolher, ela quer ir-se, eles pedem que fique, ela fica e vêm novos folguedos.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 5,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_LP_LB.pdf",
+      "metadata": {
+        "topic": "Presente e passado em Machado",
+        "originalNumber": 4,
+        "edition": 2015,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [5],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_LP_LB.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Presente e passado em Machado",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Aplique a mudança a todos os verbos do trecho e preserve o subjuntivo exigido por pedir que, inclusive na continuação sobre os divertimentos que a impedem de seguir caminho."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_LP_LB.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-discursivo-lingua-portuguesa-05",
+      "examSourceKey": "uerj-2015-exame-discursivo-lingua-portuguesa",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Localize um comentário do narrador sobre sua escrita e um exemplo da ironia que o acompanha."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Machado de Assis, episódio de D. Camila. Caderno oficial, página 5.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_LP_LB.pdf#page=5",
+          "page": 5,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 5 e trechos destacados, página 6.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_LP_LB.pdf#page=6",
+          "page": 6
+        }
+      ],
+      "searchText": "A descrição de D. Camila Localize um comentário do narrador sobre sua escrita e um exemplo da ironia que o acompanha.",
+      "answer": "Ele evita comparar os braços aos da Vênus de Milo “para evitar uma vulgaridade”, mas acrescenta que “provavelmente não eram outros”.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 6,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_LP_LB.pdf",
+      "metadata": {
+        "topic": "A descrição de D. Camila",
+        "originalNumber": 5,
+        "edition": 2015,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [5],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_LP_LB.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "A descrição de D. Camila",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O narrador anuncia que evitará uma comparação convencional e a faz por meio da própria negativa, criando a ironia."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_LP_LB.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-discursivo-lingua-portuguesa-06",
+      "examSourceKey": "uerj-2015-exame-discursivo-lingua-portuguesa",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Como o tempo é vivido pelo cronista de Braga e por D. Camila?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Rubem Braga e Machado de Assis, textos 1 e 2 do caderno. Caderno oficial, páginas 2 e 5.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_LP_LB.pdf#page=2",
+          "page": 2,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 6 e trechos destacados, página 6.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_LP_LB.pdf#page=6",
+          "page": 6
+        }
+      ],
+      "searchText": "O tempo em dois retratos Como o tempo é vivido pelo cronista de Braga e por D. Camila?",
+      "answer": "Os papéis despertam no cronista emoções antigas que o tempo não apagou. D. Camila procura impedir a passagem do tempo, especialmente em relação à própria aparência.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 6,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_LP_LB.pdf",
+      "metadata": {
+        "topic": "O tempo em dois retratos",
+        "originalNumber": 6,
+        "edition": 2015,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [2, 5],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_LP_LB.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "O tempo em dois retratos",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Compare a persistência involuntária das lembranças com a resistência voluntária ao envelhecimento."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_LP_LB.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-discursivo-lingua-portuguesa-07",
+      "examSourceKey": "uerj-2015-exame-discursivo-lingua-portuguesa",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Compare os destinatários e os objetivos das perguntas nos dois textos em prosa."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Rubem Braga e Machado de Assis, textos 1 e 2 do caderno. Caderno oficial, páginas 2 e 5.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_LP_LB.pdf#page=2",
+          "page": 2,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 7 e trechos destacados, página 7.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_LP_LB.pdf#page=7",
+          "page": 7
+        }
+      ],
+      "searchText": "Quem recebe as perguntas? Compare os destinatários e os objetivos das perguntas nos dois textos em prosa.",
+      "answer": "O cronista se interroga para recuperar detalhes obscuros da memória. Em Machado, o narrador se volta ao leitor para convidá-lo a concordar que a vaidade da personagem é compreensível.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 7,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_LP_LB.pdf",
+      "metadata": {
+        "topic": "Quem recebe as perguntas?",
+        "originalNumber": 7,
+        "edition": 2015,
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [2, 5],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_LP_LB.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Quem recebe as perguntas?",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em ambos há interrogação, mas apenas um narrador responde à expectativa de um interlocutor externo, em diálogo com o leitor."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_LP_LB.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-discursivo-lingua-portuguesa-08",
+      "examSourceKey": "uerj-2015-exame-discursivo-lingua-portuguesa",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Justifique hão e há nos versos sobre os cabelos e sobre a existência dos demônios."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "O relógio, poema apresentado como texto 3. Caderno oficial, página 8.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_LP_LB.pdf#page=8",
+          "page": 8,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 8 e trechos destacados, página 9.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_LP_LB.pdf#page=9",
+          "page": 9
+        }
+      ],
+      "searchText": "Dois empregos de haver Justifique hão e há nos versos sobre os cabelos e sobre a existência dos demônios.",
+      "answer": "Hão é auxiliar e concorda com os meus cabelos, sujeito plural. Há é impessoal, no sentido de existir, e fica no singular.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 9,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_LP_LB.pdf",
+      "metadata": {
+        "topic": "Dois empregos de haver",
+        "originalNumber": 8,
+        "edition": 2015,
+        "sourcePage": 9,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [8],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_LP_LB.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Dois empregos de haver",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A presença superficial de um nome plural depois do segundo verbo não o transforma em sujeito de haver existencial."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_LP_LB.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-discursivo-lingua-portuguesa-09",
+      "examSourceKey": "uerj-2015-exame-discursivo-lingua-portuguesa",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "difficulty": "facil",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que verso rompe a monotonia das primeiras estrofes? Identifique a figura usada e a transformação que ocorre com os cabelos."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "O relógio, poema apresentado como texto 3. Caderno oficial, página 8.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_LP_LB.pdf#page=8",
+          "page": 8,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 9 e trechos destacados, página 9.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_LP_LB.pdf#page=9",
+          "page": 9
+        }
+      ],
+      "searchText": "Uma interrupção no tique-taque Que verso rompe a monotonia das primeiras estrofes? Identifique a figura usada e a transformação que ocorre com os cabelos.",
+      "answer": "“Um punhal feriu o espaço”. A imagem é metafórica ou personificadora e anuncia o envelhecimento marcado pelos cabelos brancos.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 9,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_LP_LB.pdf",
+      "metadata": {
+        "topic": "Uma interrupção no tique-taque",
+        "originalNumber": 9,
+        "edition": 2015,
+        "sourcePage": 9,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [8],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_LP_LB.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "facil",
+          "criteria": ["conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "Uma interrupção no tique-taque",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A agressão figurada quebra a regularidade do relógio e transforma a passagem abstrata do tempo em alteração corporal."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_LP_LB.pdf",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uerj-2015-discursivo-lingua-portuguesa-10",
+      "examSourceKey": "uerj-2015-exame-discursivo-lingua-portuguesa",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Qual efeito da passagem do tempo prevalece no poema, segundo a última estrofe? Indique os dois versos da terceira que o antecipam."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "O relógio, poema apresentado como texto 3. Caderno oficial, página 8.",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_LP_LB.pdf#page=8",
+          "page": 8,
+          "provider": "UERJ"
+        },
+        {
+          "type": "source",
+          "text": "Questão 10 e trechos destacados, página 10.",
+          "provider": "UERJ",
+          "url": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_LP_LB.pdf#page=10",
+          "page": 10
+        }
+      ],
+      "searchText": "A marca final do tempo Qual efeito da passagem do tempo prevalece no poema, segundo a última estrofe? Indique os dois versos da terceira que o antecipam.",
+      "answer": "A ação irreversível do tempo sobre a existência e a morte. São os versos “Por que dois vermes sombrios / Passando na face morta?”.",
+      "choices": [],
+      "hasSolution": true,
+      "aliases": [],
+      "page": 10,
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_LP_LB.pdf",
+      "metadata": {
+        "topic": "A marca final do tempo",
+        "originalNumber": 10,
+        "edition": 2015,
+        "sourcePage": 10,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "sourceSupportPages": [8],
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_LP_LB.pdf",
+        "requiresSourceReading": true,
+        "wording": "Comando adaptado. Consulte a passagem ou imagem integral nas páginas indicadas.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão oficial de respostas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "solution": {
+        "title": "A marca final do tempo",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A imagem que aproxima a face do relógio de uma face morta antecipa o desfecho e diferencia o poema das duas abordagens em prosa."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "sourceProvider": "UERJ",
+        "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2015_ED_PR_LP_LB.pdf",
+        "sourcePage": 1
+      }
+    }
+  ]
+}

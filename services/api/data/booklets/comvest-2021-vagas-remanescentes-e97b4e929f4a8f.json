@@ -1,0 +1,573 @@
+{
+  "exam": {
+    "sourceKey": "comvest-2021-vagas-remanescentes-e97b4e929f4a8f",
+    "institutionSlug": "unicamp",
+    "year": 2021,
+    "phase": "Vagas Remanescentes",
+    "booklet": "Ciências Exatas e Tecnológicas · Dissertativa",
+    "title": "Unicamp 2021 · Vagas Remanescentes · Ciências Exatas e Tecnológicas · Dissertativa",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2020/12/VR2021-CEXATAS_TEC.pdf",
+    "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2020/12/VR2021_C_EXATAS_edicao.pdf",
+    "questionCount": 5,
+    "metadata": {
+      "modality": "Vagas Remanescentes",
+      "sourceIndexUrl": "https://www.comvest.unicamp.br/ingresso-2021-comvest/vagas-remanescentes-2021/provas-e-gabarito/",
+      "originalQuestionCount": 5,
+      "questionCount": 5,
+      "includedNumbers": [1, 2, 3, 4, 5],
+      "pageCount": 7,
+      "totalOriginal": 5
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "comvest-2021-vagas-remanescentes-e97b4e929f4a8f--1",
+      "examSourceKey": "comvest-2021-vagas-remanescentes-e97b4e929f4a8f",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A produção média semanal é \\(y(t)=a(e^{-ct}-e^{-bt})\\), com parâmetros positivos, no caso de crescimento seguido de queda (\\(b>c\\))."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Em que instante ocorre a maior produção?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Esboce a curva para a=1, b=0,2 e c=0,1. Pode-se usar ln 2≈0,7."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Quando a produção atinge o pico? A produção média semanal é y(t)=a(e^{-ct}-e^{-bt}), com parâmetros positivos, no caso de crescimento seguido de queda (b>c). Em que instante ocorre a maior produção? Esboce a curva para a=1, b=0,2 e c=0,1. Pode-se usar ln 2≈0,7.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2020/12/VR2021-CEXATAS_TEC.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 1,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/ingresso-2021-comvest/vagas-remanescentes-2021/provas-e-gabarito/",
+        "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2020/12/VR2021_C_EXATAS_edicao.pdf",
+        "wording": "Comando adaptado pelo Atlas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Quando a produção atinge o pico?",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A derivada é \\(a(be^{-bt}-ce^{-ct})\\). Igualando a zero, \\(e^{(b-c)t}=b/c\\), de onde \\(t=\\ln(b/c)/(b-c)\\). A derivada começa positiva e depois fica negativa, confirmando o máximo."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A curva parte de (0,0), sobe até \\(t=10\\ln 2\\approx7\\) semanas, com altura \\(1/2-1/4=1/4\\), e depois se aproxima do eixo horizontal por cima."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "sourceProvider": "Comvest · respostas esperadas",
+        "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2020/12/VR2021_C_EXATAS_edicao.pdf",
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "comvest-2021-vagas-remanescentes-e97b4e929f4a8f--2",
+      "examSourceKey": "comvest-2021-vagas-remanescentes-e97b4e929f4a8f",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "As fronteiras de uma região são a reta \\(y=3-x\\), a parábola \\(y=9-x^2\\) e o eixo x."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Esboce a região cujo contorno contém trechos das três curvas."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Encontre o volume ao girar essa região em torno do eixo x."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Rotação de uma região com dois trechos As fronteiras de uma região são a reta y=3-x, a parábola y=9-x^2 e o eixo x. Esboce a região cujo contorno contém trechos das três curvas. Encontre o volume ao girar essa região em torno do eixo x.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2020/12/VR2021-CEXATAS_TEC.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 2,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/ingresso-2021-comvest/vagas-remanescentes-2021/provas-e-gabarito/",
+        "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2020/12/VR2021_C_EXATAS_edicao.pdf",
+        "wording": "Comando adaptado pelo Atlas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Rotação de uma região com dois trechos",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "As curvas se encontram em (−2,5) e (3,0). A parábola também corta o eixo em (−3,0). Da esquerda para a direita, o contorno superior sai de (−3,0), segue a parábola até (−2,5) e acompanha a reta até (3,0). O eixo fecha a região por baixo."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Cada seção circular tem como raio a altura do contorno superior. Assim \\(V=\\pi\\int_{-3}^{-2}(9-x^2)^2\\,dx+\\pi\\int_{-2}^{3}(3-x)^2\\,dx\\). Os dois termos dão \\(46\\pi/5\\) e \\(125\\pi/3\\). O volume total é \\(763\\pi/15\\)."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "sourceProvider": "Comvest · respostas esperadas",
+        "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2020/12/VR2021_C_EXATAS_edicao.pdf",
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "comvest-2021-vagas-remanescentes-e97b4e929f4a8f--3",
+      "examSourceKey": "comvest-2021-vagas-remanescentes-e97b4e929f4a8f",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A receita por corrida, em reais, é \\(1+k+0{,}2t\\) para k quilômetros e t minutos. O custo variável por quilômetro soma combustível e manutenção."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Para trajetos de 15 km em 20 minutos, gasolina a R$ 4/L, consumo de 10 km/L, manutenção de R$ 0,20/km e custo fixo de R$ 300/mês, quantas corridas cobrem os custos?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Em outro percurso, a taxa em L/km é \\(c(v)=0{,}3-0{,}008v+0{,}00008v^2\\). Em função da distância, a velocidade vai linearmente de 0 a 80 km/h nos primeiros 2 km, permanece a 80 por 12 km e cai linearmente a zero nos 3 km finais. Quantos litros são consumidos?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Receita de corridas e combustível usado A receita por corrida, em reais, é 1+k+0{,}2t para k quilômetros e t minutos. O custo variável por quilômetro soma combustível e manutenção. Para trajetos de 15 km em 20 minutos, gasolina a R$ 4/L, consumo de 10 km/L, manutenção de R$ 0,20/km e custo fixo de R$ 300/mês, quantas corridas cobrem os custos? Em outro percurso, a taxa em L/km é c(v)=0{,}3-0{,}008v+0{,}00008v^2. Em função da distância, a velocidade vai linearmente de 0 a 80 km/h nos primeiros 2 km, permanece a 80 por 12 km e cai linearmente a zero nos 3 km finais. Quantos litros são consumidos?",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2020/12/VR2021-CEXATAS_TEC.pdf",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 3,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/ingresso-2021-comvest/vagas-remanescentes-2021/provas-e-gabarito/",
+        "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2020/12/VR2021_C_EXATAS_edicao.pdf",
+        "wording": "Comando adaptado pelo Atlas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Receita de corridas e combustível usado",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Cada corrida rende R$ 20. Os gastos variáveis são R$ 6 de combustível e R$ 3 de manutenção, deixando R$ 11 para cobrir o custo fixo. Como 27 × 11 = 297 e 28 × 11 = 308, o mínimo é 28 corridas."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Nos trechos de variação linear, a taxa média por distância é \\(\\frac1{80}\\int_0^{80}c(v)\\,dv=0{,}150666\\ldots\\) L/km. Esses trechos somam 5 km; os outros 12 têm taxa c(80)=0,172. O total é \\(5(0{,}150666\\ldots)+12(0{,}172)\\approx2{,}817\\) L."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "sourceProvider": "Comvest · respostas esperadas",
+        "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2020/12/VR2021_C_EXATAS_edicao.pdf",
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "comvest-2021-vagas-remanescentes-e97b4e929f4a8f--4",
+      "examSourceKey": "comvest-2021-vagas-remanescentes-e97b4e929f4a8f",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere \\(T(x,y)=(x-y,2x-4y)\\)."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Encontre sua matriz canônica."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Calcule os autovalores e autovetores e apresente uma forma diagonal."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Diagonalização de uma transformação do plano Considere T(x,y)=(x-y,2x-4y). Encontre sua matriz canônica. Calcule os autovalores e autovetores e apresente uma forma diagonal.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2020/12/VR2021-CEXATAS_TEC.pdf",
+      "page": 6,
+      "metadata": {
+        "originalNumber": 4,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/ingresso-2021-comvest/vagas-remanescentes-2021/provas-e-gabarito/",
+        "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2020/12/VR2021_C_EXATAS_edicao.pdf",
+        "wording": "Comando adaptado pelo Atlas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "dificil",
+          "criteria": [
+            "integração de conceitos avançados",
+            "cálculo ou transformação",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Diagonalização de uma transformação do plano",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "As imagens dos vetores da base canônica são (1,2) e (−1,−4). Usando-as como colunas, chega-se a \\(A=\\begin{pmatrix}1&-1\\\\2&-4\\end{pmatrix}\\)."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O traço é −3 e o determinante é −2, logo \\(\\lambda_\\pm=(-3\\pm\\sqrt{17})/2\\). Pela primeira linha de \\(Av=\\lambda v\\), tome \\(v_\\pm=(1,1-\\lambda_\\pm)\\). Cada autoespaço é a reta gerada pelo vetor correspondente. Na base ordenada por esses vetores, a diagonal é \\((\\lambda_+,\\lambda_-)\\)."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "sourceProvider": "Comvest · respostas esperadas",
+        "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2020/12/VR2021_C_EXATAS_edicao.pdf",
+        "sourcePage": null
+      }
+    },
+    {
+      "sourceKey": "comvest-2021-vagas-remanescentes-e97b4e929f4a8f--5",
+      "examSourceKey": "comvest-2021-vagas-remanescentes-e97b4e929f4a8f",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "difficulty": "dificil",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Use os produtos internos usuais e as bases canônicas nos espaços reais."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Para \\(T(x,y,z)=(y+3z,2x)\\), determine o adjunto de T."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Para que valor de α a matriz com linhas (2,α) e (3,7) representa um operador autoadjunto?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "O operador adjunto e o parâmetro de simetria Use os produtos internos usuais e as bases canônicas nos espaços reais. Para T(x,y,z)=(y+3z,2x), determine o adjunto de T. Para que valor de α a matriz com linhas (2,α) e (3,7) representa um operador autoadjunto?",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2020/12/VR2021-CEXATAS_TEC.pdf",
+      "page": 7,
+      "metadata": {
+        "originalNumber": 5,
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/ingresso-2021-comvest/vagas-remanescentes-2021/provas-e-gabarito/",
+        "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2020/12/VR2021_C_EXATAS_edicao.pdf",
+        "wording": "Comando adaptado pelo Atlas.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "dificil",
+          "criteria": [
+            "integração de conceitos avançados",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "O operador adjunto e o parâmetro de simetria",
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Escreva \\(\\langle T(x,y,z),(a,b)\\rangle=a(y+3z)+2bx\\) e reúna os coeficientes de x, y, z. Isso dá \\(T^*(a,b)=(2b,a,3a)\\)."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A matriz real é autoadjunta quando coincide com a transposta. As entradas fora da diagonal precisam ser iguais; portanto α=3."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "sourceProvider": "Comvest · respostas esperadas",
+        "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2020/12/VR2021_C_EXATAS_edicao.pdf",
+        "sourcePage": null
+      }
+    }
+  ]
+}

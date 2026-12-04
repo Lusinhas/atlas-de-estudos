@@ -1,0 +1,381 @@
+{
+  "exam": {
+    "sourceKey": "uel-2019-segunda-fase-quimica",
+    "institutionSlug": "uel",
+    "year": 2019,
+    "phase": "2ª fase",
+    "booklet": "Química",
+    "title": "UEL · 2019 · 2ª fase · Química",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjUyNTdkNmQ2MTU5ODAxYmNmYjNhZjg3MmUyZDgxYmM5YmUyODZlODJiNGIwMDZhMmJhMzViNDUzNTJjNmFmMGEzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjUyNTdkNmQ2MTU5ODAxYmNmYjNhZjg3MmUyZDgxYmM5YmUyODZlODJiNGIwMDZhMmJhMzViNDUzNTJjNmFmMGEzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==",
+    "questionCount": 4,
+    "metadata": {
+      "totalOriginal": 4,
+      "questionCount": 4,
+      "includedNumbers": [1, 2, 3, 4],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/229/Fase/2/Atividade/6072",
+      "sourceSha256": "f111d023848359df7513f9710259ec4116bb7b8b603246fbcc8d80a6f05fda66",
+      "nativeCoverage": "Bloco disciplinar completo, com 4 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2019-segunda-fase-quimica--1",
+      "examSourceKey": "uel-2019-segunda-fase-quimica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No balanço estequiométrico da fermentação alcoólica fornecido pela questão, cada mol de CO₂ corresponde a um mol de etanol. Todo o CO₂ é retido em solução de hidróxido de cálcio, formando 1,4 kg de precipitado. Escreva a reação de precipitação e calcule o volume correspondente de etanol. Use Ca = 40, C = 12, O = 16, H = 1 e densidade do etanol 0,8 g/mL."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Precipitado e rendimento de etanol No balanço estequiométrico da fermentação alcoólica fornecido pela questão, cada mol de CO₂ corresponde a um mol de etanol. Todo o CO₂ é retido em solução de hidróxido de cálcio, formando 1,4 kg de precipitado. Escreva a reação de precipitação e calcule o volume correspondente de etanol. Use Ca = 40, C = 12, O = 16, H = 1 e densidade do etanol 0,8 g/mL.",
+      "answer": "CO₂ + Ca(OH)₂ → CaCO₃ + H₂O. O precipitado tem massa molar 100 g/mol; logo 1.400 g representam 14 mol. Resultam 14 mol de etanol, de massa 14 × 46 = 644 g. O volume é 644/0,8 = 805 mL.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjUyNTdkNmQ2MTU5ODAxYmNmYjNhZjg3MmUyZDgxYmM5YmUyODZlODJiNGIwMDZhMmJhMzViNDUzNTJjNmFmMGEzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==",
+      "page": 1,
+      "metadata": {
+        "topic": "Precipitado e rendimento de etanol",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2019,
+        "sourcePage": 1,
+        "answerSourcePage": 1,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/229/Fase/2/Atividade/6072",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjUyNTdkNmQ2MTU5ODAxYmNmYjNhZjg3MmUyZDgxYmM5YmUyODZlODJiNGIwMDZhMmJhMzViNDUzNTJjNmFmMGEzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==#page=1",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Precipitado e rendimento de etanol",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "CO₂ + Ca(OH)₂ → CaCO₃ + H₂O. O precipitado tem massa molar 100 g/mol; logo 1.400 g representam 14 mol. Resultam 14 mol de etanol, de massa 14 × 46 = 644 g. O volume é 644/0,8 = 805 mL."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjUyNTdkNmQ2MTU5ODAxYmNmYjNhZjg3MmUyZDgxYmM5YmUyODZlODJiNGIwMDZhMmJhMzViNDUzNTJjNmFmMGEzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==#page=1",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uel-2019-segunda-fase-quimica--2",
+      "examSourceKey": "uel-2019-segunda-fase-quimica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma placa de cobre perde massa em uma pilha espontânea ligada a uma semicélula de metal X, que pode ser Li, Zn ou Ag. Os potenciais padrão de redução fornecidos são Cu²⁺/Cu +0,34 V, Li⁺/Li −3,00 V, Zn²⁺/Zn −0,76 V e Ag⁺/Ag +0,80 V. Identifique X, escreva a equação global e calcule a tensão padrão."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Identificação do metal em uma pilha Uma placa de cobre perde massa em uma pilha espontânea ligada a uma semicélula de metal X, que pode ser Li, Zn ou Ag. Os potenciais padrão de redução fornecidos são Cu²⁺/Cu +0,34 V, Li⁺/Li −3,00 V, Zn²⁺/Zn −0,76 V e Ag⁺/Ag +0,80 V. Identifique X, escreva a equação global e calcule a tensão padrão.",
+      "answer": "A perda de cobre indica oxidação: Cu → Cu²⁺ + 2e⁻. Para o outro eletrodo sofrer redução espontaneamente, seu potencial deve superar +0,34 V; somente a prata satisfaz. Cu + 2 Ag⁺ → Cu²⁺ + 2 Ag. A diferença é 0,80 − 0,34 = 0,46 V.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjUyNTdkNmQ2MTU5ODAxYmNmYjNhZjg3MmUyZDgxYmM5YmUyODZlODJiNGIwMDZhMmJhMzViNDUzNTJjNmFmMGEzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==",
+      "page": 3,
+      "metadata": {
+        "topic": "Identificação do metal em uma pilha",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2019,
+        "sourcePage": 3,
+        "answerSourcePage": 3,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/229/Fase/2/Atividade/6072",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjUyNTdkNmQ2MTU5ODAxYmNmYjNhZjg3MmUyZDgxYmM5YmUyODZlODJiNGIwMDZhMmJhMzViNDUzNTJjNmFmMGEzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==#page=3",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Identificação do metal em uma pilha",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A perda de cobre indica oxidação: Cu → Cu²⁺ + 2e⁻. Para o outro eletrodo sofrer redução espontaneamente, seu potencial deve superar +0,34 V; somente a prata satisfaz. Cu + 2 Ag⁺ → Cu²⁺ + 2 Ag. A diferença é 0,80 − 0,34 = 0,46 V."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjUyNTdkNmQ2MTU5ODAxYmNmYjNhZjg3MmUyZDgxYmM5YmUyODZlODJiNGIwMDZhMmJhMzViNDUzNTJjNmFmMGEzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==#page=3",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "uel-2019-segunda-fase-quimica--3",
+      "examSourceKey": "uel-2019-segunda-fase-quimica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A curva da questão mostra meia-vida de aproximadamente 30 anos para uma amostra inicialmente com 40 g de césio-137, em setembro de 1987."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Estime a massa em setembro de 2017 e o tempo necessário para a massa cair abaixo de 0,7 g."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Escreva a transformação por emissão beta menos, com números de massa e atômico."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Leitura de uma curva de decaimento A curva da questão mostra meia-vida de aproximadamente 30 anos para uma amostra inicialmente com 40 g de césio-137, em setembro de 1987. Estime a massa em setembro de 2017 e o tempo necessário para a massa cair abaixo de 0,7 g. Escreva a transformação por emissão beta menos, com números de massa e atômico.",
+      "answer": "Depois de 30 anos restam 20 g. Após cinco meias-vidas há 1,25 g e após seis, 0,625 g: aos 180 anos a massa já está abaixo do limite, como pede a estimativa gráfica. No modelo contínuo, 40·2⁻ᵗ⧸³⁰ = 0,7 dá t ≈ 175 anos; para tempos posteriores fica abaixo dele. Na notação escolar, ¹³⁷₅₅Cs → ¹³⁷₅₆Ba + ⁰₋₁β, com emissão também de antineutrino. O número de massa se conserva e o número atômico do núcleo aumenta em uma unidade.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjUyNTdkNmQ2MTU5ODAxYmNmYjNhZjg3MmUyZDgxYmM5YmUyODZlODJiNGIwMDZhMmJhMzViNDUzNTJjNmFmMGEzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==",
+      "page": 4,
+      "metadata": {
+        "topic": "Leitura de uma curva de decaimento",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2019,
+        "sourcePage": 4,
+        "answerSourcePage": 4,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/229/Fase/2/Atividade/6072",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjUyNTdkNmQ2MTU5ODAxYmNmYjNhZjg3MmUyZDgxYmM5YmUyODZlODJiNGIwMDZhMmJhMzViNDUzNTJjNmFmMGEzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==#page=4",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Leitura de uma curva de decaimento",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Depois de 30 anos restam 20 g. Após cinco meias-vidas há 1,25 g e após seis, 0,625 g: aos 180 anos a massa já está abaixo do limite, como pede a estimativa gráfica. No modelo contínuo, 40·2⁻ᵗ⧸³⁰ = 0,7 dá t ≈ 175 anos; para tempos posteriores fica abaixo dele."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Na notação escolar, ¹³⁷₅₅Cs → ¹³⁷₅₆Ba + ⁰₋₁β, com emissão também de antineutrino. O número de massa se conserva e o número atômico do núcleo aumenta em uma unidade."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjUyNTdkNmQ2MTU5ODAxYmNmYjNhZjg3MmUyZDgxYmM5YmUyODZlODJiNGIwMDZhMmJhMzViNDUzNTJjNmFmMGEzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==#page=4",
+        "sourcePage": 4
+      }
+    },
+    {
+      "sourceKey": "uel-2019-segunda-fase-quimica--4",
+      "examSourceKey": "uel-2019-segunda-fase-quimica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "quimica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na página 5, A apresenta uma cadeia longa apolar ligada por éster ao cloranfenicol e B apresenta um grupo carboxilato de sódio. Examine as estruturas."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Compare com o cloranfenicol a solubilidade em água de A e de B e explique os fatores envolvidos."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Identifique os produtos da hidrólise do éster A."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Solubilidade de derivados de cloranfenicol Na página 5, A apresenta uma cadeia longa apolar ligada por éster ao cloranfenicol e B apresenta um grupo carboxilato de sódio. Examine as estruturas. Compare com o cloranfenicol a solubilidade em água de A e de B e explique os fatores envolvidos. Identifique os produtos da hidrólise do éster A.",
+      "answer": "A longa porção hidrocarbonada de A reduz a afinidade pela água. B tem grupo iônico que estabelece interações íon-dipolo com a água, além das interações de grupos polares, aumentando a solubilidade relativamente ao fármaco. A cadeia longa é de A, apesar de uma troca de letra no comentário do espelho. A hidrólise restitui a hidroxila do cloranfenicol e libera ácido palmítico, CH₃(CH₂)₁₄COOH, correspondente à porção acila ligada pelo éster.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjUyNTdkNmQ2MTU5ODAxYmNmYjNhZjg3MmUyZDgxYmM5YmUyODZlODJiNGIwMDZhMmJhMzViNDUzNTJjNmFmMGEzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==",
+      "page": 5,
+      "metadata": {
+        "topic": "Solubilidade de derivados de cloranfenicol",
+        "originalNumber": 4,
+        "institution": "UEL",
+        "edition": 2019,
+        "sourcePage": 5,
+        "answerSourcePage": 5,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/229/Fase/2/Atividade/6072",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjUyNTdkNmQ2MTU5ODAxYmNmYjNhZjg3MmUyZDgxYmM5YmUyODZlODJiNGIwMDZhMmJhMzViNDUzNTJjNmFmMGEzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==#page=5",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "comparação ou inferência",
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Solubilidade de derivados de cloranfenicol",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A longa porção hidrocarbonada de A reduz a afinidade pela água. B tem grupo iônico que estabelece interações íon-dipolo com a água, além das interações de grupos polares, aumentando a solubilidade relativamente ao fármaco. A cadeia longa é de A, apesar de uma troca de letra no comentário do espelho."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A hidrólise restitui a hidroxila do cloranfenicol e libera ácido palmítico, CH₃(CH₂)₁₄COOH, correspondente à porção acila ligada pelo éster."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjUyNTdkNmQ2MTU5ODAxYmNmYjNhZjg3MmUyZDgxYmM5YmUyODZlODJiNGIwMDZhMmJhMzViNDUzNTJjNmFmMGEzYmUxYjNmMDEwMzhmMmEyNzM4N2E0ZDZiNWEwYTg3Yg==#page=5",
+        "sourcePage": 5
+      }
+    }
+  ]
+}

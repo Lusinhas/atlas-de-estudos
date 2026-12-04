@@ -1,0 +1,532 @@
+{
+  "exam": {
+    "sourceKey": "prova-unesp-2024-he-arte-teatro-ia-sp-grupo-1",
+    "institutionSlug": "unesp",
+    "year": 2024,
+    "phase": "Habilidades específicas",
+    "booklet": "Arte-Teatro · IA/São Paulo · Grupo 1",
+    "kind": "vestibular",
+    "title": "Unesp · 2024 · Habilidades específicas · Arte-Teatro · IA/São Paulo · Grupo 1",
+    "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/vestibular/arte-teatro-2024.pdf",
+    "answerUrl": null,
+    "questionCount": 6,
+    "metadata": {
+      "group": "cadernos",
+      "bookId": "unesp-2024-he-arte-teatro-ia-sp-grupo-1",
+      "label": "Habilidades específicas · Arte-Teatro · IA/São Paulo · Grupo 1",
+      "wholeOnly": false,
+      "totalOriginal": 6,
+      "questionCount": 6,
+      "applicationDate": "2023-12-12",
+      "course": "Licenciatura em Arte-Teatro",
+      "campus": "Instituto de Artes, São Paulo",
+      "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/provas-anteriores/",
+      "sourceIndexUrl": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/provas-anteriores/",
+      "officialDocument": "Caderno 005 · Arte-Teatro · grupo 1",
+      "sourceSha256": "d243df925d33de123542b95f2045c4d4d647c8969f759cf61fbc165df65a7532",
+      "pageCount": 12,
+      "coverage": "Todas as questões deste caderno; obras, imagens, excertos e matrizes visuais identificados por página no PDF.",
+      "answerProvenance": "Resoluções e exemplos de trabalho elaborados pelo Atlas, sem simular espelho de correção da banca."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "prova-unesp-2024-he-arte-teatro-ia-sp-grupo-1--1",
+      "examSourceKey": "prova-unesp-2024-he-arte-teatro-ia-sp-grupo-1",
+      "number": 1,
+      "code": "01",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Localize, no fragmento da segunda carta de Freire, os obstáculos que continuam atuando contra mudanças sociais. Explique com exemplos atuais."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Referência exigida no caderno: Paulo Freire, Do direito e do dever de mudar o mundo. Consulte os trechos específicos na página indicada; quando a pergunta pede o conjunto da obra, a leitura do texto integral também é necessária."
+        }
+      ],
+      "choices": [],
+      "answer": "As desigualdades herdadas convivem com mudanças recentes e podem sobreviver dentro delas.",
+      "page": 3,
+      "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/vestibular/arte-teatro-2024.pdf",
+      "metadata": {
+        "institution": "Unesp",
+        "examBoard": "Vunesp",
+        "applicationDate": "2023-12-12",
+        "edition": 2024,
+        "campus": "Instituto de Artes, São Paulo",
+        "originalNumber": "01",
+        "sourcePage": 3,
+        "printedPage": 3,
+        "topic": "Camadas históricas e transformação social",
+        "openResponse": true,
+        "sourceMaterialRequired": true,
+        "wording": "Comando original descrito em redação editorial. Numeração e materiais da prova preservados.",
+        "answerProvenance": "Proposta autoral de resposta a questão aberta.",
+        "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/provas-anteriores/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Camadas históricas e transformação social Localize, no fragmento da segunda carta de Freire, os obstáculos que continuam atuando contra mudanças sociais. Explique com exemplos atuais.",
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma sociedade pode proclamar um direito novo e manter práticas que impedem seu exercício. Um teatro escolar pode anunciar uma seleção aberta e insistir em escolher para papéis centrais apenas alunos que já pagaram cursos particulares: o procedimento aparentemente atual conserva um privilégio anterior."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Outro exemplo é valorizar diferenças culturais no programa de uma disciplina e usar só referências de um grupo nas avaliações. A mudança exige identificar quem define os critérios e alterar essas práticas junto com os sujeitos atingidos."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Camadas históricas e transformação social",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unesp-2024-he-arte-teatro-ia-sp-grupo-1--2",
+      "examSourceKey": "prova-unesp-2024-he-arte-teatro-ia-sp-grupo-1",
+      "number": 2,
+      "code": "02",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Relacione o direito de ser ao direito de ter na perspectiva de Freire e dê exemplos de pautas que expressem cada um."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Referência exigida no caderno: Paulo Freire, segunda e terceira cartas de Pedagogia da indignação, esta última sobre o assassinato de Galdino Jesus dos Santos. Consulte os trechos específicos na página indicada; quando a pergunta pede o conjunto da obra, a leitura do texto integral também é necessária."
+        }
+      ],
+      "choices": [],
+      "answer": "Reconhecimento da dignidade e acesso às condições materiais para viver são direitos associados.",
+      "page": 4,
+      "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/vestibular/arte-teatro-2024.pdf",
+      "metadata": {
+        "institution": "Unesp",
+        "examBoard": "Vunesp",
+        "applicationDate": "2023-12-12",
+        "edition": 2024,
+        "campus": "Instituto de Artes, São Paulo",
+        "originalNumber": "02",
+        "sourcePage": 4,
+        "printedPage": 4,
+        "topic": "Direito de ser e condições materiais",
+        "openResponse": true,
+        "sourceMaterialRequired": true,
+        "wording": "Comando original descrito em redação editorial. Numeração e materiais da prova preservados.",
+        "answerProvenance": "Proposta autoral de resposta a questão aberta.",
+        "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/provas-anteriores/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Direito de ser e condições materiais Relacione o direito de ser ao direito de ter na perspectiva de Freire e dê exemplos de pautas que expressem cada um.",
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O direito de ser inclui existir com a própria identidade e ter voz na definição das decisões que afetam a comunidade. O direito de ter envolve acesso a terra, moradia, educação e meios de subsistência."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Por exemplo, respeitar o nome e a língua de um povo indígena é indispensável, mas pouco adianta se sua comunidade perde o território que permite transmitir essa língua e realizar suas práticas. A reivindicação material e a de reconhecimento se apoiam mutuamente."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Direito de ser e condições materiais",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unesp-2024-he-arte-teatro-ia-sp-grupo-1--3",
+      "examSourceKey": "prova-unesp-2024-he-arte-teatro-ia-sp-grupo-1",
+      "number": 3,
+      "code": "03",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Discuta pontos favoráveis e desfavoráveis de ao menos uma prática examinada por Carminda Mendes André. Relacione-a com a experiência escolar e justifique se alguma abordagem é preferível nesse contexto."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Referência exigida no caderno: Carminda Mendes André, Teatro e educação, em Teatro pós-dramático na escola. Consulte os trechos específicos na página indicada; quando a pergunta pede o conjunto da obra, a leitura do texto integral também é necessária."
+        }
+      ],
+      "choices": [],
+      "answer": "Exemplo de argumentação sobre jogos teatrais; a experiência pessoal deve ser a do candidato.",
+      "page": 5,
+      "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/vestibular/arte-teatro-2024.pdf",
+      "metadata": {
+        "institution": "Unesp",
+        "examBoard": "Vunesp",
+        "applicationDate": "2023-12-12",
+        "edition": 2024,
+        "campus": "Instituto de Artes, São Paulo",
+        "originalNumber": "03",
+        "sourcePage": 5,
+        "printedPage": 5,
+        "topic": "Jogo teatral na educação básica",
+        "openResponse": true,
+        "sourceMaterialRequired": true,
+        "wording": "Comando original descrito em redação editorial. Numeração e materiais da prova preservados.",
+        "answerProvenance": "Proposta autoral de resposta a questão aberta.",
+        "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/provas-anteriores/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Jogo teatral na educação básica Discuta pontos favoráveis e desfavoráveis de ao menos uma prática examinada por Carminda Mendes André. Relacione-a com a experiência escolar e justifique se alguma abordagem é preferível nesse contexto.",
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No jogo teatral, um grupo pode ter de mostrar que um espaço imaginário está cheio, sem nomeá-lo. Enquanto alguns atuam, os observadores dizem que gestos tornaram essa condição perceptível. Há um problema cênico concreto, com diferentes soluções que a turma pode comparar."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O jogo também pode constranger quem não quer se expor ou virar competição se o professor eleger o aluno mais desinibido como modelo. Rodízio de funções, tempo de ensaio e avaliação focada no problema do jogo são maneiras de enfrentar isso. Eu o escolheria para investigar espaço e ação, sem declará-lo superior à performance ou ao jogo dramático em todo contexto."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Jogo teatral na educação básica",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unesp-2024-he-arte-teatro-ia-sp-grupo-1--4",
+      "examSourceKey": "prova-unesp-2024-he-arte-teatro-ia-sp-grupo-1",
+      "number": 4,
+      "code": "04",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Avalie se a defesa de uma sala democrática e multicultural por bell hooks, formulada na universidade norte-americana, faz sentido na educação brasileira. Justifique."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Referência exigida no caderno: bell hooks, Abraçar a mudança, em Ensinando a transgredir. Consulte os trechos específicos na página indicada; quando a pergunta pede o conjunto da obra, a leitura do texto integral também é necessária."
+        }
+      ],
+      "choices": [],
+      "answer": "Uma resposta possível defende a pertinência da proposta com atenção às condições locais.",
+      "page": 6,
+      "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/vestibular/arte-teatro-2024.pdf",
+      "metadata": {
+        "institution": "Unesp",
+        "examBoard": "Vunesp",
+        "applicationDate": "2023-12-12",
+        "edition": 2024,
+        "campus": "Instituto de Artes, São Paulo",
+        "originalNumber": "04",
+        "sourcePage": 6,
+        "printedPage": 6,
+        "topic": "Sala de aula multicultural e responsabilidade",
+        "openResponse": true,
+        "sourceMaterialRequired": true,
+        "wording": "Comando original descrito em redação editorial. Numeração e materiais da prova preservados.",
+        "answerProvenance": "Proposta autoral de resposta a questão aberta.",
+        "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/provas-anteriores/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Sala de aula multicultural e responsabilidade Avalie se a defesa de uma sala democrática e multicultural por bell hooks, formulada na universidade norte-americana, faz sentido na educação brasileira. Justifique.",
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma aula sobre teatro brasileiro pode incluir dramaturgias negras, indígenas e de mulheres e manter, ao mesmo tempo, o hábito de interromper sempre os mesmos estudantes. Uma prática multicultural pede rever tanto as referências quanto a distribuição da autoridade dentro da sala."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No contexto brasileiro, um caminho é permitir que os grupos proponham obras de seu território e justifiquem sua análise perante os colegas. O docente continua responsável pelo estudo e pela mediação; a turma participa da produção de interpretações sem que ninguém seja obrigado a falar em nome de toda uma identidade."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Sala de aula multicultural e responsabilidade",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unesp-2024-he-arte-teatro-ia-sp-grupo-1--5",
+      "examSourceKey": "prova-unesp-2024-he-arte-teatro-ia-sp-grupo-1",
+      "number": 5,
+      "code": "05",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Comente a saída destinada a Blanche no final da peça e discuta o que esse desfecho permite pensar hoje."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Referência exigida no caderno: Tennessee Williams, Um bonde chamado Desejo. Consulte os trechos específicos na página indicada; quando a pergunta pede o conjunto da obra, a leitura do texto integral também é necessária."
+        }
+      ],
+      "choices": [],
+      "answer": "A retirada de Blanche para uma instituição preserva a organização doméstica ao custo de excluir sua voz.",
+      "page": 7,
+      "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/vestibular/arte-teatro-2024.pdf",
+      "metadata": {
+        "institution": "Unesp",
+        "examBoard": "Vunesp",
+        "applicationDate": "2023-12-12",
+        "edition": 2024,
+        "campus": "Instituto de Artes, São Paulo",
+        "originalNumber": "05",
+        "sourcePage": 7,
+        "printedPage": 7,
+        "topic": "O desfecho de Blanche DuBois",
+        "openResponse": true,
+        "sourceMaterialRequired": true,
+        "wording": "Comando original descrito em redação editorial. Numeração e materiais da prova preservados.",
+        "answerProvenance": "Proposta autoral de resposta a questão aberta.",
+        "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/provas-anteriores/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "conceito ou informação explícita"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "O desfecho de Blanche DuBois Comente a saída destinada a Blanche no final da peça e discuta o que esse desfecho permite pensar hoje.",
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Depois da violência de Stanley, acreditar no relato de Blanche significaria para Stella reconhecer o agressor dentro da família. Blanche é levada por profissionais de uma instituição enquanto a casa retoma seu funcionamento. O cuidado aparente contrasta com a ausência de escolha real para ela."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Sob essa leitura, o fim expõe o peso da dependência afetiva e material na decisão sobre quem merece crédito. A discussão atual pode perguntar como a reputação ou a vulnerabilidade de uma mulher chegam a ser usadas para desqualificar uma denúncia."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "O desfecho de Blanche DuBois",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unesp-2024-he-arte-teatro-ia-sp-grupo-1--6",
+      "examSourceKey": "prova-unesp-2024-he-arte-teatro-ia-sp-grupo-1",
+      "number": 6,
+      "code": "06",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "difficulty": "medio",
+      "kind": "discursiva",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Examine o tema da peça Hysteria e proponha uma relação com o presente."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Referência exigida no caderno: Grupo XIX de Teatro, Hysteria, em Hysteria; Hygiene. Consulte os trechos específicos na página indicada; quando a pergunta pede o conjunto da obra, a leitura do texto integral também é necessária."
+        }
+      ],
+      "choices": [],
+      "answer": "A peça confronta o confinamento de mulheres, a autoridade médica e as normas sociais de feminilidade.",
+      "page": 8,
+      "sourceUrl": "https://www.ia.unesp.br/Home/ensino/graduacao/vestibular/arte-teatro-2024.pdf",
+      "metadata": {
+        "institution": "Unesp",
+        "examBoard": "Vunesp",
+        "applicationDate": "2023-12-12",
+        "edition": 2024,
+        "campus": "Instituto de Artes, São Paulo",
+        "originalNumber": "06",
+        "sourcePage": 8,
+        "printedPage": 8,
+        "topic": "Diagnóstico e poder em Hysteria",
+        "openResponse": true,
+        "sourceMaterialRequired": true,
+        "wording": "Comando original descrito em redação editorial. Numeração e materiais da prova preservados.",
+        "answerProvenance": "Proposta autoral de resposta a questão aberta.",
+        "officialArchive": "https://www.ia.unesp.br/#!/ensino/graduacao/vestibular/provas-anteriores/",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "searchText": "Diagnóstico e poder em Hysteria Examine o tema da peça Hysteria e proponha uma relação com o presente.",
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O hospício feminino do século XIX reúne experiências distintas sob uma mesma classificação. À medida que as internas ganham voz, aparecem trajetórias e desejos que a categoria de histeria apagava. O encontro com a plateia feminina impede que o hospício seja apenas um cenário distante."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma relação contemporânea é a disputa por credibilidade quando uma mulher descreve dor, revolta ou recusa. A analogia interessa porque permite perguntar quem decide o que conta como fala válida, sem equiparar automaticamente toda prática de saúde atual ao hospício da peça."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Diagnóstico e poder em Hysteria",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

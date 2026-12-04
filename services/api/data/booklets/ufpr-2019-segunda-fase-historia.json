@@ -1,0 +1,756 @@
+{
+  "exam": {
+    "sourceKey": "ufpr-2019-segunda-fase-historia",
+    "institutionSlug": "ufpr",
+    "year": 2019,
+    "phase": "2ª fase",
+    "booklet": "História",
+    "kind": "vestibular",
+    "title": "UFPR · 2019 · 2ª fase · História",
+    "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/013-historia.pdf",
+    "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=13",
+    "metadata": {
+      "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/",
+      "totalOriginal": 7,
+      "originalQuestionCount": 7,
+      "pageCount": 6,
+      "sourceSha256": "9313e889f4d99975a03c256a0a118955ab9b9709c3db493b548df6e7a7331c6c",
+      "questionCount": 7,
+      "includedNumbers": [1, 2, 3, 4, 5, 6, 7]
+    },
+    "questionCount": 7
+  },
+  "questions": [
+    {
+      "sourceKey": "ufpr-2019-segunda-fase-historia--1",
+      "examSourceKey": "ufpr-2019-segunda-fase-historia",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere a elaboração das Leis das Doze Tábuas na República romana."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Que reivindicações motivaram a codificação e o que mudou em relação à ordem anterior?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Que tradição jurídica teve nessas leis um fundamento?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "História · material da questão 1, página 3 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/013-historia.pdf#page=3",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 3
+        }
+      ],
+      "searchText": "A escrita das leis romanas Considere a elaboração das Leis das Doze Tábuas na República romana. Que reivindicações motivaram a codificação e o que mudou em relação à ordem anterior? Que tradição jurídica teve nessas leis um fundamento?",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/013-historia.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 1,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/",
+        "sourceSupportPages": [3],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=13",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A escrita das leis romanas",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A plebe contestava a interpretação de costumes pelos patrícios em seu próprio benefício. Tornar as normas escritas e públicas ampliou a possibilidade de conhecê-las e de cobrar sua aplicação, embora persistissem desigualdades sociais e políticas."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "As tábuas integram as primeiras bases do direito civil romano, desenvolvido na legislação, na jurisprudência e em compilações posteriores."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=13",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "ufpr-2019-segunda-fase-historia--2",
+      "examSourceKey": "ufpr-2019-segunda-fase-historia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Relacione a transferência da corte portuguesa com o período joanino e a criação de instituições culturais."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Por que a família real se instalou no Brasil em 1808? Cite duas consequências de sua vinda."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Explique duas funções de museus e outros lugares de memória."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "História · material da questão 2, página 3 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/013-historia.pdf#page=3",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 3
+        }
+      ],
+      "searchText": "A corte portuguesa e a memória pública Relacione a transferência da corte portuguesa com o período joanino e a criação de instituições culturais. Por que a família real se instalou no Brasil em 1808? Cite duas consequências de sua vinda. Explique duas funções de museus e outros lugares de memória.",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/013-historia.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 2,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/",
+        "sourceSupportPages": [3],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=13",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A corte portuguesa e a memória pública",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A invasão napoleônica de Portugal, no contexto do bloqueio continental, levou à transferência da corte com apoio britânico. A abertura dos portos ampliou o comércio externo e a instalação de órgãos administrativos e culturais fez do Rio de Janeiro o centro decisório da monarquia."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Esses lugares preservam vestígios que sustentam pesquisas e permitem rever interpretações à luz de evidências. Também dão acesso público ao patrimônio, promovendo educação e debate sobre memórias de diferentes grupos."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=13",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 4
+      }
+    },
+    {
+      "sourceKey": "ufpr-2019-segunda-fase-historia--3",
+      "examSourceKey": "ufpr-2019-segunda-fase-historia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Compare a burguesia medieval, a de Antigo Regime e a do século XIX."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Quem eram os burgueses na Baixa Idade Média e por que cresceram?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Qual era sua atividade econômica e posição política na França moderna?"
+                }
+              ]
+            },
+            {
+              "label": "c",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Por que Marx e Engels associam o século XIX ao seu predomínio?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "História · material da questão 3, página 4 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/013-historia.pdf#page=4",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 4
+        }
+      ],
+      "searchText": "A burguesia em três períodos Compare a burguesia medieval, a de Antigo Regime e a do século XIX. Quem eram os burgueses na Baixa Idade Média e por que cresceram? Qual era sua atividade econômica e posição política na França moderna? Por que Marx e Engels associam o século XIX ao seu predomínio?",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/013-historia.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 3,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/",
+        "sourceSupportPages": [4],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=13",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A burguesia em três períodos",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Nos burgos prosperaram mercadores, artesãos e outros moradores ligados a atividades urbanas. A expansão das trocas e das cidades ampliou sua importância."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Comerciantes, financistas e manufatureiros acumularam riqueza, mas a maioria pertencia ao Terceiro Estado e ficava excluída dos privilégios políticos e fiscais da nobreza e do clero."
+              }
+            ]
+          },
+          {
+            "label": "c",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A expansão industrial e dos mercados consolidou a propriedade capitalista dos meios de produção. Após as revoluções burguesas, essa posição econômica também passou a estruturar o poder político."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=13",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 5
+      }
+    },
+    {
+      "sourceKey": "ufpr-2019-segunda-fase-historia--4",
+      "examSourceKey": "ufpr-2019-segunda-fase-historia",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Que regime sul-africano a Carta da Liberdade denunciava? Caracterize seu tratamento de brancos e negros e indique um fator interno e outro externo para seu fim."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "História · material da questão 4, página 4 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/013-historia.pdf#page=4",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 4
+        }
+      ],
+      "searchText": "A oposição ao apartheid Que regime sul-africano a Carta da Liberdade denunciava? Caracterize seu tratamento de brancos e negros e indique um fator interno e outro externo para seu fim.",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/013-historia.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 4,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/",
+        "sourceSupportPages": [4],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=13",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "A oposição ao apartheid",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O apartheid institucionalizou a supremacia branca e restringiu direitos políticos, circulação, residência e acesso a serviços para a população negra. Internamente, movimentos como o Congresso Nacional Africano organizaram resistência persistente. Externamente, sanções econômicas e o isolamento diplomático aumentaram a pressão por mudanças até as eleições multirraciais de 1994."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=13",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 7
+      }
+    },
+    {
+      "sourceKey": "ufpr-2019-segunda-fase-historia--5",
+      "examSourceKey": "ufpr-2019-segunda-fase-historia",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Distinga a ação colonial das bandeiras da construção posterior da imagem do bandeirante."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Indique duas atividades das bandeiras."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Caracterize o mito paulista com dois traços, apresente duas razões para sua construção e uma crítica."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "História · material da questão 5, página 5 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/013-historia.pdf#page=5",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 5
+        }
+      ],
+      "searchText": "Atividades das bandeiras e construção de um mito Distinga a ação colonial das bandeiras da construção posterior da imagem do bandeirante. Indique duas atividades das bandeiras. Caracterize o mito paulista com dois traços, apresente duas razões para sua construção e uma crítica.",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/013-historia.pdf",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 5,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/",
+        "sourceSupportPages": [5],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=13",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Atividades das bandeiras e construção de um mito",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Expedições capturavam indígenas para a escravização e procuravam metais e pedras preciosas no interior."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O bandeirante foi celebrado como desbravador corajoso e fundador das fronteiras nacionais. Tal imagem fortalecia a identidade regional e ajudava as elites paulistas a justificar sua pretensão de liderança nacional. A celebração apagava a violência do apresamento e a participação de indígenas em trajetos e conhecimentos do território."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=13",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 9
+      }
+    },
+    {
+      "sourceKey": "ufpr-2019-segunda-fase-historia--6",
+      "examSourceKey": "ufpr-2019-segunda-fase-historia",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Quais dois fatores explicam a vinda de muitos estrangeiros ao Brasil entre o fim do século XIX e o início do XX? Por que eles se concentraram sobretudo no Sul e no Sudeste?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "História · material da questão 6, página 6 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/013-historia.pdf#page=6",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 6
+        }
+      ],
+      "searchText": "Imigração para o Sul e o Sudeste Quais dois fatores explicam a vinda de muitos estrangeiros ao Brasil entre o fim do século XIX e o início do XX? Por que eles se concentraram sobretudo no Sul e no Sudeste?",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/013-historia.pdf",
+      "page": 6,
+      "metadata": {
+        "originalNumber": 6,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/",
+        "sourceSupportPages": [6],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=13",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Imigração para o Sul e o Sudeste",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Crises agrárias e falta de emprego em regiões de origem estimularam saídas, e políticas brasileiras de recrutamento e subsídio atraíram trabalhadores. No Sudeste, as fazendas de café demandavam mão de obra e as cidades em crescimento ofereciam postos. No Sul, programas de colonização e distribuição de lotes criaram núcleos de assentamento."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=13",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 11
+      }
+    },
+    {
+      "sourceKey": "ufpr-2019-segunda-fase-historia--7",
+      "examSourceKey": "ufpr-2019-segunda-fase-historia",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Compare dois momentos da redemocratização brasileira."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Explique o que a anistia de 1979 concedeu e a quem beneficiou. A Comissão Nacional da Verdade, que trabalhou entre 2012 e 2014, revogou essa lei?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Caracterize a abertura política iniciada em 1974, identificando os grupos envolvidos e seus interesses."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "História · material da questão 7, página 6 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/013-historia.pdf#page=6",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 6
+        }
+      ],
+      "searchText": "Anistia e direito à memória Compare dois momentos da redemocratização brasileira. Explique o que a anistia de 1979 concedeu e a quem beneficiou. A Comissão Nacional da Verdade, que trabalhou entre 2012 e 2014, revogou essa lei? Caracterize a abertura política iniciada em 1974, identificando os grupos envolvidos e seus interesses.",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/013-historia.pdf",
+      "page": 6,
+      "metadata": {
+        "originalNumber": 7,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/",
+        "sourceSupportPages": [6],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=13",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Anistia e direito à memória",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A lei alcançou pessoas perseguidas por motivos políticos, permitindo entre outros efeitos o retorno de exilados, e foi interpretada como abrangendo agentes estatais envolvidos na repressão. Essa última aplicação alimentou críticas à impunidade. A Comissão apurou violações e publicou conclusões e recomendações; não tinha competência para legislar, revogar a lei ou impor condenações."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O governo Geisel anunciou uma distensão gradual e dirigida pela cúpula militar, que pretendia manter o controle sobre a sucessão e conservar prerrogativas. Setores militares resistiram à liberalização. Oposição partidária, sindicatos, movimentos estudantis e entidades civis pressionaram por anistia, direitos políticos e eleições, ampliando o alcance da transição."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=13",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 12
+      }
+    }
+  ]
+}

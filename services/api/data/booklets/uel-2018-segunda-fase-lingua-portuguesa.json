@@ -1,0 +1,379 @@
+{
+  "exam": {
+    "sourceKey": "uel-2018-segunda-fase-lingua-portuguesa",
+    "institutionSlug": "uel",
+    "year": 2018,
+    "phase": "2ª fase",
+    "booklet": "Língua Portuguesa e Literaturas",
+    "title": "UEL · 2018 · 2ª fase · Língua Portuguesa e Literaturas",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmMWE2NjA0OGVkZWU5ZGQ5ZmUwMzQ1OWQ4YzNhMmRiZWI4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmMWE2NjA0OGVkZWU5ZGQ5ZmUwMzQ1OWQ4YzNhMmRiZWI4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==",
+    "questionCount": 4,
+    "metadata": {
+      "totalOriginal": 4,
+      "questionCount": 4,
+      "includedNumbers": [1, 2, 3, 4],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/218/Fase/2/Atividade/5801",
+      "sourceSha256": "f00f6c08afab0dcf2a2f872e455f09794e9ba1d1d3670b948e359488f9edae04",
+      "nativeCoverage": "Bloco disciplinar completo, com 4 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2018-segunda-fase-lingua-portuguesa--1",
+      "examSourceKey": "uel-2018-segunda-fase-lingua-portuguesa",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Compare os dois blocos do trecho de Clarice Lispector apresentados no caderno. Como muda a relação entre o narrador e a matéria narrada? Dê exemplos."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Duas camadas narrativas em A hora da estrela Compare os dois blocos do trecho de Clarice Lispector apresentados no caderno. Como muda a relação entre o narrador e a matéria narrada? Dê exemplos.",
+      "answer": "No primeiro bloco, Rodrigo S. M. comenta a dificuldade de narrar a datilógrafa e imagina o que sua história poderá ser; o ato de escrever vem para o primeiro plano. No segundo, passa a mostrar Macabéa e episódios de seu trabalho, inclusive a reprovação do chefe. Comentários entre parênteses assinalam que o narrador continua interferindo mesmo depois de iniciada a história.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmMWE2NjA0OGVkZWU5ZGQ5ZmUwMzQ1OWQ4YzNhMmRiZWI4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==",
+      "page": 1,
+      "metadata": {
+        "topic": "Duas camadas narrativas em A hora da estrela",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2018,
+        "sourcePage": 1,
+        "answerSourcePage": 1,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/218/Fase/2/Atividade/5801",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmMWE2NjA0OGVkZWU5ZGQ5ZmUwMzQ1OWQ4YzNhMmRiZWI4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=1",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Duas camadas narrativas em A hora da estrela",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No primeiro bloco, Rodrigo S. M. comenta a dificuldade de narrar a datilógrafa e imagina o que sua história poderá ser; o ato de escrever vem para o primeiro plano. No segundo, passa a mostrar Macabéa e episódios de seu trabalho, inclusive a reprovação do chefe. Comentários entre parênteses assinalam que o narrador continua interferindo mesmo depois de iniciada a história."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmMWE2NjA0OGVkZWU5ZGQ5ZmUwMzQ1OWQ4YzNhMmRiZWI4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=1",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uel-2018-segunda-fase-lingua-portuguesa--2",
+      "examSourceKey": "uel-2018-segunda-fase-lingua-portuguesa",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Leia o conto e os fragmentos sobre Saíde e Júlia apresentados no caderno."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Que descoberta se faz no desfecho, tanto para a personagem que entra em casa quanto para o leitor?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Por que Saíde mantém diante da população uma versão falsa?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "O segredo de Saíde Leia o conto e os fragmentos sobre Saíde e Júlia apresentados no caderno. Que descoberta se faz no desfecho, tanto para a personagem que entra em casa quanto para o leitor? Por que Saíde mantém diante da população uma versão falsa?",
+      "answer": "Quando um vizinho entra, percebe que Júlia já foi embora e Saíde simula sozinho a discussão com ela. A cena obriga a reinterpretar o que a vizinhança acreditava ouvir. Para ele, admitir a partida tornaria pública sua vulnerabilidade e abalaria a imagem de autoridade masculina. A encenação protege essa aparência perante os outros e mostra sua dependência do olhar coletivo.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmMWE2NjA0OGVkZWU5ZGQ5ZmUwMzQ1OWQ4YzNhMmRiZWI4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==",
+      "page": 2,
+      "metadata": {
+        "topic": "O segredo de Saíde",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2018,
+        "sourcePage": 2,
+        "answerSourcePage": 2,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/218/Fase/2/Atividade/5801",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmMWE2NjA0OGVkZWU5ZGQ5ZmUwMzQ1OWQ4YzNhMmRiZWI4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=2",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "O segredo de Saíde",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Quando um vizinho entra, percebe que Júlia já foi embora e Saíde simula sozinho a discussão com ela. A cena obriga a reinterpretar o que a vizinhança acreditava ouvir."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Para ele, admitir a partida tornaria pública sua vulnerabilidade e abalaria a imagem de autoridade masculina. A encenação protege essa aparência perante os outros e mostra sua dependência do olhar coletivo."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmMWE2NjA0OGVkZWU5ZGQ5ZmUwMzQ1OWQ4YzNhMmRiZWI4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=2",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "uel-2018-segunda-fase-lingua-portuguesa--3",
+      "examSourceKey": "uel-2018-segunda-fase-lingua-portuguesa",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na crônica do caderno, o texto contrapõe o papel social antes atribuído à mãe aos papéis que ela também pode assumir hoje."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Explique a passagem que distingue ser mãe de ser mãe também."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Compare os usos de você e ninguém na observação sobre desejar ser mãe e desejar a própria mãe."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Tempo verbal e referência em uma crônica sobre mães Na crônica do caderno, o texto contrapõe o papel social antes atribuído à mãe aos papéis que ela também pode assumir hoje. Explique a passagem que distingue ser mãe de ser mãe também. Compare os usos de você e ninguém na observação sobre desejar ser mãe e desejar a própria mãe.",
+      "answer": "O pretérito apresenta uma época em que a identidade da mulher parecia restringida à maternidade. Também acrescenta outras possibilidades no presente: trabalhar, ter profissão e ocupar diversos espaços não apaga a condição de mãe. Você interpela um interlocutor genérico que pode não desejar a maternidade para si. Ninguém é indefinido e, na frase negativa, generaliza o vínculo com a própria mãe. O contraste é entre querer exercer um papel e querer a pessoa que o exerce.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmMWE2NjA0OGVkZWU5ZGQ5ZmUwMzQ1OWQ4YzNhMmRiZWI4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==",
+      "page": 3,
+      "metadata": {
+        "topic": "Tempo verbal e referência em uma crônica sobre mães",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2018,
+        "sourcePage": 3,
+        "answerSourcePage": 3,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/218/Fase/2/Atividade/5801",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmMWE2NjA0OGVkZWU5ZGQ5ZmUwMzQ1OWQ4YzNhMmRiZWI4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=3",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Tempo verbal e referência em uma crônica sobre mães",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O pretérito apresenta uma época em que a identidade da mulher parecia restringida à maternidade. Também acrescenta outras possibilidades no presente: trabalhar, ter profissão e ocupar diversos espaços não apaga a condição de mãe."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Você interpela um interlocutor genérico que pode não desejar a maternidade para si. Ninguém é indefinido e, na frase negativa, generaliza o vínculo com a própria mãe. O contraste é entre querer exercer um papel e querer a pessoa que o exerce."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmMWE2NjA0OGVkZWU5ZGQ5ZmUwMzQ1OWQ4YzNhMmRiZWI4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=3",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "uel-2018-segunda-fase-lingua-portuguesa--4",
+      "examSourceKey": "uel-2018-segunda-fase-lingua-portuguesa",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Reescreva em registro formal a fala da notícia em que o entrevistado recomenda caprichar nas cartas, conversar para convencer a destinatária a vir e mostrar a possibilidade de mudança. Preserve o sentido e a referência ao grupo do falante."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Adequação de registro em discurso citado Reescreva em registro formal a fala da notícia em que o entrevistado recomenda caprichar nas cartas, conversar para convencer a destinatária a vir e mostrar a possibilidade de mudança. Preserve o sentido e a referência ao grupo do falante.",
+      "answer": "Uma possibilidade: “É preciso escrever boas cartas e conversar com ela para convencê-la a vir e mostrar que somos capazes de mudar.” O infinitivo com pronome oblíquo substitui o objeto expresso pela forma reta, e o plural concorda com a primeira pessoa adotada no fim da frase.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmMWE2NjA0OGVkZWU5ZGQ5ZmUwMzQ1OWQ4YzNhMmRiZWI4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==",
+      "page": 4,
+      "metadata": {
+        "topic": "Adequação de registro em discurso citado",
+        "originalNumber": 4,
+        "institution": "UEL",
+        "edition": 2018,
+        "sourcePage": 4,
+        "answerSourcePage": 4,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/218/Fase/2/Atividade/5801",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmMWE2NjA0OGVkZWU5ZGQ5ZmUwMzQ1OWQ4YzNhMmRiZWI4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=4",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Adequação de registro em discurso citado",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma possibilidade: “É preciso escrever boas cartas e conversar com ela para convencê-la a vir e mostrar que somos capazes de mudar.” O infinitivo com pronome oblíquo substitui o objeto expresso pela forma reta, e o plural concorda com a primeira pessoa adotada no fim da frase."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmMWE2NjA0OGVkZWU5ZGQ5ZmUwMzQ1OWQ4YzNhMmRiZWI4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=4",
+        "sourcePage": 4
+      }
+    }
+  ]
+}

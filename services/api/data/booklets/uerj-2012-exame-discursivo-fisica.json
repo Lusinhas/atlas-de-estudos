@@ -1,0 +1,742 @@
+{
+  "exam": {
+    "sourceKey": "uerj-2012-exame-discursivo-fisica",
+    "institutionSlug": "uerj",
+    "year": 2012,
+    "phase": "2ª fase",
+    "booklet": "Física",
+    "title": "UERJ 2012 · Exame Discursivo · Física",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Fisica.pdf",
+    "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Fisica.pdf",
+    "questionCount": 10,
+    "metadata": {
+      "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+      "questionCount": 10,
+      "coverage": "Todas as dez questões numeradas do caderno, com redação independente, grandezas e condições físicas preservadas e resoluções do Atlas conferidas com o padrão da UERJ.",
+      "totalOriginal": 10
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uerj-2012-discursivo-fisica-01",
+      "examSourceKey": "uerj-2012-exame-discursivo-fisica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere a força de atração entre a Terra e a Lua e entre a Terra e uma maçã. Qual constante de proporcionalidade aparece na lei de Newton para ambas as forças? Qual é a razão entre seu valor no primeiro sistema e seu valor no segundo?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Universalidade da constante gravitacional Considere a força de atração entre a Terra e a Lua e entre a Terra e uma maçã. Qual constante de proporcionalidade aparece na lei de Newton para ambas as forças? Qual é a razão entre seu valor no primeiro sistema e seu valor no segundo?",
+      "answer": "A constante de gravitação universal G; a razão é 1.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Fisica.pdf",
+      "page": 3,
+      "metadata": {
+        "topic": "Universalidade da constante gravitacional",
+        "institution": "UERJ",
+        "edition": 2012,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "originalNumber": 1,
+        "sourcePage": 3,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em \\(F=Gm_1m_2/r^2\\), as massas e a distância mudam de um sistema para o outro, mas a constante G é universal."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Logo, a razão entre os valores da constante é G/G = 1. Isso não implica igualdade das forças exercidas nos dois casos."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Universalidade da constante gravitacional",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2012-discursivo-fisica-02",
+      "examSourceKey": "uerj-2012-exame-discursivo-fisica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Três pequenas esferas condutoras iguais ficam fixas em linha, na ordem E1, E2, E3, com o mesmo espaçamento entre vizinhas e raios desprezíveis diante desse espaçamento. As cargas iniciais são +20 µC, −4 µC e +1 µC. E1 e E2 são momentaneamente ligadas entre si por um fio e depois separadas eletricamente. No modelo de esferas distantes, calcule suas cargas finais e indique, com um esquema de sentido, a direção da resultante elétrica sobre E3."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Redistribuição de carga entre esferas Três pequenas esferas condutoras iguais ficam fixas em linha, na ordem E1, E2, E3, com o mesmo espaçamento entre vizinhas e raios desprezíveis diante desse espaçamento. As cargas iniciais são +20 µC, −4 µC e +1 µC. E1 e E2 são momentaneamente ligadas entre si por um fio e depois separadas eletricamente. No modelo de esferas distantes, calcule suas cargas finais e indique, com um esquema de sentido, a direção da resultante elétrica sobre E3.",
+      "answer": "\\(Q_1=Q_2=+8\\,\\mu\\mathrm C\\). No esquema E1 — E2 — E3 →, a força em E3 aponta para a direita.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Fisica.pdf",
+      "page": 4,
+      "metadata": {
+        "topic": "Redistribuição de carga entre esferas",
+        "institution": "UERJ",
+        "edition": 2012,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "originalNumber": 2,
+        "sourcePage": 4,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A ligação conserva a carga de E1 e E2 juntas. Como são esferas iguais nesse modelo, o total \\(20-4=16\\,\\mu\\mathrm C\\) fica repartido igualmente."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "E3 também é positiva. Tanto E1 quanto E2 a repelem na direção da linha dos centros e no mesmo sentido, para fora do conjunto."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Redistribuição de carga entre esferas",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2012-discursivo-fisica-03",
+      "examSourceKey": "uerj-2012-exame-discursivo-fisica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma balança de braços iguais sustenta dois recipientes idênticos, cheios de água até a borda. No primeiro há somente água. No segundo há também uma peça de madeira flutuando livremente, sem tocar o fundo. A balança fica equilibrada? Justifique."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Peso da água deslocada Uma balança de braços iguais sustenta dois recipientes idênticos, cheios de água até a borda. No primeiro há somente água. No segundo há também uma peça de madeira flutuando livremente, sem tocar o fundo. A balança fica equilibrada? Justifique.",
+      "answer": "Sim. Os pesos totais nos pratos são iguais.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Fisica.pdf",
+      "page": 5,
+      "metadata": {
+        "topic": "Peso da água deslocada",
+        "institution": "UERJ",
+        "edition": 2012,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "originalNumber": 3,
+        "sourcePage": 5,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Para flutuar em repouso, a peça recebe empuxo de módulo igual ao seu peso. Pelo princípio de Arquimedes, esse empuxo também é o peso da água deslocada."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O recipiente com a peça contém menos água, e o peso da água ausente é justamente reposto pelo da madeira. Os recipientes têm o mesmo peso próprio."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Peso da água deslocada",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2012-discursivo-fisica-04",
+      "examSourceKey": "uerj-2012-exame-discursivo-fisica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dois corpos homogêneos X e Y partem de 273 K. No trecho de aquecimento sem mudança de fase, X, de massa 20 g, chega a 281 K ao receber 80 cal. Y, de massa 10 g, chega a 283 K ao receber 40 cal. Determine a capacidade térmica de cada corpo e o calor específico de cada substância."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Calor específico pela inclinação de um gráfico Dois corpos homogêneos X e Y partem de 273 K. No trecho de aquecimento sem mudança de fase, X, de massa 20 g, chega a 281 K ao receber 80 cal. Y, de massa 10 g, chega a 283 K ao receber 40 cal. Determine a capacidade térmica de cada corpo e o calor específico de cada substância.",
+      "answer": "\\(C_X=10\\) e \\(C_Y=4\\) cal/K; \\(c_X=0{,}5\\) e \\(c_Y=0{,}4\\) cal/(g·K).",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Fisica.pdf",
+      "page": 6,
+      "metadata": {
+        "topic": "Calor específico pela inclinação de um gráfico",
+        "institution": "UERJ",
+        "edition": 2012,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "originalNumber": 4,
+        "sourcePage": 6,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["leitura de evidência visual"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As variações de temperatura são 8 K e 10 K. A capacidade é o calor por variação de temperatura: \\(C_X=80/8=10\\) e \\(C_Y=40/10=4\\) cal/K."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Divida pela massa respectiva. Para X, \\(10/20=0{,}5\\); para Y, \\(4/10=0{,}4\\), ambos em cal/(g·K)."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Calor específico pela inclinação de um gráfico",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2012-discursivo-fisica-05",
+      "examSourceKey": "uerj-2012-exame-discursivo-fisica",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma pedra suspensa por um fio de 1 m oscila perto da vertical. Em 10 s, ela realiza 20 idas de um extremo ao outro acompanhadas de seu retorno ao extremo inicial. Qual é a frequência observada?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Frequência observada de um pêndulo Uma pedra suspensa por um fio de 1 m oscila perto da vertical. Em 10 s, ela realiza 20 idas de um extremo ao outro acompanhadas de seu retorno ao extremo inicial. Qual é a frequência observada?",
+      "answer": "2 Hz.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Fisica.pdf",
+      "page": 7,
+      "metadata": {
+        "topic": "Frequência observada de um pêndulo",
+        "institution": "UERJ",
+        "edition": 2012,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "originalNumber": 5,
+        "sourcePage": 7,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A ida e o retorno juntos constituem uma oscilação completa. Foram observados 20 ciclos em 10 segundos."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A frequência é \\(f=N/\\Delta t=20/10=2\\,\\mathrm{Hz}\\); o período correspondente é 0,5 s."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Frequência observada de um pêndulo",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2012-discursivo-fisica-06",
+      "examSourceKey": "uerj-2012-exame-discursivo-fisica",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma bateria ideal de 9 V alimenta dois resistores em série, \\(R_1=1600\\,\\Omega\\) e \\(R_2=800\\,\\Omega\\). Acrescenta-se um terceiro resistor em paralelo com \\(R_2\\). Com isso, a tensão nos terminais de \\(R_2\\) passa a um terço da que havia antes. Calcule a resistência equivalente total do novo circuito."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Reconfiguração de um divisor de tensão Uma bateria ideal de 9 V alimenta dois resistores em série, \\(R_1=1600\\,\\Omega\\) e \\(R_2=800\\,\\Omega\\). Acrescenta-se um terceiro resistor em paralelo com \\(R_2\\). Com isso, a tensão nos terminais de \\(R_2\\) passa a um terço da que havia antes. Calcule a resistência equivalente total do novo circuito.",
+      "answer": "\\(1800\\,\\Omega\\).",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Fisica.pdf",
+      "page": 8,
+      "metadata": {
+        "topic": "Reconfiguração de um divisor de tensão",
+        "institution": "UERJ",
+        "edition": 2012,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "originalNumber": 6,
+        "sourcePage": 8,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na configuração inicial, a tensão sobre \\(R_2\\) é \\(9\\cdot800/(1600+800)=3\\) V. Na configuração final, todo o ramo paralelo recebe 1 V."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Os 8 V restantes estão nos terminais de \\(R_1\\). Logo a corrente total é \\(8/1600=0{,}005\\) A e a resistência que a bateria vê é \\(9/0{,}005=1800\\,\\Omega\\)."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Reconfiguração de um divisor de tensão",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2012-discursivo-fisica-07",
+      "examSourceKey": "uerj-2012-exame-discursivo-fisica",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Dois carros seguem no mesmo sentido por uma reta e estão lado a lado no instante zero. A tem velocidade inicial \\(v_0>0\\) e aceleração constante \\(a>0\\). B tem velocidade inicial \\(2v_0\\) e aceleração constante \\(a/2\\). Em que instante positivo voltam a ficar lado a lado?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Reencontro em movimento acelerado Dois carros seguem no mesmo sentido por uma reta e estão lado a lado no instante zero. A tem velocidade inicial \\(v_0>0\\) e aceleração constante \\(a>0\\). B tem velocidade inicial \\(2v_0\\) e aceleração constante \\(a/2\\). Em que instante positivo voltam a ficar lado a lado?",
+      "answer": "\\(t=4v_0/a\\).",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Fisica.pdf",
+      "page": 9,
+      "metadata": {
+        "topic": "Reencontro em movimento acelerado",
+        "institution": "UERJ",
+        "edition": 2012,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "originalNumber": 7,
+        "sourcePage": 9,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Embora B abra vantagem inicialmente, sua aceleração é menor. A diferença de posições B menos A no instante \\(t\\) é \\((2v_0-v_0)t+[(a/2)-a]t^2/2=v_0t-at^2/4\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Iguale essa diferença a zero. Além do encontro inicial \\(t=0\\), o fator \\(v_0-at/4\\) se anula em \\(t=4v_0/a\\)."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Reencontro em movimento acelerado",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2012-discursivo-fisica-08",
+      "examSourceKey": "uerj-2012-exame-discursivo-fisica",
+      "number": 8,
+      "code": "8",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma amostra de 200 g de água absorve energia à taxa de 120 cal/s durante um minuto. Admitindo aquecimento sem mudança de fase e calor específico de 1 cal/(g·°C), de quantos graus varia sua temperatura?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Calor absorvido em um minuto Uma amostra de 200 g de água absorve energia à taxa de 120 cal/s durante um minuto. Admitindo aquecimento sem mudança de fase e calor específico de 1 cal/(g·°C), de quantos graus varia sua temperatura?",
+      "answer": "Aumento de 36 °C.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Fisica.pdf",
+      "page": 10,
+      "metadata": {
+        "topic": "Calor absorvido em um minuto",
+        "institution": "UERJ",
+        "edition": 2012,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "originalNumber": 8,
+        "sourcePage": 10,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em 60 s a energia absorvida soma \\(120\\cdot60=7200\\) cal. A capacidade térmica da amostra é \\(200\\cdot1=200\\) cal/°C."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Divida o calor recebido pela capacidade: \\(7200/200=36\\) °C."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Calor absorvido em um minuto",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2012-discursivo-fisica-09",
+      "examSourceKey": "uerj-2012-exame-discursivo-fisica",
+      "number": 9,
+      "code": "9",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um corpo parte do repouso e cai no vácuo sob aceleração constante. Nos quatro primeiros intervalos de um segundo, percorre, respectivamente, 5, 15, 25 e 35 m. Calcule a distância total e sua velocidade ao final do quarto segundo."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Queda com aceleração constante Um corpo parte do repouso e cai no vácuo sob aceleração constante. Nos quatro primeiros intervalos de um segundo, percorre, respectivamente, 5, 15, 25 e 35 m. Calcule a distância total e sua velocidade ao final do quarto segundo.",
+      "answer": "Distância de 80 m e velocidade de 40 m/s para baixo.",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Fisica.pdf",
+      "page": 11,
+      "metadata": {
+        "topic": "Queda com aceleração constante",
+        "institution": "UERJ",
+        "edition": 2012,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "originalNumber": 9,
+        "sourcePage": 11,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "As distâncias dadas já são os percursos de cada intervalo: 5 + 15 + 25 + 35 = 80 m."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A rapidez média é \\(80/4=20\\) m/s. Sendo constante a aceleração e nula a velocidade inicial, a rapidez média é metade da rapidez final; logo a velocidade final tem módulo 40 m/s e sentido para baixo."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Queda com aceleração constante",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "uerj-2012-discursivo-fisica-10",
+      "examSourceKey": "uerj-2012-exame-discursivo-fisica",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma bola de tênis de massa 0,06 kg parte do repouso e atinge rapidez de 60 m/s. Determine os módulos das variações de quantidade de movimento e de energia cinética entre esses dois estados, em unidades do SI."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Variações de momento e energia Uma bola de tênis de massa 0,06 kg parte do repouso e atinge rapidez de 60 m/s. Determine os módulos das variações de quantidade de movimento e de energia cinética entre esses dois estados, em unidades do SI.",
+      "answer": "\\(3{,}6\\,\\mathrm{kg\\,m/s}\\) e \\(108\\,\\mathrm J\\).",
+      "sourceUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_Fisica.pdf",
+      "page": 12,
+      "metadata": {
+        "topic": "Variações de momento e energia",
+        "institution": "UERJ",
+        "edition": 2012,
+        "sourceIndexUrl": "https://www.vestibular.uerj.br/?page_id=7069",
+        "originalNumber": 10,
+        "sourcePage": 12,
+        "wording": "Adaptação do Atlas. Enunciado independente baseado nos dados e nos modelos físicos da questão original.",
+        "answerProvenance": "Resolução do Atlas confrontada com o padrão de respostas da UERJ.",
+        "answerUrl": "https://www.vestibular.uerj.br/wp-content/uploads/2019/04/2012_ED_PR_Fisica.pdf",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Como o momento inicial é zero, o módulo de sua variação é \\(mv=0{,}06\\cdot60=3{,}6\\,\\mathrm{kg\\,m/s}\\)."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A energia cinética inicial também é zero, restando \\(mv^2/2=0{,}06\\cdot3600/2=108\\,\\mathrm J\\)."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "title": "Variações de momento e energia",
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

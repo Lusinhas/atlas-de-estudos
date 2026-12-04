@@ -1,0 +1,710 @@
+{
+  "exam": {
+    "sourceKey": "ufpr-2019-segunda-fase-fisica",
+    "institutionSlug": "ufpr",
+    "year": 2019,
+    "phase": "2ª fase",
+    "booklet": "Física",
+    "kind": "vestibular",
+    "title": "UFPR · 2019 · 2ª fase · Física",
+    "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/009-fisica-matematica.pdf",
+    "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=9",
+    "metadata": {
+      "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/",
+      "totalOriginal": 7,
+      "originalQuestionCount": 7,
+      "pageCount": 14,
+      "sourceSha256": "0a80bc872fa2982fcacccd52399a48dc6f828485824d5578bbd48cad1f30a6b4",
+      "sourceBooklet": "Física e Matemática",
+      "coverage": "Sete questões da seção Física, numeradas de 01 a 07 no caderno conjunto. A seção de Matemática está no registro da disciplina.",
+      "questionCount": 7,
+      "includedNumbers": [1, 2, 3, 4, 5, 6, 7]
+    },
+    "questionCount": 7
+  },
+  "questions": [
+    {
+      "sourceKey": "ufpr-2019-segunda-fase-fisica--1",
+      "examSourceKey": "ufpr-2019-segunda-fase-fisica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um objeto de massa 6 kg se move em linha reta. Sua energia cinética vale 2 J em 10 s, permanece em 4 J entre 30 e 40 s e cai linearmente a zero entre 40 e 60 s."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Qual é o trabalho da força resultante entre 10 e 60 s?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Qual é a rapidez em 45 s?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Física · material da questão 1, página 3 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/009-fisica-matematica.pdf#page=3",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 3
+        }
+      ],
+      "searchText": "Movimento e variação de energia cinética Um objeto de massa 6 kg se move em linha reta. Sua energia cinética vale 2 J em 10 s, permanece em 4 J entre 30 e 40 s e cai linearmente a zero entre 40 e 60 s. Qual é o trabalho da força resultante entre 10 e 60 s? Qual é a rapidez em 45 s?",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/009-fisica-matematica.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 1,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/",
+        "sourceSupportPages": [3],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=9",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Movimento e variação de energia cinética",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O trabalho resultante equivale à variação da energia cinética: 0 − 2 = −2 J."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Cinco segundos depois de 40 s, passou um quarto do intervalo de queda. A energia caiu de 4 para 3 J. Pela relação E = mv²/2, a rapidez é √(2 × 3/6) = 1 m/s."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=9",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "ufpr-2019-segunda-fase-fisica--2",
+      "examSourceKey": "ufpr-2019-segunda-fase-fisica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma prancha de peso desprezível é apoiada em A. A 3 m à esquerda há um peso suspenso de 1 kg. A 5 m à direita uma mola de constante 60 N/m puxa a prancha para baixo. Adote g = 10 m/s²."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Quanto a mola se alonga quando há equilíbrio?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Qual a força vertical exercida pelo apoio?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Física · material da questão 2, página 4 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/009-fisica-matematica.pdf#page=4",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 4
+        }
+      ],
+      "searchText": "Equilíbrio de uma prancha com mola Uma prancha de peso desprezível é apoiada em A. A 3 m à esquerda há um peso suspenso de 1 kg. A 5 m à direita uma mola de constante 60 N/m puxa a prancha para baixo. Adote g = 10 m/s². Quanto a mola se alonga quando há equilíbrio? Qual a força vertical exercida pelo apoio?",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/009-fisica-matematica.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 2,
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/",
+        "sourceSupportPages": [4],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=9",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Equilíbrio de uma prancha com mola",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Os momentos das duas forças em torno de A devem ter módulos iguais: 10 × 3 = F × 5, então a mola exerce 6 N. Pela lei de Hooke, ΔL = 6/60 = 0,10 m."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O apoio compensa as duas forças para baixo. Sua força vale 10 + 6 = 16 N, para cima."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=9",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "ufpr-2019-segunda-fase-fisica--3",
+      "examSourceKey": "ufpr-2019-segunda-fase-fisica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma barra passa de 1,00 m a 1,02 m ao ser aquecida de 10 a 110 °C. Usando o coeficiente de dilatação linear obtido desses dados, determine o comprimento final de outra barra do mesmo material que mede 3,00 m a 20 °C e chega a 70 °C."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Física · material da questão 3, página 5 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/009-fisica-matematica.pdf#page=5",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 5
+        }
+      ],
+      "searchText": "Dilatação de barras do mesmo material Uma barra passa de 1,00 m a 1,02 m ao ser aquecida de 10 a 110 °C. Usando o coeficiente de dilatação linear obtido desses dados, determine o comprimento final de outra barra do mesmo material que mede 3,00 m a 20 °C e chega a 70 °C.",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/009-fisica-matematica.pdf",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 3,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/",
+        "sourceSupportPages": [5],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=9",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Dilatação de barras do mesmo material",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O coeficiente da primeira barra é 0,02/(1,00 × 100) = 2 × 10⁻⁴ °C⁻¹. Para a segunda, ΔT = 50 °C e ΔL = 3,00 × 2 × 10⁻⁴ × 50 = 0,03 m. O comprimento final é 3,03 m."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=9",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 4
+      }
+    },
+    {
+      "sourceKey": "ufpr-2019-segunda-fase-fisica--4",
+      "examSourceKey": "ufpr-2019-segunda-fase-fisica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para comprimento de onda de 500 nm medido no material, o gráfico fornece índice de refração 3,0. Calcule a frequência da luz usando c = 3 × 10⁸ m/s no vácuo."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Física · material da questão 4, página 5 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/009-fisica-matematica.pdf#page=5",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 5
+        }
+      ],
+      "searchText": "Frequência da luz em um meio Para comprimento de onda de 500 nm medido no material, o gráfico fornece índice de refração 3,0. Calcule a frequência da luz usando c = 3 × 10⁸ m/s no vácuo.",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/009-fisica-matematica.pdf",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 4,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/",
+        "sourceSupportPages": [5],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=9",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "leitura de evidência visual"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Frequência da luz em um meio",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A velocidade de propagação no material é c/n = 1 × 10⁸ m/s. Convertendo 500 nm para 5 × 10⁻⁷ m, resulta f = v/λ = 2 × 10¹⁴ Hz."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=9",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 5
+      }
+    },
+    {
+      "sourceKey": "ufpr-2019-segunda-fase-fisica--5",
+      "examSourceKey": "ufpr-2019-segunda-fase-fisica",
+      "number": 5,
+      "code": "5",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um bloco de massa m é puxado horizontalmente com força de módulo F, desliza e acelera no sentido em que é puxado com aceleração a. Determine o coeficiente de atrito cinético em função desses dados e de g."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Física · material da questão 5, página 6 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/009-fisica-matematica.pdf#page=6",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 6
+        }
+      ],
+      "searchText": "Atrito e aceleração horizontal Um bloco de massa m é puxado horizontalmente com força de módulo F, desliza e acelera no sentido em que é puxado com aceleração a. Determine o coeficiente de atrito cinético em função desses dados e de g.",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/009-fisica-matematica.pdf",
+      "page": 6,
+      "metadata": {
+        "originalNumber": 5,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/",
+        "sourceSupportPages": [6],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=9",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Atrito e aceleração horizontal",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "No eixo vertical não há aceleração, então N = mg. Na horizontal, F − μN = ma. Isolando o coeficiente, μ = (F − ma)/(mg)."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=9",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 6
+      }
+    },
+    {
+      "sourceKey": "ufpr-2019-segunda-fase-fisica--6",
+      "examSourceKey": "ufpr-2019-segunda-fase-fisica",
+      "number": 6,
+      "code": "6",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um aquecedor de 2.100 W entrega 84 kJ a 200 g de gelo inicialmente a 0 °C, sob 1 atm e sem perdas. Use 80 cal/g para a fusão, 1 cal/(g·°C) para a água líquida e 4,2 J/cal."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Determine a temperatura final."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Por quanto tempo o aparelho esteve ligado?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Física · material da questão 6, página 6 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/009-fisica-matematica.pdf#page=6",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 6
+        }
+      ],
+      "searchText": "Energia e tempo de aquecimento Um aquecedor de 2.100 W entrega 84 kJ a 200 g de gelo inicialmente a 0 °C, sob 1 atm e sem perdas. Use 80 cal/g para a fusão, 1 cal/(g·°C) para a água líquida e 4,2 J/cal. Determine a temperatura final. Por quanto tempo o aparelho esteve ligado?",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/009-fisica-matematica.pdf",
+      "page": 6,
+      "metadata": {
+        "originalNumber": 6,
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/",
+        "sourceSupportPages": [6],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=9",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Energia e tempo de aquecimento",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A energia total corresponde a 20.000 cal. Para fundir o gelo são necessárias 200 × 80 = 16.000 cal. As 4.000 cal restantes aquecem os 200 g de água em 20 °C. A temperatura final é 20 °C."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A potência é energia por tempo; 84.000/2.100 = 40 s."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=9",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 7
+      }
+    },
+    {
+      "sourceKey": "ufpr-2019-segunda-fase-fisica--7",
+      "examSourceKey": "ufpr-2019-segunda-fase-fisica",
+      "number": 7,
+      "code": "7",
+      "subjectSlug": "fisica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A tensão nos terminais do gerador cai linearmente de 20 V com corrente nula para zero a 5 A."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Determine a resistência interna."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Determine o rendimento quando se liga um resistor de 6 Ω aos terminais."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": [
+        {
+          "type": "source",
+          "text": "Física · material da questão 7, página 7 do PDF.",
+          "url": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/009-fisica-matematica.pdf#page=7",
+          "provider": "Núcleo de Concursos da UFPR",
+          "page": 7
+        }
+      ],
+      "searchText": "Curva de um gerador real A tensão nos terminais do gerador cai linearmente de 20 V com corrente nula para zero a 5 A. Determine a resistência interna. Determine o rendimento quando se liga um resistor de 6 Ω aos terminais.",
+      "answer": null,
+      "sourceUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/009-fisica-matematica.pdf",
+      "page": 7,
+      "metadata": {
+        "originalNumber": 7,
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://servicos.nc.ufpr.br/documentos/PS2019/provas2fase0E84/",
+        "sourceSupportPages": [7],
+        "sourceMaterialRequired": false,
+        "wording": "Adaptação do Atlas a partir da prova da UFPR.",
+        "answerUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=9",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Curva de um gerador real",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Na relação U = ε − ri, o módulo da inclinação é r = 20/5 = 4 Ω."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A corrente vale 20/(6 + 4) = 2 A e a tensão útil é 6 × 2 = 12 V. O rendimento é U/ε = 12/20 = 60%."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceUrl": "https://ada.nc.ufpr.br/RelatorioCriterios/visualizar-criterios?concurso=361&prova=9",
+        "sourceProvider": "Núcleo de Concursos da UFPR",
+        "sourcePage": 8
+      }
+    }
+  ]
+}

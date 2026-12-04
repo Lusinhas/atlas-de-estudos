@@ -1,0 +1,463 @@
+{
+  "exam": {
+    "sourceKey": "uel-2015-segunda-fase-biologia",
+    "institutionSlug": "uel",
+    "year": 2015,
+    "phase": "2ª fase",
+    "booklet": "Biologia",
+    "title": "UEL · 2015 · 2ª fase · Biologia",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjM0YWZlNzE5Y2NiOTI2ZDM0NTg2YjFmMmYzYWU5OTFjMTFhZWEzNGFhYzA4OTBiMzhiZjk3MDg4MTc4ZWM5Y2FlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjM0YWZlNzE5Y2NiOTI2ZDM0NTg2YjFmMmYzYWU5OTFjMTFhZWEzNGFhYzA4OTBiMzhiZjk3MDg4MTc4ZWM5Y2FlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+    "questionCount": 4,
+    "metadata": {
+      "totalOriginal": 4,
+      "questionCount": 4,
+      "includedNumbers": [1, 2, 3, 4],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/176/Fase/2/Atividade/17507",
+      "sourceSha256": "9cbb35242b8a51e3dcffb4d47c000789de1fba2e2dcc7c3d939b7e72433bf0b4",
+      "nativeCoverage": "Bloco disciplinar completo, com 4 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2015-segunda-fase-biologia--1",
+      "examSourceKey": "uel-2015-segunda-fase-biologia",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O hidrozoário Turritopsis dohrnii pode regredir de uma forma adulta a uma fase anterior de desenvolvimento. Examine o esquema do ciclo na página 1."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Que etapas do esquema permitem representar esse fenômeno durante a vida de um indivíduo? Justifique."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Compare os ciclos dos cnidários e dos musgos quanto à ploidia das formas e à divisão celular que origina gametas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Alternância de formas em hidrozoários e musgos O hidrozoário Turritopsis dohrnii pode regredir de uma forma adulta a uma fase anterior de desenvolvimento. Examine o esquema do ciclo na página 1. Que etapas do esquema permitem representar esse fenômeno durante a vida de um indivíduo? Justifique. Compare os ciclos dos cnidários e dos musgos quanto à ploidia das formas e à divisão celular que origina gametas.",
+      "answer": "São as etapas F e E, lidas como retorno da medusa à fase de pólipo. O aspecto incomum é a transformação durante a vida do mesmo indivíduo, em vez de depender de fecundação e desenvolvimento de um novo descendente. Pólipo e medusa são diploides, e a formação de gametas envolve meiose. No musgo, há alternância de gerações de ploidias diferentes: o gametófito haploide produz gametas por mitose, e o esporófito diploide produz esporos por meiose.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjM0YWZlNzE5Y2NiOTI2ZDM0NTg2YjFmMmYzYWU5OTFjMTFhZWEzNGFhYzA4OTBiMzhiZjk3MDg4MTc4ZWM5Y2FlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 1,
+      "metadata": {
+        "topic": "Alternância de formas em hidrozoários e musgos",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2015,
+        "sourcePage": 1,
+        "answerSourcePage": 2,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/176/Fase/2/Atividade/17507",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjM0YWZlNzE5Y2NiOTI2ZDM0NTg2YjFmMmYzYWU5OTFjMTFhZWEzNGFhYzA4OTBiMzhiZjk3MDg4MTc4ZWM5Y2FlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=2",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Alternância de formas em hidrozoários e musgos",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "São as etapas F e E, lidas como retorno da medusa à fase de pólipo. O aspecto incomum é a transformação durante a vida do mesmo indivíduo, em vez de depender de fecundação e desenvolvimento de um novo descendente."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Pólipo e medusa são diploides, e a formação de gametas envolve meiose. No musgo, há alternância de gerações de ploidias diferentes: o gametófito haploide produz gametas por mitose, e o esporófito diploide produz esporos por meiose."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjM0YWZlNzE5Y2NiOTI2ZDM0NTg2YjFmMmYzYWU5OTFjMTFhZWEzNGFhYzA4OTBiMzhiZjk3MDg4MTc4ZWM5Y2FlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=2",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "uel-2015-segunda-fase-biologia--2",
+      "examSourceKey": "uel-2015-segunda-fase-biologia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A questão se refere à vacina contra os tipos de HPV selecionados no programa descrito à época da prova."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Explique por que vacinação não substitui rastreamento do câncer do colo do útero nem preservativos."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Explique, em termos conceituais, o que compõe uma vacina e como ela altera a resposta imunitária."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Vacinação e prevenção do HPV A questão se refere à vacina contra os tipos de HPV selecionados no programa descrito à época da prova. Explique por que vacinação não substitui rastreamento do câncer do colo do útero nem preservativos. Explique, em termos conceituais, o que compõe uma vacina e como ela altera a resposta imunitária.",
+      "answer": "A proteção é dirigida aos tipos incluídos e não abrange todos os que podem causar lesões. O rastreamento permite identificar alterações do colo do útero e preservativos reduzem o risco de várias infecções sexualmente transmissíveis, embora não cubram todas as áreas de contato. Uma vacina apresenta ao sistema imune antígenos ou a informação para produzi-los, em formulação apropriada. No caso das vacinas de HPV, partículas semelhantes ao vírus não contêm seu genoma infeccioso. Linfócitos específicos são ativados, produzem-se anticorpos e formam-se células de memória, capazes de resposta mais rápida em um contato posterior.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjM0YWZlNzE5Y2NiOTI2ZDM0NTg2YjFmMmYzYWU5OTFjMTFhZWEzNGFhYzA4OTBiMzhiZjk3MDg4MTc4ZWM5Y2FlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 3,
+      "metadata": {
+        "topic": "Vacinação e prevenção do HPV",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2015,
+        "sourcePage": 3,
+        "answerSourcePage": 4,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/176/Fase/2/Atividade/17507",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjM0YWZlNzE5Y2NiOTI2ZDM0NTg2YjFmMmYzYWU5OTFjMTFhZWEzNGFhYzA4OTBiMzhiZjk3MDg4MTc4ZWM5Y2FlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=4",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Vacinação e prevenção do HPV",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A proteção é dirigida aos tipos incluídos e não abrange todos os que podem causar lesões. O rastreamento permite identificar alterações do colo do útero e preservativos reduzem o risco de várias infecções sexualmente transmissíveis, embora não cubram todas as áreas de contato."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Uma vacina apresenta ao sistema imune antígenos ou a informação para produzi-los, em formulação apropriada. No caso das vacinas de HPV, partículas semelhantes ao vírus não contêm seu genoma infeccioso. Linfócitos específicos são ativados, produzem-se anticorpos e formam-se células de memória, capazes de resposta mais rápida em um contato posterior."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjM0YWZlNzE5Y2NiOTI2ZDM0NTg2YjFmMmYzYWU5OTFjMTFhZWEzNGFhYzA4OTBiMzhiZjk3MDg4MTc4ZWM5Y2FlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=4",
+        "sourcePage": 4
+      }
+    },
+    {
+      "sourceKey": "uel-2015-segunda-fase-biologia--3",
+      "examSourceKey": "uel-2015-segunda-fase-biologia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "O texto do caderno discute o excesso de nutrientes e a importância biológica do nitrogênio."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Explique as etapas da eutrofização e uma consequência para animais aquáticos."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Que classes de moléculas orgânicas das plantas incorporam nitrogênio assimilado?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Nitrogênio nos ecossistemas aquáticos O texto do caderno discute o excesso de nutrientes e a importância biológica do nitrogênio. Explique as etapas da eutrofização e uma consequência para animais aquáticos. Que classes de moléculas orgânicas das plantas incorporam nitrogênio assimilado?",
+      "answer": "O enriquecimento por nutrientes favorece crescimento de algas e outros produtores. Quando parte dessa biomassa morre, a decomposição aumenta o consumo de oxigênio dissolvido. A falta de oxigênio pode reduzir populações de peixes e outros organismos aeróbios. O nitrogênio entra nos aminoácidos que compõem proteínas e nas bases de nucleotídeos do DNA e do RNA; também integra moléculas como clorofilas e certas vitaminas.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjM0YWZlNzE5Y2NiOTI2ZDM0NTg2YjFmMmYzYWU5OTFjMTFhZWEzNGFhYzA4OTBiMzhiZjk3MDg4MTc4ZWM5Y2FlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 5,
+      "metadata": {
+        "topic": "Nitrogênio nos ecossistemas aquáticos",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2015,
+        "sourcePage": 5,
+        "answerSourcePage": 6,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/176/Fase/2/Atividade/17507",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjM0YWZlNzE5Y2NiOTI2ZDM0NTg2YjFmMmYzYWU5OTFjMTFhZWEzNGFhYzA4OTBiMzhiZjk3MDg4MTc4ZWM5Y2FlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=6",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Nitrogênio nos ecossistemas aquáticos",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O enriquecimento por nutrientes favorece crescimento de algas e outros produtores. Quando parte dessa biomassa morre, a decomposição aumenta o consumo de oxigênio dissolvido. A falta de oxigênio pode reduzir populações de peixes e outros organismos aeróbios."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O nitrogênio entra nos aminoácidos que compõem proteínas e nas bases de nucleotídeos do DNA e do RNA; também integra moléculas como clorofilas e certas vitaminas."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjM0YWZlNzE5Y2NiOTI2ZDM0NTg2YjFmMmYzYWU5OTFjMTFhZWEzNGFhYzA4OTBiMzhiZjk3MDg4MTc4ZWM5Y2FlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=6",
+        "sourcePage": 6
+      }
+    },
+    {
+      "sourceKey": "uel-2015-segunda-fase-biologia--4",
+      "examSourceKey": "uel-2015-segunda-fase-biologia",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "biologia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Observe os cruzamentos de sapos verdes e marrons na figura do caderno. Em uma população em equilíbrio de Hardy–Weinberg, 4% dos indivíduos são marrons."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Indique o fenótipo recessivo e identifique o cruzamento que o revela."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Determine o percentual esperado de heterozigotos na população."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Cor dos sapos e frequência de heterozigotos Observe os cruzamentos de sapos verdes e marrons na figura do caderno. Em uma população em equilíbrio de Hardy–Weinberg, 4% dos indivíduos são marrons. Indique o fenótipo recessivo e identifique o cruzamento que o revela. Determine o percentual esperado de heterozigotos na população.",
+      "answer": "A cor marrom é recessiva. No esquema B, dois verdes geram descendentes verdes e marrons em proporção aproximada de 3:1, como em Mm × Mm; o recessivo pode ficar oculto na geração parental. Para mm, q² = 0,04, logo q = 0,2. Então p = 0,8 e a frequência Mm é 2pq = 2 × 0,8 × 0,2 = 0,32, ou 32%.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjM0YWZlNzE5Y2NiOTI2ZDM0NTg2YjFmMmYzYWU5OTFjMTFhZWEzNGFhYzA4OTBiMzhiZjk3MDg4MTc4ZWM5Y2FlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 7,
+      "metadata": {
+        "topic": "Cor dos sapos e frequência de heterozigotos",
+        "originalNumber": 4,
+        "institution": "UEL",
+        "edition": 2015,
+        "sourcePage": 7,
+        "answerSourcePage": 8,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/176/Fase/2/Atividade/17507",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjM0YWZlNzE5Y2NiOTI2ZDM0NTg2YjFmMmYzYWU5OTFjMTFhZWEzNGFhYzA4OTBiMzhiZjk3MDg4MTc4ZWM5Y2FlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=8",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Cor dos sapos e frequência de heterozigotos",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "A cor marrom é recessiva. No esquema B, dois verdes geram descendentes verdes e marrons em proporção aproximada de 3:1, como em Mm × Mm; o recessivo pode ficar oculto na geração parental."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Para mm, q² = 0,04, logo q = 0,2. Então p = 0,8 e a frequência Mm é 2pq = 2 × 0,8 × 0,2 = 0,32, ou 32%."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjM0YWZlNzE5Y2NiOTI2ZDM0NTg2YjFmMmYzYWU5OTFjMTFhZWEzNGFhYzA4OTBiMzhiZjk3MDg4MTc4ZWM5Y2FlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=8",
+        "sourcePage": 8
+      }
+    }
+  ]
+}

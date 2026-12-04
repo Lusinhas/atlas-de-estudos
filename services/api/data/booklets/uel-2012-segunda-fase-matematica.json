@@ -1,0 +1,337 @@
+{
+  "exam": {
+    "sourceKey": "uel-2012-segunda-fase-matematica",
+    "institutionSlug": "uel",
+    "year": 2012,
+    "phase": "2ª fase",
+    "booklet": "Matemática",
+    "title": "UEL 2012 · 2ª fase · Matemática",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMzEyYjkxMGUxMmE1YzE0ZjU2Njk5NDRiNmMxYzM2M2Y4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMzEyYjkxMGUxMmE1YzE0ZjU2Njk5NDRiNmMxYzM2M2Y4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+    "questionCount": 4,
+    "metadata": {
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/105/Fase/2/Atividade/17516",
+      "questionCount": 4,
+      "coverage": "Todas as questões e subitens do caderno específico publicado pela banca.",
+      "totalOriginal": 4
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2012-segunda-fase-matematica--1",
+      "examSourceKey": "uel-2012-segunda-fase-matematica",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Distribua 312 bailarinas em círculos. O primeiro contém 15, e cada círculo tem K bailarinas a mais que o anterior. K é 1 mais o determinante da matriz com linhas (cos x, sen x) e (−sen x, cos x). Quantos círculos se formam?"
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Círculos em progressão aritmética Distribua 312 bailarinas em círculos. O primeiro contém 15, e cada círculo tem K bailarinas a mais que o anterior. K é 1 mais o determinante da matriz com linhas (cos x, sen x) e (−sen x, cos x). Quantos círculos se formam?",
+      "answer": "12 círculos.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMzEyYjkxMGUxMmE1YzE0ZjU2Njk5NDRiNmMxYzM2M2Y4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+      "page": 1,
+      "metadata": {
+        "originalNumber": 1,
+        "sourcePage": 1,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/105/Fase/2/Atividade/17516",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMzEyYjkxMGUxMmE1YzE0ZjU2Njk5NDRiNmMxYzM2M2Y4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+        "answerPage": 1,
+        "wording": "Redação própria do Atlas a partir dos dados da prova.",
+        "answerProvenance": "Solução do Atlas conferida com a resposta oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["integração de conceitos avançados"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Círculos em progressão aritmética",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "O determinante é cos²x + sen²x = 1. Com razão 2, o último de n círculos tem 15 + 2(n − 1) pessoas."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A soma é n(n + 14) = 312. Fatorando, (n − 12)(n + 26) = 0. Só 12 é uma contagem positiva."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMzEyYjkxMGUxMmE1YzE0ZjU2Njk5NDRiNmMxYzM2M2Y4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uel-2012-segunda-fase-matematica--2",
+      "examSourceKey": "uel-2012-segunda-fase-matematica",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A camada de creme de um café mede 6 mm inicialmente e tem a espessura reduzida pela metade após 5 segundos. Seu modelo é E(t) = a·2ᵇᵗ, com t em segundos. Determine E(10)."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Meia-vida da espuma A camada de creme de um café mede 6 mm inicialmente e tem a espessura reduzida pela metade após 5 segundos. Seu modelo é E(t) = a·2ᵇᵗ, com t em segundos. Determine E(10).",
+      "answer": "1,5 mm.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMzEyYjkxMGUxMmE1YzE0ZjU2Njk5NDRiNmMxYzM2M2Y4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+      "page": 2,
+      "metadata": {
+        "originalNumber": 2,
+        "sourcePage": 2,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/105/Fase/2/Atividade/17516",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMzEyYjkxMGUxMmE1YzE0ZjU2Njk5NDRiNmMxYzM2M2Y4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+        "answerPage": 2,
+        "wording": "Redação própria do Atlas a partir dos dados da prova.",
+        "answerProvenance": "Solução do Atlas conferida com a resposta oficial.",
+        "sourceNote": "O enunciado mede o tempo em segundos. A expectativa imprime “minutos” ao concluir, embora o cálculo e o resultado de 1,5 mm usem 10 segundos.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Meia-vida da espuma",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Em um modelo exponencial, intervalos iguais de tempo multiplicam a espessura pelo mesmo fator. Aplicar o fator 1/2 duas vezes aos 6 mm iniciais resulta em 1,5 mm."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMzEyYjkxMGUxMmE1YzE0ZjU2Njk5NDRiNmMxYzM2M2Y4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "uel-2012-segunda-fase-matematica--3",
+      "examSourceKey": "uel-2012-segunda-fase-matematica",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma rampa reta desce de um muro vertical até a calçada horizontal. No pé da rampa, o ângulo externo com a calçada é de 135°. O muro fica a 3 m do pé. Um pássaro voa horizontalmente do lado da rampa."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Quanto mede o trecho inclinado?"
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Qual a menor distância da ave ao segmento da rampa quando está a 5 m do muro e 6 m acima da calçada?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Distâncias em uma rampa Uma rampa reta desce de um muro vertical até a calçada horizontal. No pé da rampa, o ângulo externo com a calçada é de 135°. O muro fica a 3 m do pé. Um pássaro voa horizontalmente do lado da rampa. Quanto mede o trecho inclinado? Qual a menor distância da ave ao segmento da rampa quando está a 5 m do muro e 6 m acima da calçada?",
+      "answer": "a) 3√2 m. b) 4√2 m.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMzEyYjkxMGUxMmE1YzE0ZjU2Njk5NDRiNmMxYzM2M2Y4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 3,
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/105/Fase/2/Atividade/17516",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMzEyYjkxMGUxMmE1YzE0ZjU2Njk5NDRiNmMxYzM2M2Y4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+        "answerPage": 3,
+        "wording": "Redação própria do Atlas a partir dos dados da prova.",
+        "answerProvenance": "Solução do Atlas conferida com a resposta oficial.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Distâncias em uma rampa",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "O ângulo interno é 45°. Os dois catetos medem 3 m, de modo que a hipotenusa mede 3√2 m."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Medindo x a partir do muro, a reta da rampa é x + y = 3. O ponto (5, 6) projeta-se em (1, 2), dentro da rampa. A distância é |5 + 6 − 3|/√2 = 4√2 m."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMzEyYjkxMGUxMmE1YzE0ZjU2Njk5NDRiNmMxYzM2M2Y4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+        "sourcePage": 3
+      }
+    },
+    {
+      "sourceKey": "uel-2012-segunda-fase-matematica--4",
+      "examSourceKey": "uel-2012-segunda-fase-matematica",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Uma plantação produz 42, 56 e 61 toneladas de cana por hectare quando recebe, respectivamente, 0, 70 e 140 kg de óxido de potássio por hectare. Ajuste uma função quadrática e determine a dose de produção máxima."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Dosagem que maximiza a produção Uma plantação produz 42, 56 e 61 toneladas de cana por hectare quando recebe, respectivamente, 0, 70 e 140 kg de óxido de potássio por hectare. Ajuste uma função quadrática e determine a dose de produção máxima.",
+      "answer": "1295/9 kg/ha, aproximadamente 143,89 kg/ha.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMzEyYjkxMGUxMmE1YzE0ZjU2Njk5NDRiNmMxYzM2M2Y4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 4,
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/105/Fase/2/Atividade/17516",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMzEyYjkxMGUxMmE1YzE0ZjU2Njk5NDRiNmMxYzM2M2Y4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+        "answerPage": 5,
+        "wording": "Redação própria do Atlas a partir dos dados da prova.",
+        "answerProvenance": "Solução do Atlas conferida com a resposta oficial.",
+        "sourceNote": "O valor exato da dose é 2590/18. O decimal 143,88 no PDF está truncado; arredondado a duas casas, o valor é 143,89.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["modelagem com restrições", "cálculo ou transformação"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Dosagem que maximiza a produção",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Tome u como a dose dividida por 70. A produção em u = 0, 1 e 2 tem primeiras diferenças 14 e 5. A segunda diferença −9 fornece o coeficiente quadrático −4,5."
+          },
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "A função é 42 + 18,5u − 4,5u². Seu vértice está em u = 18,5/9. Multiplicando por 70, a dose é 1295/9 kg/ha."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjdkYWM5OTNiMDM4YmM0NWVjNmQ1MWY3NzIwNWI4MTFkMzEyYjkxMGUxMmE1YzE0ZjU2Njk5NDRiNmMxYzM2M2Y4MGY0YzcxNjI5ZTU1Njk2YTJhNDBlOTNiMjFhNmI1OA==",
+        "sourcePage": 5
+      }
+    }
+  ]
+}

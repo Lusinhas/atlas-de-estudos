@@ -1,0 +1,221 @@
+{
+  "exam": {
+    "sourceKey": "prova-unicamp-2023-unicamp-he-arquitetura-e-urbanismo",
+    "institutionSlug": "unicamp",
+    "year": 2023,
+    "phase": "Habilidades específicas",
+    "booklet": "Arquitetura e Urbanismo",
+    "kind": "vestibular",
+    "title": "Unicamp · 2023 · Habilidades específicas · Arquitetura e Urbanismo",
+    "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2023/06/Prova-Comentada_Arquitetura-e-Urbanismo.docx-1.pdf",
+    "answerUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2023/06/Prova-Comentada_Arquitetura-e-Urbanismo.docx-1.pdf",
+    "questionCount": 3,
+    "metadata": {
+      "group": "cadernos",
+      "bookId": "2023-unicamp-he-arquitetura-e-urbanismo",
+      "label": "Habilidades específicas · Arquitetura e Urbanismo",
+      "aliases": [],
+      "wholeOnly": false,
+      "pageCount": 11,
+      "totalOriginal": 3,
+      "coverage": "Todas as propostas deste documento específico. As opções de escolha e a numeração impressa estão indicadas em cada atividade.",
+      "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2023/",
+      "questionCount": 3
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "prova-unicamp-2023-unicamp-he-arquitetura-e-urbanismo--1",
+      "examSourceKey": "prova-unicamp-2023-unicamp-he-arquitetura-e-urbanismo",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Recorte os cinco quadrados e os dezesseis triângulos fornecidos e use todos na montagem de uma construção tridimensional livre. Mostre duas perspectivas do mesmo modelo em grafite, com luz e sombra. É opcional usar uma base quadrada feita da sobra."
+        },
+        {
+          "type": "paragraph",
+          "role": "note",
+          "text": "Consulte o material visual ou textual no caderno original, página 3."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Duas vistas de uma estrutura de papel Recorte os cinco quadrados e os dezesseis triângulos fornecidos e use todos na montagem de uma construção tridimensional livre. Mostre duas perspectivas do mesmo modelo em grafite, com luz e sombra. É opcional usar uma base quadrada feita da sobra.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2023/06/Prova-Comentada_Arquitetura-e-Urbanismo.docx-1.pdf",
+      "page": 3,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2023/",
+        "originalLabel": "1",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "sourceMaterialRequired": true,
+        "sourceSupportPages": "3",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["argumentação em perspectivas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Duas vistas de uma estrutura de papel",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Uma opção é usar os cinco quadrados como planos sucessivos e ligar seus níveis com os triângulos, deixando alguns vãos atravessarem a estrutura. Antes de desenhar, identifique um mesmo canto no modelo e nas duas posições de observação. Escolha uma vista que mostre um vão de frente e outra oblíqua que revele a profundidade dele. A sombra deve acompanhar as verdadeiras dobras e sobreposições do papel."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2023-unicamp-he-arquitetura-e-urbanismo--2",
+      "examSourceKey": "prova-unicamp-2023-unicamp-he-arquitetura-e-urbanismo",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Desenhe à mão livre, em grafite, uma casa na árvore inspirada em sua memória da infância. Preveja uma abertura que dê vista para fora."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Uma casa na árvore lembrada da infância Desenhe à mão livre, em grafite, uma casa na árvore inspirada em sua memória da infância. Preveja uma abertura que dê vista para fora.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2023/06/Prova-Comentada_Arquitetura-e-Urbanismo.docx-1.pdf",
+      "page": 4,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2023/",
+        "originalLabel": "2",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Uma casa na árvore lembrada da infância",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Dois galhos podem sustentar a plataforma em alturas diferentes, unidos por uma escada curta. O tronco atravessa o piso e reaparece junto à janela. Mostre, por uma abertura lateral baixa, o telhado que será visto de cima na próxima imagem. As figuras da criança e dos degraus dimensionam a casa sem precisar anotar medidas."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    },
+    {
+      "sourceKey": "prova-unicamp-2023-unicamp-he-arquitetura-e-urbanismo--3",
+      "examSourceKey": "prova-unicamp-2023-unicamp-he-arquitetura-e-urbanismo",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "arte",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Do ponto de vista da casa na árvore desenhada na questão anterior, represente uma paisagem natural, urbana ou mista em perspectiva e em cores."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "O que se vê da casa Do ponto de vista da casa na árvore desenhada na questão anterior, represente uma paisagem natural, urbana ou mista em perspectiva e em cores.",
+      "answer": null,
+      "sourceUrl": "https://www.comvest.unicamp.br/wp-content/uploads/2023/06/Prova-Comentada_Arquitetura-e-Urbanismo.docx-1.pdf",
+      "page": 4,
+      "metadata": {
+        "sourceIndexUrl": "https://www.comvest.unicamp.br/vestibulares-anteriores/vestibular-2023/",
+        "originalLabel": "3",
+        "wording": "Adaptado pelo Atlas a partir do caderno original.",
+        "answerProvenance": "Resolução autoral do Atlas para a questão aberta.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "O que se vê da casa",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Retome o galho e a moldura da abertura como primeiro plano. Faça o horizonte passar à altura dos olhos de quem está na plataforma, acima das pessoas que caminham no chão. A parte superior do telhado, a copa vizinha e os morros distantes ocupam planos sucessivos. A mudança de altura explica por que o observador agora vê superfícies antes escondidas."
+          }
+        ],
+        "why": null,
+        "parts": [],
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": null,
+        "sourcePage": null,
+        "sourceUrl": null
+      }
+    }
+  ]
+}

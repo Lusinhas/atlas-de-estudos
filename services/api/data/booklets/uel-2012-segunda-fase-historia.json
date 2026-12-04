@@ -1,0 +1,382 @@
+{
+  "exam": {
+    "sourceKey": "uel-2012-segunda-fase-historia",
+    "institutionSlug": "uel",
+    "year": 2012,
+    "phase": "2ª fase",
+    "booklet": "História",
+    "title": "UEL · 2012 · 2ª fase · História",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjgzMTIzMmNmOGY2Yzc3MmY3ZGY5MTgyYWZlNDk5Njc1ODA0YjVkOGViYWE0MmZiNDhlNWZmMGQxZWE2ZTEyZTBlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjgzMTIzMmNmOGY2Yzc3MmY3ZGY5MTgyYWZlNDk5Njc1ODA0YjVkOGViYWE0MmZiNDhlNWZmMGQxZWE2ZTEyZTBlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+    "questionCount": 4,
+    "metadata": {
+      "totalOriginal": 4,
+      "questionCount": 4,
+      "includedNumbers": [1, 2, 3, 4],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/105/Fase/2/Atividade/17516",
+      "sourceSha256": "d3f2c5ddcfcd507a74652318a24584a80d2c022702aa3e694e1a012571ef6a13",
+      "nativeCoverage": "Bloco disciplinar completo, com 4 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2012-segunda-fase-historia--1",
+      "examSourceKey": "uel-2012-segunda-fase-historia",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Os textos da página 1 discutem o cenário internacional depois de 1945 e os riscos da corrida armamentista."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Caracterize a Guerra Fria e situe-a no pós-guerra."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Relacione produção científica, desenvolvimento tecnológico e disputa de poder no mundo contemporâneo."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Guerra Fria, ciência e poder Os textos da página 1 discutem o cenário internacional depois de 1945 e os riscos da corrida armamentista. Caracterize a Guerra Fria e situe-a no pós-guerra. Relacione produção científica, desenvolvimento tecnológico e disputa de poder no mundo contemporâneo.",
+      "answer": "Estados Unidos e União Soviética disputavam influência com regimes políticos e projetos econômicos distintos. Alianças, propaganda e competição espacial e nuclear expressaram essa rivalidade. A ausência de guerra direta entre as potências coexistiu com guerras em outros países, como Coreia e Vietnã. Conhecimento científico pode produzir tecnologias civis ou militares; sua orientação depende também de financiamento e decisões políticas. O domínio da energia nuclear alterou a capacidade de dissuasão e colocou a responsabilidade dos cientistas e o controle internacional da tecnologia no debate público.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjgzMTIzMmNmOGY2Yzc3MmY3ZGY5MTgyYWZlNDk5Njc1ODA0YjVkOGViYWE0MmZiNDhlNWZmMGQxZWE2ZTEyZTBlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 1,
+      "metadata": {
+        "topic": "Guerra Fria, ciência e poder",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2012,
+        "sourcePage": 1,
+        "answerSourcePage": 1,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/105/Fase/2/Atividade/17516",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjgzMTIzMmNmOGY2Yzc3MmY3ZGY5MTgyYWZlNDk5Njc1ODA0YjVkOGViYWE0MmZiNDhlNWZmMGQxZWE2ZTEyZTBlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=1",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Guerra Fria, ciência e poder",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Estados Unidos e União Soviética disputavam influência com regimes políticos e projetos econômicos distintos. Alianças, propaganda e competição espacial e nuclear expressaram essa rivalidade. A ausência de guerra direta entre as potências coexistiu com guerras em outros países, como Coreia e Vietnã."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Conhecimento científico pode produzir tecnologias civis ou militares; sua orientação depende também de financiamento e decisões políticas. O domínio da energia nuclear alterou a capacidade de dissuasão e colocou a responsabilidade dos cientistas e o controle internacional da tecnologia no debate público."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjgzMTIzMmNmOGY2Yzc3MmY3ZGY5MTgyYWZlNDk5Njc1ODA0YjVkOGViYWE0MmZiNDhlNWZmMGQxZWE2ZTEyZTBlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=1",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uel-2012-segunda-fase-historia--2",
+      "examSourceKey": "uel-2012-segunda-fase-historia",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Observe as imagens e os testemunhos da página 2 sobre a Guerra do Paraguai."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Sintetize o conflito a partir do contexto regional e dos materiais."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Explique o que a imprensa fazia ao retratar os adversários."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Guerra do Paraguai e imprensa Observe as imagens e os testemunhos da página 2 sobre a Guerra do Paraguai. Sintetize o conflito a partir do contexto regional e dos materiais. Explique o que a imprensa fazia ao retratar os adversários.",
+      "answer": "As disputas na bacia do Prata, as intervenções no Uruguai e o confronto entre o Paraguai e a Tríplice Aliança de Brasil, Argentina e Uruguai levaram à guerra de 1864–1870. O resultado foi devastador para a população paraguaia e alterou o equilíbrio regional. Notícias e caricaturas escolhiam acontecimentos e construíam imagens do inimigo, mobilizando apoio e sentimentos nacionais. A leitura dos periódicos exige confrontar a perspectiva de quem publica com outras fontes, pois uma caricatura é argumento e não retrato neutro.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjgzMTIzMmNmOGY2Yzc3MmY3ZGY5MTgyYWZlNDk5Njc1ODA0YjVkOGViYWE0MmZiNDhlNWZmMGQxZWE2ZTEyZTBlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 2,
+      "metadata": {
+        "topic": "Guerra do Paraguai e imprensa",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2012,
+        "sourcePage": 2,
+        "answerSourcePage": 2,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/105/Fase/2/Atividade/17516",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjgzMTIzMmNmOGY2Yzc3MmY3ZGY5MTgyYWZlNDk5Njc1ODA0YjVkOGViYWE0MmZiNDhlNWZmMGQxZWE2ZTEyZTBlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=2",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Guerra do Paraguai e imprensa",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "As disputas na bacia do Prata, as intervenções no Uruguai e o confronto entre o Paraguai e a Tríplice Aliança de Brasil, Argentina e Uruguai levaram à guerra de 1864–1870. O resultado foi devastador para a população paraguaia e alterou o equilíbrio regional."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Notícias e caricaturas escolhiam acontecimentos e construíam imagens do inimigo, mobilizando apoio e sentimentos nacionais. A leitura dos periódicos exige confrontar a perspectiva de quem publica com outras fontes, pois uma caricatura é argumento e não retrato neutro."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjgzMTIzMmNmOGY2Yzc3MmY3ZGY5MTgyYWZlNDk5Njc1ODA0YjVkOGViYWE0MmZiNDhlNWZmMGQxZWE2ZTEyZTBlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=2",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "uel-2012-segunda-fase-historia--3",
+      "examSourceKey": "uel-2012-segunda-fase-historia",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A lista de assuntos e nomes vetados transcrita na questão remete à atuação do Departamento de Imprensa e Propaganda. Explique sua função política sob Getúlio Vargas."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "O DIP no Estado Novo A lista de assuntos e nomes vetados transcrita na questão remete à atuação do Departamento de Imprensa e Propaganda. Explique sua função política sob Getúlio Vargas.",
+      "answer": "Criado em 1939, o DIP coordenava a propaganda oficial e a censura de jornais, rádio, cinema e outros meios. Escolher os temas admitidos e vetar críticas restringia o debate público; divulgar realizações e símbolos nacionais construía legitimidade para o regime e para a imagem de Vargas.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjgzMTIzMmNmOGY2Yzc3MmY3ZGY5MTgyYWZlNDk5Njc1ODA0YjVkOGViYWE0MmZiNDhlNWZmMGQxZWE2ZTEyZTBlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 4,
+      "metadata": {
+        "topic": "O DIP no Estado Novo",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2012,
+        "sourcePage": 4,
+        "answerSourcePage": 4,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/105/Fase/2/Atividade/17516",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjgzMTIzMmNmOGY2Yzc3MmY3ZGY5MTgyYWZlNDk5Njc1ODA0YjVkOGViYWE0MmZiNDhlNWZmMGQxZWE2ZTEyZTBlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=4",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "O DIP no Estado Novo",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Criado em 1939, o DIP coordenava a propaganda oficial e a censura de jornais, rádio, cinema e outros meios. Escolher os temas admitidos e vetar críticas restringia o debate público; divulgar realizações e símbolos nacionais construía legitimidade para o regime e para a imagem de Vargas."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjgzMTIzMmNmOGY2Yzc3MmY3ZGY5MTgyYWZlNDk5Njc1ODA0YjVkOGViYWE0MmZiNDhlNWZmMGQxZWE2ZTEyZTBlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=4",
+        "sourcePage": 4
+      }
+    },
+    {
+      "sourceKey": "uel-2012-segunda-fase-historia--4",
+      "examSourceKey": "uel-2012-segunda-fase-historia",
+      "number": 4,
+      "code": "4",
+      "subjectSlug": "historia",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "As imagens da página 5 mostram manifestações de preconceito e referências ao antissemitismo. Escolha um período histórico e explique como nele se expressaram práticas de intolerância, relacionando-o às imagens."
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Intolerância em perspectiva histórica As imagens da página 5 mostram manifestações de preconceito e referências ao antissemitismo. Escolha um período histórico e explique como nele se expressaram práticas de intolerância, relacionando-o às imagens.",
+      "answer": "Na Alemanha nazista, o antissemitismo foi convertido em política de Estado. A propaganda atribuía uma culpa coletiva a judeus e as leis retiraram direitos com base em uma categoria racial imposta. A perseguição culminou em deportações e genocídio. Invocar símbolos e lugares dessa violência em pichações posteriores ajuda a entender como a intimidação procura excluir pessoas do espaço público.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjgzMTIzMmNmOGY2Yzc3MmY3ZGY5MTgyYWZlNDk5Njc1ODA0YjVkOGViYWE0MmZiNDhlNWZmMGQxZWE2ZTEyZTBlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==",
+      "page": 5,
+      "metadata": {
+        "topic": "Intolerância em perspectiva histórica",
+        "originalNumber": 4,
+        "institution": "UEL",
+        "edition": 2012,
+        "sourcePage": 5,
+        "answerSourcePage": 5,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/105/Fase/2/Atividade/17516",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjgzMTIzMmNmOGY2Yzc3MmY3ZGY5MTgyYWZlNDk5Njc1ODA0YjVkOGViYWE0MmZiNDhlNWZmMGQxZWE2ZTEyZTBlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=5",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "sourceMaterialRequired": true,
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["identificação entre as opções apresentadas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Intolerância em perspectiva histórica",
+        "steps": [
+          {
+            "type": "paragraph",
+            "role": "body",
+            "text": "Na Alemanha nazista, o antissemitismo foi convertido em política de Estado. A propaganda atribuía uma culpa coletiva a judeus e as leis retiraram direitos com base em uma categoria racial imposta. A perseguição culminou em deportações e genocídio. Invocar símbolos e lugares dessa violência em pichações posteriores ajuda a entender como a intimidação procura excluir pessoas do espaço público."
+          }
+        ],
+        "parts": [],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZjgzMTIzMmNmOGY2Yzc3MmY3ZGY5MTgyYWZlNDk5Njc1ODA0YjVkOGViYWE0MmZiNDhlNWZmMGQxZWE2ZTEyZTBlOGM2MmQxNzA3Y2ExOGVjYmQ1MDc5ZjU0Yjc4ZTk0Zg==#page=5",
+        "sourcePage": 5
+      }
+    }
+  ]
+}

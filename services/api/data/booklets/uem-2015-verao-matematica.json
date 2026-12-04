@@ -1,0 +1,3404 @@
+{
+  "exam": {
+    "sourceKey": "uem-2015-verao-matematica",
+    "institutionSlug": "uem",
+    "year": 2015,
+    "phase": "Prova 3",
+    "booklet": "Verão · Matemática · Gabarito 1",
+    "title": "UEM · Verão 2015 · Matemática",
+    "kind": "vestibular",
+    "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/73718/uem-2016-uem-prova-3-matematica-vestibular-de-verao-prova.pdf",
+    "answerUrl": "https://www.vestibular.uem.br/arquivos/6/GabP3Ve2015_def.pdf",
+    "questionCount": 20,
+    "metadata": {
+      "originalFormat": "Somatória",
+      "officialKeyVersion": "Gabarito 1",
+      "sourceIndexUrl": "https://www.vestibular.uem.br/evento_6.html",
+      "coverage": "Todas as questões do PDF específico publicado pela Comissão do Vestibular Unificado.",
+      "questionCount": 20,
+      "sourceHosting": "Fac-símile da CVU/UEM hospedado por Qconcursos.",
+      "originalProof": "https://www.vestibular.uem.br/6/P3MATG1.pdf",
+      "totalOriginal": 20
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uem-2015-verao-matematica--1",
+      "examSourceKey": "uem-2015-verao-matematica",
+      "number": 1,
+      "code": "01",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Há três bolas de cada uma de três cores (azul, branca e preta). Escolhem-se três das nove ao acaso, sem devolução. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Três azuis têm probabilidade 1/27."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Uma trinca monocromática tem probabilidade 1/28."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Três cores diferentes são mais prováveis que três cores iguais."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A probabilidade de evitar azul ultrapassa 25%."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A probabilidade de obter exatamente uma azul ultrapassa 50%."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Três retiradas sem reposição Há três bolas de cada uma de três cores (azul, branca e preta). Escolhem-se três das nove ao acaso, sem devolução. Três azuis têm probabilidade 1/27. Uma trinca monocromática tem probabilidade 1/28. Três cores diferentes são mais prováveis que três cores iguais. A probabilidade de evitar azul ultrapassa 25%. A probabilidade de obter exatamente uma azul ultrapassa 50%.",
+      "answer": "22 (02 + 04 + 16).",
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/73718/uem-2016-uem-prova-3-matematica-vestibular-de-verao-prova.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 1,
+        "originalFormat": "Somatória",
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.uem.br/evento_6.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["02", "04", "16"],
+        "answerUrl": "https://www.vestibular.uem.br/arquivos/6/GabP3Ve2015_def.pdf",
+        "wording": "Enunciado em redação própria com os dados e códigos da prova.",
+        "answerProvenance": "Resolução autoral do Atlas, conferida com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Três retiradas sem reposição",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Há \\(\\binom93=84\\) trios equiprováveis e só um deles contém todas as azuis."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Cada cor fornece um único trio: \\(3/84=1/28\\)."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Há \\(3^3=27\\) trios com uma bola de cada cor, contra três trios monocromáticos."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Dos 84 trios, \\(\\binom63=20\\) usam somente as seis não azuis: \\(20/84<1/4\\)."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Pode-se escolher a azul de três modos e as outras de 15, portanto \\(45/84>1/2\\)."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM · Gabarito definitivo",
+        "sourcePage": 4,
+        "sourceUrl": "https://www.vestibular.uem.br/arquivos/6/GabP3Ve2015_def.pdf"
+      }
+    },
+    {
+      "sourceKey": "uem-2015-verao-matematica--2",
+      "examSourceKey": "uem-2015-verao-matematica",
+      "number": 2,
+      "code": "02",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere \\(p(x)=x^3-x\\) e \\(q(x)=x^2+x-2\\) sobre os reais. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "\\(p-q\\) possui três zeros reais distintos."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "\\(p+q\\) possui três zeros reais distintos."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "\\(pq\\) possui cinco zeros distintos."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "\\(p-q\\) nunca é negativo."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Ao dividir \\(p\\) por \\(q\\), o resto vale duas vezes o quociente."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Soma, produto e divisão de polinômios Considere \\(p(x)=x^3-x\\) e \\(q(x)=x^2+x-2\\) sobre os reais. \\(p-q\\) possui três zeros reais distintos. \\(p+q\\) possui três zeros reais distintos. \\(pq\\) possui cinco zeros distintos. \\(p-q\\) nunca é negativo. Ao dividir \\(p\\) por \\(q\\), o resto vale duas vezes o quociente.",
+      "answer": "17 (01 + 16).",
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/73718/uem-2016-uem-prova-3-matematica-vestibular-de-verao-prova.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 2,
+        "originalFormat": "Somatória",
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.uem.br/evento_6.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "16"],
+        "answerUrl": "https://www.vestibular.uem.br/arquivos/6/GabP3Ve2015_def.pdf",
+        "wording": "Enunciado em redação própria com os dados e códigos da prova.",
+        "answerProvenance": "Resolução autoral do Atlas, conferida com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Soma, produto e divisão de polinômios",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A diferença é \\((x-1)(x^2-2)\\), com zeros \\(1,\\sqrt2,-\\sqrt2\\)."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A soma é \\((x-1)(x^2+2x+2)\\). O segundo fator é \\((x+1)^2+1>0\\)."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Os zeros de \\(p\\) são −1, 0 e 1; os de \\(q\\) são −2 e 1. Há quatro valores distintos."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Em \\(x=-2\\), a diferença é \\((-3)(4-2)=-6\\)."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A identidade \\(p=(x-1)q+2(x-1)\\) exibe o quociente e um resto de grau menor que dois."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM · Gabarito definitivo",
+        "sourcePage": 4,
+        "sourceUrl": "https://www.vestibular.uem.br/arquivos/6/GabP3Ve2015_def.pdf"
+      }
+    },
+    {
+      "sourceKey": "uem-2015-verao-matematica--3",
+      "examSourceKey": "uem-2015-verao-matematica",
+      "number": 3,
+      "code": "03",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Num triângulo equilátero de lado 1 e altura \\(h\\), o círculo maior é inscrito. O círculo menor toca externamente o maior e os dois lados de um mesmo vértice, junto a esse vértice. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O raio menor é \\(h/6\\)."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O raio maior é \\(h/3\\)."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A altura mede \\(\\sqrt3/2\\)."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A área menor é um nono da área maior."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A soma dos comprimentos das circunferências é \\(4\\pi\\sqrt3/9\\)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Dois círculos no mesmo vértice Num triângulo equilátero de lado 1 e altura \\(h\\), o círculo maior é inscrito. O círculo menor toca externamente o maior e os dois lados de um mesmo vértice, junto a esse vértice. O raio menor é \\(h/6\\). O raio maior é \\(h/3\\). A altura mede \\(\\sqrt3/2\\). A área menor é um nono da área maior. A soma dos comprimentos das circunferências é \\(4\\pi\\sqrt3/9\\).",
+      "answer": "30 (02 + 04 + 08 + 16).",
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/73718/uem-2016-uem-prova-3-matematica-vestibular-de-verao-prova.pdf",
+      "page": 3,
+      "metadata": {
+        "originalNumber": 3,
+        "originalFormat": "Somatória",
+        "sourcePage": 3,
+        "sourceIndexUrl": "https://www.vestibular.uem.br/evento_6.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["02", "04", "08", "16"],
+        "answerUrl": "https://www.vestibular.uem.br/arquivos/6/GabP3Ve2015_def.pdf",
+        "wording": "Enunciado em redação própria com os dados e códigos da prova.",
+        "answerProvenance": "Resolução autoral do Atlas, conferida com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Dois círculos no mesmo vértice",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Os centros estão na bissetriz de 60°. Suas distâncias ao vértice são \\(2R\\) e \\(2r\\); a tangência dá \\(2R-2r=R+r\\). Assim \\(r=R/3=h/9\\)."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O incentro coincide com o baricentro e fica a um terço da altura acima da base."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Pitágoras na metade do triângulo dá \\(h^2=1-(1/2)^2=3/4\\)."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A razão entre as áreas é \\((r/R)^2=(1/3)^2\\)."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Temos \\(R=\\sqrt3/6\\) e \\(r=\\sqrt3/18\\). Logo \\(2\\pi(R+r)=4\\pi\\sqrt3/9\\)."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM · Gabarito definitivo",
+        "sourcePage": 4,
+        "sourceUrl": "https://www.vestibular.uem.br/arquivos/6/GabP3Ve2015_def.pdf"
+      }
+    },
+    {
+      "sourceKey": "uem-2015-verao-matematica--4",
+      "examSourceKey": "uem-2015-verao-matematica",
+      "number": 4,
+      "code": "04",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Adote uma malha unitária com \\(A=(0,0)\\), \\(B=(2,2)\\), \\(C=(4,2)\\) e \\(D=(5,4)\\). Os caminhos usam as arestas e têm comprimento mínimo. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "De A a D há 30 caminhos."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "De A a D há dez caminhos por C."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "De A a C há nove caminhos que evitam B."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Seis caminhos de A a D visitam B e C."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Mais de 20 caminhos de A a D passam por B ou por C."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Caminhos mínimos em uma malha Adote uma malha unitária com \\(A=(0,0)\\), \\(B=(2,2)\\), \\(C=(4,2)\\) e \\(D=(5,4)\\). Os caminhos usam as arestas e têm comprimento mínimo. De A a D há 30 caminhos. De A a D há dez caminhos por C. De A a C há nove caminhos que evitam B. Seis caminhos de A a D visitam B e C. Mais de 20 caminhos de A a D passam por B ou por C.",
+      "answer": "20 (04 + 16).",
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/73718/uem-2016-uem-prova-3-matematica-vestibular-de-verao-prova.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 4,
+        "originalFormat": "Somatória",
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.uem.br/evento_6.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["04", "16"],
+        "answerUrl": "https://www.vestibular.uem.br/arquivos/6/GabP3Ve2015_def.pdf",
+        "wording": "Enunciado em redação própria com os dados e códigos da prova.",
+        "answerProvenance": "Resolução autoral do Atlas, conferida com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Caminhos mínimos em uma malha",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Distribua quatro subidas entre nove movimentos: \\(\\binom94=126\\)."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Há \\(\\binom62=15\\) caminhos até C e três de C a D: 45 ao todo."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Dos 15 caminhos até C, seis chegam a B antes de seguir duas unidades à direita. Restam nove."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Os três trechos têm 6, 1 e 3 possibilidades. O produto é 18."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Somente os caminhos por C já são 45, portanto a união excede 20."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM · Gabarito definitivo",
+        "sourcePage": 4,
+        "sourceUrl": "https://www.vestibular.uem.br/arquivos/6/GabP3Ve2015_def.pdf"
+      }
+    },
+    {
+      "sourceKey": "uem-2015-verao-matematica--5",
+      "examSourceKey": "uem-2015-verao-matematica",
+      "number": 5,
+      "code": "05",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um raio de luz percorre, em ordem, as arestas de um polígono regular inscrito em um espelho circular e retorna à origem. O ângulo entre o primeiro segmento e o raio voltado ao centro mede um número inteiro de graus. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Com ângulo de \\(60^\\circ\\), forma-se um hexágono."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O octógono fica excluído."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Há 16 medidas possíveis para o ângulo."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A menor medida é \\(30^\\circ\\)."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O maior número permitido de lados é 12."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Polígono de reflexões Um raio de luz percorre, em ordem, as arestas de um polígono regular inscrito em um espelho circular e retorna à origem. O ângulo entre o primeiro segmento e o raio voltado ao centro mede um número inteiro de graus. Com ângulo de \\(60^\\circ\\), forma-se um hexágono. O octógono fica excluído. Há 16 medidas possíveis para o ângulo. A menor medida é \\(30^\\circ\\). O maior número permitido de lados é 12.",
+      "answer": "15 (01 + 02 + 04 + 08).",
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/73718/uem-2016-uem-prova-3-matematica-vestibular-de-verao-prova.pdf",
+      "page": 4,
+      "metadata": {
+        "originalNumber": 5,
+        "originalFormat": "Somatória",
+        "sourcePage": 4,
+        "sourceIndexUrl": "https://www.vestibular.uem.br/evento_6.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "02", "04", "08"],
+        "answerUrl": "https://www.vestibular.uem.br/arquivos/6/GabP3Ve2015_def.pdf",
+        "wording": "Enunciado em redação própria com os dados e códigos da prova.",
+        "answerProvenance": "Resolução autoral do Atlas, conferida com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Polígono de reflexões",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. No triângulo com vértice no centro, \\(\\alpha=90^\\circ-180^\\circ/n\\). Com \\(\\alpha=60^\\circ\\), resulta \\(n=6\\)."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Para \\(n=8\\), o ângulo seria \\(67{,}5^\\circ\\)."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. É preciso que \\(n\\ge3\\) divida 180. De \\(180=2^2\\cdot3^2\\cdot5\\) vêm 18 divisores, dos quais se retiram 1 e 2."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A expressão cresce com \\(n\\). Seu mínimo ocorre no triângulo."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O divisor máximo é 180 e fornece \\(89^\\circ\\)."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM · Gabarito definitivo",
+        "sourcePage": 4,
+        "sourceUrl": "https://www.vestibular.uem.br/arquivos/6/GabP3Ve2015_def.pdf"
+      }
+    },
+    {
+      "sourceKey": "uem-2015-verao-matematica--6",
+      "examSourceKey": "uem-2015-verao-matematica",
+      "number": 6,
+      "code": "06",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere a unidade imaginária \\(i\\). Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "\\(i^{2016}=1\\)."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Para \\(z=2(\\cos(\\pi/4)+i\\sin(\\pi/4))\\), vale \\(z^7=2^6\\sqrt2(1-i)\\)."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "\\((3-3i)/(1+i)=-3i\\)."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O polinômio \\(z^2+4z+8\\) não admite raiz complexa."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O módulo de \\(-3-i\\) é \\(3+i\\)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Ciclo de potências e módulo complexo Considere a unidade imaginária \\(i\\). \\(i^{2016}=1\\). Para \\(z=2(\\cos(\\pi/4)+i\\sin(\\pi/4))\\), vale \\(z^7=2^6\\sqrt2(1-i)\\). \\((3-3i)/(1+i)=-3i\\). O polinômio \\(z^2+4z+8\\) não admite raiz complexa. O módulo de \\(-3-i\\) é \\(3+i\\).",
+      "answer": "07 (01 + 02 + 04).",
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/73718/uem-2016-uem-prova-3-matematica-vestibular-de-verao-prova.pdf",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 6,
+        "originalFormat": "Somatória",
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.uem.br/evento_6.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "02", "04"],
+        "answerUrl": "https://www.vestibular.uem.br/arquivos/6/GabP3Ve2015_def.pdf",
+        "wording": "Enunciado em redação própria com os dados e códigos da prova.",
+        "answerProvenance": "Resolução autoral do Atlas, conferida com o gabarito definitivo da CVU.",
+        "officialCorrection": "Soma retificada no gabarito definitivo.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Ciclo de potências e módulo complexo",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O expoente é múltiplo de 4, e \\(i^4=1\\)."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O módulo sobe a 128 e o argumento vira \\(7\\pi/4\\). Projetar nos eixos dá o valor indicado."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Basta multiplicar \\(-3i\\) por \\(1+i\\) para recuperar \\(3-3i\\)."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Fechando o quadrado obtemos \\((z+2)^2=-4\\), com \\(z=-2\\pm2i\\)."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O módulo é real e vale \\(\\sqrt{9+1}=\\sqrt{10}\\)."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM · Gabarito definitivo",
+        "sourcePage": 4,
+        "sourceUrl": "https://www.vestibular.uem.br/arquivos/6/GabP3Ve2015_def.pdf"
+      }
+    },
+    {
+      "sourceKey": "uem-2015-verao-matematica--7",
+      "examSourceKey": "uem-2015-verao-matematica",
+      "number": 7,
+      "code": "07",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um diâmetro tem extremos \\((-2,1)\\) e \\((4,5)\\). Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "\\((-1,6)\\) está na circunferência."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O centro é \\((1,3)\\)."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O raio mede \\(2\\sqrt{13}\\)."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A corda de \\((-2,5)\\) a \\((3,0)\\) é um diâmetro."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Uma equação é \\(x^2+y^2-2x-6y-3=0\\)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Identificação de uma circunferência Um diâmetro tem extremos \\((-2,1)\\) e \\((4,5)\\). \\((-1,6)\\) está na circunferência. O centro é \\((1,3)\\). O raio mede \\(2\\sqrt{13}\\). A corda de \\((-2,5)\\) a \\((3,0)\\) é um diâmetro. Uma equação é \\(x^2+y^2-2x-6y-3=0\\).",
+      "answer": "19 (01 + 02 + 16).",
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/73718/uem-2016-uem-prova-3-matematica-vestibular-de-verao-prova.pdf",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 7,
+        "originalFormat": "Somatória",
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.uem.br/evento_6.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "02", "16"],
+        "answerUrl": "https://www.vestibular.uem.br/arquivos/6/GabP3Ve2015_def.pdf",
+        "wording": "Enunciado em redação própria com os dados e códigos da prova.",
+        "answerProvenance": "Resolução autoral do Atlas, conferida com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Identificação de uma circunferência",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A distância ao quadrado de \\((-1,6)\\) ao ponto médio \\((1,3)\\) é \\(4+9=13\\), igual ao quadrado do raio."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Tome a média das abscissas e das ordenadas dos extremos."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A medida citada é a do diâmetro; o raio é \\(\\sqrt{13}\\)."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O meio dessa corda é \\((1/2,5/2)\\), diferente do centro."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Expanda \\((x-1)^2+(y-3)^2=13\\)."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM · Gabarito definitivo",
+        "sourcePage": 4,
+        "sourceUrl": "https://www.vestibular.uem.br/arquivos/6/GabP3Ve2015_def.pdf"
+      }
+    },
+    {
+      "sourceKey": "uem-2015-verao-matematica--8",
+      "examSourceKey": "uem-2015-verao-matematica",
+      "number": 8,
+      "code": "08",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Sejam \\(f(x)=\\sqrt{(5-x)/(x+10)}\\) e \\(g(x)=2/3-x^2\\). Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "\\(g(f(-4))=-5/6\\)."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "No intervalo \\([-\\sqrt6/3,\\sqrt6/3]\\), \\(g\\) é não negativa."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O domínio de \\(f\\) é todo \\(x\\le5\\), exceto \\(-10\\)."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A imagem de \\(g\\) é \\((-\\infty,2/3]\\)."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "No domínio da composição, \\(f(g(x))=\\sqrt{(13+3x^2)/(32-3x^2)}\\)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Domínio, imagem e composição Sejam \\(f(x)=\\sqrt{(5-x)/(x+10)}\\) e \\(g(x)=2/3-x^2\\). \\(g(f(-4))=-5/6\\). No intervalo \\([-\\sqrt6/3,\\sqrt6/3]\\), \\(g\\) é não negativa. O domínio de \\(f\\) é todo \\(x\\le5\\), exceto \\(-10\\). A imagem de \\(g\\) é \\((-\\infty,2/3]\\). No domínio da composição, \\(f(g(x))=\\sqrt{(13+3x^2)/(32-3x^2)}\\).",
+      "answer": "27 (01 + 02 + 08 + 16).",
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/73718/uem-2016-uem-prova-3-matematica-vestibular-de-verao-prova.pdf",
+      "page": 5,
+      "metadata": {
+        "originalNumber": 8,
+        "originalFormat": "Somatória",
+        "sourcePage": 5,
+        "sourceIndexUrl": "https://www.vestibular.uem.br/evento_6.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "02", "08", "16"],
+        "answerUrl": "https://www.vestibular.uem.br/arquivos/6/GabP3Ve2015_def.pdf",
+        "wording": "Enunciado em redação própria com os dados e códigos da prova.",
+        "answerProvenance": "Resolução autoral do Atlas, conferida com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Domínio, imagem e composição",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Como \\(f(-4)^2=9/6\\), temos \\(2/3-9/6=-5/6\\)."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A condição equivale a \\(x^2\\le2/3\\)."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Para \\(x<-10\\) o denominador é negativo e o numerador é positivo. O domínio é \\((-10,5]\\)."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O máximo ocorre em zero e os quadrados atingem todos os valores não negativos."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Substituir \\(2/3-x^2\\) no radicando e multiplicar numerador e denominador por 3 produz a expressão dada."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM · Gabarito definitivo",
+        "sourcePage": 4,
+        "sourceUrl": "https://www.vestibular.uem.br/arquivos/6/GabP3Ve2015_def.pdf"
+      }
+    },
+    {
+      "sourceKey": "uem-2015-verao-matematica--9",
+      "examSourceKey": "uem-2015-verao-matematica",
+      "number": 9,
+      "code": "09",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Analise as cinco igualdades reais. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "\\(2^{2016}-2^{2015}=2^{2015}\\)."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "\\(2/5+5/2=1\\)."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "\\(\\sqrt{25\\%}=5\\%\\)."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "\\(-(3/4)(2-7/2)=9/8\\)."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "\\(\\sqrt{16}=\\pm4\\)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Poderes, frações e porcentagens Analise as cinco igualdades reais. \\(2^{2016}-2^{2015}=2^{2015}\\). \\(2/5+5/2=1\\). \\(\\sqrt{25\\%}=5\\%\\). \\(-(3/4)(2-7/2)=9/8\\). \\(\\sqrt{16}=\\pm4\\).",
+      "answer": "09 (01 + 08).",
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/73718/uem-2016-uem-prova-3-matematica-vestibular-de-verao-prova.pdf",
+      "page": 6,
+      "metadata": {
+        "originalNumber": 9,
+        "originalFormat": "Somatória",
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.uem.br/evento_6.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "08"],
+        "answerUrl": "https://www.vestibular.uem.br/arquivos/6/GabP3Ve2015_def.pdf",
+        "wording": "Enunciado em redação própria com os dados e códigos da prova.",
+        "answerProvenance": "Resolução autoral do Atlas, conferida com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Poderes, frações e porcentagens",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Coloque \\(2^{2015}\\) em evidência e sobra o fator \\(2-1\\)."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O denominador 10 dá \\(4/10+25/10=29/10\\)."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A raiz de 0,25 é 0,5, ou 50%."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O parêntese vale \\(-3/2\\) e os dois sinais negativos se cancelam."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A raiz quadrada principal é 4. Já a equação \\(x^2=16\\) tem duas soluções."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM · Gabarito definitivo",
+        "sourcePage": 4,
+        "sourceUrl": "https://www.vestibular.uem.br/arquivos/6/GabP3Ve2015_def.pdf"
+      }
+    },
+    {
+      "sourceKey": "uem-2015-verao-matematica--10",
+      "examSourceKey": "uem-2015-verao-matematica",
+      "number": 10,
+      "code": "10",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Em \\(|x-5|+|x+1|=C\\), \\(x\\) e \\(C\\) são reais. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "\\(C=0\\) admite solução."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "\\(C=6\\) admite infinitas soluções."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "\\(C<0\\) admite uma única solução."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Para \\(C=4\\), a solução é \\(x=4\\)."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Para \\(C=10\\), há duas soluções."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Distância total a dois pontos Em \\(|x-5|+|x+1|=C\\), \\(x\\) e \\(C\\) são reais. \\(C=0\\) admite solução. \\(C=6\\) admite infinitas soluções. \\(C<0\\) admite uma única solução. Para \\(C=4\\), a solução é \\(x=4\\). Para \\(C=10\\), há duas soluções.",
+      "answer": "18 (02 + 16).",
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/73718/uem-2016-uem-prova-3-matematica-vestibular-de-verao-prova.pdf",
+      "page": 6,
+      "metadata": {
+        "originalNumber": 10,
+        "originalFormat": "Somatória",
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.uem.br/evento_6.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["02", "16"],
+        "answerUrl": "https://www.vestibular.uem.br/arquivos/6/GabP3Ve2015_def.pdf",
+        "wording": "Enunciado em redação própria com os dados e códigos da prova.",
+        "answerProvenance": "Resolução autoral do Atlas, conferida com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Distância total a dois pontos",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A soma das distâncias a −1 e 5 é pelo menos 6."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Todo ponto do intervalo \\([-1,5]\\) produz soma 6."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Uma soma de módulos é não negativa."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Em \\(x=4\\) a soma vale 6; em nenhum ponto ela é 4."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. À esquerda do intervalo a soma é \\(4-2x\\) e à direita é \\(2x-4\\). As soluções são −3 e 7."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM · Gabarito definitivo",
+        "sourcePage": 4,
+        "sourceUrl": "https://www.vestibular.uem.br/arquivos/6/GabP3Ve2015_def.pdf"
+      }
+    },
+    {
+      "sourceKey": "uem-2015-verao-matematica--11",
+      "examSourceKey": "uem-2015-verao-matematica",
+      "number": 11,
+      "code": "11",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Para índices naturais, use \\(a_n=n^2-4n+4\\), \\(b_n=a_{n+1}-a_n\\) e \\(c_n=b_{n+1}-b_n\\). Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Todo \\(a_n\\) é não negativo."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Todo \\(b_n\\) é não negativo."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A soma de \\(b_1\\) a \\(b_9\\) é 63."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "As diferenças \\(b_{n+1}-b_n\\) formam uma PA."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Todos os termos \\(c_n\\) valem 2."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Diferenças sucessivas Para índices naturais, use \\(a_n=n^2-4n+4\\), \\(b_n=a_{n+1}-a_n\\) e \\(c_n=b_{n+1}-b_n\\). Todo \\(a_n\\) é não negativo. Todo \\(b_n\\) é não negativo. A soma de \\(b_1\\) a \\(b_9\\) é 63. As diferenças \\(b_{n+1}-b_n\\) formam uma PA. Todos os termos \\(c_n\\) valem 2.",
+      "answer": "29 (01 + 04 + 08 + 16).",
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/73718/uem-2016-uem-prova-3-matematica-vestibular-de-verao-prova.pdf",
+      "page": 6,
+      "metadata": {
+        "originalNumber": 11,
+        "originalFormat": "Somatória",
+        "sourcePage": 6,
+        "sourceIndexUrl": "https://www.vestibular.uem.br/evento_6.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "04", "08", "16"],
+        "answerUrl": "https://www.vestibular.uem.br/arquivos/6/GabP3Ve2015_def.pdf",
+        "wording": "Enunciado em redação própria com os dados e códigos da prova.",
+        "answerProvenance": "Resolução autoral do Atlas, conferida com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Diferenças sucessivas",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Cada termo é o quadrado \\((n-2)^2\\)."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Ao desenvolver a diferença obtemos \\(b_n=2n-3\\); já \\(b_1=-1\\)."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A soma telescópica é \\(a_{10}-a_1=64-1\\)."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Esses termos são constantes, formando uma PA de razão zero."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A diferença entre \\(2(n+1)-3\\) e \\(2n-3\\) é 2."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM · Gabarito definitivo",
+        "sourcePage": 4,
+        "sourceUrl": "https://www.vestibular.uem.br/arquivos/6/GabP3Ve2015_def.pdf"
+      }
+    },
+    {
+      "sourceKey": "uem-2015-verao-matematica--12",
+      "examSourceKey": "uem-2015-verao-matematica",
+      "number": 12,
+      "code": "12",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Sejam \\(A\\) e \\(B\\) matrizes quadradas invertíveis da mesma ordem. Decida quais identidades valem sempre. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "\\(\\det(AB^{-1})=\\det A/\\det B\\)."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "\\((AB)^2=A^2B^2\\)."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "\\((AB)^{-1}=B^{-1}A^{-1}\\)."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "\\((A+A^{-1})^{-1}=A+A^{-1}\\)."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "\\((A+B^{-1})^2=A^2+2AB^{-1}+B^2\\)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Inversas e produtos matriciais Sejam \\(A\\) e \\(B\\) matrizes quadradas invertíveis da mesma ordem. Decida quais identidades valem sempre. \\(\\det(AB^{-1})=\\det A/\\det B\\). \\((AB)^2=A^2B^2\\). \\((AB)^{-1}=B^{-1}A^{-1}\\). \\((A+A^{-1})^{-1}=A+A^{-1}\\). \\((A+B^{-1})^2=A^2+2AB^{-1}+B^2\\).",
+      "answer": "05 (01 + 04).",
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/73718/uem-2016-uem-prova-3-matematica-vestibular-de-verao-prova.pdf",
+      "page": 7,
+      "metadata": {
+        "originalNumber": 12,
+        "originalFormat": "Somatória",
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://www.vestibular.uem.br/evento_6.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "04"],
+        "answerUrl": "https://www.vestibular.uem.br/arquivos/6/GabP3Ve2015_def.pdf",
+        "wording": "Enunciado em redação própria com os dados e códigos da prova.",
+        "answerProvenance": "Resolução autoral do Atlas, conferida com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Inversas e produtos matriciais",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Use a multiplicatividade do determinante e \\(\\det(B^{-1})=1/\\det B\\)."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Considere \\(A=\\operatorname{diag}(1,2)\\) e \\(B\\) trocando as duas coordenadas. Então \\((AB)^2=2I\\), mas \\(A^2B^2=\\operatorname{diag}(1,4)\\)."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A multiplicação em qualquer ordem por \\(AB\\) dá a identidade quando os fatores são desfeitos em ordem inversa."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Para \\(A=I\\), os dois membros seriam \\((1/2)I\\) e \\(2I\\)."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Já com \\(A=I\\) e \\(B=2I\\), o primeiro membro vale \\((9/4)I\\) e o segundo \\(6I\\)."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM · Gabarito definitivo",
+        "sourcePage": 4,
+        "sourceUrl": "https://www.vestibular.uem.br/arquivos/6/GabP3Ve2015_def.pdf"
+      }
+    },
+    {
+      "sourceKey": "uem-2015-verao-matematica--13",
+      "examSourceKey": "uem-2015-verao-matematica",
+      "number": 13,
+      "code": "13",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A seção transversal do expositor é um quarto de disco de raio 40 cm, com um raio horizontal como base e outro vertical. O comprimento do expositor é 1 m. Uma prateleira horizontal o corta 20 cm acima da base. A frente é a superfície curva. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A prateleira mede \\(\\sqrt3/5\\) m²."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O compartimento inferior comporta \\((20/3)(2\\pi+3\\sqrt3)\\) litros."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O volume total é \\(40\\pi\\) litros."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O compartimento superior comporta \\((20/3)(2\\pi-3\\sqrt3)\\) litros."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A frente mede \\(2\\pi/5\\) m²."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Uma prateleira em um quarto de cilindro A seção transversal do expositor é um quarto de disco de raio 40 cm, com um raio horizontal como base e outro vertical. O comprimento do expositor é 1 m. Uma prateleira horizontal o corta 20 cm acima da base. A frente é a superfície curva. A prateleira mede \\(\\sqrt3/5\\) m². O compartimento inferior comporta \\((20/3)(2\\pi+3\\sqrt3)\\) litros. O volume total é \\(40\\pi\\) litros. O compartimento superior comporta \\((20/3)(2\\pi-3\\sqrt3)\\) litros. A frente mede \\(2\\pi/5\\) m².",
+      "answer": "07 (01 + 02 + 04).",
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/73718/uem-2016-uem-prova-3-matematica-vestibular-de-verao-prova.pdf",
+      "page": 7,
+      "metadata": {
+        "originalNumber": 13,
+        "originalFormat": "Somatória",
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://www.vestibular.uem.br/evento_6.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "02", "04"],
+        "answerUrl": "https://www.vestibular.uem.br/arquivos/6/GabP3Ve2015_def.pdf",
+        "wording": "Enunciado em redação própria com os dados e códigos da prova.",
+        "answerProvenance": "Resolução autoral do Atlas, conferida com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "dificil",
+          "criteria": [
+            "composição artística com critérios",
+            "comparação ou inferência",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Uma prateleira em um quarto de cilindro",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A profundidade na prateleira mede \\(\\sqrt{0{,}4^2-0{,}2^2}=\\sqrt3/5\\) m. Multiplique por 1 m."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Na seção inferior há um setor de 30° e um triângulo retângulo de catetos 0,2 e \\(0{,}2\\sqrt3\\) m. Multiplicando a soma das áreas por 1 m e por 1.000 L/m³ obtemos \\(40\\pi/3+20\\sqrt3\\) L."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O quarto de disco tem área \\(0{,}04\\pi\\) m². Um metro de comprimento dá \\(40\\pi\\) L."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Subtraia o compartimento inferior do total: restam \\(80\\pi/3-20\\sqrt3\\) L."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Um quarto da circunferência mede \\(\\pi/5\\) m. Assim, a área da frente é \\(\\pi/5\\) m²."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM · Gabarito definitivo",
+        "sourcePage": 4,
+        "sourceUrl": "https://www.vestibular.uem.br/arquivos/6/GabP3Ve2015_def.pdf"
+      }
+    },
+    {
+      "sourceKey": "uem-2015-verao-matematica--14",
+      "examSourceKey": "uem-2015-verao-matematica",
+      "number": 14,
+      "code": "14",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "No concurso, os grupos superior, médio e inferior representam respectivamente 27%, 46% e 27% dos candidatos. Numa mesma questão, os percentuais de acerto internos são 70%, 40% e 20%. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Os erros representam menos de 60% do total."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A taxa global de acerto é inferior a 45%."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A taxa de acerto nos dois grupos extremos, em conjunto, é 90%."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Há mais erros no grupo médio do que no inferior."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O número de acertos do grupo superior excede em 50% o do inferior."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Acertos ponderados por tamanho de grupo No concurso, os grupos superior, médio e inferior representam respectivamente 27%, 46% e 27% dos candidatos. Numa mesma questão, os percentuais de acerto internos são 70%, 40% e 20%. Os erros representam menos de 60% do total. A taxa global de acerto é inferior a 45%. A taxa de acerto nos dois grupos extremos, em conjunto, é 90%. Há mais erros no grupo médio do que no inferior. O número de acertos do grupo superior excede em 50% o do inferior.",
+      "answer": "11 (01 + 02 + 08).",
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/73718/uem-2016-uem-prova-3-matematica-vestibular-de-verao-prova.pdf",
+      "page": 7,
+      "metadata": {
+        "originalNumber": 14,
+        "originalFormat": "Somatória",
+        "sourcePage": 7,
+        "sourceIndexUrl": "https://www.vestibular.uem.br/evento_6.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "02", "08"],
+        "answerUrl": "https://www.vestibular.uem.br/arquivos/6/GabP3Ve2015_def.pdf",
+        "wording": "Enunciado em redação própria com os dados e códigos da prova.",
+        "answerProvenance": "Resolução autoral do Atlas, conferida com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Acertos ponderados por tamanho de grupo",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A parcela que acerta é 0,27×0,70 + 0,46×0,40 + 0,27×0,20 = 0,427. Erram 57,3%."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A taxa ponderada é 42,7%."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Como os extremos têm tamanhos iguais, a taxa conjunta é a média de 70% e 20%, isto é, 45%."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. As parcelas do total são 0,46×0,60 = 27,6% e 0,27×0,80 = 21,6%."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A razão entre os acertos é 70/20 = 3,5. O aumento é de 250%."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM · Gabarito definitivo",
+        "sourcePage": 4,
+        "sourceUrl": "https://www.vestibular.uem.br/arquivos/6/GabP3Ve2015_def.pdf"
+      }
+    },
+    {
+      "sourceKey": "uem-2015-verao-matematica--15",
+      "examSourceKey": "uem-2015-verao-matematica",
+      "number": 15,
+      "code": "15",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "dificil",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "A 60 reais por relógio vendem-se 18 unidades. Cada real de redução rende mais três unidades vendidas, segundo o modelo linear da questão. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A 13 reais venderiam 141 unidades."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Toda redução do preço eleva a receita."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Elevar o preço sempre aumenta a receita."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Os preços de 16 e de 50 reais dão igual receita."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O preço que maximiza a receita é 33 reais."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "O preço que maximiza a receita A 60 reais por relógio vendem-se 18 unidades. Cada real de redução rende mais três unidades vendidas, segundo o modelo linear da questão. A 13 reais venderiam 141 unidades. Toda redução do preço eleva a receita. Elevar o preço sempre aumenta a receita. Os preços de 16 e de 50 reais dão igual receita. O preço que maximiza a receita é 33 reais.",
+      "answer": "24 (08 + 16).",
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/73718/uem-2016-uem-prova-3-matematica-vestibular-de-verao-prova.pdf",
+      "page": 8,
+      "metadata": {
+        "originalNumber": 15,
+        "originalFormat": "Somatória",
+        "sourcePage": 8,
+        "sourceIndexUrl": "https://www.vestibular.uem.br/evento_6.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["08", "16"],
+        "answerUrl": "https://www.vestibular.uem.br/arquivos/6/GabP3Ve2015_def.pdf",
+        "wording": "Enunciado em redação própria com os dados e códigos da prova.",
+        "answerProvenance": "Resolução autoral do Atlas, conferida com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "dificil",
+          "criteria": ["modelagem com restrições", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "O preço que maximiza a receita",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A quantidade é \\(18+3(60-p)=198-3p\\). Para \\(p=13\\) são 159 unidades."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. De 33 para 32 reais, a receita cai de 3.267 para 3.264 reais, mesmo vendendo mais unidades."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O aumento de 33 para 34 reais também reduz a receita para 3.264 reais."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A receita é \\(3p(66-p)\\), que assume o mesmo valor para \\(p\\) e \\(66-p\\)."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O vértice de \\(198p-3p^2\\) ocorre em \\(p=33\\)."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM · Gabarito definitivo",
+        "sourcePage": 4,
+        "sourceUrl": "https://www.vestibular.uem.br/arquivos/6/GabP3Ve2015_def.pdf"
+      }
+    },
+    {
+      "sourceKey": "uem-2015-verao-matematica--16",
+      "examSourceKey": "uem-2015-verao-matematica",
+      "number": 16,
+      "code": "16",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Fixe \\(A=(1/2,0)\\) e \\(B=(5/2,3/2)\\). Cada proposição usa seu próprio ponto \\(C\\). Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Com \\(C=(5,3/2)\\) o triângulo é isósceles."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Com \\(C=(5/2,-1)\\) ele é equilátero."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Com \\(C=(1/2,3/2)\\) há ângulo reto."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Com \\(C=(1/2,9/2)\\) a área é 3."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Com \\(C=(1/2,3/2)\\) o perímetro é 6."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Triângulos definidos por coordenadas Fixe \\(A=(1/2,0)\\) e \\(B=(5/2,3/2)\\). Cada proposição usa seu próprio ponto \\(C\\). Com \\(C=(5,3/2)\\) o triângulo é isósceles. Com \\(C=(5/2,-1)\\) ele é equilátero. Com \\(C=(1/2,3/2)\\) há ângulo reto. Com \\(C=(1/2,9/2)\\) a área é 3. Com \\(C=(1/2,3/2)\\) o perímetro é 6.",
+      "answer": "21 (01 + 04 + 16).",
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/73718/uem-2016-uem-prova-3-matematica-vestibular-de-verao-prova.pdf",
+      "page": 8,
+      "metadata": {
+        "originalNumber": 16,
+        "originalFormat": "Somatória",
+        "sourcePage": 8,
+        "sourceIndexUrl": "https://www.vestibular.uem.br/evento_6.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "04", "16"],
+        "answerUrl": "https://www.vestibular.uem.br/arquivos/6/GabP3Ve2015_def.pdf",
+        "wording": "Enunciado em redação própria com os dados e códigos da prova.",
+        "answerProvenance": "Resolução autoral do Atlas, conferida com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["cálculo ou transformação", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Triângulos definidos por coordenadas",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Por Pitágoras \\(AB=5/2\\). Também \\(BC=5-5/2=5/2\\)."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Embora \\(AB=BC=5/2\\), o terceiro lado mede \\(\\sqrt5\\)."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Os segmentos \\(CA\\) e \\(CB\\) são vertical e horizontal."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A base vertical mede \\(9/2\\) e sua distância horizontal a B é 2. A área é \\(9/2\\)."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Os lados medem \\(3/2\\), 2 e \\(5/2\\), cuja soma é 6."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM · Gabarito definitivo",
+        "sourcePage": 4,
+        "sourceUrl": "https://www.vestibular.uem.br/arquivos/6/GabP3Ve2015_def.pdf"
+      }
+    },
+    {
+      "sourceKey": "uem-2015-verao-matematica--17",
+      "examSourceKey": "uem-2015-verao-matematica",
+      "number": 17,
+      "code": "17",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Nos itens sem indicação de base, considere o logaritmo decimal. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "\\(\\log_x\\sqrt[6]{3}=1/3\\) admite \\(x=\\sqrt3\\)."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "\\(\\log_{1/16} x=1/3\\) admite \\(x=1/(2\\sqrt2)\\)."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "\\(\\log_5\\lvert 1-x\\rvert=1\\) tem duas soluções."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O sistema \\(x+y=145\\) e \\(\\log(x-2y)=2\\) tem uma única solução."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O sistema \\(x+y^2=32\\) e \\(\\log_y x=2\\) tem duas soluções."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Equações e domínios logarítmicos Nos itens sem indicação de base, considere o logaritmo decimal. \\(\\log_x\\sqrt[6]{3}=1/3\\) admite \\(x=\\sqrt3\\). \\(\\log_{1/16} x=1/3\\) admite \\(x=1/(2\\sqrt2)\\). \\(\\log_5\\lvert 1-x\\rvert=1\\) tem duas soluções. O sistema \\(x+y=145\\) e \\(\\log(x-2y)=2\\) tem uma única solução. O sistema \\(x+y^2=32\\) e \\(\\log_y x=2\\) tem duas soluções.",
+      "answer": "13 (01 + 04 + 08).",
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/73718/uem-2016-uem-prova-3-matematica-vestibular-de-verao-prova.pdf",
+      "page": 8,
+      "metadata": {
+        "originalNumber": 17,
+        "originalFormat": "Somatória",
+        "sourcePage": 8,
+        "sourceIndexUrl": "https://www.vestibular.uem.br/evento_6.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["01", "04", "08"],
+        "answerUrl": "https://www.vestibular.uem.br/arquivos/6/GabP3Ve2015_def.pdf",
+        "wording": "Enunciado em redação própria com os dados e códigos da prova.",
+        "answerProvenance": "Resolução autoral do Atlas, conferida com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Equações e domínios logarítmicos",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A base proposta elevada a \\(1/3\\) resulta em \\(3^{1/6}\\)."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. A potência correta é \\((1/16)^{1/3}=2^{-4/3}\\), diferente de \\(2^{-3/2}\\)."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O módulo precisa valer 5. Isso dá \\(x=-4\\) ou \\(x=6\\)."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A equação logarítmica dá \\(x-2y=100\\). Com a primeira, resulta o único par \\((130,15)\\)."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Precisamos de \\(x=y^2\\) e \\(2y^2=32\\). Das raízes \\(\\pm4\\), só a positiva é base de um logaritmo real. Fica \\((16,4)\\)."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM · Gabarito definitivo",
+        "sourcePage": 4,
+        "sourceUrl": "https://www.vestibular.uem.br/arquivos/6/GabP3Ve2015_def.pdf"
+      }
+    },
+    {
+      "sourceKey": "uem-2015-verao-matematica--18",
+      "examSourceKey": "uem-2015-verao-matematica",
+      "number": 18,
+      "code": "18",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Um veículo rende 6 km/L de etanol ou 8 km/L de gasolina. Compare custos para a mesma distância. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Com etanol a 4 reais e gasolina a 5 reais por litro, o etanol é mais econômico."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O etanol compensa quando a razão preço do etanol/preço da gasolina é inferior a 0,75."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Qualquer razão superior a 0,7 torna a gasolina mais econômica."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Quinze litros de etanol a 2,89 reais custam 43,35 reais."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Com gasolina, 114 km consomem 19 litros."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Custo por quilômetro Um veículo rende 6 km/L de etanol ou 8 km/L de gasolina. Compare custos para a mesma distância. Com etanol a 4 reais e gasolina a 5 reais por litro, o etanol é mais econômico. O etanol compensa quando a razão preço do etanol/preço da gasolina é inferior a 0,75. Qualquer razão superior a 0,7 torna a gasolina mais econômica. Quinze litros de etanol a 2,89 reais custam 43,35 reais. Com gasolina, 114 km consomem 19 litros.",
+      "answer": "10 (02 + 08).",
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/73718/uem-2016-uem-prova-3-matematica-vestibular-de-verao-prova.pdf",
+      "page": 9,
+      "metadata": {
+        "originalNumber": 18,
+        "originalFormat": "Somatória",
+        "sourcePage": 9,
+        "sourceIndexUrl": "https://www.vestibular.uem.br/evento_6.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["02", "08"],
+        "answerUrl": "https://www.vestibular.uem.br/arquivos/6/GabP3Ve2015_def.pdf",
+        "wording": "Enunciado em redação própria com os dados e códigos da prova.",
+        "answerProvenance": "Resolução autoral do Atlas, conferida com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Custo por quilômetro",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Por quilômetro seriam 4/6 de real contra 5/8. A gasolina custa menos neste caso."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Comparar E/6 e G/8 dá E/G < 6/8 para o etanol ser vantajoso."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Uma razão de 0,72 supera 0,7 e ainda é menor que 0,75."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. O preço total é 15×2,89 = 43,35 reais."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Na gasolina são 114/8 = 14,25 litros."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM · Gabarito definitivo",
+        "sourcePage": 4,
+        "sourceUrl": "https://www.vestibular.uem.br/arquivos/6/GabP3Ve2015_def.pdf"
+      }
+    },
+    {
+      "sourceKey": "uem-2015-verao-matematica--19",
+      "examSourceKey": "uem-2015-verao-matematica",
+      "number": 19,
+      "code": "19",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "De um presente em dinheiro saíram 20 reais para uma camiseta. Um boné consumiu um quarto do saldo e restaram 45 reais. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O boné consumiu 25% do presente original."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "A camiseta custou um quarto do presente."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O preço do boné foi 15 reais."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O presente foi de 100 reais."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O preço do boné foi 75% do da camiseta."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Frações do presente e do saldo De um presente em dinheiro saíram 20 reais para uma camiseta. Um boné consumiu um quarto do saldo e restaram 45 reais. O boné consumiu 25% do presente original. A camiseta custou um quarto do presente. O preço do boné foi 15 reais. O presente foi de 100 reais. O preço do boné foi 75% do da camiseta.",
+      "answer": "22 (02 + 04 + 16).",
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/73718/uem-2016-uem-prova-3-matematica-vestibular-de-verao-prova.pdf",
+      "page": 9,
+      "metadata": {
+        "originalNumber": 19,
+        "originalFormat": "Somatória",
+        "sourcePage": 9,
+        "sourceIndexUrl": "https://www.vestibular.uem.br/evento_6.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["02", "04", "16"],
+        "answerUrl": "https://www.vestibular.uem.br/arquivos/6/GabP3Ve2015_def.pdf",
+        "wording": "Enunciado em redação própria com os dados e códigos da prova.",
+        "answerProvenance": "Resolução autoral do Atlas, conferida com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Frações do presente e do saldo",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Os 45 reais são três quartos do saldo de 60. O presente foi de 80, e o boné consumiu 15/80 dele."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Divida 20 por 80."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Um quarto de 60 é 15."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Antes de comprar a camiseta havia 60+20 = 80 reais."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A razão entre os preços é 15/20 = 0,75."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM · Gabarito definitivo",
+        "sourcePage": 4,
+        "sourceUrl": "https://www.vestibular.uem.br/arquivos/6/GabP3Ve2015_def.pdf"
+      }
+    },
+    {
+      "sourceKey": "uem-2015-verao-matematica--20",
+      "examSourceKey": "uem-2015-verao-matematica",
+      "number": 20,
+      "code": "20",
+      "subjectSlug": "matematica",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Na ordem brigadeiro, beijinho, cajuzinho, os kits contêm (3,3,6), (2,5,4) e (5,3,2) unidades. Seus preços são, respectivamente, 12, 11 e 14 reais. Admita os mesmos preços unitários nos kits. Some os códigos das afirmações verdadeiras."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "01",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O cajuzinho tem o maior preço."
+                }
+              ]
+            },
+            {
+              "label": "02",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O beijinho tem o menor preço."
+                }
+              ]
+            },
+            {
+              "label": "04",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Um cajuzinho custa um quarto de um brigadeiro."
+                }
+              ]
+            },
+            {
+              "label": "08",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O brigadeiro custa duas vezes o beijinho."
+                }
+              ]
+            },
+            {
+              "label": "16",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "O beijinho custa 1,50 real."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Preços de três doces Na ordem brigadeiro, beijinho, cajuzinho, os kits contêm (3,3,6), (2,5,4) e (5,3,2) unidades. Seus preços são, respectivamente, 12, 11 e 14 reais. Admita os mesmos preços unitários nos kits. O cajuzinho tem o maior preço. O beijinho tem o menor preço. Um cajuzinho custa um quarto de um brigadeiro. O brigadeiro custa duas vezes o beijinho. O beijinho custa 1,50 real.",
+      "answer": "12 (04 + 08).",
+      "sourceUrl": "https://arquivos.qconcursos.com/prova/arquivo_prova/73718/uem-2016-uem-prova-3-matematica-vestibular-de-verao-prova.pdf",
+      "page": 9,
+      "metadata": {
+        "originalNumber": 20,
+        "originalFormat": "Somatória",
+        "sourcePage": 9,
+        "sourceIndexUrl": "https://www.vestibular.uem.br/evento_6.html",
+        "officialKeyVersion": "Gabarito 1",
+        "correctAssertionCodes": ["04", "08"],
+        "answerUrl": "https://www.vestibular.uem.br/arquivos/6/GabP3Ve2015_def.pdf",
+        "wording": "Enunciado em redação própria com os dados e códigos da prova.",
+        "answerProvenance": "Resolução autoral do Atlas, conferida com o gabarito definitivo da CVU.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "identificação entre as opções apresentadas",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Preços de três doces",
+        "steps": [],
+        "parts": [
+          {
+            "label": "01",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. Denote os preços por \\(b,j,c\\). A primeira equação dividida por 3 dá \\(b+j+2c=4\\). Subtraindo o dobro dessa expressão da segunda equação, vem \\(3j=3\\). A terceira, com \\(j=1\\), dá \\(b=2\\) e \\(c=0{,}50\\). O cajuzinho é o mais barato."
+              }
+            ]
+          },
+          {
+            "label": "02",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O beijinho custa 1 real, acima dos 50 centavos do cajuzinho."
+              }
+            ]
+          },
+          {
+            "label": "04",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. A razão é \\(0{,}50/2=1/4\\)."
+              }
+            ]
+          },
+          {
+            "label": "08",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Verdadeira. Os valores são 2 e 1 reais."
+              }
+            ]
+          },
+          {
+            "label": "16",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Falsa. O valor encontrado para o beijinho é 1 real."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "author": "Atlas de Estudos",
+        "kind": "editorial",
+        "sourceProvider": "CVU/UEM · Gabarito definitivo",
+        "sourcePage": 4,
+        "sourceUrl": "https://www.vestibular.uem.br/arquivos/6/GabP3Ve2015_def.pdf"
+      }
+    }
+  ]
+}

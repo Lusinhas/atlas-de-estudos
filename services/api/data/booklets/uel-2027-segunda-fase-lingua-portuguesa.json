@@ -1,0 +1,355 @@
+{
+  "exam": {
+    "sourceKey": "uel-2027-segunda-fase-lingua-portuguesa",
+    "institutionSlug": "uel",
+    "year": 2027,
+    "phase": "2ª fase",
+    "booklet": "Língua Portuguesa e Literaturas",
+    "title": "UEL · 2027 · 2ª fase · Língua Portuguesa e Literaturas",
+    "kind": "vestibular",
+    "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmZjczNzI4ZWQyZGNjYjg1NjhhZGQ1YzMxZDc5MjNmNWE4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==",
+    "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmZjczNzI4ZWQyZGNjYjg1NjhhZGQ1YzMxZDc5MjNmNWE4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==",
+    "questionCount": 3,
+    "metadata": {
+      "totalOriginal": 3,
+      "questionCount": 3,
+      "includedNumbers": [1, 2, 3],
+      "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/400/Fase/2/Atividade/21877",
+      "sourceSha256": "ab0d456a4ffa66ea364ee8ed8bea2b638222638c0dd908311a0de9596b290392",
+      "nativeCoverage": "Bloco disciplinar completo, com 3 questões discursivas e expectativa de resposta da Cops no mesmo documento."
+    }
+  },
+  "questions": [
+    {
+      "sourceKey": "uel-2027-segunda-fase-lingua-portuguesa--1",
+      "examSourceKey": "uel-2027-segunda-fase-lingua-portuguesa",
+      "number": 1,
+      "code": "1",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Considere o conflito sobre ocupação e estudo no romance de Miguel Sanches Neto."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Interprete o conflito entre Miguel e Sebastião e a desconfiança do padrasto sobre o futuro doutor."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Por que o narrador associa literatura ao curso de Direito e como a coincidência de nomes entre narrador e autor participa desse sentido?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Miguel e o padrasto em Chove sobre minha infância Considere o conflito sobre ocupação e estudo no romance de Miguel Sanches Neto. Interprete o conflito entre Miguel e Sebastião e a desconfiança do padrasto sobre o futuro doutor. Por que o narrador associa literatura ao curso de Direito e como a coincidência de nomes entre narrador e autor participa desse sentido?",
+      "answer": "Sebastião valoriza o esforço físico no campo e teme quem domina documentos e leis a ponto de reivindicar propriedades. Miguel deseja ler e escrever e procura outro percurso. Assim, a aspiração intelectual que o rapaz vê como saída é interpretada pelo padrasto pela experiência da desigualdade social. Ao saber que muitos escritores brasileiros estudaram Direito, Miguel imagina equivocadamente que esse curso seja o caminho necessário para a literatura. A coincidência de seu nome com o do autor reforça o caráter autobiográfico do relato de formação de um escritor, sem eliminar a construção romanesca.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmZjczNzI4ZWQyZGNjYjg1NjhhZGQ1YzMxZDc5MjNmNWE4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==",
+      "page": 1,
+      "metadata": {
+        "topic": "Miguel e o padrasto em Chove sobre minha infância",
+        "originalNumber": 1,
+        "institution": "UEL",
+        "edition": 2027,
+        "sourcePage": 1,
+        "answerSourcePage": 1,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/400/Fase/2/Atividade/21877",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmZjczNzI4ZWQyZGNjYjg1NjhhZGQ1YzMxZDc5MjNmNWE4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=1",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": ["comparação ou inferência", "subitens com respostas distintas"],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Miguel e o padrasto em Chove sobre minha infância",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Sebastião valoriza o esforço físico no campo e teme quem domina documentos e leis a ponto de reivindicar propriedades. Miguel deseja ler e escrever e procura outro percurso. Assim, a aspiração intelectual que o rapaz vê como saída é interpretada pelo padrasto pela experiência da desigualdade social."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Ao saber que muitos escritores brasileiros estudaram Direito, Miguel imagina equivocadamente que esse curso seja o caminho necessário para a literatura. A coincidência de seu nome com o do autor reforça o caráter autobiográfico do relato de formação de um escritor, sem eliminar a construção romanesca."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmZjczNzI4ZWQyZGNjYjg1NjhhZGQ1YzMxZDc5MjNmNWE4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=1",
+        "sourcePage": 1
+      }
+    },
+    {
+      "sourceKey": "uel-2027-segunda-fase-lingua-portuguesa--2",
+      "examSourceKey": "uel-2027-segunda-fase-lingua-portuguesa",
+      "number": 2,
+      "code": "2",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Compare Estado violência e a segunda carta das Cartas chilenas, nos excertos apresentados."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Explique uma semelhança e uma diferença na crítica ao abuso de poder."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Identifique e interprete a expressão figurada que contrapõe cetro de ouro e mão de ferro."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Poder de Estado em canção e sátira Compare Estado violência e a segunda carta das Cartas chilenas, nos excertos apresentados. Explique uma semelhança e uma diferença na crítica ao abuso de poder. Identifique e interprete a expressão figurada que contrapõe cetro de ouro e mão de ferro.",
+      "answer": "Ambos denunciam autoridade que se apresenta como justa, mas impõe arbitrariedade. A canção fala da experiência de um sujeito que não se reconhece na lei que o controla; a carta constrói sátira política recorrendo a imagens de governantes e a uma referência histórica a Nero. Mão de ferro é metáfora de um mando duro e inflexível. Contrasta com o cetro de ouro na construção da passagem de uma imagem de governo tolerante para a tirania.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmZjczNzI4ZWQyZGNjYjg1NjhhZGQ1YzMxZDc5MjNmNWE4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==",
+      "page": 2,
+      "metadata": {
+        "topic": "Poder de Estado em canção e sátira",
+        "originalNumber": 2,
+        "institution": "UEL",
+        "edition": 2027,
+        "sourcePage": 2,
+        "answerSourcePage": 2,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/400/Fase/2/Atividade/21877",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmZjczNzI4ZWQyZGNjYjg1NjhhZGQ1YzMxZDc5MjNmNWE4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=2",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "comparação ou inferência",
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Poder de Estado em canção e sátira",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Ambos denunciam autoridade que se apresenta como justa, mas impõe arbitrariedade. A canção fala da experiência de um sujeito que não se reconhece na lei que o controla; a carta constrói sátira política recorrendo a imagens de governantes e a uma referência histórica a Nero."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Mão de ferro é metáfora de um mando duro e inflexível. Contrasta com o cetro de ouro na construção da passagem de uma imagem de governo tolerante para a tirania."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmZjczNzI4ZWQyZGNjYjg1NjhhZGQ1YzMxZDc5MjNmNWE4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=2",
+        "sourcePage": 2
+      }
+    },
+    {
+      "sourceKey": "uel-2027-segunda-fase-lingua-portuguesa--3",
+      "examSourceKey": "uel-2027-segunda-fase-lingua-portuguesa",
+      "number": 3,
+      "code": "3",
+      "subjectSlug": "lingua-portuguesa",
+      "topicSlug": null,
+      "kind": "discursiva",
+      "difficulty": "medio",
+      "statement": [
+        {
+          "type": "paragraph",
+          "role": "body",
+          "text": "Examine o material institucional da Anvisa apresentado no caderno."
+        },
+        {
+          "type": "subitems",
+          "items": [
+            {
+              "label": "a",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Identifique o gênero e descreva duas de suas características."
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "role": "body",
+                  "text": "Qual recurso gramatical se repete nos slogans dirigidos a você e que efeito ele produz?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Enunciado adaptado pelo Atlas."
+        }
+      ],
+      "context": null,
+      "searchText": "Mensagem de saúde pública e paralelismo Examine o material institucional da Anvisa apresentado no caderno. Identifique o gênero e descreva duas de suas características. Qual recurso gramatical se repete nos slogans dirigidos a você e que efeito ele produz?",
+      "answer": "É anúncio institucional de saúde pública. Combina imagem e texto breve e dirige-se a um público amplo para sensibilizar e orientar, em lugar de promover a compra de mercadoria. Há paralelismo sintático: as frases reiteram o pronome você seguido de verbo no presente. A estrutura comum encadeia consequências distintas e interpela diretamente o leitor, aumentando a força e a memorização da campanha.",
+      "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmZjczNzI4ZWQyZGNjYjg1NjhhZGQ1YzMxZDc5MjNmNWE4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==",
+      "page": 3,
+      "metadata": {
+        "topic": "Mensagem de saúde pública e paralelismo",
+        "originalNumber": 3,
+        "institution": "UEL",
+        "edition": 2027,
+        "sourcePage": 3,
+        "answerSourcePage": 3,
+        "sourceIndexUrl": "https://www.cops.uel.br/v2/ProvasGabaritos/ConsultarProvasExpectativas2FaseVestibular/Selecao/400/Fase/2/Atividade/21877",
+        "answerUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmZjczNzI4ZWQyZGNjYjg1NjhhZGQ1YzMxZDc5MjNmNWE4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=3",
+        "wording": "Adaptação textual dos comandos originais, com numeração e subitens preservados.",
+        "answerProvenance": "Resolução escrita pelo Atlas de Estudos, conferida com a expectativa de resposta publicada pela Cops/UEL.",
+        "difficultyReview": {
+          "basis": "rule-estimate",
+          "label": "medio",
+          "criteria": [
+            "conceito ou informação explícita",
+            "subitens com respostas distintas"
+          ],
+          "method": "atlas-demanda-cognitiva-1"
+        },
+        "transcription": {
+          "status": "pending",
+          "reason": "Aguardando transcrição integral conferida."
+        }
+      },
+      "hasSolution": true,
+      "aliases": [],
+      "choices": [],
+      "solution": {
+        "title": "Mensagem de saúde pública e paralelismo",
+        "steps": [],
+        "parts": [
+          {
+            "label": "a",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "É anúncio institucional de saúde pública. Combina imagem e texto breve e dirige-se a um público amplo para sensibilizar e orientar, em lugar de promover a compra de mercadoria."
+              }
+            ]
+          },
+          {
+            "label": "b",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "role": "body",
+                "text": "Há paralelismo sintático: as frases reiteram o pronome você seguido de verbo no presente. A estrutura comum encadeia consequências distintas e interpela diretamente o leitor, aumentando a força e a memorização da campanha."
+              }
+            ]
+          }
+        ],
+        "why": null,
+        "kind": "editorial",
+        "author": "Atlas de Estudos",
+        "sourceProvider": "Cops/UEL",
+        "sourceUrl": "https://www.cops.uel.br/v2/download.php?Acesso=NTc0NTQyMzZjZTU3Mzg2MDZkNzAwMjMyMmVmZjA2MjJiM2EzNjg5NDhlYTY1NGM5NGU3N2Q0NGNkYTM2NTUzZmE4NjM2YTM0NTRjMGNjOWJkNjUwNTkyMWJmYTEzMTNmZjczNzI4ZWQyZGNjYjg1NjhhZGQ1YzMxZDc5MjNmNWE4YzgwMzExMTNiZWZlODg1ODhjMDI4MTUxY2I5MjBkMg==#page=3",
+        "sourcePage": 3
+      }
+    }
+  ]
+}
