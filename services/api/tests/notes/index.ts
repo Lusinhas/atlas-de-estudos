@@ -1,6 +1,6 @@
 import { lessonDetailDtoSchema, searchResultDtoSchema } from "@atlas/core";
 
-import keywords from "../../data/keywords.json";
+import keywords from "../../resources/keywords.json";
 import { isRow } from "../../src/runtime";
 import { type Client, confirm } from "../fixtures";
 

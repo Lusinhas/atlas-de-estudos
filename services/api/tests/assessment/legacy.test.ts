@@ -1,6 +1,6 @@
 import { expect, test } from "bun:test";
 import type { Assessment } from "@atlas/db";
-import catalog from "../../data/assessments.json";
+import catalog from "../../resources/assessments.json";
 import { availableEntries, definition } from "../../src/archive/assessment/catalog";
 
 const key = "lingua-portuguesa--o-mesmo-fato-em-noticia-cronica-e-campanha";

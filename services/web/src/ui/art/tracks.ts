@@ -1,6 +1,6 @@
 import type { TrainingTrackDetailDto } from "@atlas/core";
-import summaries from "../../../data/summaries.json";
-import descriptions from "../../../data/tracks.json";
+import summaries from "../../../resources/summaries.json";
+import descriptions from "../../../resources/tracks.json";
 
 const short: Readonly<Record<string, string>> = summaries;
 const known: Readonly<Record<string, string>> = descriptions;

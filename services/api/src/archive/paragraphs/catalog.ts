@@ -1,4 +1,4 @@
-import entries from "../../../data/paragraphs.json";
+import entries from "../../../resources/paragraphs.json";
 
 export type Rules = Record<string, number[]>;
 const catalog: Record<string, Rules> = entries;

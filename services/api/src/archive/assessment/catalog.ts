@@ -1,6 +1,6 @@
 import { type Assessment, assessment } from "@atlas/db";
-import catalog from "../../../data/assessments.json";
-import reserves from "../../../data/reserves.json";
+import catalog from "../../../resources/assessments.json";
+import reserves from "../../../resources/reserves.json";
 import { Failure, isRow } from "../../runtime";
 import { lessonNotation } from "../notation";
 

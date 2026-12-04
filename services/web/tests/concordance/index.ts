@@ -1,6 +1,6 @@
 import type { ExamDetailDto } from "@atlas/core";
 
-import maps from "../../data/concordance.json";
+import maps from "../../resources/concordance.json";
 import { question } from "../bank";
 
 export const id = "536ddf01-2092-595b-a2b2-df930ac5c86d";

@@ -1,4 +1,4 @@
-import catalog from "../../../data/stages.json";
+import catalog from "../../../resources/stages.json";
 
 const stages: Record<string, Record<string, string[]>> = catalog;
 

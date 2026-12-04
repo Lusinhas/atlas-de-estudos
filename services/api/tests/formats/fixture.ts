@@ -1,4 +1,4 @@
-import formats from "../../data/formats.json";
+import formats from "../../resources/formats.json";
 import { type Client, confirm } from "../fixtures";
 import { reviewedJson } from "../transcriptions/mark";
 

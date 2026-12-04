@@ -1,4 +1,4 @@
-import catalog from "../../../data/notation.json";
+import catalog from "../../../resources/notation.json";
 
 type Field = "content" | "study";
 type Text = string | string[];

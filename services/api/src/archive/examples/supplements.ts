@@ -1,5 +1,5 @@
 import type { StudyDocument } from "@atlas/db";
-import records from "../../../data/adaptations.json";
+import records from "../../../resources/adaptations.json";
 
 type Stored = StudyDocument["examples"][number];
 type Content = Pick<Stored, "sourceKey" | "prompt" | "method" | "steps" | "answer">;

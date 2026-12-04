@@ -1,6 +1,6 @@
 import { expect, test } from "bun:test";
-import assessments from "../../data/assessments.json";
-import pilots from "../../data/pilots.json";
+import assessments from "../../resources/assessments.json";
+import pilots from "../../resources/pilots.json";
 
 test("a curadoria sem rede reúne origens distintas e protege a aferição padrão", () => {
   const reserved = new Set(

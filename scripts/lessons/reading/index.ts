@@ -1,6 +1,6 @@
 import type { ContentBlock } from "@atlas/core";
 import { notation } from "@atlas/core/notation";
-import derivations from "../../../services/api/data/derivations.json";
+import derivations from "../../../services/api/resources/derivations.json";
 import { calculation } from "./calculation";
 import { paragraph } from "./paragraph";
 

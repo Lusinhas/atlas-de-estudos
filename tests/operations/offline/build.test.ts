@@ -13,7 +13,7 @@ test("o leitor gera recursos estáveis fora de public, da raiz ou do serviço", 
   expect(left).toEqual(right);
   expect(left.files).toContain("estudo-offline.js");
   expect(left.files).toContain("caderno/sem-rede/leitor.html");
-  expect(left.inputs).toContain(join(web, "data/offline/reader.html"));
+  expect(left.inputs).toContain(join(web, "templates/reader.html"));
 
   for (const file of left.files) {
     expect(existsSync(join(web, "public", file))).toBe(false);

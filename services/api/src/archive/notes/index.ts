@@ -1,6 +1,6 @@
 import type { LessonStudyDto } from "@atlas/core";
 
-import keywords from "../../../data/keywords.json";
+import keywords from "../../../resources/keywords.json";
 import { isRow } from "../../runtime";
 import { afterNote, withoutNote } from "./offsets";
 

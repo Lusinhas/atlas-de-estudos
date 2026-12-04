@@ -1,5 +1,5 @@
 import type { StudyDocument } from "@atlas/db";
-import selections from "../../../data/selections.json";
+import selections from "../../../resources/selections.json";
 import { digest } from "../../runtime";
 
 type References = NonNullable<StudyDocument["bankExamples"]>;

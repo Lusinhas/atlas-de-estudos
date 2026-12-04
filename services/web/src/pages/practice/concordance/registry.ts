@@ -15,7 +15,7 @@ export async function bookletMap({ exam, questions }: ExamDetailDto) {
     return;
   }
 
-  const { default: records } = await import("../../../../data/concordance.json");
+  const { default: records } = await import("../../../../resources/concordance.json");
   const index: Record<string, BookletMap> = records;
   const map = index[exam.id];
 

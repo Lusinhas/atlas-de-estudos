@@ -2,7 +2,7 @@ import type { LessonDetailDto } from "@atlas/core";
 import type { ExerciseLabels } from "./labels";
 
 export async function withExercises(detail: LessonDetailDto) {
-  const { default: data } = await import("../../../../../data/exercises.json");
+  const { default: data } = await import("../../../../../resources/exercises.json");
   const catalog: Readonly<Record<string, unknown>> = data;
   const value = catalog[detail.lesson.id];
   const selected: Record<string, ExerciseLabels[string]> = Object.create(null);

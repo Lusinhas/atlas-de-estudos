@@ -1,4 +1,4 @@
-import registry from "../../../data/formats.json";
+import registry from "../../../resources/formats.json";
 
 import { permutation, physicalPages, valid } from "./positions";
 

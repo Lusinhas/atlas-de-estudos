@@ -1,7 +1,7 @@
 import { Link } from "react-router";
 import { CatalogCard } from "@/ui/layout/card";
 import { Icon } from "@/ui/symbols";
-import { title } from "../../../../data/convocation.json";
+import { title } from "../../../../resources/convocation.json";
 
 export const activityPath = "/redacoes/atividades/convocacao-comunitaria";
 export const activityKey = "oficina--convocacao-comunitaria";

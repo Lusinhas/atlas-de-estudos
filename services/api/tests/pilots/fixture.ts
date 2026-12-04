@@ -1,4 +1,4 @@
-import catalog from "../../data/pilots.json";
+import catalog from "../../resources/pilots.json";
 import { type Client, confirm } from "../fixtures";
 import { courses, exams } from "../public/seed";
 import { document as reading } from "../study/material";
